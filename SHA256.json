@@ -1,0 +1,30 @@
+{
+  "TemporalGraph_R5_Partial_Reproduction.zip": {
+    "sha256": "02a90bc08c56073f641fa82875a87c36b68bf4983ac29606cdaa3b0adf74995b",
+    "bytes": 2958248
+  },
+  "TemporalGraph_R5_Reddit_External_Check.zip": {
+    "sha256": "bf4b68e5fa1dfc1fcfe019ea81ee5ccd6ebcdbefe0919020318205f90ba20bcd",
+    "bytes": 1803389
+  },
+  "wikipedia.zip": {
+    "sha256": "ce2a39948c466a8e25055e119a187cc76742109769c3ea4dd6e63d55a7cee6a2",
+    "bytes": 29742663
+  },
+  "ml_reddit.csv": {
+    "sha256": "9bbee6439a8839ee543d06904d586d6e81c865930ebb938c501c53c56cfa8f4a",
+    "bytes": 26870812
+  },
+  "GoogleLocal.csv": {
+    "sha256": "594ea9450290693d09329dc341c6bbc78f7c51475019f51c754a6d45a6eb1402",
+    "bytes": 50875240
+  },
+  "GoogleLocal_test_ns.npy": {
+    "sha256": "4d492e0821074adbc6ea17d243f75c8f935c482fe61e5ebb0fdbf66a37ed08b7",
+    "bytes": 34836928
+  },
+  "u.data": {
+    "sha256": "06416e597f82b7342361e41163890c81036900f418ad91315590814211dca490",
+    "bytes": 1979173
+  }
+}
