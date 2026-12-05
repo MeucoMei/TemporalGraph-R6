@@ -1,11 +1,43 @@
 # TemporalGraph R6
 
-面向未见关系时序图链路预测：正式强基线复现与冻结判据验证。
+面向未见关系时序图链路预测的正式基线复现、冻结判据验证和公平对照。
 
-**当前状态：正式实验未执行。** 此提交包含执行入口说明；完整输入 ZIP 尚需从本地提交，不能将 R5 短训结果当作官方复现。
+**当前状态：R6 已执行并于 2026-12-05（新加坡时间）按用户请求暂停，实验尚未完成。** 本仓库只报告已核验结果；暂停状态和待续阶段见进度报告。
 
-- [交接说明](README_START_CN.md)
-- [Codex 执行任务](CODEX_TASK_CN.md)
-- [输入文件 SHA-256](SHA256.json)
+## 当前实验进度
 
-将 `TemporalGraph_R6_Complete_Input.zip` 解压后，使用 Codex 本地模式在 `TemporalGraph_R6_Input` 中执行任务。请核查各数据集的再分发许可后再将原始数据提交至公开仓库。保留失败及负面结果，不改变冻结验收标准。
+| 轨道 | 状态 | 已核验结果 |
+|---|---|---|
+| Wikipedia CRAFT-R | PASS | 三个正式种子完成，官方测试 MRR 0.885925 ± 0.000325 |
+| Reddit CRAFT-R | PASS | 三个正式种子完成，官方测试 MRR 0.894546 ± 0.000473 |
+| GoogleLocal CRAFT | INCONCLUSIVE / PAUSED | 正式种子 1、2 完成；MRR 0.62206208、0.62540892。正式种子 3 待续 |
+| R4 冻结判据复核 | PASS | 五个数据集共 540 次拟合；LastFM 外部复核 108 次拟合 |
+| GoogleLocal 共同候选与 ENS TGAT | PAUSED | 尚未执行，按原串行顺序排在三个 CRAFT 种子之后 |
+| CurNM、ATNSF 原方法 CUDA 轨道 | BLOCKED | Linux 来宾没有 NVIDIA GPU；兼容运行栈尚未具备 |
+| ENS TGN | BLOCKED | 冻结提交缺少运行所需模块 |
+| LastFM R6 八方法公平对照 | BLOCKED | 候选与数据已核验，正式模型训练尚未完成 |
+
+所有冻结阈值、训练规模和测试候选保持原定设置。没有将未完成实验计入 PASS。
+
+## 报告与结果
+
+- [R6 阶段性实验报告](reports/R6_Progress_Report_CN.md)
+- [R6 暂停与恢复记录](reports/R6_Pause_Record_CN.md)
+- [LastFM 入口与 CUDA 环境核查](reports/LastFM_CUDA_Entrypoints_CN.md)
+- [WSL2 CUDA 可行性评估](reports/WSL2_CUDA_Assessment_CN.md)
+- [已核验结果表](results/all_results.csv)
+- [GoogleLocal 三种子进度快照](results/GoogleLocal_Official_Snapshot.csv)
+- [配对统计](results/paired_statistics.csv) · [冻结判据指标](results/gate_metrics.csv) · [结构化审计](results/audit.json)
+- [SHA-256 完整性清单](results/integrity_sha256.csv)
+
+## 复现脚本
+
+- Windows CRAFT 串行运行、检查点恢复和实时遥测脚本位于 `scripts/windows/`。
+- 结果收集器位于 `scripts/common/collect_r6.py`。
+- CurNM、ATNSF 的 Linux GPU 迁移与运行入口位于 `scripts/linux/`。
+
+## 数据与大文件
+
+原始数据、第三方仓库副本、虚拟环境、完整训练日志和模型检查点保留在独立实验工作区，本仓库不托管这些大文件。SHA-256 清单记录相应本地工件的相对路径、大小和哈希；提交内容包括汇总结果、审计、协议状态和迁移脚本。上传原始数据前仍需逐项核对发布许可。
+
+原始交接文件：[CODEX_TASK_CN.md](CODEX_TASK_CN.md) · [README_START_CN.md](README_START_CN.md) · [SHA256.json](SHA256.json)

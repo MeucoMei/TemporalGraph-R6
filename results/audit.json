@@ -1,0 +1,217 @@
+{
+  "audit_snapshot_utc": "2026-12-05T11:35:40.985790+00:00",
+  "upstream_revisions": {
+    "CRAFT": "81590a78dddf1f0f589bc710fec2effd83f6cd5a",
+    "ENS": "c28bc9e3fa9de8288bb5d00412200647d529f7f5",
+    "CurNM": "496afdc1103c95c0d14f85850cf761b9c05498c9",
+    "ATNSF": "4420ff463edbffa0640812574fa917c13195101c"
+  },
+  "official_craft": {
+    "wikipedia": {
+      "status": "PASS",
+      "verified_seeds": [
+        0,
+        1,
+        2
+      ],
+      "available_resume_checkpoints": [
+        {
+          "seed": 0,
+          "relative_checkpoint": "checkpoints/craft/wikipedia/CRAFT/CRAFT_seed0_batchsize200_num_neighbors120_dropout0.1_numlayers1_vr6/resume_state.pt"
+        },
+        {
+          "seed": 1,
+          "relative_checkpoint": "checkpoints/craft/wikipedia/CRAFT/CRAFT_seed1_batchsize200_num_neighbors120_dropout0.1_numlayers1_vr6/resume_state.pt"
+        },
+        {
+          "seed": 2,
+          "relative_checkpoint": "checkpoints/craft/wikipedia/CRAFT/CRAFT_seed2_batchsize200_num_neighbors120_dropout0.1_numlayers1_vr6/resume_state.pt"
+        }
+      ],
+      "failure_logs": []
+    },
+    "reddit": {
+      "status": "PASS",
+      "verified_seeds": [
+        0,
+        1,
+        2
+      ],
+      "available_resume_checkpoints": [
+        {
+          "seed": 0,
+          "relative_checkpoint": "checkpoints/craft/reddit/CRAFT/CRAFT_seed0_batchsize200_num_neighbors120_dropout0.1_numlayers1_vr6/resume_state.pt"
+        },
+        {
+          "seed": 1,
+          "relative_checkpoint": "checkpoints/craft/reddit/CRAFT/CRAFT_seed1_batchsize200_num_neighbors120_dropout0.1_numlayers1_vr6/resume_state.pt"
+        },
+        {
+          "seed": 2,
+          "relative_checkpoint": "checkpoints/craft/reddit/CRAFT/CRAFT_seed2_batchsize200_num_neighbors120_dropout0.1_numlayers1_vr6/resume_state.pt"
+        }
+      ],
+      "failure_logs": []
+    },
+    "GoogleLocal": {
+      "status": "INCONCLUSIVE",
+      "verified_seeds": [
+        0,
+        1
+      ],
+      "available_resume_checkpoints": [
+        {
+          "seed": 0,
+          "relative_checkpoint": "checkpoints/craft/GoogleLocal/CRAFT/CRAFT_seed0_batchsize200_num_neighbors60_dropout0.1_numlayers2_vr6/resume_state.pt"
+        },
+        {
+          "seed": 1,
+          "relative_checkpoint": "checkpoints/craft/GoogleLocal/CRAFT/CRAFT_seed1_batchsize200_num_neighbors60_dropout0.1_numlayers2_vr6/resume_state.pt"
+        }
+      ],
+      "failure_logs": [],
+      "run_state": "PAUSED_USER_REQUEST"
+    }
+  },
+  "r6_controlled_comparison": "BLOCKED",
+  "r6_controlled_methods": {
+    "random": "INCONCLUSIVE",
+    "static_degree": "INCONCLUSIVE",
+    "ENS": "BLOCKED",
+    "CurNM": "BLOCKED",
+    "ATNSF": "BLOCKED",
+    "fixed_50pct_dynamic_activity": "INCONCLUSIVE",
+    "activity_capacity": "INCONCLUSIVE",
+    "activity_historical_gain": "INCONCLUSIVE"
+  },
+  "ens_official_tgat": {
+    "status": "INCONCLUSIVE",
+    "verified_dataset_curriculum_sampler_seed": [],
+    "preflight_log": "logs/ens_wikipedia_tgat_stage_retry.log",
+    "queue": "logs/ens_after_verified_craft_queue.log",
+    "serial_gpu_order": "logs/gpu_stage_serialization.json",
+    "local_audit_changes": "scripts/ens_r6_artifact_changes.patch"
+  },
+  "ens_official_tgn": {
+    "status": "BLOCKED",
+    "reason": "Pinned repository omits TGN runtime modules."
+  },
+  "linux_native": {
+    "curnm": "BLOCKED",
+    "atnsf": "BLOCKED",
+    "reason": "SSH VM exposes VMware SVGA only.",
+    "gpu_check": "logs/linux_vm_gpu_passthrough.log",
+    "dataset_hashes": "logs/linux_vm_wikipedia_verified.log",
+    "additional_tgl_sources": "environment/tgl_reddit_lastfm_publisher_verified.json",
+    "additional_tgl_structure_check": "environment/tgl_reddit_lastfm_structure_verified.json",
+    "seed_hook_source_preflight": "logs/linux_independent_seed_source_preflight.log"
+  },
+  "lastfm_auxiliary": {
+    "status": "PASS",
+    "completed_fits": {
+      "CRAFTCore": 54,
+      "LightGBM": 54
+    },
+    "scope": "R4 D1 frozen protocol"
+  },
+  "r4_d_rows_verified": 30,
+  "r4_complete_paired_comparisons": 20,
+  "r4_verified_fits_by_dataset": {
+    "GoogleLocal": 108,
+    "LastFM": 108,
+    "ML100K": 108,
+    "Reddit": 108,
+    "Wikipedia": 108
+  },
+  "frozen_criteria": {
+    "D_min": 0.05,
+    "M_min": 0.005,
+    "difficult_mrr_gain_min": 0.005,
+    "ordinary_relative_loss_max": 0.02,
+    "dynamic_matching_fraction": 0.5
+  },
+  "input_manifest": "environment/input_verification.json",
+  "inner_manifests": "environment/inner_verification.json",
+  "lastfm_full_candidates": {
+    "status": "PASS",
+    "freeze": "protocol/LastFM_R6_Full_Candidate_Freeze.json",
+    "independent_verification": "protocol/lastfm_r6_candidate_vm_audit.json",
+    "official_feature_verification": "environment/lastfm_benchtemp_verified.json",
+    "controlled_training": "BLOCKED"
+  },
+  "candidate_verification": "protocol/r4_candidate_replay_audit.json",
+  "r6_candidate_independent_audit": "protocol/r6_candidate_independent_audit.json",
+  "r6_tgl_event_alignment": "protocol/r6_tgl_raw_event_alignment.json",
+  "official_source_audit": "baselines/Official_Source_Audit_CN.md",
+  "craft_source_snapshots": "scripts/craft_source_snapshots/index.json",
+  "windows_wsl2": {
+    "windows_cuda": "PASS",
+    "wsl2": "BLOCKED",
+    "gpu": "NVIDIA GeForce RTX 5060 Ti sm_120",
+    "recheck": "environment/windows_wsl2_recheck.txt",
+    "assessment": "WSL2_CUDA_Assessment_CN.md",
+    "migration_script": "scripts/run_linux_gpu_legacy_baselines.sh",
+    "data_and_source_staging": "scripts/stage_r6_to_linux.sh",
+    "staging_check": "logs/gpu_migration_staging_script_validation.log",
+    "windows_resume_script": "scripts/resume_craft_after_host_restart.ps1"
+  },
+  "recovery_attempts": [
+    {
+      "stage": "CRAFT dependency install",
+      "status": "FAIL",
+      "log": "logs/install_craft_deps.log",
+      "recovery": "Built the legacy wheel and installed from the local wheelhouse."
+    },
+    {
+      "stage": "CRAFT CUDA download",
+      "status": "PASS",
+      "log": "logs/download_craft_torch_resume_parallel.log",
+      "recovery": "Resumed official byte ranges and verified the publisher SHA-256."
+    },
+    {
+      "stage": "ENS startup",
+      "status": "FAIL",
+      "log": "logs/ens_tgat_wikipedia_TGAT_training.log",
+      "recovery": "Created missing log directory. The retry entered the curriculum training loop."
+    },
+    {
+      "stage": "ENS GPU contention",
+      "status": "INCONCLUSIVE",
+      "log": "logs/ens_wikipedia_serialization.json",
+      "recovery": "Serialized ENS after the CRAFT GPU stages."
+    },
+    {
+      "stage": "Linux ATNSF Python download",
+      "status": "FAIL",
+      "log": "logs/linux_vm_python_envs.log",
+      "recovery": "Retried CPython 3.12.10 with native TLS and verified the independent venv."
+    },
+    {
+      "stage": "CurNM C++ sampler probe",
+      "status": "FAIL",
+      "log": "logs/linux_vm_curnm_real_sampler_probe.log",
+      "recovery": "Parsed integral IDs encoded as decimals and verified strict history on retry."
+    },
+    {
+      "stage": "CRAFT shared candidate diagnostic CLI",
+      "status": "PASS",
+      "log": "logs/craft_shared_candidate_lookup_recheck.log",
+      "recovery": "Converted numeric JSON arguments to CLI strings and replayed the saved ranks."
+    }
+  ],
+  "run_state": {
+    "status": "PAUSED_USER_REQUEST",
+    "dataset": "GoogleLocal",
+    "completed_cli_seeds": [
+      0,
+      1
+    ],
+    "pending_cli_seed": 2,
+    "formal_seed_order": [
+      "formal_seed_1=cli_0",
+      "formal_seed_2=cli_1",
+      "formal_seed_3=cli_2"
+    ],
+    "pause_record": "R6_Pause_Record_CN.md"
+  }
+}
