@@ -1,0 +1,54 @@
+{
+  "status": "PILOT_ONLY",
+  "method": "curnm",
+  "positives": 2401,
+  "common_loss_slots": 19200,
+  "selector_proposals": 19200,
+  "selected_hard_slots": 12000,
+  "historical_proposals": 609,
+  "selector_s": 1.4613148000001388,
+  "total_s": 2.0668730000000437,
+  "test_scores_read": false,
+  "identity": {
+    "seed": 0,
+    "method": "curnm",
+    "backbone": "d55bbe678acabb9fc3879c408fd1f2e15919667c",
+    "config": {
+      "batch": 200,
+      "neighbors": 10,
+      "layers": 1,
+      "heads": 2,
+      "dropout": 0.1,
+      "epochs": 50,
+      "patience": 5,
+      "lr": 0.0001,
+      "training_negatives": 8,
+      "loss": "mean_positive_BCE_plus_mean_negative_BCE"
+    },
+    "training_track": "controlled_sampling_adaptation",
+    "curnm_rev": "496afdc1103c95c0d14f85850cf761b9c05498c9",
+    "pinned_components": {
+      "Ring_dens/policy.py": "dabddb1bdb39b1769dc8e0f14082eb9299e3ff1ae26d6c81765b9510cbe6cb4c",
+      "Ring_dens/ring_robust.py": "d3db20bf196d26aad04753a7cef516cde118c52755d92aa7f24df4cdecd08fad",
+      "t2v_dens/periodic_activations.py": "fe80e497995e807afeb53a907c779ac59bf5eb6ac11433ff378f87a001b07c34",
+      "layers.py": "86cc5f54ccc62528960102d0508618a61c41dada0fd497668c940c722b44032c",
+      "utils.py": "2037cf33b9fec39c2e8ac04754347d4c0a57014a8674a5193228d444d22be54c",
+      "main.py": "572e7156492351f81429f45d24f52355647f0e82b88338c5af28a34192935adf"
+    },
+    "scripts": {
+      "r6_wiki_control_train.py": "46636ae6cc3fe6eae5b23517bd152440d6df5caee29740b1f6215641dedd6be5",
+      "r6_wiki_control_samplers.py": "1d62d11c00e6df99d7037eee35a38e511911d58d8c59787220ae6e0c615641e2",
+      "r6_wiki_control_contract.py": "4e642d759e0fc122f29fbe751a8ce8ccdd37d4293cb0a12ef9caef0591606430",
+      "verify_r6_candidates.py": "9499747f6064b5a1c40d6488d596f8e52be5feb269a3f2022fa1346380aead45",
+      "r6_tgn_reference_SHA256.txt": "5fc904e1a71687045b44b2b7028ce96b5b271f87346b63535653b940efc9544a",
+      "r6_wiki_curnm_fit.py": "dd85879316d8eb1a920f436107c8382375ac81480295fca5957bce338810aeea",
+      "r6_wiki_curnm_adapter.py": "44ec2f6dbd319a2af0728f71b6504815502349567b910b6f00da7642af80ba84"
+    },
+    "environment": {
+      "torch": "2.7.1+cu128",
+      "cuda": "12.8",
+      "device": "cuda:0",
+      "gpu": "NVIDIA GeForce RTX 5060 Ti"
+    }
+  }
+}
