@@ -1,5 +1,5 @@
 {
-  "observed_at": "2026-12-06T11:58:38+08:00",
+  "observed_at": "2026-12-06T12:22:01+08:00",
   "dataset": "wikipedia",
   "method": "ENS TGAT",
   "formal_test_status": "INCONCLUSIVE",
@@ -18,8 +18,8 @@
   "training": {
     "configuration": "linear",
     "seed": 0,
-    "completed_epochs": 13,
-    "current_epoch_1_based": 14,
+    "completed_epochs": 18,
+    "current_epoch_1_based": 19,
     "remote_epoch_runtime_seconds": [
       352.52,
       352.31,
@@ -29,8 +29,15 @@
     "recent_remote_epoch_runtime_seconds": [
       362.62,
       359.68,
-      362.77
-    ]
+      362.77,
+      360.03,
+      357.58,
+      356.72,
+      356.93,
+      357.64,
+      360.63
+    ],
+    "latest_completed_epoch_seconds": 360.63
   },
   "frozen_schedule": {
     "pacing": [
@@ -46,8 +53,9 @@
     ]
   },
   "other_tracks": {
-    "curnm": "CUDA DGL passed; full Wikipedia native TGN training is running.",
-    "atnsf": "Wikipedia native TGN seed 0 passed local receipt verification; training resumed from seed 1."
+    "curnm": "Wikipedia TGN seed 0 has eight native test rows and a verified completion receipt; seed 1 is training (latest log Epoch 11).",
+    "atnsf": "Wikipedia TGN seeds 0–2 passed native test and receipt verification; Reddit seed 0 is now training."
   },
-  "followup": "Reddit inputs verified; the full TGAT matrix is queued after Wikipedia."
+  "followup": "ATNSF Reddit is running. CurNM Reddit/LastFM and ATNSF LastFM remain queued after their frozen predecessor conditions.",
+  "live_snapshot": "results/R6_Lab_Live_Status_20261206_042201.json"
 }

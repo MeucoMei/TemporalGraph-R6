@@ -774,3 +774,13 @@ r4_frozen_gate,Wikipedia,LightGBM,random,33,5,ordinary,unseen_known_endpoints,32
 r4_frozen_gate,Wikipedia,LightGBM,random,33,5,difficult,unseen_known_endpoints,320,0.2652115483747467,0.15,0.275,0.53125,,,0.060685600008582696,,0.7182640999963041,,0,,8a2926dce7a2635ddcc665d555b97f092bc48ca7a15df2ac9c2b05f1bbbc5404,16bd37bf5cd30c5eb8548f0f02f670c4acf6f6d03bc165a7168f6f756da19d95,PASS
 r4_frozen_gate,Wikipedia,LightGBM,mixed,33,5,ordinary,unseen_known_endpoints,320,0.30692470271966316,0.178125,0.346875,0.5875,,,0.06235329998889938,,0.7182640999963041,,0,,8e1bd9d5a54542073523b14e3118710b3406cea9e0ca78847bf13bfe490fd0ec,8deffea8ace2ee960c3bf3248c19c091da36153cc9b3a1f68bb3382ee8fd2c85,PASS
 r4_frozen_gate,Wikipedia,LightGBM,mixed,33,5,difficult,unseen_known_endpoints,320,0.269313372755264,0.15625,0.284375,0.53125,,,0.06235329998889938,,0.7182640999963041,,0,,8e1bd9d5a54542073523b14e3118710b3406cea9e0ca78847bf13bfe490fd0ec,8deffea8ace2ee960c3bf3248c19c091da36153cc9b3a1f68bb3382ee8fd2c85,PASS
+official_native_tgn,wikipedia,CurNM,TGN,0,test,random,all_nodes,,,,,,0.9743,0.9722,,,,,,,ecca9722bc89aaa0e649826a6d2d0b1766fbfa2ff539d7e476ec2d5eb8cdad52,,PASS
+official_native_tgn,wikipedia,CurNM,TGN,0,test,random,new_nodes,,,,,,0.9226,0.9295,,,,,,,ecca9722bc89aaa0e649826a6d2d0b1766fbfa2ff539d7e476ec2d5eb8cdad52,,PASS
+official_native_tgn,wikipedia,CurNM,TGN,0,test,historical,all_nodes,,,,,,0.8871,0.8525,,,,,,,ecca9722bc89aaa0e649826a6d2d0b1766fbfa2ff539d7e476ec2d5eb8cdad52,,PASS
+official_native_tgn,wikipedia,CurNM,TGN,0,test,historical,new_nodes,,,,,,0.786,0.782,,,,,,,ecca9722bc89aaa0e649826a6d2d0b1766fbfa2ff539d7e476ec2d5eb8cdad52,,PASS
+official_native_tgn,wikipedia,CurNM,TGN,0,test,half_historical,all_nodes,,,,,,0.9202,0.9026,,,,,,,ecca9722bc89aaa0e649826a6d2d0b1766fbfa2ff539d7e476ec2d5eb8cdad52,,PASS
+official_native_tgn,wikipedia,CurNM,TGN,0,test,half_historical,new_nodes,,,,,,0.8556,0.8592,,,,,,,ecca9722bc89aaa0e649826a6d2d0b1766fbfa2ff539d7e476ec2d5eb8cdad52,,PASS
+official_native_tgn,wikipedia,CurNM,TGN,0,test,inductive,all_nodes,,,,,,0.8762,0.8348,,,,,,,ecca9722bc89aaa0e649826a6d2d0b1766fbfa2ff539d7e476ec2d5eb8cdad52,,PASS
+official_native_tgn,wikipedia,CurNM,TGN,0,test,inductive,new_nodes,,,,,,0.7873,0.7824,,,,,,,ecca9722bc89aaa0e649826a6d2d0b1766fbfa2ff539d7e476ec2d5eb8cdad52,,PASS
+official_native_tgn,wikipedia,ATNSF,TGN,1,test,legacy_half_historical,all_nodes,23621,,,,,0.9044,0.8983,623.82,,,,,,f229bac3fc8371fe7a242081f971f1b17a6ab2338b04d83a6ebea4ee88e32341,,PASS
+official_native_tgn,wikipedia,ATNSF,TGN,2,test,legacy_half_historical,all_nodes,23621,,,,,0.9082,0.9015,648.24,,,,,,e0d9d78c53afd52510c153183ff6bea277e857b0b598a52ca329f37442966f49,,PASS

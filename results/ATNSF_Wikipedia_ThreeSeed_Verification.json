@@ -1,0 +1,92 @@
+{
+  "observed": "2026-12-06T12:27:09+08:00",
+  "method": "ATNSF",
+  "dataset": "Wikipedia",
+  "backbone": "TGN",
+  "dataset_status": "PASS",
+  "overall_native_track_status": "INCONCLUSIVE",
+  "overall_track_note": "Reddit and LastFM native runs remain queued; this record covers Wikipedia only.",
+  "upstream_revision": "4420ff463edbffa0640812574fa917c13195101c",
+  "environment": {
+    "gpu": "NVIDIA GeForce RTX 3090",
+    "torch": "2.6.0+cu124",
+    "cuda_toolkit": "12.4",
+    "python": "3.12.10",
+    "os": "Linux"
+  },
+  "protocol": {
+    "train_history_ratio": 0.1,
+    "eval_history_ratio": 0.5,
+    "batch_size": 200,
+    "max_epochs": 100,
+    "patience": 20,
+    "loss": "softmax",
+    "sampling": "recent",
+    "neighbors": 20,
+    "layers": 2,
+    "heads": 2,
+    "time_dimension": 100,
+    "embedding_dimension": 100,
+    "test_candidate_protocol": "legacy_half_historical",
+    "queries_per_seed": 23621
+  },
+  "seeds": [
+    {
+      "seed": 0,
+      "status": "PASS",
+      "completed_epochs": 30,
+      "best_epoch_zero_based": 9,
+      "test_queries": 23621,
+      "average_precision": 0.9014,
+      "roc_auc": 0.8963,
+      "training_seconds": 780.59,
+      "model_sha256": "5682f2564dcaf5332c0a19c2126114ff68325439d599ee0ba21f5fd15e2c6723",
+      "raw_log_path": "logs/ATNSF_TGN_wiki_seed0_20261206_032559.log",
+      "raw_log_sha256": "91485ad6ea7ea9386cbda495101d71c4dd8648f6cb1f862e31e7c4dc918cd9c7",
+      "completion_receipt": "checkpoints/linux_native/ATNSF_wiki_seed0.done",
+      "receipt_verified": true
+    },
+    {
+      "seed": 1,
+      "status": "PASS",
+      "completed_epochs": 23,
+      "best_epoch_zero_based": 3,
+      "test_queries": 23621,
+      "average_precision": 0.9044,
+      "roc_auc": 0.8983,
+      "training_seconds": 623.82,
+      "model_sha256": "f229bac3fc8371fe7a242081f971f1b17a6ab2338b04d83a6ebea4ee88e32341",
+      "raw_log_path": "logs/ATNSF_TGN_wiki_seed1_20261206_034548.log",
+      "raw_log_sha256": "e00f7029e3439a18f2f8e28896e2095f5ba84e273bef99d8a9b802a324ac284e",
+      "completion_receipt": "checkpoints/linux_native/ATNSF_wiki_seed1.done",
+      "receipt_verified": true
+    },
+    {
+      "seed": 2,
+      "status": "PASS",
+      "completed_epochs": 24,
+      "best_epoch_zero_based": 4,
+      "test_queries": 23621,
+      "average_precision": 0.9082,
+      "roc_auc": 0.9015,
+      "training_seconds": 648.24,
+      "model_sha256": "e0d9d78c53afd52510c153183ff6bea277e857b0b598a52ca329f37442966f49",
+      "raw_log_path": "logs/ATNSF_TGN_wiki_seed2_20261206_034548.log",
+      "raw_log_sha256": "5fe87eb866ca94fdf8625fdd3996ec72d55ff95536bd895f568cf7e89c3f061b",
+      "completion_receipt": "checkpoints/linux_native/ATNSF_wiki_seed2.done",
+      "receipt_verified": true
+    }
+  ],
+  "terminal": {
+    "container_exit_code": 0,
+    "state": "exited 0 2026-12-06T03:45:48.683287521Z 2026-12-06T04:12:23.122500419Z sha256:7693a9e0f67b5d94d15d694bbbc2fe4a8492f0de4186c3eb5a59f1f85ec8189a",
+    "verified_seed_count": 3,
+    "receipts_status": "RECEIPTS_READY"
+  },
+  "integrity": {
+    "return_archive": "transfer/lab_returns/atnsf_wiki_return_20261206_041223.tar",
+    "return_sha256": "d2a6e2ccd1419479dd29c58ff49470a6e27690c082816ea805d40f2ffc7af3a8",
+    "archive_sha256_sidecar_verified": true,
+    "models_and_raw_logs_verified": true
+  }
+}

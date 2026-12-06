@@ -1,5 +1,5 @@
 {
-  "audit_snapshot_utc": "2026-12-06T03:59:09.444737+00:00",
+  "audit_snapshot_utc": "2026-12-06T04:32:32.216674+00:00",
   "upstream_revisions": {
     "CRAFT": "81590a78dddf1f0f589bc710fec2effd83f6cd5a",
     "ENS": "c28bc9e3fa9de8288bb5d00412200647d529f7f5",
@@ -133,18 +133,31 @@
   },
   "linux_native": {
     "curnm": "INCONCLUSIVE",
-    "atnsf": "INCONCLUSIVE",
+    "atnsf": "PASS",
     "lab_launch_evidence": "environment/lab_native_training_start_20261206.json",
     "verified_returns": {
-      "atnsf": {
+      "curnm": {
         "wikipedia": {
           "status": "INCONCLUSIVE",
           "verified_seeds": [
             0
           ],
-          "archive": "transfer/lab_returns/atnsf_wiki_partial_return_20261206_034609.tar",
-          "archive_sha256": "f511faff56564a95467d84a47dc0e69564dd4dda640c18779f31d021a0118ddf",
-          "terminal_state": "exited 1 2026-12-06T03:25:59.687638272Z 2026-12-06T03:42:16.234555912Z sha256:7693a9e0f67b5d94d15d694bbbc2fe4a8492f0de4186c3eb5a59f1f85ec8189a"
+          "archive": "transfer/lab_returns/curnm_wiki_partial_return_20261206_041809.tar",
+          "archive_sha256": "d3f38fa312902fc61e61690b6454772009d09720aff10a7f4432f429d5f17567",
+          "terminal_state": "running 0 2026-12-06T03:23:04.608380049Z 0001-01-01T00:00:00Z sha256:1a5a52d8759042a94711e9db752f4987ca1cd2a48bb97f01a41b7d86f3928875"
+        }
+      },
+      "atnsf": {
+        "wikipedia": {
+          "status": "PASS",
+          "verified_seeds": [
+            0,
+            1,
+            2
+          ],
+          "archive": "transfer/lab_returns/atnsf_wiki_return_20261206_041223.tar",
+          "archive_sha256": "d2a6e2ccd1419479dd29c58ff49470a6e27690c082816ea805d40f2ffc7af3a8",
+          "terminal_state": "exited 0 2026-12-06T03:45:48.683287521Z 2026-12-06T04:12:23.122500419Z sha256:7693a9e0f67b5d94d15d694bbbc2fe4a8492f0de4186c3eb5a59f1f85ec8189a"
         }
       }
     },

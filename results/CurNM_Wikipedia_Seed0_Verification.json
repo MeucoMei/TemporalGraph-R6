@@ -1,0 +1,106 @@
+{
+  "observed": "2026-12-06T12:32:27+08:00",
+  "method": "CurNM",
+  "dataset": "Wikipedia",
+  "backbone": "TGN",
+  "seed": 0,
+  "seed_status": "PASS",
+  "dataset_track_status": "INCONCLUSIVE",
+  "overall_native_track_status": "INCONCLUSIVE",
+  "note": "Seed 1 training is active; seeds 1 and 2 are not counted as complete.",
+  "upstream_revision": "496afdc1103c95c0d14f85850cf761b9c05498c9",
+  "environment": {
+    "gpu": "NVIDIA GeForce RTX 3090",
+    "python": "3.10.14",
+    "torch": "2.3.1",
+    "cuda": "12.1",
+    "dgl": "2.3.0+cu121",
+    "os": "Linux"
+  },
+  "protocol": {
+    "training_negative_sampler": "CurNM",
+    "training_selection": "released validation and early stopping",
+    "test_negative_samplers": [
+      "random",
+      "historical",
+      "half_historical",
+      "inductive"
+    ],
+    "groups": [
+      "all_nodes",
+      "new_nodes"
+    ]
+  },
+  "training_log": {
+    "last_logged_training_epoch": 109,
+    "best_checkpoint_epoch_label": 20,
+    "log_sha256": "4421069e2255514b8b2c8aacaa1a8b239965f36599ab1a37e7b92fe82f3b48b5"
+  },
+  "results": [
+    {
+      "negative_sampling": "random",
+      "group": "all_nodes",
+      "average_precision": 0.9743,
+      "roc_auc": 0.9722,
+      "test_row_status": "PASS"
+    },
+    {
+      "negative_sampling": "random",
+      "group": "new_nodes",
+      "average_precision": 0.9226,
+      "roc_auc": 0.9295,
+      "test_row_status": "PASS"
+    },
+    {
+      "negative_sampling": "historical",
+      "group": "all_nodes",
+      "average_precision": 0.8871,
+      "roc_auc": 0.8525,
+      "test_row_status": "PASS"
+    },
+    {
+      "negative_sampling": "historical",
+      "group": "new_nodes",
+      "average_precision": 0.786,
+      "roc_auc": 0.782,
+      "test_row_status": "PASS"
+    },
+    {
+      "negative_sampling": "half_historical",
+      "group": "all_nodes",
+      "average_precision": 0.9202,
+      "roc_auc": 0.9026,
+      "test_row_status": "PASS"
+    },
+    {
+      "negative_sampling": "half_historical",
+      "group": "new_nodes",
+      "average_precision": 0.8556,
+      "roc_auc": 0.8592,
+      "test_row_status": "PASS"
+    },
+    {
+      "negative_sampling": "inductive",
+      "group": "all_nodes",
+      "average_precision": 0.8762,
+      "roc_auc": 0.8348,
+      "test_row_status": "PASS"
+    },
+    {
+      "negative_sampling": "inductive",
+      "group": "new_nodes",
+      "average_precision": 0.7873,
+      "roc_auc": 0.7824,
+      "test_row_status": "PASS"
+    }
+  ],
+  "integrity": {
+    "return_archive": "transfer/lab_returns/curnm_wiki_partial_return_20261206_041809.tar",
+    "return_sha256": "d3f38fa312902fc61e61690b6454772009d09720aff10a7f4432f429d5f17567",
+    "model_sha256": "ecca9722bc89aaa0e649826a6d2d0b1766fbfa2ff539d7e476ec2d5eb8cdad52",
+    "completion_receipt": "checkpoints/linux_native/CurNM_WIKI_seed0.done",
+    "completion_receipt_verified": true,
+    "archive_sha256_sidecar_verified": true
+  },
+  "execution_state_at_archive": "running 0 2026-12-06T03:23:04.608380049Z 0001-01-01T00:00:00Z sha256:1a5a52d8759042a94711e9db752f4987ca1cd2a48bb97f01a41b7d86f3928875"
+}
