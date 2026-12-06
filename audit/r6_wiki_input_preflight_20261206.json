@@ -1,0 +1,56 @@
+{
+  "status": "INPUT_CONTRACT_PASS",
+  "backbone_commit": "d55bbe678acabb9fc3879c408fd1f2e15919667c",
+  "methods": [
+    "random",
+    "static_degree",
+    "ens_linear",
+    "curnm",
+    "atnsf",
+    "fixed_50pct",
+    "activity_capacity",
+    "activity_historical_gain"
+  ],
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "train_negatives": 8,
+  "train_batches": 552,
+  "max_batch": 201,
+  "inputs": {
+    "protocol/r6_candidates/Wikipedia/all_positive_events.npz": "316beed120ff17518c07cc511504b700ba863b4e7e123829d8ce20e253c8d618",
+    "protocol/r6_candidates/Wikipedia/metadata.json": "3be02f6422790753c99ce4e7406d787e9842234c59a78aa01c7a1717aee36c95",
+    "data/wikipedia/ml_wikipedia.csv": "291b44d59abe3d28c744ba6ae74d246699dc5fee334028d8140a28a13103eecf",
+    "data/wikipedia/ml_wikipedia.npy": "cb36f4746e148e63a5754152046f40f7deb256143cd1a0058e26f799f71962e1",
+    "data/wikipedia/ml_wikipedia_node.npy": "e44f2ee337c69ab3e00ea7e0f73b6343ac69d202d2ca3def097989559eee006d"
+  },
+  "candidate_verification": {
+    "dataset": "Wikipedia",
+    "positive_event_sha256": "316beed120ff17518c07cc511504b700ba863b4e7e123829d8ce20e253c8d618",
+    "events": 157474,
+    "split_counts": [
+      110232,
+      23621,
+      23621
+    ],
+    "splits": [
+      {
+        "split": "validation",
+        "queries": 1345,
+        "candidate_slots_checked": 269000,
+        "candidate_sha256": "70ae9e8bb1e0c9dcd3ae77100383b1998f2c862b15ef4dbd54928453e6b424c7",
+        "status": "PASS"
+      },
+      {
+        "split": "test",
+        "queries": 1632,
+        "candidate_slots_checked": 326400,
+        "candidate_sha256": "640ee5983a58545ae33ce48185f42ede76cc8ef93e1b5863f2fa586390ec52e8",
+        "status": "PASS"
+      }
+    ]
+  },
+  "scores_read": false
+}
