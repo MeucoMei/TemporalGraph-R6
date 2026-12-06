@@ -1,0 +1,34 @@
+{
+  "status": "TEST_GROUPS_GENERATED",
+  "stage": "test",
+  "dataset": "LastFM",
+  "cutoffs": [
+    0.6132838414745158,
+    1.601321772257461
+  ],
+  "events_sha256": "ae7ed620795d178941a0dba8e638ce77b132551ddeed0aaca8e5255b39f48318",
+  "metadata_sha256": "ab215d845793ddce34cded207944ec75d5b2acf17922264bfdf013ecb43478e9",
+  "candidate_sha256": "833880f701867a5cc14926203075f3c97deb250c1a20d571e8657c8fc9c6d192",
+  "group_sha256": "e3f1a77f9f84625a44b1e7df2c2b3f3bfc7941ae6a73c06623b67921125bc0eb",
+  "validation_lock_sha256": "69975c8ba13090619672e708c7ae4f2b2bb1e1168a3c2df5e944df3787b67606",
+  "counts": {
+    "low": {
+      "queries": 7035,
+      "sources": 626
+    },
+    "mid": {
+      "queries": 3777,
+      "sources": 568
+    },
+    "high": {
+      "queries": 7188,
+      "sources": 616
+    }
+  },
+  "outcome_scores_read": false,
+  "coverage_screen": {
+    "min_mid_queries": 300,
+    "min_mid_sources": 200,
+    "note": "Adequacy screen, not statistical power guarantee; do not revise thresholds on failure"
+  }
+}

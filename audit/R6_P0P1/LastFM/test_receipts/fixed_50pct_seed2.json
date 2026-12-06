@@ -1,0 +1,10 @@
+{
+  "status": "FORMAL_TEST_COMPLETE",
+  "method": "fixed_50pct",
+  "seed": 2,
+  "queries": 18000,
+  "validation_lock_sha256": "69975c8ba13090619672e708c7ae4f2b2bb1e1168a3c2df5e944df3787b67606",
+  "checkpoint_sha256": "cc0ad6c261cf3142e32eebf38d440259449b8d56d4f1bd3a8f1bb258a554c8a6",
+  "ranks_sha256": "5aec9b1b8f041ffef8c9b64a670b85ecfb5f498396f37e391b7ada3837427a29",
+  "test_seconds": 47.84566732309759
+}

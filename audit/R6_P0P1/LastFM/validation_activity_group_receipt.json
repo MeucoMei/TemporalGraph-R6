@@ -1,0 +1,34 @@
+{
+  "status": "ADEQUACY_SCREEN_PASS",
+  "stage": "preflight",
+  "dataset": "LastFM",
+  "cutoffs": [
+    0.6132838414745158,
+    1.601321772257461
+  ],
+  "events_sha256": "ae7ed620795d178941a0dba8e638ce77b132551ddeed0aaca8e5255b39f48318",
+  "metadata_sha256": "ab215d845793ddce34cded207944ec75d5b2acf17922264bfdf013ecb43478e9",
+  "candidate_sha256": "196a0076709289cacd2238109d4348463b61ac64aa319d126daca916bd16cf96",
+  "group_sha256": "6e6a22b0601f463fc97e98e9a0f5fa230e9419973eff9713ad6479fc57b78740",
+  "validation_lock_sha256": null,
+  "counts": {
+    "low": {
+      "queries": 7257,
+      "sources": 593
+    },
+    "mid": {
+      "queries": 4342,
+      "sources": 577
+    },
+    "high": {
+      "queries": 8049,
+      "sources": 608
+    }
+  },
+  "outcome_scores_read": false,
+  "coverage_screen": {
+    "min_mid_queries": 300,
+    "min_mid_sources": 200,
+    "note": "Adequacy screen, not statistical power guarantee; do not revise thresholds on failure"
+  }
+}

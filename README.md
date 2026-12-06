@@ -46,7 +46,7 @@
 ## R6 P0/P1 专项研究
 
 - **Wikipedia 活动方向分解（EXPLORATORY）** 六份冻结排名及检查点通过核验。困难高组的方向点估计异号，下降子群只作描述。18 格全部公开。[方向统计](results/R6_P0P1/wiki_signed_rank_diagnostics.csv) · [专项报告与 RP-NS 原创性比较](reports/R6_P0P1_Research_CN.md) · [执行审计](audit/R6_P0P1/execution_audit.json)
-- **LastFM 两臂独立确认（训练中）** 验证中组 4,342 查询、577 源簇。输入合同和两臂 CUDA 试跑通过，六次正式拟合均已启动，6/6 完成首轮并保存检查点（20:54 SGT）。[预登记](reports/R6_P0P1_LastFM_Protocol_CN.md) · [覆盖率](audit/R6_P0P1/lastfm_validation_coverage.json) · [输入合同](audit/R6_P0P1/lastfm_input_contract.json) · [六项首轮日志与核验](audit/R6_P0P1/lastfm_six_first_epochs.json)
+- **LastFM 两臂独立确认（NOT_CONFIRMED）** 六次正式拟合和六次各 18,000 查询的锁定测试完成；六份测试收据均绑定正式验证锁。主要困难中组动态减静态 MRR 差 +0.002615，2/3 种子为正，源簇 95% CI [−0.003274, 0.008489] 与交叉敏感性区间 [−0.017108, 0.020801] 均跨 0，故预登记主要判据未确认；次级与负面结果全部保留，未启动跨数据集扩展。[预登记](reports/R6_P0P1_LastFM_Protocol_CN.md) · [结果报告](reports/R6_P0P1_LastFM_Results_CN.md) · [统计表](results/R6_P0P1/LastFM/paired_rank_diagnostics.csv) · [验证锁与审计](audit/R6_P0P1/LastFM/validation_lock.json) · [完整结果归档](results/R6_P0P1/LastFM/LastFM_R6_P0P1_Full_Results.tar.gz)
 
 ## 复现脚本
 

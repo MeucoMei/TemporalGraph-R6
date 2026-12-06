@@ -1,0 +1,26 @@
+{
+  "verification_utc": "2026-12-06T16:19:52.6286722Z",
+  "formal_fit_receipts": 6,
+  "formal_test_receipts": 6,
+  "queries_per_test": 18000,
+  "test_receipts_bound_to_single_validation_lock": true,
+  "validation_lock_sha256": "69975c8ba13090619672e708c7ae4f2b2bb1e1168a3c2df5e944df3787b67606",
+  "archive_sha256": "79e375143b10705df5847b63dd2c9555b3c1e177da7006439241404d8f58b0ea",
+  "archive_payload_files_sha256_verified": 64,
+  "archive_payload_sha256_mismatches": 0,
+  "checkpoints_in_archive": false,
+  "checkpoint_sha256_pinned_in_lock_and_receipts": true,
+  "preregistered_outcome": "NOT_CONFIRMED",
+  "primary_effect": 0.0026153744497731043,
+  "primary_source_ci": [
+    -0.0032741563713949177,
+    0.008489398925765253
+  ],
+  "primary_crossed_ci": [
+    -0.01710758591111847,
+    0.020800539998733582
+  ],
+  "positive_seeds": 2,
+  "seed_count": 3,
+  "mid_superiority_gate": false
+}

@@ -1,0 +1,382 @@
+{
+  "status": "FIT_AND_VALIDATION_COMPLETE",
+  "identity": {
+    "scope": {
+      "dataset": "LastFM",
+      "backbone": "d55bbe678acabb9fc3879c408fd1f2e15919667c",
+      "config": {
+        "batch": 200,
+        "neighbors": 10,
+        "layers": 1,
+        "heads": 2,
+        "dropout": 0.1,
+        "epochs": 50,
+        "patience": 5,
+        "lr": 0.0001,
+        "training_negatives": 8,
+        "loss": "mean_positive_BCE_plus_mean_negative_BCE"
+      },
+      "pins": {
+        "data/lastfm/ml_lastfm.csv": "220d935d5810ff597a9904aba4e01c45af853374dfbd14c098a6de4209180c3b",
+        "data/lastfm/ml_lastfm.npy": "99e06b93e08bc8cbc723aa37d511f75e4f9c2d8b38747e28b04b5c9a7718b64a",
+        "data/lastfm/ml_lastfm_node.npy": "b768cf09733a244e1474fc6f08334cc3374e40cbdc18f4464e1e2c3c21259a01",
+        "protocol/r6_candidates/LastFM/all_positive_events.npz": "ae7ed620795d178941a0dba8e638ce77b132551ddeed0aaca8e5255b39f48318",
+        "protocol/r6_candidates/LastFM/metadata.json": "ab215d845793ddce34cded207944ec75d5b2acf17922264bfdf013ecb43478e9",
+        "protocol/r6_candidates/LastFM/validation_candidates.npz": "196a0076709289cacd2238109d4348463b61ac64aa319d126daca916bd16cf96",
+        "protocol/r6_candidates/LastFM/test_candidates.npz": "833880f701867a5cc14926203075f3c97deb250c1a20d571e8657c8fc9c6d192"
+      },
+      "preregistration_commit": "0ea95f6078b49e69711b2b1b92a31b5ae1e2708d",
+      "preflight_sha256": "2281022eeb77da7826922f11f85de81b7e17b5e1f5d1074ed29a25d7f25b48b6",
+      "scripts": {
+        "r6_wiki_control_train.py": "46636ae6cc3fe6eae5b23517bd152440d6df5caee29740b1f6215641dedd6be5",
+        "r6_wiki_control_samplers.py": "1d62d11c00e6df99d7037eee35a38e511911d58d8c59787220ae6e0c615641e2",
+        "r6_wiki_control_contract.py": "4e642d759e0fc122f29fbe751a8ce8ccdd37d4293cb0a12ef9caef0591606430",
+        "verify_r6_candidates.py": "9499747f6064b5a1c40d6488d596f8e52be5feb269a3f2022fa1346380aead45",
+        "r6_tgn_reference_SHA256.txt": "5fc904e1a71687045b44b2b7028ce96b5b271f87346b63535653b940efc9544a"
+      },
+      "adapter_sha256": "6e6024f2c3b2ed922f5aac073569b51ee9d3ef54885d55ce1d46e1edd27f8a1d",
+      "input_contract_sha256": "0fdbe80a327b8c0a535dd6e54f946ff045b931fa267814622987918077716657"
+    },
+    "seed": 0,
+    "method": "fixed_50pct",
+    "backbone": "d55bbe678acabb9fc3879c408fd1f2e15919667c",
+    "config": {
+      "batch": 200,
+      "neighbors": 10,
+      "layers": 1,
+      "heads": 2,
+      "dropout": 0.1,
+      "epochs": 50,
+      "patience": 5,
+      "lr": 0.0001,
+      "training_negatives": 8,
+      "loss": "mean_positive_BCE_plus_mean_negative_BCE"
+    },
+    "environment": {
+      "torch": "2.6.0+cu124",
+      "cuda": "12.4",
+      "gpu": "NVIDIA GeForce RTX 3090"
+    }
+  },
+  "epochs": [
+    {
+      "epoch": 0,
+      "train_s": 374.30551267322153,
+      "sampler_s": 189.41927866265178,
+      "validation_s": 49.304840268567204,
+      "positive_count": 905172,
+      "selection_mrr": [
+        0.1249440461397171,
+        0.11737577617168427
+      ],
+      "peak_bytes": 852633600,
+      "loss_negative_slots": 7241368,
+      "zero_risk_positives": 1,
+      "positions_repeated_in_small_pool": 28,
+      "history_selected": 0,
+      "same_timestamp_exclusions": 0,
+      "history_fallback": 0,
+      "destination_proposals": 115848567
+    },
+    {
+      "epoch": 1,
+      "train_s": 379.1462963940576,
+      "sampler_s": 186.66924980003387,
+      "validation_s": 50.74572861939669,
+      "positive_count": 905172,
+      "selection_mrr": [
+        0.19957278668880463,
+        0.1898113191127777
+      ],
+      "peak_bytes": 852920320,
+      "loss_negative_slots": 7241368,
+      "zero_risk_positives": 1,
+      "positions_repeated_in_small_pool": 28,
+      "history_selected": 0,
+      "same_timestamp_exclusions": 0,
+      "history_fallback": 0,
+      "destination_proposals": 115848567
+    },
+    {
+      "epoch": 2,
+      "train_s": 377.35648524109274,
+      "sampler_s": 185.6328642470762,
+      "validation_s": 50.55652746371925,
+      "positive_count": 905172,
+      "selection_mrr": [
+        0.20814558863639832,
+        0.19652779400348663
+      ],
+      "peak_bytes": 852920320,
+      "loss_negative_slots": 7241368,
+      "zero_risk_positives": 1,
+      "positions_repeated_in_small_pool": 28,
+      "history_selected": 0,
+      "same_timestamp_exclusions": 0,
+      "history_fallback": 0,
+      "destination_proposals": 115848567
+    },
+    {
+      "epoch": 3,
+      "train_s": 377.40119871962816,
+      "sampler_s": 186.20156275108457,
+      "validation_s": 50.75374726951122,
+      "positive_count": 905172,
+      "selection_mrr": [
+        0.20229597389698029,
+        0.1889362633228302
+      ],
+      "peak_bytes": 852920320,
+      "loss_negative_slots": 7241368,
+      "zero_risk_positives": 1,
+      "positions_repeated_in_small_pool": 28,
+      "history_selected": 0,
+      "same_timestamp_exclusions": 0,
+      "history_fallback": 0,
+      "destination_proposals": 115848567
+    },
+    {
+      "epoch": 4,
+      "train_s": 380.71693120431155,
+      "sampler_s": 186.59022483881563,
+      "validation_s": 50.61541242618114,
+      "positive_count": 905172,
+      "selection_mrr": [
+        0.2076689451932907,
+        0.1929742395877838
+      ],
+      "peak_bytes": 852920320,
+      "loss_negative_slots": 7241368,
+      "zero_risk_positives": 1,
+      "positions_repeated_in_small_pool": 28,
+      "history_selected": 0,
+      "same_timestamp_exclusions": 0,
+      "history_fallback": 0,
+      "destination_proposals": 115848567
+    },
+    {
+      "epoch": 5,
+      "train_s": 378.4048510408029,
+      "sampler_s": 186.1460139453411,
+      "validation_s": 50.655973765067756,
+      "positive_count": 905172,
+      "selection_mrr": [
+        0.2432277798652649,
+        0.22349868714809418
+      ],
+      "peak_bytes": 852920320,
+      "loss_negative_slots": 7241368,
+      "zero_risk_positives": 1,
+      "positions_repeated_in_small_pool": 28,
+      "history_selected": 0,
+      "same_timestamp_exclusions": 0,
+      "history_fallback": 0,
+      "destination_proposals": 115848567
+    },
+    {
+      "epoch": 6,
+      "train_s": 373.9765341775492,
+      "sampler_s": 182.95800994802266,
+      "validation_s": 50.5337459621951,
+      "positive_count": 905172,
+      "selection_mrr": [
+        0.24071238934993744,
+        0.22639743983745575
+      ],
+      "peak_bytes": 852920320,
+      "loss_negative_slots": 7241368,
+      "zero_risk_positives": 1,
+      "positions_repeated_in_small_pool": 28,
+      "history_selected": 0,
+      "same_timestamp_exclusions": 0,
+      "history_fallback": 0,
+      "destination_proposals": 115848567
+    },
+    {
+      "epoch": 7,
+      "train_s": 374.5108887096867,
+      "sampler_s": 183.98594744782895,
+      "validation_s": 51.18210821412504,
+      "positive_count": 905172,
+      "selection_mrr": [
+        0.23954743146896362,
+        0.22268211841583252
+      ],
+      "peak_bytes": 852920320,
+      "loss_negative_slots": 7241368,
+      "zero_risk_positives": 1,
+      "positions_repeated_in_small_pool": 28,
+      "history_selected": 0,
+      "same_timestamp_exclusions": 0,
+      "history_fallback": 0,
+      "destination_proposals": 115848567
+    },
+    {
+      "epoch": 8,
+      "train_s": 375.5055925492197,
+      "sampler_s": 184.0291319778189,
+      "validation_s": 50.705906390212476,
+      "positive_count": 905172,
+      "selection_mrr": [
+        0.2549304664134979,
+        0.23743829131126404
+      ],
+      "peak_bytes": 852920320,
+      "loss_negative_slots": 7241368,
+      "zero_risk_positives": 1,
+      "positions_repeated_in_small_pool": 28,
+      "history_selected": 0,
+      "same_timestamp_exclusions": 0,
+      "history_fallback": 0,
+      "destination_proposals": 115848567
+    },
+    {
+      "epoch": 9,
+      "train_s": 379.3785284301266,
+      "sampler_s": 187.1132369907573,
+      "validation_s": 50.416866342537105,
+      "positive_count": 905172,
+      "selection_mrr": [
+        0.2525767683982849,
+        0.2387847602367401
+      ],
+      "peak_bytes": 852920320,
+      "loss_negative_slots": 7241368,
+      "zero_risk_positives": 1,
+      "positions_repeated_in_small_pool": 28,
+      "history_selected": 0,
+      "same_timestamp_exclusions": 0,
+      "history_fallback": 0,
+      "destination_proposals": 115848567
+    },
+    {
+      "epoch": 10,
+      "train_s": 374.45585327688605,
+      "sampler_s": 185.0781178129837,
+      "validation_s": 48.99666968360543,
+      "positive_count": 905172,
+      "selection_mrr": [
+        0.2632097005844116,
+        0.2421349585056305
+      ],
+      "peak_bytes": 852920320,
+      "loss_negative_slots": 7241368,
+      "zero_risk_positives": 1,
+      "positions_repeated_in_small_pool": 28,
+      "history_selected": 0,
+      "same_timestamp_exclusions": 0,
+      "history_fallback": 0,
+      "destination_proposals": 115848567
+    },
+    {
+      "epoch": 11,
+      "train_s": 365.25427127908915,
+      "sampler_s": 182.04541465174407,
+      "validation_s": 48.888467407785356,
+      "positive_count": 905172,
+      "selection_mrr": [
+        0.25546175241470337,
+        0.23591655492782593
+      ],
+      "peak_bytes": 852920320,
+      "loss_negative_slots": 7241368,
+      "zero_risk_positives": 1,
+      "positions_repeated_in_small_pool": 28,
+      "history_selected": 0,
+      "same_timestamp_exclusions": 0,
+      "history_fallback": 0,
+      "destination_proposals": 115848567
+    },
+    {
+      "epoch": 12,
+      "train_s": 365.61212469637394,
+      "sampler_s": 181.2070296658203,
+      "validation_s": 49.12697112746537,
+      "positive_count": 905172,
+      "selection_mrr": [
+        0.25144800543785095,
+        0.23725812137126923
+      ],
+      "peak_bytes": 852920320,
+      "loss_negative_slots": 7241368,
+      "zero_risk_positives": 1,
+      "positions_repeated_in_small_pool": 28,
+      "history_selected": 0,
+      "same_timestamp_exclusions": 0,
+      "history_fallback": 0,
+      "destination_proposals": 115848567
+    },
+    {
+      "epoch": 13,
+      "train_s": 366.82077599223703,
+      "sampler_s": 182.00449207611382,
+      "validation_s": 49.059704524464905,
+      "positive_count": 905172,
+      "selection_mrr": [
+        0.2524227499961853,
+        0.23342527449131012
+      ],
+      "peak_bytes": 852920320,
+      "loss_negative_slots": 7241368,
+      "zero_risk_positives": 1,
+      "positions_repeated_in_small_pool": 28,
+      "history_selected": 0,
+      "same_timestamp_exclusions": 0,
+      "history_fallback": 0,
+      "destination_proposals": 115848567
+    },
+    {
+      "epoch": 14,
+      "train_s": 363.47155724838376,
+      "sampler_s": 180.72192435525358,
+      "validation_s": 48.815559450536966,
+      "positive_count": 905172,
+      "selection_mrr": [
+        0.2502382695674896,
+        0.2317880392074585
+      ],
+      "peak_bytes": 852920320,
+      "loss_negative_slots": 7241368,
+      "zero_risk_positives": 1,
+      "positions_repeated_in_small_pool": 28,
+      "history_selected": 0,
+      "same_timestamp_exclusions": 0,
+      "history_fallback": 0,
+      "destination_proposals": 115848567
+    },
+    {
+      "epoch": 15,
+      "train_s": 368.71586557198316,
+      "sampler_s": 183.0492858691141,
+      "validation_s": 49.8455245597288,
+      "positive_count": 905172,
+      "selection_mrr": [
+        0.2565614581108093,
+        0.23893949389457703
+      ],
+      "peak_bytes": 852920320,
+      "loss_negative_slots": 7241368,
+      "zero_risk_positives": 1,
+      "positions_repeated_in_small_pool": 28,
+      "history_selected": 0,
+      "same_timestamp_exclusions": 0,
+      "history_fallback": 0,
+      "destination_proposals": 115848567
+    }
+  ],
+  "best_epoch": 10,
+  "selection_mrr": [
+    0.2632097005844116,
+    0.2421349585056305
+  ],
+  "diagnosis_mrr": [
+    0.19527259469032288,
+    0.177961528301239
+  ],
+  "diagnosis_auc": [
+    0.7238776683807373,
+    0.7043571472167969
+  ],
+  "checkpoint_sha256": "2ec0a62104f9cd9d1599f7e909bd0ffd954e659364cdc7df2cc8b5fc9af33680",
+  "validation_rank_sha256": "6347ed7a9c6bb4f9e0ea2bab09cb73389300579b20abab7abc72d8bff8051615"
+}

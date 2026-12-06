@@ -1,0 +1,10 @@
+{
+  "status": "FORMAL_TEST_COMPLETE",
+  "method": "static_degree",
+  "seed": 2,
+  "queries": 18000,
+  "validation_lock_sha256": "69975c8ba13090619672e708c7ae4f2b2bb1e1168a3c2df5e944df3787b67606",
+  "checkpoint_sha256": "0f23238416e548d827ef98368b5557ac09f0dd3830481a0312e0ec3d54fa7edd",
+  "ranks_sha256": "97344aeed8a2661fa936366ee039d24d39f916b3dccc1588cb6a77534c15d4e9",
+  "test_seconds": 46.506269491277635
+}
