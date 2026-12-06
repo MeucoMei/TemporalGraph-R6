@@ -1,9 +1,8 @@
 {
   "historical_file": "results/R6_P0P1/LastFM/registered_outcome.json",
-  "status_before": "NOT_CONFIRMED",
-  "github_ref_before": "main",
-  "github_commit_before": "ba4e5454673f7a3060c578ece4698c63e3e1112f",
+  "status": "NOT_CONFIRMED",
+  "result_commit": "f209162681d72ce0d19eb65a65594cfe424ee8b4",
   "git_blob_sha_before": "4438a021203ae10041f65427b00e8f85640136b5",
-  "protection": "This file is not in the set of paths added by the RP-NS result commit.",
-  "post_commit_verification": "Pending ref update and will be filled by unchanged-blob comparison."
+  "git_blob_sha_after_result_commit": "4438a021203ae10041f65427b00e8f85640136b5",
+  "verification": "Verified by resolving main to the result commit and comparing the historical file's Git blob SHA before and after publication. The result commit only added paths under audit/R6_RPNS_Comparison/results/."
 }
