@@ -1,0 +1,10 @@
+{
+  "status": "TRAIN_ONLY_D_VERIFIED",
+  "D": 0.1269791246470351,
+  "queries": 4958,
+  "eligible_before_small_pool_exclusion": 4958,
+  "seed": 81379,
+  "training_event_count": 110232,
+  "sample_sha256": "2eb3b8965e29cc5770b45615adca324ded556d4b5020a3c2c4b5c71d11a35f0c",
+  "d_definition": "R4 mean one-day activity percentile against ordinary minus matched candidates"
+}
