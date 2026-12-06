@@ -1,0 +1,11 @@
+{
+  "scope": "independent expected budget audit, no model, RNG draws or scoring",
+  "positives": 905172,
+  "total_requested_slots": 7241376,
+  "zero_risk_positives": 1,
+  "positives_with_small_nonempty_risk_set": 7,
+  "positions_repeated_in_small_pool": 28,
+  "loss_negative_slots": 7241368,
+  "destination_proposals": 115848567,
+  "frozen_candidate_metadata_sha256": "ab215d845793ddce34cded207944ec75d5b2acf17922264bfdf013ecb43478e9"
+}

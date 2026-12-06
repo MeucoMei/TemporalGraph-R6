@@ -26,6 +26,14 @@ LastFM 入口复用冻结共同 TGN 的训练函数、采样器、严格过去�
 
 [预登记](R6_P0P1_LastFM_Protocol_CN.md) · [覆盖回执](../audit/R6_P0P1/lastfm_validation_coverage.json) · [输入合同](../audit/R6_P0P1/lastfm_input_contract.json) · [共同入口](../scripts/diagnostics/r6_lastfm_control.py)
 
+### 正式训练快照（20:47 SGT）
+
+六个正式拟合均已启动，每卡两项。其中三个已完成第一轮并写入 best.pt 与 resume.pt。两个静态种子训练各为 305.96 秒和 314.57 秒，验证各为 47.81 秒和 48.81 秒。动态种子 0 训练 374.31 秒，验证 49.30 秒。三次实测都与独立预算核算一致，每轮为 905,172 正例和 7,241,368 个用于损失计算的负例。三张卡在该时点各使用 2,891–2,918 MiB，利用率 17%–19%。这些是训练进度，正式测试结果待六份拟合回执封存后生成。
+
+按首轮约 6–7 分钟估算，若提前停止在 15–30 轮，约需 1.5–3.5 小时。若到达 50 轮上限，约需 5–6 小时，另计正式评分。六项并行后的稳态轮速及实际停止轮次尚待观测。
+
+[正式训练快照](../audit/R6_P0P1/lastfm_formal_progress_snapshot.txt) · [独立预算核算](../audit/R6_P0P1/lastfm_expected_sampler_budget.json) · [查询对齐脚本](../scripts/diagnostics/align_wiki_feature_rows.py)
+
 ## 原创性与相近方法
 
 **RP-NS 是直接相关的训练采样先例。** Daniluk 与 Dąbrowski 在第 4、6 节用 PopTrack 维护全局目标节点近期热度，每批根据正目标次数更新并按系数指数衰减。RP-NS 用 90% 的预算按该热度的 3/4 次幂加权抽样，另 10% 均匀抽样。论文还在 TGN 和 DyRep 上检查困难候选与分数饱和。R6 的研究对象是在给定训练正目标的情况下，在候选提议池内按目标的 1/30 天活动状态距离匹配。可区分的设计因素是正目标条件化的匹配规则、时间特征和首次关系的比较设置。当前证据只覆盖静态累计次数对照与探索性分组，无法确定条件匹配相对 RP-NS 的增益。后续如通过独立确认再登记 RP-NS 对照，应分别注明原 90/10 和另设的等预算适配。[Daniluk 与 Dąbrowski，arXiv v3 §4、§6](https://arxiv.org/pdf/2309.15730v3)

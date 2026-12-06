@@ -1,0 +1,23 @@
+2026-12-06T12:47:25Z
+temporalgraph-r6-p0p1-lastfm-fit-fixed_50pct-s2
+temporalgraph-r6-p0p1-lastfm-fit-static_degree-s2
+temporalgraph-r6-p0p1-lastfm-fit-fixed_50pct-s1
+temporalgraph-r6-p0p1-lastfm-fit-static_degree-s1
+{"epoch": 0, "train_s": 314.56787388119847, "sampler_s": 130.89234090223908, "validation_s": 48.80599657073617, "positive_count": 905172, "selection_mrr": [0.10851291567087173, 0.10511744022369385], "peak_bytes": 852633600, "loss_negative_slots": 7241368, "zero_risk_positives": 1, "positions_repeated_in_small_pool": 28, "history_selected": 0, "same_timestamp_exclusions": 0, "history_fallback": 0, "destination_proposals": 115848567}
+temporalgraph-r6-p0p1-lastfm-fit-fixed_50pct-s0
+{"epoch": 0, "train_s": 374.30551267322153, "sampler_s": 189.41927866265178, "validation_s": 49.304840268567204, "positive_count": 905172, "selection_mrr": [0.1249440461397171, 0.11737577617168427], "peak_bytes": 852633600, "loss_negative_slots": 7241368, "zero_risk_positives": 1, "positions_repeated_in_small_pool": 28, "history_selected": 0, "same_timestamp_exclusions": 0, "history_fallback": 0, "destination_proposals": 115848567}
+temporalgraph-r6-p0p1-lastfm-fit-static_degree-s0
+{"epoch": 0, "train_s": 305.95784969069064, "sampler_s": 127.74510676879436, "validation_s": 47.80681677442044, "positive_count": 905172, "selection_mrr": [0.11638570576906204, 0.11115358024835587], "peak_bytes": 852633600, "loss_negative_slots": 7241368, "zero_risk_positives": 1, "positions_repeated_in_small_pool": 28, "history_selected": 0, "same_timestamp_exclusions": 0, "history_fallback": 0, "destination_proposals": 115848567}
+index, name, memory.used [MiB], utilization.gpu [%]
+0, NVIDIA GeForce RTX 3090, 2918 MiB, 17 %
+1, NVIDIA GeForce RTX 3090, 2899 MiB, 17 %
+2, NVIDIA GeForce RTX 3090, 2891 MiB, 19 %
+14837286 lastfm_runs/static_degree/seed0/best.pt
+13539586 lastfm_runs/static_degree/seed0/resume.pt
+432 lastfm_runs/static_degree/seed0/best_validation.json
+14837286 lastfm_runs/static_degree/seed1/best.pt
+13539586 lastfm_runs/static_degree/seed1/resume.pt
+434 lastfm_runs/static_degree/seed1/best_validation.json
+14837286 lastfm_runs/fixed_50pct/seed0/best.pt
+13539586 lastfm_runs/fixed_50pct/seed0/resume.pt
+431 lastfm_runs/fixed_50pct/seed0/best_validation.json

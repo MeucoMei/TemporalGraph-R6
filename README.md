@@ -46,7 +46,7 @@
 ## R6 P0/P1 专项研究
 
 - **Wikipedia 活动方向分解（EXPLORATORY）** 六份冻结排名及检查点通过核验。困难高组的方向点估计异号，下降子群只作描述。18 格全部公开。[方向统计](results/R6_P0P1/wiki_signed_rank_diagnostics.csv) · [专项报告与 RP-NS 原创性比较](reports/R6_P0P1_Research_CN.md) · [执行审计](audit/R6_P0P1/execution_audit.json)
-- **LastFM 两臂独立确认（训练中）** 验证中组 4,342 查询、577 源簇。输入合同和两臂 CUDA 试跑通过，首批三个正式拟合已启动。本专项只登记六次拟合。[预登记](reports/R6_P0P1_LastFM_Protocol_CN.md) · [覆盖率](audit/R6_P0P1/lastfm_validation_coverage.json) · [输入合同](audit/R6_P0P1/lastfm_input_contract.json)
+- **LastFM 两臂独立确认（训练中）** 验证中组 4,342 查询、577 源簇。输入合同和两臂 CUDA 试跑通过，六次正式拟合均已启动，其中 3/6 完成首轮并保存检查点（20:47 SGT）。[预登记](reports/R6_P0P1_LastFM_Protocol_CN.md) · [覆盖率](audit/R6_P0P1/lastfm_validation_coverage.json) · [输入合同](audit/R6_P0P1/lastfm_input_contract.json) · [正式训练快照](audit/R6_P0P1/lastfm_formal_progress_snapshot.txt)
 
 ## 复现脚本
 
