@@ -1,0 +1,28 @@
+{
+  "status": "ALL_WIKIPEDIA_CONTROLLED_RESULTS_VERIFIED",
+  "method_seed_results": 24,
+  "validation_lock_sha256": "2d7817608f8c9578097f1f75e1c79241c3e09460a0f19260326b35dcb788f542",
+  "test_difficult_mrr_gain": 0.01700890064239502,
+  "test_ordinary_mrr_relative": 0.03320586681365967,
+  "frozen_fixed_mix_success": true,
+  "gate_diagnosis_sha256": "bf62a67c26a51bddd8d1aed2f65d5dc32c8c353e6357319ee5fd3e185a81795f",
+  "gate_outcomes": {
+    "activity_capacity": {
+      "eligible_phases": 1,
+      "coverage": 1,
+      "accuracy": 1,
+      "precision": 1,
+      "recall": 1,
+      "chosen_arm": "fixed_50pct"
+    },
+    "activity_historical_gain": {
+      "eligible_phases": 1,
+      "coverage": 1,
+      "accuracy": 1,
+      "precision": 1,
+      "recall": 1,
+      "chosen_arm": "fixed_50pct"
+    }
+  },
+  "interpretation": "Phase-level operating characteristics are descriptive for one shared R6 phase."
+}
