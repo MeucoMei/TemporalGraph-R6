@@ -8,7 +8,7 @@
 
 ## WSL2 路径
 
-Windows 版本与硬件具备部署 WSL2 CUDA 的条件。这是基于已验证的宿主设备和厂商要求所做的可行性判断，来宾 CUDA 必须等 WSL2 安装后实测。微软的标准 WSL 安装流程需要管理员权限和重启。GoogleLocal CRAFT 已按用户请求暂停，保留已完成种子和检查点；WSL2 安装状态没有变化。 [微软 WSL 安装](https://learn.microsoft.com/en-us/windows/wsl/install) · [微软 WSL2 CUDA 说明](https://learn.microsoft.com/en-us/windows/ai/directml/gpu-cuda-in-wsl)
+Windows 版本与硬件具备部署 WSL2 CUDA 的条件。这是基于已验证的宿主设备和厂商要求所做的可行性判断，来宾 CUDA 必须等 WSL2 安装后实测。微软的标准 WSL 安装流程需要管理员权限和重启。GoogleLocal CRAFT 于 2026-12-05 暂停后在 2026-12-06 恢复并完成第三个种子，三个种子的检查点和测试结果均已保存；WSL2 安装状态没有变化。 [微软 WSL 安装](https://learn.microsoft.com/en-us/windows/wsl/install) · [微软 WSL2 CUDA 说明](https://learn.microsoft.com/en-us/windows/ai/directml/gpu-cuda-in-wsl)
 
 启用后先在 Linux 中执行迁移脚本的 `probe`，确认 NVIDIA 设备和 Toolkit。WSL2 通过 Windows 驱动提供 CUDA 设备，在 Ubuntu 中安装所需版本的 CUDA Toolkit 即可。ATNSF 的脚本选定 CPython 3.12.10、PyTorch 2.9.1+cu130、torchvision 0.24.1+cu130，并检查 CUDA Toolkit 13.0 的 `nvcc` 后再编译原项目 CUDA 扩展。 [NVIDIA WSL CUDA 指南](https://docs.nvidia.com/cuda/wsl-user-guide/) · [ATNSF 官方源码](https://github.com/yongqiu-star/ATNSF/tree/4420ff463edbffa0640812574fa917c13195101c)
 

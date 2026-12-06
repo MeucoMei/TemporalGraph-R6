@@ -11,12 +11,11 @@
 
 | 项目 | 状态 | 核查结果 |
 |---|---|---|
-| ENS TGAT | PAUSED | 独立 Windows 环境的 PyTorch 2.7.1+cu128 已识别 RTX 5060 Ti 并通过 CUDA 矩阵计算。正式阶段原排在 GoogleLocal 三个种子和共同候选评分之后，当前队列按用户请求暂停。 |
+| ENS TGAT | INCONCLUSIVE | 独立 Windows 环境的 PyTorch 2.7.1+cu128 已识别 RTX 5060 Ti 并通过 CUDA 矩阵计算。CRAFT 九个官方运行及对应的共同候选评分均已完成，Wikipedia 的 ENS TGAT 已进入串行运行阶段。 |
 | ENS TGN | BLOCKED | 冻结提交有训练入口，但缺少该入口导入的 `model/tgn.py`、`evaluation/evaluation.py`、`utils/utils.py` 和 `utils/data_processing.py`。 |
 | CurNM | BLOCKED | 发布版采样器需要 Linux x86-64 与 CPython 3.9 ABI，并需要能在当前 sm_120 GPU 与所选 PyTorch/CUDA 上运行的 DGL CUDA 构建。VMware 来宾的采样器预检已通过，来宾 GPU 与 CUDA DGL 消息传递仍受阻。 |
 | ATNSF | BLOCKED | 原 CUDA 扩展需要 Linux、Python 3.12 和匹配的 Toolkit 编译器。迁移环境选用 CUDA 13.0，当前 Windows 没有 WSL2，也未检测到 `nvcc`。已检查的 VMware 来宾仅枚举虚拟显示适配器，无法运行 NVIDIA CUDA。 |
 
-Windows 宿主机 nvidia-smi 可识别 RTX 5060 Ti。只读复查见 environment/windows_wsl2_googlelocal_seed2_recheck.json。标准 WSL 安装需要管理员权限与重启；R6 现已暂停，等待后续恢复。
+Windows 宿主机 nvidia-smi 可识别 RTX 5060 Ti。只读复查见 environment/windows_wsl2_googlelocal_seed2_recheck.json。标准 WSL 安装需要管理员权限与重启；GoogleLocal 第三个正式种子于 2026-12-06 恢复并完成。
 
-GoogleLocal 正式种子 1、2（程序参数 --seed 0、--seed 1）已完成并核验；第二个种子结束于第 146 轮，测试 MRR 为 0.62540892。R6 按用户请求暂停，正式种子 3（--seed 2）尚未完成首轮。每轮训练和 GPU 采样记录保留在 GoogleLocal_Epoch_Telemetry.csv 与 GoogleLocal_GPU_Telemetry.csv，暂停状态及恢复校验见 R6_Pause_Record_CN.md。
-
+GoogleLocal 正式种子 1、2（程序参数 --seed 0、--seed 1）已完成并核验；第二个种子结束于第 146 轮，测试 MRR 为 0.62540892。第三个正式种子（--seed 2）于第 174 轮早停，采用第 159 轮权重，测试 MRR 为 0.63087072。每轮训练和 GPU 采样记录保留在 GoogleLocal_Epoch_Telemetry.csv 与 GoogleLocal_GPU_Telemetry.csv，暂停状态及恢复校验见 R6_Pause_Record_CN.md。

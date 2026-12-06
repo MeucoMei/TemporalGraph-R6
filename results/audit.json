@@ -1,5 +1,5 @@
 {
-  "audit_snapshot_utc": "2026-12-05T11:35:40.985790+00:00",
+  "audit_snapshot_utc": "2026-12-06T01:08:17.572218+00:00",
   "upstream_revisions": {
     "CRAFT": "81590a78dddf1f0f589bc710fec2effd83f6cd5a",
     "ENS": "c28bc9e3fa9de8288bb5d00412200647d529f7f5",
@@ -54,10 +54,11 @@
       "failure_logs": []
     },
     "GoogleLocal": {
-      "status": "INCONCLUSIVE",
+      "status": "PASS",
       "verified_seeds": [
         0,
-        1
+        1,
+        2
       ],
       "available_resume_checkpoints": [
         {
@@ -67,10 +68,16 @@
         {
           "seed": 1,
           "relative_checkpoint": "checkpoints/craft/GoogleLocal/CRAFT/CRAFT_seed1_batchsize200_num_neighbors60_dropout0.1_numlayers2_vr6/resume_state.pt"
+        },
+        {
+          "seed": 2,
+          "relative_checkpoint": "checkpoints/craft/GoogleLocal/CRAFT/CRAFT_seed2_batchsize200_num_neighbors60_dropout0.1_numlayers2_vr6/resume_state.pt"
         }
       ],
       "failure_logs": [],
-      "run_state": "PAUSED_USER_REQUEST"
+      "formal_seed_order": 3,
+      "run_state": "COMPLETE",
+      "snapshot": "GoogleLocal_Official_Snapshot.csv"
     }
   },
   "r6_controlled_comparison": "BLOCKED",
@@ -200,18 +207,32 @@
     }
   ],
   "run_state": {
-    "status": "PAUSED_USER_REQUEST",
+    "status": "RUNNING",
+    "resumed_at": "2026-12-06T00:12:47.0424478+08:00",
     "dataset": "GoogleLocal",
-    "completed_cli_seeds": [
-      0,
-      1
-    ],
+    "current_cli_seed": 2,
+    "formal_seed_order": 3,
+    "telemetry_pid": 30424,
+    "shared_candidate_watcher_pid": 27972,
+    "ens_queue_pid": 16336,
     "pending_cli_seed": 2,
-    "formal_seed_order": [
-      "formal_seed_1=cli_0",
-      "formal_seed_2=cli_1",
-      "formal_seed_3=cli_2"
+    "pause_record": "R6_Pause_Record_CN.md",
+    "active_stage": "ENS_TGAT_WIKIPEDIA"
+  },
+  "official_craft_shared_candidates": {
+    "status": "PASS",
+    "scope": "Diagnostic using official CRAFT checkpoints",
+    "verified_model_count": 9,
+    "verified_candidate_split_rows": 36,
+    "verified": [
+      "frozen candidate SHA-256",
+      "model SHA-256",
+      "event order",
+      "source IDs",
+      "counts",
+      "rank bounds"
     ],
-    "pause_record": "R6_Pause_Record_CN.md"
+    "candidate_audit": "protocol/r6_candidate_independent_audit.json",
+    "logs": "logs/shared_candidate_queue_resume_20261206_001103.stdout.log"
   }
 }

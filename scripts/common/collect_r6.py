@@ -1,6 +1,7 @@
 """Collect verified R6 results and summarize the frozen R4 evaluation separately."""
 import csv
 from datetime import datetime, timezone
+from functools import lru_cache
 import hashlib
 from itertools import product
 import json
@@ -59,6 +60,22 @@ def metrics(ranks):
     }
 
 
+@lru_cache(maxsize=None)
+def frozen_craft_queries(dataset, split):
+    name = {"wikipedia": "Wikipedia", "reddit": "Reddit", "GoogleLocal": "GoogleLocal"}[dataset]
+    directory = ROOT / "protocol" / "r6_candidates" / name
+    metadata = read_json(directory / "metadata.json")
+    specification = metadata["candidate_summary"][split]
+    path = directory / f"{split}_candidates.npz"
+    assert digest(path) == specification["sha256"], f"Frozen candidate digest mismatch: {path}"
+    with np.load(path) as candidates:
+        event_ids, source_ids = candidates["event_index"], candidates["src"]
+    expected_count = specification["queries_with_100_distinct_negatives"]
+    assert event_ids.shape == source_ids.shape == (expected_count,)
+    assert len(np.unique(event_ids)) == expected_count
+    return event_ids, source_ids, metadata["negative_budget"]
+
+
 def official_rows():
     for meta in sorted((ROOT / "checkpoints" / "craft").glob("*/CRAFT/*/complete.json")):
         marker, directory = read_json(meta), meta.parent
@@ -88,17 +105,24 @@ def official_rows():
                 }
         shared_path = directory / "shared_candidate_diagnostic_ranks.npz"
         if shared_path.is_file():
+            ranks_hash = digest(shared_path)
             with np.load(shared_path) as shared:
                 assert str(shared["model_sha256"]) == hashes["model"]
-                for split, kind in product(("validation", "test"), KIND):
-                    yield {
-                        "track": "official_craft_shared_candidates", "dataset": dataset,
-                        "method": "CRAFT" if dataset == "GoogleLocal" else "CRAFT-R",
-                        "seed": result["seed"], "candidate": kind,
-                        "group": f"{split}_unseen_known_endpoints",
-                        "model_sha256": hashes["model"], "ranks_sha256": digest(shared_path), "status": "PASS",
-                        **metrics(shared[f"{split}_{kind}_rank"]),
-                    }
+                for split in ("validation", "test"):
+                    event_ids, source_ids, budget = frozen_craft_queries(dataset, split)
+                    np.testing.assert_array_equal(shared[f"{split}_event_index"], event_ids)
+                    np.testing.assert_array_equal(shared[f"{split}_sources"], source_ids)
+                    for kind in KIND:
+                        ranks = shared[f"{split}_{kind}_rank"]
+                        assert ranks.shape == event_ids.shape and np.all(ranks <= budget + 1)
+                        yield {
+                            "track": "official_craft_shared_candidates", "dataset": dataset,
+                            "method": "CRAFT" if dataset == "GoogleLocal" else "CRAFT-R",
+                            "seed": result["seed"], "candidate": kind,
+                            "group": f"{split}_unseen_known_endpoints",
+                            "model_sha256": hashes["model"], "ranks_sha256": ranks_hash, "status": "PASS",
+                            **metrics(ranks),
+                        }
 
 
 def official_ens_rows():
