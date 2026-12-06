@@ -1,0 +1,76 @@
+{
+  "status": "PILOT_ONLY",
+  "batches": 20,
+  "positives": 4000,
+  "seconds": 2.092683367431164,
+  "sampler_seconds": 0.5330577222630382,
+  "peak_bytes": 276587520,
+  "loss_negative_slots": 31992,
+  "zero_risk_positives": 1,
+  "positions_repeated_in_small_pool": 28,
+  "history_selected": 0,
+  "same_timestamp_exclusions": 0,
+  "history_fallback": 0,
+  "destination_proposals": 498551,
+  "validation_queries": 19648,
+  "validation_seconds": 45.852752027101815,
+  "identity": {
+    "scope": {
+      "dataset": "LastFM",
+      "backbone": "d55bbe678acabb9fc3879c408fd1f2e15919667c",
+      "config": {
+        "batch": 200,
+        "neighbors": 10,
+        "layers": 1,
+        "heads": 2,
+        "dropout": 0.1,
+        "epochs": 50,
+        "patience": 5,
+        "lr": 0.0001,
+        "training_negatives": 8,
+        "loss": "mean_positive_BCE_plus_mean_negative_BCE"
+      },
+      "pins": {
+        "data/lastfm/ml_lastfm.csv": "220d935d5810ff597a9904aba4e01c45af853374dfbd14c098a6de4209180c3b",
+        "data/lastfm/ml_lastfm.npy": "99e06b93e08bc8cbc723aa37d511f75e4f9c2d8b38747e28b04b5c9a7718b64a",
+        "data/lastfm/ml_lastfm_node.npy": "b768cf09733a244e1474fc6f08334cc3374e40cbdc18f4464e1e2c3c21259a01",
+        "protocol/r6_candidates/LastFM/all_positive_events.npz": "ae7ed620795d178941a0dba8e638ce77b132551ddeed0aaca8e5255b39f48318",
+        "protocol/r6_candidates/LastFM/metadata.json": "ab215d845793ddce34cded207944ec75d5b2acf17922264bfdf013ecb43478e9",
+        "protocol/r6_candidates/LastFM/validation_candidates.npz": "196a0076709289cacd2238109d4348463b61ac64aa319d126daca916bd16cf96",
+        "protocol/r6_candidates/LastFM/test_candidates.npz": "833880f701867a5cc14926203075f3c97deb250c1a20d571e8657c8fc9c6d192"
+      },
+      "preregistration_commit": "0ea95f6078b49e69711b2b1b92a31b5ae1e2708d",
+      "preflight_sha256": "2281022eeb77da7826922f11f85de81b7e17b5e1f5d1074ed29a25d7f25b48b6",
+      "scripts": {
+        "r6_wiki_control_train.py": "46636ae6cc3fe6eae5b23517bd152440d6df5caee29740b1f6215641dedd6be5",
+        "r6_wiki_control_samplers.py": "1d62d11c00e6df99d7037eee35a38e511911d58d8c59787220ae6e0c615641e2",
+        "r6_wiki_control_contract.py": "4e642d759e0fc122f29fbe751a8ce8ccdd37d4293cb0a12ef9caef0591606430",
+        "verify_r6_candidates.py": "9499747f6064b5a1c40d6488d596f8e52be5feb269a3f2022fa1346380aead45",
+        "r6_tgn_reference_SHA256.txt": "5fc904e1a71687045b44b2b7028ce96b5b271f87346b63535653b940efc9544a"
+      },
+      "adapter_sha256": "6e6024f2c3b2ed922f5aac073569b51ee9d3ef54885d55ce1d46e1edd27f8a1d",
+      "input_contract_sha256": "0fdbe80a327b8c0a535dd6e54f946ff045b931fa267814622987918077716657"
+    },
+    "seed": 0,
+    "method": "static_degree",
+    "backbone": "d55bbe678acabb9fc3879c408fd1f2e15919667c",
+    "config": {
+      "batch": 200,
+      "neighbors": 10,
+      "layers": 1,
+      "heads": 2,
+      "dropout": 0.1,
+      "epochs": 50,
+      "patience": 5,
+      "lr": 0.0001,
+      "training_negatives": 8,
+      "loss": "mean_positive_BCE_plus_mean_negative_BCE"
+    },
+    "environment": {
+      "torch": "2.6.0+cu124",
+      "cuda": "12.4",
+      "gpu": "NVIDIA GeForce RTX 3090"
+    }
+  },
+  "elapsed_seconds": 54.728761217556894
+}

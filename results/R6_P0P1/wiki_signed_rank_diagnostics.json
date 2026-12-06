@@ -1,0 +1,519 @@
+{
+  "mode": "wiki",
+  "status": "EXPLORATORY_ONLY",
+  "rank_hashes": {
+    "static_degree/0": "f43e2059cc37e077a4731d7299d1b02ccf7aa4ea134bbd710b72acbe62f8036e",
+    "static_degree/1": "5e927de7362b73b312f71655ec1c7bb262857ed161bbb1bc499bf868fb6dc059",
+    "static_degree/2": "3e19efee276c916dd6b05e976af24ca366fa074d0e35898b08e266cb9e0ee947",
+    "fixed_50pct/0": "3f282396004bf073da4981a5e5baeb558c3676580b60ff960891a362f628cd40",
+    "fixed_50pct/1": "431cc068200d9449f6737a0711dbc791895b4961831b6753992cd6f9dfc3e338",
+    "fixed_50pct/2": "7c7dc0a4e014106676bfbbf7e7b92f0f7bc681731b57a7ed43a1b0761a7301d7"
+  },
+  "group_hash": "efa07d9e5b69d0edb84eefab8fc81f543816a9a164129b3b5146d5179b1bbd28",
+  "lock_hash": "2d7817608f8c9578097f1f75e1c79241c3e09460a0f19260326b35dcb788f542",
+  "note": "3 seeds limit seed and crossed uncertainty; t interval conditional on fixed queries, source CI conditional on fitted seeds, crossed bootstrap sensitivity not calibrated proof",
+  "rows": [
+    {
+      "status": "DESCRIPTIVE_ONLY_SPARSE",
+      "label": "ordinary:low:no_recent",
+      "kind": "exploratory_signed",
+      "queries": [
+        1
+      ],
+      "source_counts": [
+        1
+      ],
+      "effect": -0.010464082033463004,
+      "seed_effects": [
+        0.002758620689655173,
+        -0.006133625410733843,
+        -0.028017241379310345
+      ]
+    },
+    {
+      "status": "OK",
+      "effect": 0.006709484501719769,
+      "source_ci": [
+        -0.013876302308564757,
+        0.028335091917657238
+      ],
+      "crossed_ci": [
+        -0.03345781242111994,
+        0.04489513761911799
+      ],
+      "seed_t_ci": [
+        -0.06530940513216332,
+        0.07872837413560285
+      ],
+      "seed_effects": [
+        -0.023902940537706585,
+        0.03374885123288063,
+        0.010282542809985267
+      ],
+      "positive_seeds": 2,
+      "p_source": 0.5340931813637273,
+      "bootstrap_valid": 5000,
+      "bootstrap_requested": 5000,
+      "label": "ordinary:low:declining_nonzero",
+      "kind": "exploratory_signed",
+      "queries": [
+        192
+      ],
+      "source_counts": [
+        161
+      ],
+      "p_source_holm": 1
+    },
+    {
+      "status": "OK",
+      "effect": -0.0080109374337057,
+      "source_ci": [
+        -0.029804208848928593,
+        0.013836435119988706
+      ],
+      "crossed_ci": [
+        -0.03515610222840603,
+        0.019825192425784146
+      ],
+      "seed_t_ci": [
+        -0.012064340172721844,
+        -0.003957534694689558
+      ],
+      "seed_effects": [
+        -0.00838553032260506,
+        -0.009422781790963538,
+        -0.006224500187548503
+      ],
+      "positive_seeds": 0,
+      "p_source": 0.4585082983403319,
+      "bootstrap_valid": 5000,
+      "bootstrap_requested": 5000,
+      "label": "ordinary:low:nondeclining_nonzero",
+      "kind": "exploratory_signed",
+      "queries": [
+        255
+      ],
+      "source_counts": [
+        216
+      ],
+      "p_source_holm": 1
+    },
+    {
+      "status": "DESCRIPTIVE_ONLY_SPARSE",
+      "label": "ordinary:mid:no_recent",
+      "kind": "exploratory_signed",
+      "queries": [
+        0
+      ],
+      "source_counts": [
+        0
+      ],
+      "effect": null,
+      "seed_effects": null
+    },
+    {
+      "status": "OK",
+      "effect": 0.019008192416978553,
+      "source_ci": [
+        -0.0028052116958116047,
+        0.04198922622643175
+      ],
+      "crossed_ci": [
+        -0.015493489538078038,
+        0.0570635797795454
+      ],
+      "seed_t_ci": [
+        -0.03280613071030125,
+        0.07082251554425835
+      ],
+      "seed_effects": [
+        0.036229900178799526,
+        0.024978790858748694,
+        -0.004184113786612564
+      ],
+      "positive_seeds": 2,
+      "p_source": 0.09678064387122576,
+      "bootstrap_valid": 5000,
+      "bootstrap_requested": 5000,
+      "label": "ordinary:mid:declining_nonzero",
+      "kind": "exploratory_signed",
+      "queries": [
+        184
+      ],
+      "source_counts": [
+        148
+      ],
+      "p_source_holm": 0.8710257948410318
+    },
+    {
+      "status": "OK",
+      "effect": 0.001792029712325803,
+      "source_ci": [
+        -0.016337979854727826,
+        0.01955326593601624
+      ],
+      "crossed_ci": [
+        -0.02173779805958223,
+        0.025504260622368383
+      ],
+      "seed_t_ci": [
+        -0.015700639124787086,
+        0.019284698549438692
+      ],
+      "seed_effects": [
+        -0.002146588015512909,
+        0.009921830934957653,
+        -0.0023991537824673346
+      ],
+      "positive_seeds": 1,
+      "p_source": 0.8414317136572685,
+      "bootstrap_valid": 5000,
+      "bootstrap_requested": 5000,
+      "label": "ordinary:mid:nondeclining_nonzero",
+      "kind": "exploratory_signed",
+      "queries": [
+        347
+      ],
+      "source_counts": [
+        275
+      ],
+      "p_source_holm": 1
+    },
+    {
+      "status": "OK",
+      "effect": -0.002036141739147048,
+      "source_ci": [
+        -0.01978445310000589,
+        0.014845097587115753
+      ],
+      "crossed_ci": [
+        -0.024901230432814572,
+        0.01930566516126567
+      ],
+      "seed_t_ci": [
+        -0.020432864722008774,
+        0.01636058124371468
+      ],
+      "seed_effects": [
+        -0.005376984571971882,
+        0.006451400583191292,
+        -0.007182841228660554
+      ],
+      "positive_seeds": 1,
+      "p_source": 0.8028394321135773,
+      "bootstrap_valid": 5000,
+      "bootstrap_requested": 5000,
+      "label": "ordinary:high:no_recent",
+      "kind": "exploratory_signed",
+      "queries": [
+        207
+      ],
+      "source_counts": [
+        159
+      ],
+      "p_source_holm": 1
+    },
+    {
+      "status": "DESCRIPTIVE_ONLY_SPARSE",
+      "label": "ordinary:high:declining_nonzero",
+      "kind": "exploratory_signed",
+      "queries": [
+        37
+      ],
+      "source_counts": [
+        34
+      ],
+      "effect": 0.007604334409607003,
+      "seed_effects": [
+        0.022815239586165298,
+        -0.005852014672969677,
+        0.005849778315625381
+      ]
+    },
+    {
+      "status": "OK",
+      "effect": -0.021453672261549105,
+      "source_ci": [
+        -0.04019694112646028,
+        -0.0026874238540517464
+      ],
+      "crossed_ci": [
+        -0.05233280421338312,
+        0.010517872343443693
+      ],
+      "seed_t_ci": [
+        -0.07554372999531717,
+        0.03263638547221895
+      ],
+      "seed_effects": [
+        -0.03705006197544108,
+        0.0034231442147207225,
+        -0.030734099023926955
+      ],
+      "positive_seeds": 1,
+      "p_source": 0.026194761047790442,
+      "bootstrap_valid": 5000,
+      "bootstrap_requested": 5000,
+      "label": "ordinary:high:nondeclining_nonzero",
+      "kind": "exploratory_signed",
+      "queries": [
+        409
+      ],
+      "source_counts": [
+        314
+      ],
+      "p_source_holm": 0.2881423715256949
+    },
+    {
+      "status": "DESCRIPTIVE_ONLY_SPARSE",
+      "label": "difficult:low:no_recent",
+      "kind": "exploratory_signed",
+      "queries": [
+        1
+      ],
+      "source_counts": [
+        1
+      ],
+      "effect": -0.009482194875453301,
+      "seed_effects": [
+        0.0,
+        -0.004637060816836097,
+        -0.023809523809523808
+      ]
+    },
+    {
+      "status": "OK",
+      "effect": 0.003906756347770276,
+      "source_ci": [
+        -0.015292337783168393,
+        0.023037817658205072
+      ],
+      "crossed_ci": [
+        -0.026317219519664876,
+        0.03469857329384712
+      ],
+      "seed_t_ci": [
+        -0.04198435417764921,
+        0.04979786687318976
+      ],
+      "seed_effects": [
+        -0.014368277158055982,
+        0.003515715870808086,
+        0.022572830330558725
+      ],
+      "positive_seeds": 2,
+      "p_source": 0.6900619876024795,
+      "bootstrap_valid": 5000,
+      "bootstrap_requested": 5000,
+      "label": "difficult:low:declining_nonzero",
+      "kind": "exploratory_signed",
+      "queries": [
+        192
+      ],
+      "source_counts": [
+        161
+      ],
+      "p_source_holm": 1
+    },
+    {
+      "status": "OK",
+      "effect": 0.0014737061254855358,
+      "source_ci": [
+        -0.0181439000896133,
+        0.022256815107169682
+      ],
+      "crossed_ci": [
+        -0.031735140157178085,
+        0.0337397073258914
+      ],
+      "seed_t_ci": [
+        -0.0572238757313652,
+        0.06017128798233627
+      ],
+      "seed_effects": [
+        -0.025082704248330392,
+        0.020173662406461994,
+        0.009330160218325004
+      ],
+      "positive_seeds": 2,
+      "p_source": 0.8832233553289343,
+      "bootstrap_valid": 5000,
+      "bootstrap_requested": 5000,
+      "label": "difficult:low:nondeclining_nonzero",
+      "kind": "exploratory_signed",
+      "queries": [
+        255
+      ],
+      "source_counts": [
+        216
+      ],
+      "p_source_holm": 1
+    },
+    {
+      "status": "DESCRIPTIVE_ONLY_SPARSE",
+      "label": "difficult:mid:no_recent",
+      "kind": "exploratory_signed",
+      "queries": [
+        0
+      ],
+      "source_counts": [
+        0
+      ],
+      "effect": null,
+      "seed_effects": null
+    },
+    {
+      "status": "OK",
+      "effect": 0.02229855344598407,
+      "source_ci": [
+        0.0003710734549219118,
+        0.04541382724069217
+      ],
+      "crossed_ci": [
+        -0.00874670603123739,
+        0.05681946234263331
+      ],
+      "seed_t_ci": [
+        -0.019614809050003467,
+        0.0642119159419716
+      ],
+      "seed_effects": [
+        0.041522459018803394,
+        0.01542684461086544,
+        0.009946356708283382
+      ],
+      "positive_seeds": 3,
+      "p_source": 0.052189562087582485,
+      "bootstrap_valid": 5000,
+      "bootstrap_requested": 5000,
+      "label": "difficult:mid:declining_nonzero",
+      "kind": "exploratory_signed",
+      "queries": [
+        184
+      ],
+      "source_counts": [
+        148
+      ],
+      "p_source_holm": 0.5218956208758249
+    },
+    {
+      "status": "OK",
+      "effect": 0.021666204917023094,
+      "source_ci": [
+        0.0055815301839162,
+        0.03895202766474176
+      ],
+      "crossed_ci": [
+        -0.001474542735133499,
+        0.04497316206429476
+      ],
+      "seed_t_ci": [
+        0.007574548889243348,
+        0.03575786094480284
+      ],
+      "seed_effects": [
+        0.016869041935258317,
+        0.027927354777098283,
+        0.020202218038712687
+      ],
+      "positive_seeds": 3,
+      "p_source": 0.010197960407918417,
+      "bootstrap_valid": 5000,
+      "bootstrap_requested": 5000,
+      "label": "difficult:mid:nondeclining_nonzero",
+      "kind": "exploratory_signed",
+      "queries": [
+        347
+      ],
+      "source_counts": [
+        275
+      ],
+      "p_source_holm": 0.122375524895021
+    },
+    {
+      "status": "OK",
+      "effect": 0.00318814306000911,
+      "source_ci": [
+        -0.019254534799514812,
+        0.025620686179351395
+      ],
+      "crossed_ci": [
+        -0.028438511798578578,
+        0.03409477030957216
+      ],
+      "seed_t_ci": [
+        -0.03445946810468527,
+        0.040835754224703494
+      ],
+      "seed_effects": [
+        0.009102310064890389,
+        0.014494549585820663,
+        -0.014032430470683721
+      ],
+      "positive_seeds": 2,
+      "p_source": 0.7784443111377725,
+      "bootstrap_valid": 5000,
+      "bootstrap_requested": 5000,
+      "label": "difficult:high:no_recent",
+      "kind": "exploratory_signed",
+      "queries": [
+        207
+      ],
+      "source_counts": [
+        159
+      ],
+      "p_source_holm": 1
+    },
+    {
+      "status": "DESCRIPTIVE_ONLY_SPARSE",
+      "label": "difficult:high:declining_nonzero",
+      "kind": "exploratory_signed",
+      "queries": [
+        37
+      ],
+      "source_counts": [
+        34
+      ],
+      "effect": 0.043314052397986635,
+      "seed_effects": [
+        0.04036115250208647,
+        0.03835697852230993,
+        0.051224026169563494
+      ]
+    },
+    {
+      "status": "OK",
+      "effect": -0.004747290119293944,
+      "source_ci": [
+        -0.022819591940571624,
+        0.014235132456837704
+      ],
+      "crossed_ci": [
+        -0.03114492208966605,
+        0.022843590623140387
+      ],
+      "seed_t_ci": [
+        -0.040867175426135674,
+        0.031372595187547786
+      ],
+      "seed_effects": [
+        -0.02153070469174678,
+        0.003250122048008033,
+        0.0040387122858569135
+      ],
+      "positive_seeds": 2,
+      "p_source": 0.6104779044191162,
+      "bootstrap_valid": 5000,
+      "bootstrap_requested": 5000,
+      "label": "difficult:high:nondeclining_nonzero",
+      "kind": "exploratory_signed",
+      "queries": [
+        409
+      ],
+      "source_counts": [
+        314
+      ],
+      "p_source_holm": 1
+    }
+  ]
+}

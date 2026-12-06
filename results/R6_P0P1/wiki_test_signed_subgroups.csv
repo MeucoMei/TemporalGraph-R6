@@ -1,0 +1,9 @@
+group,subgroup,n,day_median,month_median,cum_median,gap_hours_median,distinct_sources_median
+high,declining_nonzero,37,1.0,198.0,198.0,11.935277777777776,41.0
+high,increasing_nonzero,409,36.0,86.0,86.0,0.3933333333333333,22.0
+high,no_recent,207,0.0,104.0,104.0,48.58,13.0
+low,declining_nonzero,192,3.0,130.0,130.5,3.5559722222222225,30.0
+low,increasing_nonzero,255,7.0,144.0,144.0,1.8158333333333332,34.0
+low,no_recent,1,0.0,1.0,1.0,591.6980555555556,1.0
+mid,declining_nonzero,184,1.0,117.0,117.0,6.384166666666667,27.0
+mid,increasing_nonzero,347,14.0,129.0,129.0,0.9075,27.0

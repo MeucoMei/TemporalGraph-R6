@@ -1,0 +1,52 @@
+{
+  "status": "CPU_EXPLORATORY_ONLY",
+  "original_data_hash": "291b44d59abe3d28c744ba6ae74d246699dc5fee334028d8140a28a13103eecf",
+  "raw_archive_sha256": "ce2a39948c466a8e25055e119a187cc76742109769c3ea4dd6e63d55a7cee6a2",
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "epoch": 0,
+  "counts": [
+    {
+      "slots": 881848,
+      "proposals": 14067351,
+      "zero": 1,
+      "small": 20,
+      "matchable": 110211
+    },
+    {
+      "slots": 881848,
+      "proposals": 14067351,
+      "zero": 1,
+      "small": 20,
+      "matchable": 110211
+    },
+    {
+      "slots": 881848,
+      "proposals": 14067351,
+      "zero": 1,
+      "small": 20,
+      "matchable": 110211
+    }
+  ],
+  "split_counts": [
+    110232,
+    23621,
+    23621
+  ],
+  "cutoffs": [
+    0.6132838414745158,
+    1.601321772257461
+  ],
+  "rank_data_read": false,
+  "numpy": "2.3.5",
+  "future_analysis": "7-day subsequent first contact among previously unlinked selected candidates, training data only and complete 7-day observation; not same-time false negatives",
+  "test_group_identity_matches_prior": true,
+  "scale": [
+    1.2040269778693888,
+    0.8419948031557365,
+    2.1426873292474737
+  ]
+}

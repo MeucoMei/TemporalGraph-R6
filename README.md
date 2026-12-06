@@ -43,6 +43,11 @@
 
 - **事后探索性诊断（不改变冻结判据）**：[中文报告](reports/R6_Static_Dynamic_Exploratory_Diagnostic_CN.md) · [Bootstrap 与 Holm 统计表](results/Wikipedia_Static_Dynamic_Exploratory_Group_Statistics_20261206.csv) · [逐种子组别指标](results/Wikipedia_Static_Dynamic_Exploratory_Seed_Metrics_20261206.csv) · [完整审计](audit/R6_Static_Dynamic_Exploratory_20261206.json) · [脚本输出审计](audit/R6_Static_Dynamic_Exploratory_Script_Output_20261206.json) · [运行日志](audit/R6_Static_Dynamic_Exploratory_Run_Log_20261206.txt) · [分析脚本](scripts/diagnostics/analyze_rank_groups_static_dynamic_20261206.py)。不发布原始 `test_ranks.npz`。
 
+## R6 P0/P1 专项研究
+
+- **Wikipedia 活动方向分解（EXPLORATORY）** 六份冻结排名及检查点通过核验。困难高组的方向点估计异号，下降子群只作描述。18 格全部公开。[方向统计](results/R6_P0P1/wiki_signed_rank_diagnostics.csv) · [专项报告与 RP-NS 原创性比较](reports/R6_P0P1_Research_CN.md) · [执行审计](audit/R6_P0P1/execution_audit.json)
+- **LastFM 两臂独立确认（训练中）** 验证中组 4,342 查询、577 源簇。输入合同和两臂 CUDA 试跑通过，首批三个正式拟合已启动。本专项只登记六次拟合。[预登记](reports/R6_P0P1_LastFM_Protocol_CN.md) · [覆盖率](audit/R6_P0P1/lastfm_validation_coverage.json) · [输入合同](audit/R6_P0P1/lastfm_input_contract.json)
+
 ## 复现脚本
 
 - Windows CRAFT 串行运行、检查点恢复和实时遥测脚本位于 `scripts/windows/`。

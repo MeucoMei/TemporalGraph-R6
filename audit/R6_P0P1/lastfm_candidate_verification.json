@@ -1,0 +1,36 @@
+{
+  "dataset": "LastFM",
+  "positive_event_sha256": "ae7ed620795d178941a0dba8e638ce77b132551ddeed0aaca8e5255b39f48318",
+  "events": 1293103,
+  "split_counts": [
+    905172,
+    193965,
+    193966
+  ],
+  "splits": [
+    {
+      "split": "validation",
+      "queries": 19648,
+      "candidate_slots_checked": 3929600,
+      "candidate_sha256": "196a0076709289cacd2238109d4348463b61ac64aa319d126daca916bd16cf96",
+      "status": "PASS"
+    },
+    {
+      "split": "test",
+      "queries": 18000,
+      "candidate_slots_checked": 3600000,
+      "candidate_sha256": "833880f701867a5cc14926203075f3c97deb250c1a20d571e8657c8fc9c6d192",
+      "status": "PASS"
+    }
+  ],
+  "status": "PASS",
+  "source_csv_md5": "8760810c2fefc6625b173a7258d003e1",
+  "inputs": {
+    "data/lastfm/ml_lastfm.csv": "220d935d5810ff597a9904aba4e01c45af853374dfbd14c098a6de4209180c3b",
+    "data/lastfm/ml_lastfm.npy": "99e06b93e08bc8cbc723aa37d511f75e4f9c2d8b38747e28b04b5c9a7718b64a",
+    "data/lastfm/ml_lastfm_node.npy": "b768cf09733a244e1474fc6f08334cc3374e40cbdc18f4464e1e2c3c21259a01",
+    "protocol/r6_candidates/LastFM/all_positive_events.npz": "ae7ed620795d178941a0dba8e638ce77b132551ddeed0aaca8e5255b39f48318",
+    "protocol/r6_candidates/LastFM/metadata.json": "ab215d845793ddce34cded207944ec75d5b2acf17922264bfdf013ecb43478e9"
+  },
+  "outcome_scores_read": false
+}

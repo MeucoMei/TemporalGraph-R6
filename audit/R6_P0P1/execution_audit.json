@@ -1,0 +1,84 @@
+{
+  "archive_sha256": "d29d4c9b360a325466c49cae201ea904a100548f597b5e159fd4326a18d1152c",
+  "manifest_sha256": "268fcfcd8b2784447f9b743a11dd01e2ccaba78c8ebc1a5a2c41fb84e44a655c",
+  "manifest_entries_verified": 13,
+  "preregistration_commit": "0ea95f6078b49e69711b2b1b92a31b5ae1e2708d",
+  "wiki": {
+    "status": "EXPLORATORY_ONLY",
+    "paths_manifest": "wiki_frozen_artifacts.sha256",
+    "original_feature_csv_sha256": "bb1baf12fbeb7e8819156796ec4575d789a58399ed9ba2538a2f90f5d7af7d46",
+    "aligned_test_rows_sha256": "efa07d9e5b69d0edb84eefab8fc81f543816a9a164129b3b5146d5179b1bbd28",
+    "alignment": {
+      "method": "byte-preserving reorder of existing test rows indexed by event_index",
+      "event_ids_swapped_for_rank_order": [
+        148239,
+        148240
+      ],
+      "test_queries": 1632,
+      "raw_features_changed": false,
+      "source_target_timestamp_trend_group_match_all_rows": true
+    },
+    "initial_script_result": "STOPPED_BY_ORDER_ASSERTION",
+    "analysis_source_sha256": "c08a71f149a2226f33a3e0d72912ad4b797d48ecd0efb10cffe665426c75be30",
+    "command": "python analyze_paired_rank_diagnostics.py --runs /frozen --lock /frozen/wikipedia_validation_lock.json --groups wiki_test_features_frozen_order.csv --out wiki_signed_rank_results --mode wiki",
+    "training_or_rescoring": false,
+    "candidate": [
+      "ordinary",
+      "difficult"
+    ],
+    "cells": 18,
+    "holm_tests": 12,
+    "bootstrap_replicates": 5000,
+    "bootstrap_rng_seed": 20261206,
+    "runtime": {
+      "python": "3.11.11",
+      "numpy": "1.26.4",
+      "pandas": "2.2.3",
+      "scipy": "1.14.1",
+      "gpu_used": false
+    }
+  },
+  "lastfm": {
+    "coverage": "ADEQUACY_SCREEN_PASS",
+    "input_contract": "INPUT_CONTRACT_PASS",
+    "pilots_passed": 2,
+    "result": "FORMAL_FITS_RUNNING",
+    "target_formal_fits": 6,
+    "gpu_model": "NVIDIA GeForce RTX 3090",
+    "first_dispatch": [
+      {
+        "arm": "static_degree",
+        "seed": 0,
+        "gpu": 0
+      },
+      {
+        "arm": "fixed_50pct",
+        "seed": 0,
+        "gpu": 1
+      },
+      {
+        "arm": "static_degree",
+        "seed": 1,
+        "gpu": 2
+      }
+    ],
+    "test_outcome_access_at_snapshot": false,
+    "formal_loss_unchanged": true,
+    "frozen_thresholds_changed": false,
+    "extended_72_run_plan_resumed": false
+  },
+  "sha256": {
+    "wiki_signed_rank_results/paired_rank_diagnostics.json": "83635c97bf525a5382d49b095fa88c13a907701b38ea209fc6161f2483e17410",
+    "wiki_signed_rank_results/paired_rank_diagnostics.csv": "019e3686661a777126910c402d87ff77e15deb27e98c611c9d1c4a6a1bcf03b8",
+    "wiki_signed_rank_results.log": "d58ba920a8fe198fa73aeaaa45a13cabe829fc990781a1a4884e1877829abc38",
+    "wiki_frozen_artifacts.sha256": "e2d62972817bcb292c7cf4f3b0972490e3219c98c888c81646ff45f6ed58030a",
+    "lastfm_preflight/candidate_verification.json": "64e0eac79c3c5c1cb212655fb192e8efd4869c3f238bb9b9ac1e2b169132af22",
+    "lastfm_preflight/validation_activity_group_receipt.json": "2281022eeb77da7826922f11f85de81b7e17b5e1f5d1074ed29a25d7f25b48b6",
+    "lastfm_preflight/lastfm_input_contract.json": "0fdbe80a327b8c0a535dd6e54f946ff045b931fa267814622987918077716657",
+    "lastfm_preflight/pilot_static_degree.json": "dcf3e2992be4fefc76c75e1cfa0bc680a4daa5446e955e0ef4f7795bed174931",
+    "lastfm_preflight/pilot_fixed_50pct.json": "0786ebefa41ae5e2489865a955292472daebd8e5cb993f052480d02557840ab1",
+    "r6_lastfm_control.py": "6e6024f2c3b2ed922f5aac073569b51ee9d3ef54885d55ce1d46e1edd27f8a1d",
+    "run_lastfm_two_arm.sh": "136a2e25be0ff8b227404fea5326e9ea5afdea5d43d3c9882e1faa2b902c9d34",
+    "summarize_lastfm_confirmation.py": "ec312263a55224cf76527d55b803ee08f6d1f8fc2109082b0427e41996103b9e"
+  }
+}
