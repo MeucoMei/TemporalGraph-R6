@@ -2,7 +2,7 @@
 
 **Status:** registered before any RP-NS fitting or new test scoring. This execution record supplements, and does not alter, `R6_RPNS_Comparison/README_CN.md`.
 
-- Registration time: 2026-12-06 16:59:00 UTC (2026-12-07 00:59:00 Asia/Singapore).
+- Registration time: server filesystem mtime 2026-12-07 00:51:28 Asia/Singapore (2026-12-06 16:51:28 UTC), before the first validation contract at 00:54:35. The workstation clock was ahead of the server clock during the initial check, so the server timestamp is authoritative for ordering.
 - Original input: `D:/Games/R6_RPNS_Comparison.zip`.
 - Archive SHA-256: `58882D235731A53CB739740C1864F5C0F392B72BFE141D2F322BF0A2EEC430F9`.
 - README SHA-256: `7EDB96F1CEED12CAFC711B14AF93BBF914F48B7F26DA89204773476EADA7AC63`.
