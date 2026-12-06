@@ -1,0 +1,10 @@
+candidate          group                  contrast  static_mrr  dynamic_mrr  queries  source_clusters  bootstrap_n  mrr_difference  ci95_lower  ci95_upper  p_value   p_holm
+ ordinary  low_abs_trend      dynamic_minus_static    0.219649     0.217941      448              340         3000       -0.001708   -0.016718    0.012675 0.828057 1.000000
+ ordinary  mid_abs_trend      dynamic_minus_static    0.235193     0.242950      531              388         3000        0.007758   -0.006072    0.021746 0.286904 1.000000
+ ordinary high_abs_trend      dynamic_minus_static    0.238936     0.225284      653              454         3000       -0.013652   -0.028439    0.000238 0.062313 0.436188
+ ordinary high_minus_low difference_in_differences         NaN          NaN     1101              692         3000       -0.011944   -0.032640    0.007382 0.235921 1.000000
+difficult  low_abs_trend      dynamic_minus_static    0.190626     0.193118      448              340         3000        0.002492   -0.011631    0.015682 0.730756 1.000000
+difficult  mid_abs_trend      dynamic_minus_static    0.203390     0.225276      531              388         3000        0.021885    0.008716    0.036118 0.002666 0.021326
+difficult high_abs_trend      dynamic_minus_static    0.225079     0.225570      653              454         3000        0.000491   -0.014063    0.014861 0.948684 1.000000
+difficult high_minus_low difference_in_differences         NaN          NaN     1101              692         3000       -0.002001   -0.020919    0.016621 0.828057 1.000000
+
