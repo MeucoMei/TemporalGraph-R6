@@ -11,10 +11,10 @@
 
 | 项目 | 状态 | 核查结果 |
 |---|---|---|
-| ENS TGAT | INCONCLUSIVE | 独立 Windows 环境的 PyTorch 2.7.1+cu128 已识别 RTX 5060 Ti 并通过 CUDA 矩阵计算。CRAFT 九个官方运行及对应的共同候选评分均已完成，Wikipedia 的 ENS TGAT 已进入串行运行阶段。 |
+| ENS TGAT | INCONCLUSIVE | Windows 的 CUDA 矩阵计算通过。Wikipedia 训练从本机第 4 轮的检查点迁到机房 RTX 3090 继续。Reddit 在 Wikipedia 完成后排队。LastFM 的 ENS TGAT 入口尚未完成正式训练。 |
 | ENS TGN | BLOCKED | 冻结提交有训练入口，但缺少该入口导入的 `model/tgn.py`、`evaluation/evaluation.py`、`utils/utils.py` 和 `utils/data_processing.py`。 |
-| CurNM | BLOCKED | 发布版采样器需要 Linux x86-64 与 CPython 3.9 ABI，并需要能在当前 sm_120 GPU 与所选 PyTorch/CUDA 上运行的 DGL CUDA 构建。VMware 来宾的采样器预检已通过，来宾 GPU 与 CUDA DGL 消息传递仍受阻。 |
-| ATNSF | BLOCKED | 原 CUDA 扩展需要 Linux、Python 3.12 和匹配的 Toolkit 编译器。迁移环境选用 CUDA 13.0，当前 Windows 没有 WSL2，也未检测到 `nvcc`。已检查的 VMware 来宾仅枚举虚拟显示适配器，无法运行 NVIDIA CUDA。 |
+| CurNM | INCONCLUSIVE | VMware 来宾缺少 NVIDIA 设备。机房 RTX 3090 的 DGL CUDA 已实测通过，为 CPython 3.10 重编的冻结采样器通过严格历史预检。Wikipedia 已启动正式训练，Reddit 和 LastFM 依赖前序作业和输入校验。 |
+| ATNSF | INCONCLUSIVE | 机房驱动无法使用发布方推荐的 CUDA 13.0。冻结扩展已在 Python 3.12.10、CUDA 12.4 与 PyTorch 2.6.0 上编译并加载。Wikipedia 已启动正式训练，Reddit 和 LastFM 依赖前序作业和输入校验。 |
 
 Windows 宿主机 nvidia-smi 可识别 RTX 5060 Ti。只读复查见 environment/windows_wsl2_googlelocal_seed2_recheck.json。标准 WSL 安装需要管理员权限与重启；GoogleLocal 第三个正式种子于 2026-12-06 恢复并完成。
 

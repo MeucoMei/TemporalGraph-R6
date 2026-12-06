@@ -21,9 +21,15 @@ blocked() {
 }
 
 verify_repo() {
-  local repo="$1" expected="$2"
+  local repo="$1" expected="$2" actual
   [[ -d "$repo/.git" ]] || blocked "Missing pinned repository: $repo"
-  [[ "$(git -C "$repo" rev-parse HEAD)" == "$expected" ]] ||
+  if command -v git >/dev/null 2>&1; then
+    actual="$(cd "$repo" && git rev-parse HEAD)"
+  else
+    # Archived checkouts are detached before they are transferred to job images.
+    actual="$(cat "$repo/.git/HEAD")"
+  fi
+  [[ "$actual" == "$expected" ]] ||
     blocked "Unexpected pinned revision: $repo"
 }
 
@@ -99,7 +105,7 @@ verify_tgl() {
 
 check_cur_dgl() {
   export DGLBACKEND=pytorch
-  PYTHONPATH="$curnm" "$cur_python" - <<'PY'
+  PYTHONPATH="$curnm${PYTHONPATH:+:$PYTHONPATH}" "$cur_python" - <<'PY'
 import dgl
 import dgl.function as fn
 import sampler_core
@@ -163,7 +169,8 @@ case "$action" in
     ;;
   run-atnsf)
     verify_repo "$atnsf" "$atn_rev"
-    check_torch "$atn_python" 13.0
+    atn_python="${R6_ATNSF_PYTHON:-$atn_python}"
+    check_torch "$atn_python" "${R6_ATNSF_EXPECTED_CUDA:-13.0}"
     candidates="$atnsf/examples/data/$dataset"
     [[ -s "$candidates/edges.csv" ]] || blocked "Stage the official TGL dataset: $candidates"
     verify_tgl "${dataset^^}" "$candidates"
@@ -178,14 +185,20 @@ case "$action" in
         --gpu 0 --epochs 100 --bsize 200 --seed "$seed" --train-history-ratio "$history" \
         --eval-history-ratio 0.5 --patience 20 --loss-type softmax --prefix "R6_seed$seed" |
         tee "$run_log"
-      sha256sum "$PWD/models/tgn-async/R6_seed$seed-$dataset.pt" \
-        "$PWD/models/tgn-async/R6_seed$seed-$dataset-mem.pt" "$run_log" > "$receipt.tmp"
+      [[ "$(grep -Ec '^  test: AP:[01]\.[0-9]{4} AUC:[01]\.[0-9]{4}$' "$run_log")" = 1 ]] ||
+        blocked "ATNSF did not produce one native test result for seed $seed."
+      model="$PWD/models/tgn-async/R6_seed$seed-$dataset"
+      artifacts=("$model.pt" "$run_log")
+      # AtlasTGN registers memory as model buffers. The separate graph file is optional upstream.
+      if [[ -e "$model-mem.pt" ]]; then artifacts+=("$model-mem.pt"); fi
+      sha256sum "${artifacts[@]}" > "$receipt.tmp"
       mv "$receipt.tmp" "$receipt"
     done
     ;;
   run-curnm)
     verify_repo "$curnm" "$cur_rev"
-    check_torch "$cur_python" 12.8
+    cur_python="${R6_CURNM_PYTHON:-$cur_python}"
+    check_torch "$cur_python" "${R6_CURNM_EXPECTED_CUDA:-12.8}"
     check_cur_dgl
     data="${dataset^^}"
     candidates="$curnm/DATA/$data"

@@ -1,5 +1,5 @@
 {
-  "observed_at": "2026-12-06T11:18:20.5418953+08:00",
+  "observed_at": "2026-12-06T11:58:38+08:00",
   "dataset": "wikipedia",
   "method": "ENS TGAT",
   "formal_test_status": "INCONCLUSIVE",
@@ -18,14 +18,19 @@
   "training": {
     "configuration": "linear",
     "seed": 0,
-    "completed_epochs": 7,
-    "current_epoch_1_based": 8,
+    "completed_epochs": 13,
+    "current_epoch_1_based": 14,
     "remote_epoch_runtime_seconds": [
       352.52,
       352.31,
       353.53
     ],
-    "verified_official_test_receipts": 0
+    "verified_official_test_receipts": 0,
+    "recent_remote_epoch_runtime_seconds": [
+      362.62,
+      359.68,
+      362.77
+    ]
   },
   "frozen_schedule": {
     "pacing": [
@@ -41,7 +46,8 @@
     ]
   },
   "other_tracks": {
-    "curnm": "CUDA DGL runtime pending; frozen sampler source passed the rebuild probe on 128 official queries",
-    "atnsf": "Author CUDA 13.0 path unavailable with current driver; isolated Python 3.12.10 built for testing a compatible CUDA 12.4 runtime"
-  }
+    "curnm": "CUDA DGL passed; full Wikipedia native TGN training is running.",
+    "atnsf": "Wikipedia native TGN seed 0 passed local receipt verification; training resumed from seed 1."
+  },
+  "followup": "Reddit inputs verified; the full TGAT matrix is queued after Wikipedia."
 }

@@ -1,0 +1,61 @@
+{
+  "observed": "2026-12-06T11:56:59.5093344+08:00",
+  "method": "ATNSF",
+  "dataset": "Wikipedia",
+  "backbone": "TGN",
+  "seed": 0,
+  "seed_status": "PASS",
+  "track_status": "INCONCLUSIVE",
+  "upstream_revision": "4420ff463edbffa0640812574fa917c13195101c",
+  "environment": {
+    "gpu": "NVIDIA GeForce RTX 3090",
+    "torch": "2.6.0+cu124",
+    "cuda_toolkit": "12.4",
+    "python": "3.12.10",
+    "os": "Linux"
+  },
+  "protocol": {
+    "train_history_ratio": 0.1,
+    "batch_size": 200,
+    "group": "all_nodes",
+    "max_epochs": 100,
+    "patience": 20,
+    "loss": "softmax",
+    "completed_epochs": 30,
+    "metric_aggregation": "native batch mean",
+    "eval_history_ratio": 0.5,
+    "evaluation": "legacy_half_historical",
+    "best_epoch_zero_based": 9
+  },
+  "result": {
+    "average_precision": 0.9014,
+    "roc_auc": 0.8963,
+    "queries": 23621,
+    "train_seconds": 780.59
+  },
+  "integrity": {
+    "model_state_key_count": 42,
+    "return_sha256": "f511faff56564a95467d84a47dc0e69564dd4dda640c18779f31d021a0118ddf",
+    "model_sha256": "5682f2564dcaf5332c0a19c2126114ff68325439d599ee0ba21f5fd15e2c6723",
+    "memory_timestamp_shape": [
+      9228
+    ],
+    "memory_shape": [
+      9228,
+      100
+    ],
+    "raw_seed_log_sha256": "91485ad6ea7ea9386cbda495101d71c4dd8648f6cb1f862e31e7c4dc918cd9c7"
+  },
+  "wrapper_recovery": {
+    "stage": "post-test checksum",
+    "recovered_seed": 1,
+    "cause": "A separate optional graph-store memory file was required by the wrapper. The released TGN stores memory inside the model state dictionary.",
+    "original_exit_code": 1,
+    "preserved_seed0_test": true,
+    "resumed_execution": "RUNNING"
+  },
+  "remaining_verified_seeds": [
+    1,
+    2
+  ]
+}

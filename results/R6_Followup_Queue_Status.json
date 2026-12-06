@@ -1,0 +1,64 @@
+{
+  "observed": "2026-12-06T11:58:48.8982547+08:00",
+  "verified_remote_server_utc": "2026-12-06T03:50:04Z",
+  "input_status": "PASS",
+  "trainer_status": "QUEUED",
+  "inputs": {
+    "ens_tgat_reddit_input.tar": {
+      "bytes": 967280640,
+      "sha256": "24df81498c18f2dc314daeefe6e8c715a800a77b7162bd5c519d07a71d8b8cd1"
+    },
+    "native_tgl_reddit_lastfm_input.tar": {
+      "bytes": 628767744,
+      "sha256": "af423f7d13ac368717d9415626950033afbbcb079938f0280d6fffa98fc6114f"
+    }
+  },
+  "queues": {
+    "ens_tgat": {
+      "starts_after": "Verified Wikipedia ENS TGAT matrix",
+      "seeds_per_pacing": 5,
+      "full_pacings": [
+        "linear",
+        "root",
+        "geometric",
+        "random"
+      ],
+      "test_samplers": [
+        "hist_nre",
+        "induc_nre"
+      ],
+      "datasets": [
+        "reddit"
+      ]
+    },
+    "curnm": {
+      "starts_after": "Verified Wikipedia CurNM seeds",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "datasets": [
+        "reddit",
+        "lastfm"
+      ]
+    },
+    "atnsf": {
+      "starts_after": "Verified resumed Wikipedia ATNSF seeds",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "datasets": [
+        "reddit",
+        "lastfm"
+      ]
+    }
+  },
+  "recovery": [
+    "Normalized Windows line endings before checksum checks.",
+    "Reused the validated detached-HEAD ENS launcher for the image without Git."
+  ],
+  "lab_gpu_sample_period_seconds": 30
+}
