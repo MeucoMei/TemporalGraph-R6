@@ -12,10 +12,10 @@
 | Wikipedia CRAFT-R 官方轨道 | PASS | 三个种子均完成并核验，官方测试 MRR 均值为 0.885925，样本标准差为 0.000325。 |
 | Reddit CRAFT-R 官方轨道 | PASS | 三个种子均完成并核验，官方测试 MRR 均值为 0.894546，样本标准差为 0.000473。 |
 | GoogleLocal CRAFT 官方轨道 | PASS | 三个正式种子均完成。逐查询排名与结果文件核验通过，测试 MRR 为 0.626114 ± 0.004446（样本标准差）。 |
-| ENS 原方法轨道 | INCONCLUSIVE | Wikipedia `linear` seed 0 已完成 21 轮，第 22 轮运行中，最近一轮 360.65 秒；40 个正式测试组合尚未核验。冻结提交的 TGN 目录仍缺必要模块。 |
+| ENS 原方法轨道 | INCONCLUSIVE | Wikipedia `linear` seed 0 已完成 28 轮（最近一轮 362.16 秒）；40 个正式测试组合尚未核验。冻结提交的 TGN 目录仍缺必要模块。 |
 | ENS CAW-N 原方法入口 | INCONCLUSIVE | Wikipedia 输入与 Windows 训练、测试命令入口已核验。CUDA 正式训练和测试尚未开始。 |
-| CurNM 原方法 GPU 轨道 | INCONCLUSIVE | Wikipedia seed 0 八项原生负采样/查询组测试通过且回执已核验；seed 1 日志到 Epoch 48。Reddit、LastFM 尚未完成。 |
-| ATNSF 原方法 GPU 轨道 | INCONCLUSIVE | Wikipedia 三种子测试 PASS；Reddit seed 0 日志到 epoch 11，LastFM 尚未开始。回执见 `audit.json`。 |
+| CurNM 原方法 GPU 轨道 | INCONCLUSIVE | Wikipedia seed 0、1 的八项原生负采样/查询组测试均通过回执核验（2/3）；seed 2 于 05:20 UTC 日志到 Epoch 9。Reddit、LastFM 尚未完成。 |
+| ATNSF 原方法 GPU 轨道 | INCONCLUSIVE | Wikipedia 三种子测试 PASS；Reddit seed 0 于 05:21 UTC 日志到 epoch 27，LastFM 尚未完成。回执见 `audit.json`。 |
 | R6 八方法受控轨道 | BLOCKED | Wikipedia、Reddit、GoogleLocal 和 LastFM 的共同候选已冻结。权重、损失、采样预算和时间边界的完整跨方法对照尚未获得。 |
 | CRAFT 共同候选评分 | PASS | 3 个数据集、9 个已核验权重，完成验证和测试的两类候选，共 36 行指标。 |
 | R4 冻结判据复核 | PASS | Wikipedia、Reddit、GoogleLocal、MovieLens 100K 和 LastFM 各六相位，共 540 次拟合。Wikipedia 6,840 条查询的两类候选与 R5 存档逐项一致。 |
@@ -143,3 +143,9 @@ LastFM 在本轮模型运行前登记为外部数据集。R6 的全量共同候�
 - 2026-12-05 15:45 Windows 重启。GoogleLocal 的第二个正式种子已从第 76 轮检查点恢复，原配置与六个训练源码文件的哈希均通过核对。恢复文件的 SHA-256 和系统事件见 `logs/googlelocal_host_recovery_20261205_155014.json`。重启期间的 GPU 采样有间隔，滚动耗时估计排除了该间隔。
 - 独立运行目录与输入材料分离；原始交接包保持未修改。运行证据保存在日志、检查点和审计清单中。
 
+
+## 机房运行进度（2026-12-06 05:22 UTC）
+
+CurNM Wikipedia seed 0、1 已由发布版训练回执、模型、日志和回传归档校验通过；seed 2 正式训练中。ENS Wikipedia linear seed 0 已完成 28 轮，最近一轮 362.16 秒；ATNSF Reddit seed 0 日志到 epoch 27。05:21 UTC 三项容器均为 RUNNING，且 OOMKilled=false。R6 仍未完成，冻结验收标准不变。
+
+05:21:11 UTC 三张 RTX 3090 的利用率为 25%、17%、57%，显存为 8,013、5,345、21,463 MiB。基于 05:22:18 UTC 前最近一小时采样，平均利用率为 46.3%、15.9%、42.5%，平均显存为 8,013、5,268、14,824 MiB。30 秒采样文件为 [CSV](../results/Lab_GPU_Samples_Server_20261206_052248Z.csv)，SHA-256 为 `6d7783c868476ffa31a42c4233a199cde183202334b8d946d3242dabb77bf2ca`；结构化状态见 [JSON](../results/R6_Lab_Live_Status_20261206_052248.json)。
