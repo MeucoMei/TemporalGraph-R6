@@ -14,6 +14,7 @@
 | R4 冻结判据复核 | PASS | 五个数据集共 540 次拟合；LastFM 外部复核 108 次拟合 |
 | CRAFT 共同候选评分 | PASS | 三个数据集、九个检查点完成普通与困难候选评分 |
 | Wikipedia 八方法公平对照（共同 TGN） | PASS（冻结判据） | 18/18 直接拟合与测试、3/3 匹配诊断、24/24 方法-种子及 48/48 候选行均已核验；冻结 fixed-mix 判据通过。相对静态度匹配的困难候选差 +0.008001，95% CI 跨 0，Holm p=0.3449；独立优势尚未建立。 |
+| Wikipedia static_degree vs fixed_50pct 分组诊断 | EXPLORATORY | 六份原始排名 SHA-256 与查询身份核验通过。所有分组比较均为事后探索性；中活动变化组困难候选差 +0.021885（95% 簇 Bootstrap CI [0.008716, 0.036118]，Holm p=0.021326）；高−低增益差均未显示差异。冻结判据不变。 |
 | Wikipedia ENS TGAT | INCONCLUSIVE | `linear` seed 0 完成 21 轮，第 22 轮运行中；最近完整轮 360.65 秒，正式测试尚未开始 |
 | CurNM 原方法 CUDA 轨道 | INCONCLUSIVE | Wikipedia seed 0 八项原生测试及回执已核验；seed 1 日志到 epoch 48，其余种子和数据集继续 |
 | ATNSF 原方法 CUDA 轨道 | INCONCLUSIVE | Wikipedia 三种子测试已通过；Reddit seed 0 日志到 epoch 11，LastFM 待排队 |
@@ -39,6 +40,8 @@
 - [GoogleLocal 三种子正式测试结果](results/GoogleLocal_Official_Snapshot.csv) · [逐轮遥测](results/GoogleLocal_Epoch_Telemetry.csv) · [GPU 遥测](results/GoogleLocal_GPU_Telemetry.csv)
 - [配对统计](results/paired_statistics.csv) · [冻结判据指标](results/gate_metrics.csv) · [结构化审计](results/audit.json)
 - [CRAFT 阶段的 SHA-256 完整性清单](results/integrity_sha256.csv)
+
+- **事后探索性诊断（不改变冻结判据）**：[中文报告](reports/R6_Static_Dynamic_Exploratory_Diagnostic_CN.md) · [Bootstrap 与 Holm 统计表](results/Wikipedia_Static_Dynamic_Exploratory_Group_Statistics_20261206.csv) · [逐种子组别指标](results/Wikipedia_Static_Dynamic_Exploratory_Seed_Metrics_20261206.csv) · [完整审计](audit/R6_Static_Dynamic_Exploratory_20261206.json) · [脚本输出审计](audit/R6_Static_Dynamic_Exploratory_Script_Output_20261206.json) · [运行日志](audit/R6_Static_Dynamic_Exploratory_Run_Log_20261206.txt) · [分析脚本](scripts/diagnostics/analyze_rank_groups_static_dynamic_20261206.py)。不发布原始 `test_ranks.npz`。
 
 ## 复现脚本
 
