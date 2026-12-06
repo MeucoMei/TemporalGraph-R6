@@ -12,10 +12,10 @@
 | Wikipedia CRAFT-R 官方轨道 | PASS | 三个种子均完成并核验，官方测试 MRR 均值为 0.885925，样本标准差为 0.000325。 |
 | Reddit CRAFT-R 官方轨道 | PASS | 三个种子均完成并核验，官方测试 MRR 均值为 0.894546，样本标准差为 0.000473。 |
 | GoogleLocal CRAFT 官方轨道 | PASS | 三个正式种子均完成。逐查询排名与结果文件核验通过，测试 MRR 为 0.626114 ± 0.004446（样本标准差）。 |
-| ENS 原方法轨道 | INCONCLUSIVE | TGAT 矩阵仍在训练：Wikipedia `linear` seed 0 已完成 18 轮、第 19 轮运行中，正式测试仍为 0/40；冻结提交的 TGN 目录缺少必要实现模块。 |
+| ENS 原方法轨道 | INCONCLUSIVE | Wikipedia `linear` seed 0 已完成 21 轮，第 22 轮运行中，最近一轮 360.65 秒；40 个正式测试组合尚未核验。冻结提交的 TGN 目录仍缺必要模块。 |
 | ENS CAW-N 原方法入口 | INCONCLUSIVE | Wikipedia 输入与 Windows 训练、测试命令入口已核验。CUDA 正式训练和测试尚未开始。 |
-| CurNM 原方法 GPU 轨道 | INCONCLUSIVE | Wikipedia seed 0 的四类负采样、全节点/新节点共八项测试与回执已核验，seed 1 训练中；Reddit、LastFM 待前序完成。 |
-| ATNSF 原方法 GPU 轨道 | INCONCLUSIVE | Wikipedia 3/3 种子测试通过；Reddit seed 0 训练中，LastFM 尚未开始。回执见 `audit.json`。 |
+| CurNM 原方法 GPU 轨道 | INCONCLUSIVE | Wikipedia seed 0 八项原生负采样/查询组测试通过且回执已核验；seed 1 日志到 Epoch 48。Reddit、LastFM 尚未完成。 |
+| ATNSF 原方法 GPU 轨道 | INCONCLUSIVE | Wikipedia 三种子测试 PASS；Reddit seed 0 日志到 epoch 11，LastFM 尚未开始。回执见 `audit.json`。 |
 | R6 八方法受控轨道 | BLOCKED | Wikipedia、Reddit、GoogleLocal 和 LastFM 的共同候选已冻结。权重、损失、采样预算和时间边界的完整跨方法对照尚未获得。 |
 | CRAFT 共同候选评分 | PASS | 3 个数据集、9 个已核验权重，完成验证和测试的两类候选，共 36 行指标。 |
 | R4 冻结判据复核 | PASS | Wikipedia、Reddit、GoogleLocal、MovieLens 100K 和 LastFM 各六相位，共 540 次拟合。Wikipedia 6,840 条查询的两类候选与 R5 存档逐项一致。 |
@@ -129,7 +129,7 @@ LastFM 在本轮模型运行前登记为外部数据集。R6 的全量共同候�
 - 2026-12-06 10:59（新加坡时间），`linear` 的程序种子 0 转到机房 RTX 3090，从程序编号 `epoch 4` 继续。远端复核了冻结源码、三份数据文件和当前恢复检查点的哈希，并在实际 GPU 上恢复了权重、优化器及随机状态。远端为 Linux、Python 3.11.11、PyTorch 2.6.0+cu124，本机前四轮使用 Windows、Python 3.12.10、PyTorch 2.7.1+cu128。硬件和运行环境变化应计入耗时解释。完整的切换回执见 `environment/ens_lab_server_handoff_20261206.json`。
 - 机房服务器上，CurNM 采用 PyTorch 2.3.1 与 DGL 2.3.0+cu121，冻结 C++ 采样器为 Python 3.10 重编后完成 128 条真实查询的严格历史核验。ATNSF 采用 Python 3.12.10、PyTorch 2.6.0+cu124 与 CUDA Toolkit 12.4 编译并加载冻结扩展。两个原方法轨道分别使用独立的 RTX 3090，正式配置按各自官方入口执行。启动证据与环境差异见 `environment/lab_native_training_start_20261206.json`。
 - CurNM Wikipedia TGN seed 0 已完成正式测试。发布原始结果记录 random、historical、half-historical、inductive 四类负采样在全节点和新节点组的 AP/AUC，最佳模型日志标记 Epoch 20，训练日志最后记录 Epoch 109；模型、原始日志与 seed 完成回执哈希一致。seed 1 随后开始训练，当前日志已到 Epoch 11。完整证据见 `results/CurNM_Wikipedia_Seed0_Verification.json`。
-- 2026-12-06 12:22（新加坡时间）机房只读快照：ENS Wikipedia `linear` seed 0 已完成 18 轮、第 19 轮运行中；CurNM Wikipedia seed 1 的日志进入 Epoch 11；ATNSF Reddit seed 0 已进入程序 epoch 3。三张 RTX 3090 利用率为 51%、16%、40%，显存占用为 8,013/5,287/8,599 MiB。R6 全程仍按冻结标准执行；GPU 快照和采样文件见 `results/R6_Lab_Live_Status_20261206_042201.json`、`results/Lab_GPU_Samples_20261206.csv`。
+- 2026-12-06 12:41（新加坡时间）机房只读快照：ENS Wikipedia `linear` seed 0 已完成 21 轮、第 22 轮运行中；CurNM Wikipedia seed 1 日志到 Epoch 48；ATNSF Reddit seed 0 日志到 epoch 11。三项容器均运行且 `OOMKilled=false`。三张 RTX 3090 GPU 利用率为 29%、10%、38%，显存占用为 8,013/5,411/19,351 MiB。R6 仍按冻结标准执行；详情见 `results/R6_Lab_Live_Status_20261206_044102.json`，连续采样见 `results/Lab_GPU_Samples_20261206.csv`。
 - ATNSF 的 Wikipedia TGN 三个正式种子均完成测试并通过完整归档、模型、日志和完成回执 SHA-256 核验。种子 0/1/2 分别早停于 30/23/24 轮，最佳验证轮次为 9/3/4；AP 为 0.9014/0.9044/0.9082，ROC AUC 为 0.8963/0.8983/0.9015。完整归档退出码为 0，Wikipedia 数据集状态 PASS；ATNSF Reddit seed 0 已启动训练。详细证据见 `results/ATNSF_Wikipedia_ThreeSeed_Verification.json`。
 - Reddit 的 ENS TGAT 全量输入和两个原方法使用的 TGL Reddit、LastFM 全量输入均通过机房端校验。后续原方法作业等待各自前序数据集完成并保存正式测试回执。LastFM 的原方法入口沿用各自的发布特征加载器。TGL 缺少特征张量时，这两个加载器自行生成随机特征。受控数据使用已核验的 BenchTemp 特征。排队和校验回执见 `environment/lab_followup_queue_20261206.json`。
 - ENS 恢复入口沿用 `scripts/start_ens_after_craft.ps1`。主机意外重启或控制器退出后，确认原进程已停止即可从保存状态继续。续跑前复核启动参数、冻结上游版本、模型代码与输入哈希。每个课程配置按原五种子规模执行，两种官方测试采样器各评估全体测试和新节点两组。

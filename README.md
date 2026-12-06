@@ -2,7 +2,7 @@
 
 面向未见关系时序图链路预测的正式基线复现、冻结判据验证和公平对照。
 
-**当前状态：R6 继续运行。** CRAFT 三个数据集的九个正式种子及共同候选评分已通过核验。ATNSF Wikipedia TGN 三个种子的原方法测试已完成并通过回执核验；CurNM Wikipedia seed 0 已完成原方法测试，seed 1 训练中。ENS TGAT Wikipedia 与 ATNSF Reddit 仍在机房 RTX 3090 上训练。冻结阈值与实验规模保持原定设置，R6 尚未完成。
+**当前状态：R6 继续运行。** CRAFT 三个数据集的九个正式种子及共同候选评分已通过核验。ATNSF Wikipedia 原方法 TGN 三种子测试通过；CurNM Wikipedia seed 0 测试已核验、seed 1 训练中。ENS Wikipedia `linear` seed 0 已完成 21 轮，第 22 轮运行中；ATNSF Reddit seed 0 日志到 epoch 11。冻结阈值和实验规模未变，R6 尚未完成。
 
 ## 当前实验进度
 
@@ -13,10 +13,10 @@
 | GoogleLocal CRAFT | PASS | 三个正式种子完成，官方测试 MRR 0.626114 ± 0.004446 |
 | R4 冻结判据复核 | PASS | 五个数据集共 540 次拟合；LastFM 外部复核 108 次拟合 |
 | CRAFT 共同候选评分 | PASS | 三个数据集、九个检查点完成普通与困难候选评分 |
-| Wikipedia ENS TGAT | INCONCLUSIVE | `linear` 程序种子 0 已完成第 18 轮，第 19 轮训练中；Wikipedia 官方测试待完成 |
-| CurNM 原方法 CUDA 轨道 | INCONCLUSIVE | Wikipedia seed 0 的八项原生测试结果和完成回执已核验；seed 1 训练中，其余种子与数据集继续 |
-| ATNSF 原方法 CUDA 轨道 | INCONCLUSIVE | Wikipedia 三个原方法测试种子均已核验；Reddit seed 0 训练中，LastFM 待排队 |
-| Reddit 与 LastFM 原方法后续作业 | INCONCLUSIVE | ATNSF Reddit seed 0 已启动；CurNM Reddit/LastFM 与 ATNSF LastFM 按前序完成情况排队，全量输入已校验 |
+| Wikipedia ENS TGAT | INCONCLUSIVE | `linear` seed 0 完成 21 轮，第 22 轮运行中；最近完整轮 360.65 秒，正式测试尚未开始 |
+| CurNM 原方法 CUDA 轨道 | INCONCLUSIVE | Wikipedia seed 0 八项原生测试及回执已核验；seed 1 日志到 epoch 48，其余种子和数据集继续 |
+| ATNSF 原方法 CUDA 轨道 | INCONCLUSIVE | Wikipedia 三种子测试已通过；Reddit seed 0 日志到 epoch 11，LastFM 待排队 |
+| Reddit 与 LastFM 原方法后续作业 | INCONCLUSIVE | ATNSF Reddit seed 0 正在训练；CurNM Reddit/LastFM 与 ATNSF LastFM 仍排队，全量输入已校验 |
 | ENS TGN | BLOCKED | 冻结提交缺少运行所需模块 |
 | LastFM R6 八方法公平对照 | BLOCKED | 候选与数据已核验，正式模型训练尚未完成 |
 
@@ -26,7 +26,7 @@
 
 - [R6 阶段性实验报告](reports/R6_Progress_Report_CN.md)
 - [ENS 服务器迁移与进度快照](results/ENS_Wikipedia_Migration_Status.json)
-- [ATNSF Wikipedia 三种子正式测试核验](results/ATNSF_Wikipedia_ThreeSeed_Verification.json) · [CurNM Wikipedia seed 0 原方法测试核验](results/CurNM_Wikipedia_Seed0_Verification.json) · [机房训练与显存快照](results/R6_Lab_Live_Status_20261206_042201.json) · [机房 GPU 时间序列](results/Lab_GPU_Samples_20261206.csv) · [历史 seed 0 记录](results/ATNSF_Wikipedia_Seed0_Verification.json) · [后续作业队列](results/R6_Followup_Queue_Status.json)
+- [ATNSF Wikipedia 三种子正式测试核验](results/ATNSF_Wikipedia_ThreeSeed_Verification.json) · [CurNM Wikipedia seed 0 原方法测试核验](results/CurNM_Wikipedia_Seed0_Verification.json) · [机房最新训练与显存快照](results/R6_Lab_Live_Status_20261206_044102.json) · [机房 GPU 时间序列](results/Lab_GPU_Samples_20261206.csv) · [前一快照](results/R6_Lab_Live_Status_20261206_042201.json) · [后续作业队列](results/R6_Followup_Queue_Status.json)
 - [R6 暂停与恢复记录](reports/R6_Pause_Record_CN.md)
 - [LastFM 入口与 CUDA 环境核查](reports/LastFM_CUDA_Entrypoints_CN.md)
 - [WSL2 CUDA 可行性评估](reports/WSL2_CUDA_Assessment_CN.md)

@@ -1,5 +1,5 @@
 {
-  "observed_at": "2026-12-06T12:22:01+08:00",
+  "observed_at": "2026-12-06T12:41:02+08:00",
   "dataset": "wikipedia",
   "method": "ENS TGAT",
   "formal_test_status": "INCONCLUSIVE",
@@ -18,8 +18,8 @@
   "training": {
     "configuration": "linear",
     "seed": 0,
-    "completed_epochs": 18,
-    "current_epoch_1_based": 19,
+    "completed_epochs": 21,
+    "current_epoch_1_based": 22,
     "remote_epoch_runtime_seconds": [
       352.52,
       352.31,
@@ -35,9 +35,10 @@
       356.72,
       356.93,
       357.64,
-      360.63
+      360.63,
+      360.65
     ],
-    "latest_completed_epoch_seconds": 360.63
+    "latest_completed_epoch_seconds": 360.65
   },
   "frozen_schedule": {
     "pacing": [
@@ -53,9 +54,9 @@
     ]
   },
   "other_tracks": {
-    "curnm": "Wikipedia TGN seed 0 has eight native test rows and a verified completion receipt; seed 1 is training (latest log Epoch 11).",
-    "atnsf": "Wikipedia TGN seeds 0–2 passed native test and receipt verification; Reddit seed 0 is now training."
+    "curnm": "Wikipedia TGN seed 0 has eight verified native test rows; seed 1 training log is at Epoch 48.",
+    "atnsf": "Wikipedia TGN seeds 0–2 passed native test and receipt verification; Reddit seed 0 training log is at epoch 11."
   },
-  "followup": "ATNSF Reddit is running. CurNM Reddit/LastFM and ATNSF LastFM remain queued after their frozen predecessor conditions.",
-  "live_snapshot": "results/R6_Lab_Live_Status_20261206_042201.json"
+  "followup": "ATNSF Reddit is running. CurNM Reddit/LastFM and ATNSF LastFM remain queued after frozen predecessor conditions.",
+  "live_snapshot": "results/R6_Lab_Live_Status_20261206_044102.json"
 }

@@ -1,0 +1,73 @@
+{
+  "observed_at_utc": "2026-12-06T04:41:02Z",
+  "source": "read-only SSH status and nvidia-smi",
+  "gpu": [
+    {
+      "index": 0,
+      "name": "NVIDIA GeForce RTX 3090",
+      "utilization_percent": 29,
+      "memory_used_mib": 8013,
+      "memory_total_mib": 24576
+    },
+    {
+      "index": 1,
+      "name": "NVIDIA GeForce RTX 3090",
+      "utilization_percent": 10,
+      "memory_used_mib": 5411,
+      "memory_total_mib": 24576
+    },
+    {
+      "index": 2,
+      "name": "NVIDIA GeForce RTX 3090",
+      "utilization_percent": 38,
+      "memory_used_mib": 19351,
+      "memory_total_mib": 24576
+    }
+  ],
+  "jobs": {
+    "ens_tgat_wikipedia": {
+      "state": "RUNNING",
+      "oom_killed": false,
+      "pacing": "linear",
+      "program_seed": 0,
+      "completed_epochs": 21,
+      "current_epoch": 22,
+      "latest_completed_epoch_seconds": 360.65,
+      "official_test_receipts": 0
+    },
+    "curnm_tgn_wikipedia": {
+      "state": "RUNNING",
+      "oom_killed": false,
+      "verified_seeds": [
+        0
+      ],
+      "current_seed": 1,
+      "latest_log_epoch_label": 48
+    },
+    "atnsf_tgn_wikipedia": {
+      "state": "PASS",
+      "verified_seeds": [
+        0,
+        1,
+        2
+      ],
+      "return_archive_sha256": "d2a6e2ccd1419479dd29c58ff49470a6e27690c082816ea805d40f2ffc7af3a8"
+    },
+    "atnsf_tgn_reddit": {
+      "state": "RUNNING",
+      "oom_killed": false,
+      "current_seed": 0,
+      "latest_log_epoch_label": 11
+    },
+    "curnm_reddit_lastfm": {
+      "state": "QUEUED",
+      "starts_after": "Wikipedia three-seed receipts"
+    },
+    "atnsf_lastfm": {
+      "state": "QUEUED",
+      "starts_after": "Reddit three-seed receipts"
+    }
+  },
+  "r6_status": "INCOMPLETE",
+  "frozen_criteria_changed": false
+}
