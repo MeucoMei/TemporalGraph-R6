@@ -7,13 +7,14 @@
 | 输入及解包完整性 | PASS | 清单 7 项全部通过字节数和 SHA-256 核验。两份 R5 包共 73 个内部清单条目全部通过。 |
 | 冻结上游源码 | PASS | 四个指定提交均使用交接包的 `fetch_official.py` 拉取并核对。 |
 | Windows 主机环境 | PASS | RTX 5060 Ti，8,151 MiB 显存，驱动 610.88。独立环境的 PyTorch 2.7.1+cu128 支持 sm_120，矩阵乘法实测通过。 |
-| Linux 虚拟机检查 | BLOCKED | GPU 检查时 SSH 可用，虚拟机为 Ubuntu，内核 6.8，虚拟化平台为 VMware。PCI 仅见 VMware SVGA II，未见 NVIDIA 设备、CUDA Toolkit 或 `nvidia-smi`。 |
+| Linux 虚拟机检查 | BLOCKED | 此前通过 SSH 核验 Ubuntu VMware 来宾，迁移脚本的 GPU 探测确认 NVIDIA CUDA 不可用。2026-12-06 复查时 SSH 连接超时。 |
 | Windows WSL2 CUDA 路径 | BLOCKED | 宿主 CUDA 实算通过，WSL2 未安装。GoogleLocal CRAFT 于 2026-12-05 暂停，种子 0、1 的结果与检查点保留；2026-12-06 已恢复并完成第三个种子。 |
 | Wikipedia CRAFT-R 官方轨道 | PASS | 三个种子均完成并核验，官方测试 MRR 均值为 0.885925，样本标准差为 0.000325。 |
 | Reddit CRAFT-R 官方轨道 | PASS | 三个种子均完成并核验，官方测试 MRR 均值为 0.894546，样本标准差为 0.000473。 |
 | GoogleLocal CRAFT 官方轨道 | PASS | 三个正式种子均完成。逐查询排名与结果文件核验通过，测试 MRR 为 0.626114 ± 0.004446（样本标准差）。 |
-| ENS 原方法轨道 | INCONCLUSIVE | TGAT CUDA 预检通过，正式运行排在三种子和共同候选评分之后；三个数据集的共同候选评分均已结束，Wikipedia 的 ENS TGAT 已进入串行运行阶段。指定提交的 TGN 目录缺少必要实现文件。 |
-| CurNM、ATNSF 原方法 GPU 轨道 | BLOCKED | Linux 虚拟机没有可用的 NVIDIA GPU。冻结源码与原方法使用的 TGL Wikipedia、Reddit、LastFM 数据已核验，CPython 3.9.23 和 3.12.10 各有独立环境。CurNM 发布版 C++ 采样器的 128 条真实查询检查通过。 |
+| ENS 原方法轨道 | INCONCLUSIVE | Wikipedia TGAT 在本机完成前 4 轮，机房服务器已从第 5 轮续跑。原计划四配置、每配置五个种子。指定提交的 TGN 目录缺少必要实现文件。 |
+| ENS CAW-N 原方法入口 | INCONCLUSIVE | Wikipedia 输入与 Windows 训练、测试命令入口已核验。CUDA 正式训练和测试尚未开始。 |
+| CurNM、ATNSF 原方法 GPU 轨道 | BLOCKED | 冻结源码与 TGL Wikipedia、Reddit、LastFM 数据已核验。机房服务器具备 NVIDIA GPU。CurNM 还缺匹配的 CUDA DGL 运行环境。ATNSF 发布安装入口采用 CUDA 13.0，机房驱动为 535.274.02，现有编译器最高已核验到 CUDA 12.4。 |
 | R6 八方法受控轨道 | BLOCKED | Wikipedia、Reddit、GoogleLocal 和 LastFM 的共同候选已冻结。权重、损失、采样预算和时间边界的完整跨方法对照尚未获得。 |
 | CRAFT 共同候选评分 | PASS | 3 个数据集、9 个已核验权重，完成验证和测试的两类候选，共 36 行指标。 |
 | R4 冻结判据复核 | PASS | Wikipedia、Reddit、GoogleLocal、MovieLens 100K 和 LastFM 各六相位，共 540 次拟合。Wikipedia 6,840 条查询的两类候选与 R5 存档逐项一致。 |
@@ -105,6 +106,12 @@ LastFM 在本轮模型运行前登记为外部数据集。R6 的全量共同候�
 - `gate_metrics.csv` 收录训练期 D、相位判据及准确率等汇总。模型字段留空代表该条件尚未评估。
 - `audit.json`、`integrity_sha256.csv`、`environment/`、`logs/`、`scripts/`、`checkpoints/` 分别记录审计、完整性、环境、运行、复现与模型状态。
 - ENS 第一次启动缺少日志目录。已补建目录并保留失败日志。第二次启动进入原课程训练，随后因资源争用调度为串行。补建 ENS 官方测试需要的日志子目录。ENS 的逐轮恢复和测试原始分数导出已通过独立的合成张量读写核验。该核验未训练模型。Ubuntu 虚拟机上 ATNSF 的 Python 下载曾因连接中断而失败，重试已安装 CPython 3.12.10。
+- Wikipedia ENS TGAT 在 2026-12-06 09:08 启动正式串行运行。`linear` 课程的程序种子 0 首轮含验证耗时 1,392.96 秒。首轮权重和恢复状态的 SHA-256 与 ZIP 校验记录见 `logs/ens_tgat_wikipedia_first_epoch_verified_20261206.json`。机房服务器已启动归档等待器，容器退出后会保存实际测试回执、日志和检查点，并生成传回校验和。
+- 2026-12-06 10:59（新加坡时间），`linear` 的程序种子 0 转到机房 RTX 3090，从程序编号 `epoch 4` 继续。远端复核了冻结源码、三份数据文件和当前恢复检查点的哈希，并在实际 GPU 上恢复了权重、优化器及随机状态。远端为 Linux、Python 3.11.11、PyTorch 2.6.0+cu124，本机前四轮使用 Windows、Python 3.12.10、PyTorch 2.7.1+cu128。硬件和运行环境变化应计入耗时解释。完整的切换回执见 `environment/ens_lab_server_handoff_20261206.json`。
+- ENS 恢复入口沿用 `scripts/start_ens_after_craft.ps1`。主机意外重启或控制器退出后，确认原进程已停止即可从保存状态继续。续跑前复核启动参数、冻结上游版本、模型代码与输入哈希。每个课程配置按原五种子规模执行，两种官方测试采样器各评估全体测试和新节点两组。
+- ENS 冻结实现按验证 AP 早停，耐心值为 3，相对改善阈值为 0.001。首轮以后的改进会将从 1 开始的计数记作 `best_epoch`，而权重文件使用从 0 开始的编号。早停时直接用 `best_epoch` 找文件，可能加载实际取得最佳验证 AP 之后一轮的权重。正式复现采用该冻结行为，来源和运行证据见 `environment/ens_tgat_selection_index_audit_20261206.json`。
+- ENS TGAT 按冻结源码生成 81,029 条训练记录、23,621 条全体测试记录和 11,715 条新节点测试记录。训练及官方评估的切片均以 `样本数 − 1` 为排他上界，各自跳过末尾一条记录。独立重建的官方测试导出应有 23,620 条全体测试查询和 11,714 条新节点测试查询。收集器将逐项比对事件 ID、正例端点和时间戳，预检见 `environment/ens_tgat_test_event_preflight_20261206.json`。
+- ENS CAW-N 冻结测试入口使用 POSIX 文件描述符上限接口。Windows 兼容补丁仅在支持该接口的平台执行上限设置。训练和测试命令的导入检查通过；Wikipedia 输入的节点、特征、边索引和 110,232/23,621/23,621 时间划分均已核验。预检证据见 `environment/ens_caw_windows_preflight_20261206.json`。
 - `WSL2_CUDA_Assessment_CN.md` 记录宿主复查、CUDA 软件栈的兼容条件以及 Linux 迁移入口。种子 0、1 与种子 2 装载的本地源码版本分别留档，索引记录了按修改记录复原的版本和直接拷贝的版本。
 - TGL Reddit 和 LastFM 的事件与发布方索引已按 S3 分段 ETag 与 SHA-256 核验，另行核对了时间顺序、切分计数和邻接索引范围。LastFM 的 TGL 下载清单没有特征张量。两个原方法各自的发布代码处理该情况，受控数据另有已核验的 BenchTemp 特征。Linux 迁移脚本包含这些发布数据的核验及两个方法的运行种子记录。Wikipedia 的初版迁移路径此前已在虚拟机上实测，新增数据路径和种子钩子已通过脚本及源码编译核查。
 - GoogleLocal 实时进度见 `GoogleLocal_Live_Status.md`。逐轮训练耗时和训练进程显存峰值见 `GoogleLocal_Epoch_Telemetry.csv`，每 30 秒的整卡利用率和显存见 `GoogleLocal_GPU_Telemetry.csv`。设备采样从 2026-12-05 14:20 开始，早期轮的整卡统计留空。
@@ -112,3 +119,7 @@ LastFM 在本轮模型运行前登记为外部数据集。R6 的全量共同候�
 - 2026-12-05 15:45 Windows 重启。GoogleLocal 的第二个正式种子已从第 76 轮检查点恢复，原配置与六个训练源码文件的哈希均通过核对。恢复文件的 SHA-256 和系统事件见 `logs/googlelocal_host_recovery_20261205_155014.json`。重启期间的 GPU 采样有间隔，滚动耗时估计排除了该间隔。
 - 独立运行目录与输入材料分离；原始交接包保持未修改。运行证据保存在日志、检查点和审计清单中。
 
+
+## 本次公开训练快照
+
+Wikipedia ENS TGAT 已迁移至 Linux GPU 服务器，从 Windows 第 4 轮结束时的检查点接续。2026-12-06 11:18（新加坡时间）核验到 `linear` 配置第一个种子已完成第 7 轮，第 8 轮运行中。 已完成的远端三轮分别用时 352.52、352.31、353.53 秒。训练耗时随硬件、运行环境和训练轮次变化。正式测试结果待核验。
