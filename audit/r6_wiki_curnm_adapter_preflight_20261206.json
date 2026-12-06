@@ -1,0 +1,9 @@
+{
+  "status": "CONTROLS_VERIFIED_OUTSIDE_FORMAL_TRAINING",
+  "loss_negative_slots": 19200,
+  "cache_entries_reused": 9600,
+  "selector_gradients_reach_backbone": false,
+  "forbidden_current_timestamp_pairs": 0,
+  "slots_per_eligible_positive": 8,
+  "test_scores_read": false
+}
