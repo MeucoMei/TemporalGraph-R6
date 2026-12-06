@@ -1,0 +1,60 @@
+{
+  "status": "VALIDATION_GATE_COMPLETE",
+  "selection_uses_test": false,
+  "demand_receipt_sha256": "932cb373782b2e2b9bbfd10552eee2f1ba1603f231011b0558c571b6b38b8263",
+  "diagnosis_start": 2050206.0,
+  "diagnosis_queries": 673,
+  "checkpoint_sources": {
+    "random/0": {
+      "checkpoint_sha256": "983d7a41671a45c3a8ba2c86f039ae3bbe3fefdd8a58937df3369bb43cff1c8d",
+      "validation_rank_sha256": "7754f273084fbad6a5637559610e1cf61352cb99c5f1d11616c667bc8dab8e2c",
+      "best_epoch": 2
+    },
+    "random/1": {
+      "checkpoint_sha256": "b22647d536c91516966b206390f946f0720f24fc56f769a2aebccd9f1e177714",
+      "validation_rank_sha256": "df7e6ebbb3293f424016459e1c8d2e6b7b7ea6fe152a0c363739b85b1a152a68",
+      "best_epoch": 6
+    },
+    "random/2": {
+      "checkpoint_sha256": "aaaf8ddaf74e0b215b71c65a2bd579a3400366e6ccc6d4bac63246d7ee97123f",
+      "validation_rank_sha256": "ad9c4393452fcded49ad5d00f8702099c8b886d19720529931b9c6a313ef4199",
+      "best_epoch": 21
+    },
+    "fixed_50pct/0": {
+      "checkpoint_sha256": "ad6b4394fbe89444011aff86c2a3efe17da4e2dcb1c23907cef9bc91c8ee14b8",
+      "validation_rank_sha256": "a66c30cd519dba8262006b8069a5ea17d5fa74acafbbe12e0b9f5c1c7410b9f3",
+      "best_epoch": 24
+    },
+    "fixed_50pct/1": {
+      "checkpoint_sha256": "c947034e10c4e6c4ee1c4f04ed065985ec87532c909a3c13b71ad5b2a93b0fe1",
+      "validation_rank_sha256": "5ca46ada9e431e58b0e959419ebf19905ff0810c7f09857d9754b5664a65d203",
+      "best_epoch": 22
+    },
+    "fixed_50pct/2": {
+      "checkpoint_sha256": "104dc5e3e003876dcbfe075c53d4d2cbfe0db406e2dce599561b389c141eb972",
+      "validation_rank_sha256": "774eaf2b6715829392f37c77d9cc9e85b890c1173eea3f3b39432a97498d45fc",
+      "best_epoch": 11
+    },
+    "random_reduced/0": {
+      "checkpoint_sha256": "46832cb14d83de19c42f73091ebf97aba99e1f4843f97ca64b589d4b9d8c5918",
+      "validation_rank_sha256": "e602e64945024eab656e7e041749ca01c0d72e5377e122121ae73be139efb391",
+      "matched_epoch": 2
+    },
+    "random_reduced/1": {
+      "checkpoint_sha256": "e803150826e43b81b54b86f89f90588cc035f61fbbbbf672c3e51ab77ae04256",
+      "validation_rank_sha256": "0fd3e45dbb3c3cab27073f8d56b15ea092f17b26c3fea6b81b70a5d6bcd65eb0",
+      "matched_epoch": 6
+    },
+    "random_reduced/2": {
+      "checkpoint_sha256": "801f3e28c87d49277cabddd433bf18cea32f9219a1531dc383eba984f1e46203",
+      "validation_rank_sha256": "a59e680762a63add97c1174ae29da162c9e6f5150d11d6d821ca2d97dba97f14",
+      "matched_epoch": 21
+    }
+  },
+  "D": 0.1269791246470351,
+  "M": 0.024913549423217773,
+  "difficult_mrr_gain": 0.005071729421615601,
+  "ordinary_relative": 0.02863385085028014,
+  "activity_capacity": "fixed_50pct",
+  "activity_historical_gain": "fixed_50pct"
+}
