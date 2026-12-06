@@ -26,13 +26,13 @@ LastFM 入口复用冻结共同 TGN 的训练函数、采样器、严格过去�
 
 [预登记](R6_P0P1_LastFM_Protocol_CN.md) · [覆盖回执](../audit/R6_P0P1/lastfm_validation_coverage.json) · [输入合同](../audit/R6_P0P1/lastfm_input_contract.json) · [共同入口](../scripts/diagnostics/r6_lastfm_control.py)
 
-### 正式训练快照（20:47 SGT）
+### 正式训练快照（20:54 SGT）
 
-六个正式拟合均已启动，每卡两项。其中三个已完成第一轮并写入 best.pt 与 resume.pt。两个静态种子训练各为 305.96 秒和 314.57 秒，验证各为 47.81 秒和 48.81 秒。动态种子 0 训练 374.31 秒，验证 49.30 秒。三次实测都与独立预算核算一致，每轮为 905,172 正例和 7,241,368 个用于损失计算的负例。三张卡在该时点各使用 2,891–2,918 MiB，利用率 17%–19%。这些是训练进度，正式测试结果待六份拟合回执封存后生成。
+六个拟合均已完成首轮并写入 `best.pt` 和 `resume.pt`，三张 RTX 3090 每卡两项。静态臂首轮训练 306–315 秒，验证 48–50 秒。动态臂训练 374–380 秒，验证 49–51 秒。六项首轮的正例（905,172）、损失负例（7,241,368）和提议数（115,848,567）均与独立核算一致。
 
-按首轮约 6–7 分钟估算，若提前停止在 15–30 轮，约需 1.5–3.5 小时。若到达 50 轮上限，约需 5–6 小时，另计正式评分。六项并行后的稳态轮速及实际停止轮次尚待观测。
+按首轮实测，静态臂每轮约 5.9–6.1 分钟，动态臂约 7.1–7.2 分钟。若在 15–30 轮提前停止，约需 1.5–3.6 小时。若跑到 50 轮上限，最长约 6 小时，另计正式评分。实际停止轮次由验证选择决定。当前拟合仍在进行，正式测试将在六份拟合回执和验证锁封存后启动，随后生成带 SHA-256 清单的服务器归档。
 
-[正式训练快照](../audit/R6_P0P1/lastfm_formal_progress_snapshot.txt) · [独立预算核算](../audit/R6_P0P1/lastfm_expected_sampler_budget.json) · [查询对齐脚本](../scripts/diagnostics/align_wiki_feature_rows.py)
+[六项首轮日志与核验](../audit/R6_P0P1/lastfm_six_first_epochs.json) · [独立预算核算](../audit/R6_P0P1/lastfm_expected_sampler_budget.json) · [查询对齐脚本](../scripts/diagnostics/align_wiki_feature_rows.py)
 
 ## 原创性与相近方法
 
