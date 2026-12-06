@@ -1,5 +1,5 @@
 {
-  "audit_snapshot_utc": "2026-12-06T04:32:32.216674+00:00",
+  "audit_snapshot_utc": "2026-12-06T05:32:16.078161+00:00",
   "upstream_revisions": {
     "CRAFT": "81590a78dddf1f0f589bc710fec2effd83f6cd5a",
     "ENS": "c28bc9e3fa9de8288bb5d00412200647d529f7f5",
@@ -140,10 +140,11 @@
         "wikipedia": {
           "status": "INCONCLUSIVE",
           "verified_seeds": [
-            0
+            0,
+            1
           ],
-          "archive": "transfer/lab_returns/curnm_wiki_partial_return_20261206_041809.tar",
-          "archive_sha256": "d3f38fa312902fc61e61690b6454772009d09720aff10a7f4432f429d5f17567",
+          "archive": "transfer/lab_returns/curnm_wiki_partial_return_20261206_051750.tar",
+          "archive_sha256": "84b04196971c95db9f3fe0cd0c8f8d32d924a962ccded00438f0f5c6cbe0070a",
           "terminal_state": "running 0 2026-12-06T03:23:04.608380049Z 0001-01-01T00:00:00Z sha256:1a5a52d8759042a94711e9db752f4987ca1cd2a48bb97f01a41b7d86f3928875"
         }
       },
@@ -262,4 +263,4 @@
       "recovery": "Converted numeric JSON arguments to CLI strings and replayed the saved ranks."
     }
   ]
-}
+}_
