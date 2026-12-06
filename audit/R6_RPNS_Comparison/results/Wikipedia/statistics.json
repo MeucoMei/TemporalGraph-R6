@@ -1,0 +1,410 @@
+{
+  "status": "COMPLETE",
+  "metrics": [
+    {
+      "dataset": "Wikipedia",
+      "method": "static_degree",
+      "seed": 0,
+      "candidate": "ordinary",
+      "mrr": 0.24230882362023604,
+      "hits1": 0.1256127450980392,
+      "hits3": 0.27205882352941174,
+      "hits10": 0.4840686274509804
+    },
+    {
+      "dataset": "Wikipedia",
+      "method": "static_degree",
+      "seed": 0,
+      "candidate": "difficult",
+      "mrr": 0.22249645336820123,
+      "hits1": 0.11458333333333333,
+      "hits3": 0.23958333333333334,
+      "hits10": 0.4417892156862745
+    },
+    {
+      "dataset": "Wikipedia",
+      "method": "static_degree",
+      "seed": 1,
+      "candidate": "ordinary",
+      "mrr": 0.23321009057799036,
+      "hits1": 0.12745098039215685,
+      "hits3": 0.2512254901960784,
+      "hits10": 0.4417892156862745
+    },
+    {
+      "dataset": "Wikipedia",
+      "method": "static_degree",
+      "seed": 1,
+      "candidate": "difficult",
+      "mrr": 0.20644905259379973,
+      "hits1": 0.10355392156862746,
+      "hits3": 0.2193627450980392,
+      "hits10": 0.41911764705882354
+    },
+    {
+      "dataset": "Wikipedia",
+      "method": "static_degree",
+      "seed": 2,
+      "candidate": "ordinary",
+      "mrr": 0.22175176435199934,
+      "hits1": 0.12316176470588236,
+      "hits3": 0.2267156862745098,
+      "hits10": 0.41482843137254904
+    },
+    {
+      "dataset": "Wikipedia",
+      "method": "static_degree",
+      "seed": 2,
+      "candidate": "difficult",
+      "mrr": 0.19674781524978477,
+      "hits1": 0.10049019607843138,
+      "hits3": 0.19607843137254902,
+      "hits10": 0.38296568627450983
+    },
+    {
+      "dataset": "Wikipedia",
+      "method": "fixed_50pct",
+      "seed": 0,
+      "candidate": "ordinary",
+      "mrr": 0.23236652711719458,
+      "hits1": 0.125,
+      "hits3": 0.24693627450980393,
+      "hits10": 0.4534313725490196
+    },
+    {
+      "dataset": "Wikipedia",
+      "method": "fixed_50pct",
+      "seed": 0,
+      "candidate": "difficult",
+      "mrr": 0.22182879026796137,
+      "hits1": 0.12254901960784313,
+      "hits3": 0.23223039215686275,
+      "hits10": 0.41544117647058826
+    },
+    {
+      "dataset": "Wikipedia",
+      "method": "fixed_50pct",
+      "seed": 1,
+      "candidate": "ordinary",
+      "mrr": 0.2421738103504709,
+      "hits1": 0.13602941176470587,
+      "hits3": 0.2616421568627451,
+      "hits10": 0.4540441176470588
+    },
+    {
+      "dataset": "Wikipedia",
+      "method": "fixed_50pct",
+      "seed": 1,
+      "candidate": "difficult",
+      "mrr": 0.22121184407866745,
+      "hits1": 0.11887254901960784,
+      "hits3": 0.23590686274509803,
+      "hits10": 0.4221813725490196
+    },
+    {
+      "dataset": "Wikipedia",
+      "method": "fixed_50pct",
+      "seed": 2,
+      "candidate": "ordinary",
+      "mrr": 0.21250908499759946,
+      "hits1": 0.10294117647058823,
+      "hits3": 0.2261029411764706,
+      "hits10": 0.43075980392156865
+    },
+    {
+      "dataset": "Wikipedia",
+      "method": "fixed_50pct",
+      "seed": 2,
+      "candidate": "difficult",
+      "mrr": 0.20665717384956778,
+      "hits1": 0.10477941176470588,
+      "hits3": 0.2181372549019608,
+      "hits10": 0.4099264705882353
+    },
+    {
+      "dataset": "Wikipedia",
+      "method": "rpns90_global",
+      "seed": 0,
+      "candidate": "ordinary",
+      "mrr": 0.20250251714259487,
+      "hits1": 0.10477941176470588,
+      "hits3": 0.2113970588235294,
+      "hits10": 0.3958333333333333
+    },
+    {
+      "dataset": "Wikipedia",
+      "method": "rpns90_global",
+      "seed": 0,
+      "candidate": "difficult",
+      "mrr": 0.1902222382655615,
+      "hits1": 0.09681372549019608,
+      "hits3": 0.1875,
+      "hits10": 0.38419117647058826
+    },
+    {
+      "dataset": "Wikipedia",
+      "method": "rpns90_global",
+      "seed": 1,
+      "candidate": "ordinary",
+      "mrr": 0.20058819304240072,
+      "hits1": 0.1017156862745098,
+      "hits3": 0.20098039215686275,
+      "hits10": 0.40441176470588236
+    },
+    {
+      "dataset": "Wikipedia",
+      "method": "rpns90_global",
+      "seed": 1,
+      "candidate": "difficult",
+      "mrr": 0.18514175152160425,
+      "hits1": 0.09129901960784313,
+      "hits3": 0.18198529411764705,
+      "hits10": 0.37193627450980393
+    },
+    {
+      "dataset": "Wikipedia",
+      "method": "rpns90_global",
+      "seed": 2,
+      "candidate": "ordinary",
+      "mrr": 0.21026799662256376,
+      "hits1": 0.1090686274509804,
+      "hits3": 0.21691176470588236,
+      "hits10": 0.4252450980392157
+    },
+    {
+      "dataset": "Wikipedia",
+      "method": "rpns90_global",
+      "seed": 2,
+      "candidate": "difficult",
+      "mrr": 0.2000735390188983,
+      "hits1": 0.0974264705882353,
+      "hits3": 0.20465686274509803,
+      "hits10": 0.40625
+    },
+    {
+      "dataset": "Wikipedia",
+      "method": "rpns50_pool",
+      "seed": 0,
+      "candidate": "ordinary",
+      "mrr": 0.23126382697604836,
+      "hits1": 0.12806372549019607,
+      "hits3": 0.2340686274509804,
+      "hits10": 0.4650735294117647
+    },
+    {
+      "dataset": "Wikipedia",
+      "method": "rpns50_pool",
+      "seed": 0,
+      "candidate": "difficult",
+      "mrr": 0.21678660249204668,
+      "hits1": 0.12009803921568628,
+      "hits3": 0.21875,
+      "hits10": 0.4172794117647059
+    },
+    {
+      "dataset": "Wikipedia",
+      "method": "rpns50_pool",
+      "seed": 1,
+      "candidate": "ordinary",
+      "mrr": 0.2036448383257717,
+      "hits1": 0.10784313725490197,
+      "hits3": 0.21262254901960784,
+      "hits10": 0.39705882352941174
+    },
+    {
+      "dataset": "Wikipedia",
+      "method": "rpns50_pool",
+      "seed": 1,
+      "candidate": "difficult",
+      "mrr": 0.190484409827914,
+      "hits1": 0.09191176470588236,
+      "hits3": 0.19791666666666666,
+      "hits10": 0.3805147058823529
+    },
+    {
+      "dataset": "Wikipedia",
+      "method": "rpns50_pool",
+      "seed": 2,
+      "candidate": "ordinary",
+      "mrr": 0.2378309933277523,
+      "hits1": 0.13174019607843138,
+      "hits3": 0.2506127450980392,
+      "hits10": 0.4534313725490196
+    },
+    {
+      "dataset": "Wikipedia",
+      "method": "rpns50_pool",
+      "seed": 2,
+      "candidate": "difficult",
+      "mrr": 0.21733285852335563,
+      "hits1": 0.11458333333333333,
+      "hits3": 0.23284313725490197,
+      "hits10": 0.41299019607843135
+    }
+  ],
+  "contrasts": [
+    {
+      "dataset": "Wikipedia",
+      "contrast": "TAM - rpns90_global",
+      "endpoint": "ordinary",
+      "effect": 0.02456357188590187,
+      "source_ci": [
+        0.015793032067047505,
+        0.03320697534645764
+      ],
+      "crossed_ci": [
+        0.002714070578772187,
+        0.0454248489253542
+      ],
+      "seed_effects": [
+        0.02986400997459973,
+        0.04158561730807018,
+        0.002241088375035703
+      ],
+      "seed_t_ci": [
+        -0.02561779132089891,
+        0.07474493509270265
+      ],
+      "positive_seeds": 3,
+      "p_source": 0.0001999600079984003,
+      "queries": 1632,
+      "source_clusters": 923
+    },
+    {
+      "dataset": "Wikipedia",
+      "contrast": "TAM - rpns90_global",
+      "endpoint": "difficult",
+      "effect": 0.0247534264633775,
+      "source_ci": [
+        0.016449763402185753,
+        0.03350731240357976
+      ],
+      "crossed_ci": [
+        0.005949060052368995,
+        0.042482890385130354
+      ],
+      "seed_effects": [
+        0.03160655200239983,
+        0.03607009255706318,
+        0.0065836348306695025
+      ],
+      "seed_t_ci": [
+        -0.014726923045414942,
+        0.06423377597216995
+      ],
+      "positive_seeds": 3,
+      "p_source": 0.0001999600079984003,
+      "queries": 1632,
+      "source_clusters": 923
+    },
+    {
+      "dataset": "Wikipedia",
+      "contrast": "TAM - rpns90_global",
+      "endpoint": "ordinary_margin_2pct",
+      "effect": 0.028652629931285596,
+      "source_ci": [
+        0.020024380757643314,
+        0.0372773734150302
+      ],
+      "crossed_ci": [
+        0.0068652704142146866,
+        0.04941137724104657
+      ],
+      "seed_effects": [
+        0.03391406031745163,
+        0.04559738116891819,
+        0.0064464483074869764
+      ],
+      "seed_t_ci": [
+        -0.021275502224717566,
+        0.07858076208728876
+      ],
+      "positive_seeds": 3,
+      "p_source": 0.0001999600079984003,
+      "queries": 1632,
+      "source_clusters": 923
+    },
+    {
+      "dataset": "Wikipedia",
+      "contrast": "TAM - rpns50_pool",
+      "endpoint": "ordinary",
+      "effect": 0.0047699212785641985,
+      "source_ci": [
+        -0.003668872422093036,
+        0.013612669599152423
+      ],
+      "crossed_ci": [
+        -0.02443835274787829,
+        0.03613421089040065
+      ],
+      "seed_effects": [
+        0.0011027001411462636,
+        0.03852897202469917,
+        -0.02532190833015285
+      ],
+      "seed_t_ci": [
+        -0.07492871634452355,
+        0.08446855890165195
+      ],
+      "positive_seeds": 2,
+      "p_source": 0.28634273145370925,
+      "queries": 1632,
+      "source_clusters": 923
+    },
+    {
+      "dataset": "Wikipedia",
+      "contrast": "TAM - rpns50_pool",
+      "endpoint": "difficult",
+      "effect": 0.008364645784293419,
+      "source_ci": [
+        0.0003532286519325698,
+        0.016480955439144015
+      ],
+      "crossed_ci": [
+        -0.012293538564117822,
+        0.030157788267020202
+      ],
+      "seed_effects": [
+        0.005042187775914659,
+        0.030727434250753437,
+        -0.010675684673787834
+      ],
+      "seed_t_ci": [
+        -0.043555235472374554,
+        0.06028452704096139
+      ],
+      "positive_seeds": 2,
+      "p_source": 0.03979204159168166,
+      "queries": 1632,
+      "source_clusters": 923
+    },
+    {
+      "dataset": "Wikipedia",
+      "contrast": "TAM - rpns50_pool",
+      "endpoint": "ordinary_margin_2pct",
+      "effect": 0.009254852336094683,
+      "source_ci": [
+        0.000923739884649911,
+        0.017992340084389703
+      ],
+      "crossed_ci": [
+        -0.019697043600863814,
+        0.04037996715837936
+      ],
+      "seed_effects": [
+        0.005727976680667235,
+        0.04260186879121461,
+        -0.020565288463597804
+      ],
+      "seed_t_ci": [
+        -0.06956913416884146,
+        0.08807883884103083
+      ],
+      "positive_seeds": 2,
+      "p_source": 0.03539292141571686,
+      "queries": 1632,
+      "source_clusters": 923
+    }
+  ],
+  "multiplicity": "Apply combined Holm across 12 comparisons; no selection of favorable groups"
+}

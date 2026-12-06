@@ -1,0 +1,92 @@
+{
+  "dataset": "Wikipedia",
+  "frozen_engine": {
+    "r6_wiki_control_train.py": "46636ae6cc3fe6eae5b23517bd152440d6df5caee29740b1f6215641dedd6be5",
+    "r6_wiki_control_samplers.py": "1d62d11c00e6df99d7037eee35a38e511911d58d8c59787220ae6e0c615641e2",
+    "r6_wiki_control_contract.py": "4e642d759e0fc122f29fbe751a8ce8ccdd37d4293cb0a12ef9caef0591606430",
+    "verify_r6_candidates.py": "9499747f6064b5a1c40d6488d596f8e52be5feb269a3f2022fa1346380aead45",
+    "r6_tgn_reference_SHA256.txt": "5fc904e1a71687045b44b2b7028ce96b5b271f87346b63535653b940efc9544a"
+  },
+  "adapter": {
+    "rpns_sampler.py": "be1a7f1878d997da911c65cae3e233714c36dfe81b6b59ba5a4124ef53209d9f",
+    "compare_rpns.py": "78954b64c57407754e405159dc178e445c04cc906f565d70d15c0f8ea08d05ca",
+    "README_CN.md": "7edb96f1ceed12cafc711b14af93bbf914f48b7f26da89204773476eada7ac63"
+  },
+  "candidate_hashes": {
+    "validation": "70ae9e8bb1e0c9dcd3ae77100383b1998f2c862b15ef4dbd54928453e6b424c7",
+    "test": "640ee5983a58545ae33ce48185f42ede76cc8ef93e1b5863f2fa586390ec52e8"
+  },
+  "created_utc": "2026-12-06T16:54:35.425783+00:00",
+  "calibration": {
+    "status": "VALIDATION_ONLY_POPTRACK_CALIBRATION",
+    "test_scores_read": false,
+    "early_validation_queries": 672,
+    "grid": [
+      {
+        "decay": 0.38,
+        "ordinary_mrr": 0.15940136869107316,
+        "difficult_mrr": 0.09918304513200057
+      },
+      {
+        "decay": 0.5,
+        "ordinary_mrr": 0.15693952397330296,
+        "difficult_mrr": 0.10151026347945245
+      },
+      {
+        "decay": 0.8,
+        "ordinary_mrr": 0.16728521312009131,
+        "difficult_mrr": 0.10974245879436838
+      },
+      {
+        "decay": 0.9,
+        "ordinary_mrr": 0.16770050514103207,
+        "difficult_mrr": 0.11949985960896457
+      },
+      {
+        "decay": 0.94,
+        "ordinary_mrr": 0.16822826370380467,
+        "difficult_mrr": 0.12630887371625374
+      },
+      {
+        "decay": 0.95,
+        "ordinary_mrr": 0.1702228303520202,
+        "difficult_mrr": 0.12888177429074793
+      },
+      {
+        "decay": 0.96,
+        "ordinary_mrr": 0.16846718659024912,
+        "difficult_mrr": 0.1308692114977133
+      },
+      {
+        "decay": 0.98,
+        "ordinary_mrr": 0.1673114002514845,
+        "difficult_mrr": 0.13200266729006138
+      },
+      {
+        "decay": 0.99,
+        "ordinary_mrr": 0.1581273484690288,
+        "difficult_mrr": 0.11916370223448372
+      },
+      {
+        "decay": 0.999,
+        "ordinary_mrr": 0.10157559876927628,
+        "difficult_mrr": 0.06074807867349814
+      }
+    ],
+    "selected_decay": 0.98,
+    "power": 0.75
+  },
+  "config": {
+    "batch": 200,
+    "neighbors": 10,
+    "layers": 1,
+    "heads": 2,
+    "dropout": 0.1,
+    "epochs": 50,
+    "patience": 5,
+    "lr": 0.0001,
+    "training_negatives": 8,
+    "loss": "mean_positive_BCE_plus_mean_negative_BCE"
+  },
+  "old_lock_sha256": "2d7817608f8c9578097f1f75e1c79241c3e09460a0f19260326b35dcb788f542"
+}

@@ -1,0 +1,41 @@
+{
+  "status": "FROZEN_INPUT_AND_OLD_LOCK_PASS",
+  "dataset": "Wikipedia",
+  "train_events": 110232,
+  "validation_queries": 1345,
+  "test_queries": 1632,
+  "old_lock_sha256": "2d7817608f8c9578097f1f75e1c79241c3e09460a0f19260326b35dcb788f542",
+  "frozen_engine": {
+    "r6_wiki_control_train.py": "46636ae6cc3fe6eae5b23517bd152440d6df5caee29740b1f6215641dedd6be5",
+    "r6_wiki_control_samplers.py": "1d62d11c00e6df99d7037eee35a38e511911d58d8c59787220ae6e0c615641e2",
+    "r6_wiki_control_contract.py": "4e642d759e0fc122f29fbe751a8ce8ccdd37d4293cb0a12ef9caef0591606430",
+    "verify_r6_candidates.py": "9499747f6064b5a1c40d6488d596f8e52be5feb269a3f2022fa1346380aead45",
+    "r6_tgn_reference_SHA256.txt": "5fc904e1a71687045b44b2b7028ce96b5b271f87346b63535653b940efc9544a"
+  },
+  "old_ranks_sha256": {
+    "static_degree": [
+      "f43e2059cc37e077a4731d7299d1b02ccf7aa4ea134bbd710b72acbe62f8036e",
+      "5e927de7362b73b312f71655ec1c7bb262857ed161bbb1bc499bf868fb6dc059",
+      "3e19efee276c916dd6b05e976af24ca366fa074d0e35898b08e266cb9e0ee947"
+    ],
+    "fixed_50pct": [
+      "3f282396004bf073da4981a5e5baeb558c3676580b60ff960891a362f628cd40",
+      "431cc068200d9449f6737a0711dbc791895b4961831b6753992cd6f9dfc3e338",
+      "7c7dc0a4e014106676bfbbf7e7b92f0f7bc681731b57a7ed43a1b0761a7301d7"
+    ]
+  },
+  "old_checkpoints_sha256": {
+    "static_degree": {
+      "0": "60fdb1bfb1cd5be990eaae7cd41d2aa0b4a953d7eb1837867c5a505a060094b8",
+      "1": "70c85a766ff575ac8cfa2bf020a59874d390440c504459ca7c0c3cbe813b1fcf",
+      "2": "f40dce9f7f9a66dfa6c5739c2fcbd1dddfa5fce62b845db3550cc11f0a3121f5"
+    },
+    "fixed_50pct": {
+      "0": "ad6b4394fbe89444011aff86c2a3efe17da4e2dcb1c23907cef9bc91c8ee14b8",
+      "1": "c947034e10c4e6c4ee1c4f04ed065985ec87532c909a3c13b71ad5b2a93b0fe1",
+      "2": "104dc5e3e003876dcbfe075c53d4d2cbfe0db406e2dce599561b389c141eb972"
+    }
+  },
+  "test_scores_computed": false,
+  "old_models_rescored": false
+}

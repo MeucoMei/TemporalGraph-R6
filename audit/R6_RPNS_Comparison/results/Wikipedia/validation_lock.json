@@ -1,0 +1,50 @@
+{
+  "status": "RPNS_VALIDATION_LOCK",
+  "selection_uses_test": false,
+  "created_utc": "2026-12-06T18:08:30.150293+00:00",
+  "dataset": "Wikipedia",
+  "contract_sha256": "edee58ba3aa77144fe8e1fccb45ee4a5055631a05d257795d0387802b25e017c",
+  "old_lock_sha256": "2d7817608f8c9578097f1f75e1c79241c3e09460a0f19260326b35dcb788f542",
+  "methods": {
+    "rpns90_global": {
+      "0": {
+        "checkpoint_sha256": "4ae99339c3af265f8341d07b5b9a9a2e65cccff5cbcacf5a25e3a747d983fa90",
+        "validation_rank_sha256": "1b8d4fd356b367f5516224af5015763b274f6293be15491ca211df405898d12b",
+        "fit_receipt_sha256": "fbe04d019e60579566becbcc33fbd7e8f779d205b90676aa8855d2f82a8c9808",
+        "epochs": 15
+      },
+      "1": {
+        "checkpoint_sha256": "dc20f6ab7d446ad924eb6f7be912125086f69d867443d13b6be39c3632bbccc2",
+        "validation_rank_sha256": "90fb6ccea43a19db41f4728921130976c538e72ca26efda9f4ed6ba5d4622b48",
+        "fit_receipt_sha256": "2bbecf6583b65e22e8af9c2039c54f3a31e890af106680ecaf4baf8db48cee62",
+        "epochs": 25
+      },
+      "2": {
+        "checkpoint_sha256": "c07d080bf34032e5f8b39f1867a9b05ee3f1bc1a39ee9686a4784af693680fde",
+        "validation_rank_sha256": "5f47ace97e515fcd04b58101954909eb9afe27cade89ec466458a8f0f4f967bc",
+        "fit_receipt_sha256": "a7d059ebdbaad5adea5513384dbc7f87906657b8168247d876ad06e6a5a00f85",
+        "epochs": 26
+      }
+    },
+    "rpns50_pool": {
+      "0": {
+        "checkpoint_sha256": "181cbd99f85bfd1b562c06d20421baaa4a8f6fad8368129f9e26afe9e19577f4",
+        "validation_rank_sha256": "6deabd0d6e730f159968384c553ec4fcec1f0971832baf1cb599f04dd4739c52",
+        "fit_receipt_sha256": "5a67b03d1a43c6aaa97f92feb6fb732dea5ad18bdd2e47e1be470328e9ebec94",
+        "epochs": 29
+      },
+      "1": {
+        "checkpoint_sha256": "2b03fa7ecc4bb3932db0576d6659392ee5e4139ea20c145d3c3ef472631d5ea5",
+        "validation_rank_sha256": "2f65a29a7e1bcf494a7c229eb595797efd39a476313c0ca3a31b21b9a6e7a35d",
+        "fit_receipt_sha256": "80cee1ca9eb67662fc48e3d46ddfbfc5c3d4ccb1328903affa0d8afaf690375e",
+        "epochs": 11
+      },
+      "2": {
+        "checkpoint_sha256": "836eceb616ceac810c5b46aa5baa0e4ba44049a1306788172d7a8a9f1426d723",
+        "validation_rank_sha256": "6855c9457a2633f23a5acb6d554c7d45570ce76efafbe1a0a0ea580957bbd217",
+        "fit_receipt_sha256": "6e4f627509d1dd90a2215e5a05884d1bd104c40e47b49db8e2b88363f8f2cf56",
+        "epochs": 31
+      }
+    }
+  }
+}

@@ -1,0 +1,356 @@
+{
+  "status": "COMPLETE",
+  "holm_family": 12,
+  "all_hard_supported": false,
+  "all_ordinary_margins_supported": false,
+  "contrasts": [
+    {
+      "dataset": "Wikipedia",
+      "contrast": "TAM - rpns90_global",
+      "endpoint": "ordinary",
+      "effect": 0.02456357188590187,
+      "source_ci": [
+        0.015793032067047505,
+        0.03320697534645764
+      ],
+      "crossed_ci": [
+        0.002714070578772187,
+        0.0454248489253542
+      ],
+      "seed_effects": [
+        0.02986400997459973,
+        0.04158561730807018,
+        0.002241088375035703
+      ],
+      "seed_t_ci": [
+        -0.02561779132089891,
+        0.07474493509270265
+      ],
+      "positive_seeds": 3,
+      "p_source": 0.0001999600079984003,
+      "queries": 1632,
+      "source_clusters": 923,
+      "p_holm": 0.0023995200959808036,
+      "robust_support": true
+    },
+    {
+      "dataset": "Wikipedia",
+      "contrast": "TAM - rpns90_global",
+      "endpoint": "difficult",
+      "effect": 0.0247534264633775,
+      "source_ci": [
+        0.016449763402185753,
+        0.03350731240357976
+      ],
+      "crossed_ci": [
+        0.005949060052368995,
+        0.042482890385130354
+      ],
+      "seed_effects": [
+        0.03160655200239983,
+        0.03607009255706318,
+        0.0065836348306695025
+      ],
+      "seed_t_ci": [
+        -0.014726923045414942,
+        0.06423377597216995
+      ],
+      "positive_seeds": 3,
+      "p_source": 0.0001999600079984003,
+      "queries": 1632,
+      "source_clusters": 923,
+      "p_holm": 0.0023995200959808036,
+      "robust_support": true
+    },
+    {
+      "dataset": "Wikipedia",
+      "contrast": "TAM - rpns90_global",
+      "endpoint": "ordinary_margin_2pct",
+      "effect": 0.028652629931285596,
+      "source_ci": [
+        0.020024380757643314,
+        0.0372773734150302
+      ],
+      "crossed_ci": [
+        0.0068652704142146866,
+        0.04941137724104657
+      ],
+      "seed_effects": [
+        0.03391406031745163,
+        0.04559738116891819,
+        0.0064464483074869764
+      ],
+      "seed_t_ci": [
+        -0.021275502224717566,
+        0.07858076208728876
+      ],
+      "positive_seeds": 3,
+      "p_source": 0.0001999600079984003,
+      "queries": 1632,
+      "source_clusters": 923,
+      "p_holm": 0.0023995200959808036,
+      "robust_support": true
+    },
+    {
+      "dataset": "Wikipedia",
+      "contrast": "TAM - rpns50_pool",
+      "endpoint": "ordinary",
+      "effect": 0.0047699212785641985,
+      "source_ci": [
+        -0.003668872422093036,
+        0.013612669599152423
+      ],
+      "crossed_ci": [
+        -0.02443835274787829,
+        0.03613421089040065
+      ],
+      "seed_effects": [
+        0.0011027001411462636,
+        0.03852897202469917,
+        -0.02532190833015285
+      ],
+      "seed_t_ci": [
+        -0.07492871634452355,
+        0.08446855890165195
+      ],
+      "positive_seeds": 2,
+      "p_source": 0.28634273145370925,
+      "queries": 1632,
+      "source_clusters": 923,
+      "p_holm": 0.8590281943611278,
+      "robust_support": false
+    },
+    {
+      "dataset": "Wikipedia",
+      "contrast": "TAM - rpns50_pool",
+      "endpoint": "difficult",
+      "effect": 0.008364645784293419,
+      "source_ci": [
+        0.0003532286519325698,
+        0.016480955439144015
+      ],
+      "crossed_ci": [
+        -0.012293538564117822,
+        0.030157788267020202
+      ],
+      "seed_effects": [
+        0.005042187775914659,
+        0.030727434250753437,
+        -0.010675684673787834
+      ],
+      "seed_t_ci": [
+        -0.043555235472374554,
+        0.06028452704096139
+      ],
+      "positive_seeds": 2,
+      "p_source": 0.03979204159168166,
+      "queries": 1632,
+      "source_clusters": 923,
+      "p_holm": 0.1769646070785843,
+      "robust_support": false
+    },
+    {
+      "dataset": "Wikipedia",
+      "contrast": "TAM - rpns50_pool",
+      "endpoint": "ordinary_margin_2pct",
+      "effect": 0.009254852336094683,
+      "source_ci": [
+        0.000923739884649911,
+        0.017992340084389703
+      ],
+      "crossed_ci": [
+        -0.019697043600863814,
+        0.04037996715837936
+      ],
+      "seed_effects": [
+        0.005727976680667235,
+        0.04260186879121461,
+        -0.020565288463597804
+      ],
+      "seed_t_ci": [
+        -0.06956913416884146,
+        0.08807883884103083
+      ],
+      "positive_seeds": 2,
+      "p_source": 0.03539292141571686,
+      "queries": 1632,
+      "source_clusters": 923,
+      "p_holm": 0.1769646070785843,
+      "robust_support": false
+    },
+    {
+      "dataset": "LastFM",
+      "contrast": "TAM - rpns90_global",
+      "endpoint": "ordinary",
+      "effect": 0.005351704042885496,
+      "source_ci": [
+        0.0023494964317395347,
+        0.008553479336629996
+      ],
+      "crossed_ci": [
+        -0.03637218298338168,
+        0.03923892580183262
+      ],
+      "seed_effects": [
+        -0.03775274188469865,
+        0.013134948437001444,
+        0.040672905576353675
+      ],
+      "seed_t_ci": [
+        -0.09348700399999157,
+        0.10419041208576257
+      ],
+      "positive_seeds": 2,
+      "p_source": 0.0007998400319936012,
+      "queries": 18000,
+      "source_clusters": 698,
+      "p_holm": 0.00639872025594881,
+      "robust_support": false
+    },
+    {
+      "dataset": "LastFM",
+      "contrast": "TAM - rpns90_global",
+      "endpoint": "difficult",
+      "effect": 0.003977523559886531,
+      "source_ci": [
+        0.00124595879567848,
+        0.006737112821765332
+      ],
+      "crossed_ci": [
+        -0.03293221800240983,
+        0.03516932283152725
+      ],
+      "seed_effects": [
+        -0.03404616007044957,
+        0.009586375947273082,
+        0.03639235480283608
+      ],
+      "seed_t_ci": [
+        -0.08434014078083935,
+        0.09229518790061242
+      ],
+      "positive_seeds": 2,
+      "p_source": 0.003599280143971206,
+      "queries": 18000,
+      "source_clusters": 698,
+      "p_holm": 0.02519496100779844,
+      "robust_support": false
+    },
+    {
+      "dataset": "LastFM",
+      "contrast": "TAM - rpns90_global",
+      "endpoint": "ordinary_margin_2pct",
+      "effect": 0.007864305371382557,
+      "source_ci": [
+        0.004866541080910976,
+        0.011046578701248248
+      ],
+      "crossed_ci": [
+        -0.03297246472021107,
+        0.04093249307454623
+      ],
+      "seed_effects": [
+        -0.03441380023858914,
+        0.01565602248811291,
+        0.04235069386462389
+      ],
+      "seed_t_ci": [
+        -0.08894474459200774,
+        0.10467335533477284
+      ],
+      "positive_seeds": 2,
+      "p_source": 0.0001999600079984003,
+      "queries": 18000,
+      "source_clusters": 698,
+      "p_holm": 0.0023995200959808036,
+      "robust_support": false
+    },
+    {
+      "dataset": "LastFM",
+      "contrast": "TAM - rpns50_pool",
+      "endpoint": "ordinary",
+      "effect": -0.0009827254979816245,
+      "source_ci": [
+        -0.005177289256530564,
+        0.003125913603721101
+      ],
+      "crossed_ci": [
+        -0.015422313417825658,
+        0.010159333817659962
+      ],
+      "seed_effects": [
+        0.005409715777121814,
+        -0.016342987768110048,
+        0.007985095497043366
+      ],
+      "seed_t_ci": [
+        -0.03418212592777664,
+        0.03221667493181339
+      ],
+      "positive_seeds": 2,
+      "p_source": 0.636872625474905,
+      "queries": 18000,
+      "source_clusters": 698,
+      "p_holm": 0.8590281943611278,
+      "robust_support": false
+    },
+    {
+      "dataset": "LastFM",
+      "contrast": "TAM - rpns50_pool",
+      "endpoint": "difficult",
+      "effect": -0.004556664610787923,
+      "source_ci": [
+        -0.008367027245985655,
+        -0.000687705688833488
+      ],
+      "crossed_ci": [
+        -0.017937933056183412,
+        0.00618928989393616
+      ],
+      "seed_effects": [
+        0.0007596981419919481,
+        -0.01898598333697454,
+        0.004556291362618822
+      ],
+      "seed_t_ci": [
+        -0.03595497225119681,
+        0.026841643029620964
+      ],
+      "positive_seeds": 2,
+      "p_source": 0.019596080783843232,
+      "queries": 18000,
+      "source_clusters": 698,
+      "p_holm": 0.1175764847030594,
+      "robust_support": false
+    },
+    {
+      "dataset": "LastFM",
+      "contrast": "TAM - rpns50_pool",
+      "endpoint": "ordinary_margin_2pct",
+      "effect": 0.0016565644213327787,
+      "source_ci": [
+        -0.0024709618104252185,
+        0.005735514442772505
+      ],
+      "crossed_ci": [
+        -0.01240946431020705,
+        0.012501942659489989
+      ],
+      "seed_effects": [
+        0.007885408269994908,
+        -0.013232354992896357,
+        0.010316639986899783
+      ],
+      "seed_t_ci": [
+        -0.030516391338721187,
+        0.03382952018138675
+      ],
+      "positive_seeds": 2,
+      "p_source": 0.42451509698060386,
+      "queries": 18000,
+      "source_clusters": 698,
+      "p_holm": 0.8590281943611278,
+      "robust_support": false
+    }
+  ]
+}

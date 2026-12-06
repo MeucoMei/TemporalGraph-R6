@@ -1,0 +1,92 @@
+{
+  "dataset": "LastFM",
+  "frozen_engine": {
+    "r6_wiki_control_train.py": "46636ae6cc3fe6eae5b23517bd152440d6df5caee29740b1f6215641dedd6be5",
+    "r6_wiki_control_samplers.py": "1d62d11c00e6df99d7037eee35a38e511911d58d8c59787220ae6e0c615641e2",
+    "r6_wiki_control_contract.py": "4e642d759e0fc122f29fbe751a8ce8ccdd37d4293cb0a12ef9caef0591606430",
+    "verify_r6_candidates.py": "9499747f6064b5a1c40d6488d596f8e52be5feb269a3f2022fa1346380aead45",
+    "r6_tgn_reference_SHA256.txt": "5fc904e1a71687045b44b2b7028ce96b5b271f87346b63535653b940efc9544a"
+  },
+  "adapter": {
+    "rpns_sampler.py": "be1a7f1878d997da911c65cae3e233714c36dfe81b6b59ba5a4124ef53209d9f",
+    "compare_rpns.py": "78954b64c57407754e405159dc178e445c04cc906f565d70d15c0f8ea08d05ca",
+    "README_CN.md": "7edb96f1ceed12cafc711b14af93bbf914f48b7f26da89204773476eada7ac63"
+  },
+  "candidate_hashes": {
+    "validation": "196a0076709289cacd2238109d4348463b61ac64aa319d126daca916bd16cf96",
+    "test": "833880f701867a5cc14926203075f3c97deb250c1a20d571e8657c8fc9c6d192"
+  },
+  "created_utc": "2026-12-06T16:54:58.761853+00:00",
+  "calibration": {
+    "status": "VALIDATION_ONLY_POPTRACK_CALIBRATION",
+    "test_scores_read": false,
+    "early_validation_queries": 9824,
+    "grid": [
+      {
+        "decay": 0.38,
+        "ordinary_mrr": 0.080659100861156,
+        "difficult_mrr": 0.06833651408731098
+      },
+      {
+        "decay": 0.5,
+        "ordinary_mrr": 0.08337197079395184,
+        "difficult_mrr": 0.06957527731303752
+      },
+      {
+        "decay": 0.8,
+        "ordinary_mrr": 0.09226798034683928,
+        "difficult_mrr": 0.0753775226428948
+      },
+      {
+        "decay": 0.9,
+        "ordinary_mrr": 0.09711326110764538,
+        "difficult_mrr": 0.07915506619290469
+      },
+      {
+        "decay": 0.94,
+        "ordinary_mrr": 0.10068434048511267,
+        "difficult_mrr": 0.08062224785652276
+      },
+      {
+        "decay": 0.95,
+        "ordinary_mrr": 0.10135828802127578,
+        "difficult_mrr": 0.08064262971339822
+      },
+      {
+        "decay": 0.96,
+        "ordinary_mrr": 0.10187055824387119,
+        "difficult_mrr": 0.08044924576725741
+      },
+      {
+        "decay": 0.98,
+        "ordinary_mrr": 0.10442213061316286,
+        "difficult_mrr": 0.07664286844001184
+      },
+      {
+        "decay": 0.99,
+        "ordinary_mrr": 0.10468070314661283,
+        "difficult_mrr": 0.07330887894513435
+      },
+      {
+        "decay": 0.999,
+        "ordinary_mrr": 0.08230190752196756,
+        "difficult_mrr": 0.0665089424654897
+      }
+    ],
+    "selected_decay": 0.95,
+    "power": 0.75
+  },
+  "config": {
+    "batch": 200,
+    "neighbors": 10,
+    "layers": 1,
+    "heads": 2,
+    "dropout": 0.1,
+    "epochs": 50,
+    "patience": 5,
+    "lr": 0.0001,
+    "training_negatives": 8,
+    "loss": "mean_positive_BCE_plus_mean_negative_BCE"
+  },
+  "old_lock_sha256": "69975c8ba13090619672e708c7ae4f2b2bb1e1168a3c2df5e944df3787b67606"
+}

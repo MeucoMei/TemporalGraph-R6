@@ -1,0 +1,50 @@
+{
+  "status": "RPNS_VALIDATION_LOCK",
+  "selection_uses_test": false,
+  "created_utc": "2026-12-06T20:43:05.804183+00:00",
+  "dataset": "LastFM",
+  "contract_sha256": "b0d37889dd47bd5f6a2d2756bd4f86ddd3380da931acddb4a79a56ae4dc94a6c",
+  "old_lock_sha256": "69975c8ba13090619672e708c7ae4f2b2bb1e1168a3c2df5e944df3787b67606",
+  "methods": {
+    "rpns90_global": {
+      "0": {
+        "checkpoint_sha256": "b768193ee7568daa878e9abb85377cdb7be0f2517ea42a11eaec536a01df418b",
+        "validation_rank_sha256": "4bcfcc94f8f7f8349d502dc0e666b3a85dc41d1af0cbd72c5078356f441d3818",
+        "fit_receipt_sha256": "eb3430c66045f81de6192440d88cffff857be4991874d27716ae57cb156fd537",
+        "epochs": 25
+      },
+      "1": {
+        "checkpoint_sha256": "4929025dae4ca3346563c052259e0dfb67e8095150559e86ea46ae69a093e9b8",
+        "validation_rank_sha256": "eea1950d008fd07aae568ea1273beaf9a05562a076fd81373f0f32253622c9fa",
+        "fit_receipt_sha256": "3e60ee388cb4fa0158f2dff6a5b0a1977fdf6359da8ff57d2a2ae347d16dbc7b",
+        "epochs": 14
+      },
+      "2": {
+        "checkpoint_sha256": "1bb2ead1dcd56e7ee1ebcf699774daaaa4df1f4ee51cdb1880d4890cabeecbaf",
+        "validation_rank_sha256": "cfa151fc4c9d3adfa8ccf02578976ced933fadc5f679d734eccf5a9c0edc552f",
+        "fit_receipt_sha256": "8aa3a3c0ca15e4b7dd4acd97c041c235b9b15a6ea46fbcaee4000c55cdddf730",
+        "epochs": 27
+      }
+    },
+    "rpns50_pool": {
+      "0": {
+        "checkpoint_sha256": "9fbd1084f7b00db34686419ac8590a25048e44c115357b971b33bf1c8b8595b4",
+        "validation_rank_sha256": "a86eda20d134806f92eae91b2010604ab0834a441c492f02aea3c936e09591d8",
+        "fit_receipt_sha256": "943afcc6896d6cbb8c34f5d9056ff983c8850b8bfe0d505e51f91e4a7bf63206",
+        "epochs": 10
+      },
+      "1": {
+        "checkpoint_sha256": "f88c2f5b6c6df68cabe09fea70085146c5d5f2423136f31eff2733dcfae8cd72",
+        "validation_rank_sha256": "e5c41475bc6e36ac4e114f64ae37fb2b526da24a39772ae691c9446c88c2ef5d",
+        "fit_receipt_sha256": "4ea6b6e7bfb4fa929e3993c4374b5beb4dda3f544a03b2afbfbc59171bb3716f",
+        "epochs": 22
+      },
+      "2": {
+        "checkpoint_sha256": "56c4a499ead736a9fb1b4ed90321b8da68709ac9c0dff7a0450a3ee74df8effc",
+        "validation_rank_sha256": "ddd01ec3bc917b72879362dc54ba1a7c0e67044a19f871b0e7e15dec514c43b5",
+        "fit_receipt_sha256": "581c96f8cf3e1cb15fa99f1ece64715d7b68faed95a288afa0725a1e478236fe",
+        "epochs": 23
+      }
+    }
+  }
+}

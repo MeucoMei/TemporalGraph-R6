@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "calibration_grid": 10,
+  "test_scores_read": false,
+  "adapter_strict_past_smoke": true,
+  "constant_effect_bootstrap": true,
+  "formal_training": false,
+  "cuda_pilot": false
+}

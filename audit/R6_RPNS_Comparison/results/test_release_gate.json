@@ -1,0 +1,28 @@
+{
+  "status": "BOTH_VALIDATION_LOCKS_VERIFIED_TESTS_RELEASED",
+  "verified_utc": "2026-12-06T20:45:35.663604+00:00",
+  "both_locks_selection_uses_test_false": true,
+  "old_locks_and_contracts_verified": true,
+  "all_12_fit_receipts_verified": true,
+  "test_score_artifacts_before_release": 0,
+  "datasets": [
+    {
+      "dataset": "Wikipedia",
+      "status": "RPNS_VALIDATION_LOCK",
+      "selection_uses_test": false,
+      "validation_lock_sha256": "f98ecb676b89c1b0c92ac1abccf6596b6ff80e428bdc230ddfcdae0e8c426ab7",
+      "contract_sha256": "edee58ba3aa77144fe8e1fccb45ee4a5055631a05d257795d0387802b25e017c",
+      "old_lock_sha256": "2d7817608f8c9578097f1f75e1c79241c3e09460a0f19260326b35dcb788f542",
+      "six_fit_receipts_verified": 6
+    },
+    {
+      "dataset": "LastFM",
+      "status": "RPNS_VALIDATION_LOCK",
+      "selection_uses_test": false,
+      "validation_lock_sha256": "33afb1b02de7f40a89fa37035064cb0cdac8ee394532ea0961f1c0b8d5bb96b2",
+      "contract_sha256": "b0d37889dd47bd5f6a2d2756bd4f86ddd3380da931acddb4a79a56ae4dc94a6c",
+      "old_lock_sha256": "69975c8ba13090619672e708c7ae4f2b2bb1e1168a3c2df5e944df3787b67606",
+      "six_fit_receipts_verified": 6
+    }
+  ]
+}
