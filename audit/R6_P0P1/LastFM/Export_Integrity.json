@@ -22,5 +22,8 @@
   ],
   "positive_seeds": 2,
   "seed_count": 3,
-  "mid_superiority_gate": false
+  "mid_superiority_gate": false,
+  "initial_export_helper_status": "DID_NOT_EMIT_FULL_ARCHIVE",
+  "export_rebuild_note": "Predeployed exporter referenced unavailable validation-group CSV artifacts and had a malformed tar invocation. Final archive rebuilt from sealed rank files, receipts, logs and analyses; no experiment outputs were changed.",
+  "result_payload_modified_during_rebuild": false
 }
