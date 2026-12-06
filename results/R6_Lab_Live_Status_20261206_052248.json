@@ -1,0 +1,88 @@
+{
+  "observed_server_utc": "2026-12-06T05:22:48Z",
+  "training_status_observed_utc": "2026-12-06T05:21:11Z",
+  "status": "IN_PROGRESS",
+  "frozen_acceptance_unchanged": true,
+  "jobs": [
+    {
+      "method": "ENS-TGAT",
+      "dataset": "Wikipedia",
+      "pacing": "linear",
+      "seed": 0,
+      "last_completed_epoch": 28,
+      "last_epoch_seconds": 362.16,
+      "container": "temporalgraph-r6-ens-tgat-wikipedia",
+      "state": "running",
+      "oom_killed": false
+    },
+    {
+      "method": "CurNM-TGN",
+      "dataset": "Wikipedia",
+      "seed": 2,
+      "log_epoch": 9,
+      "container": "temporalgraph-r6-curnm-wikipedia",
+      "state": "running",
+      "oom_killed": false
+    },
+    {
+      "method": "ATNSF-TGN",
+      "dataset": "Reddit",
+      "seed": 0,
+      "log_epoch": 27,
+      "container": "temporalgraph-r6-atnsf-reddit",
+      "state": "running",
+      "oom_killed": false
+    }
+  ],
+  "gpu_instant": [
+    {
+      "index": 0,
+      "utilization_pct": 25,
+      "vram_used_mib": 8013,
+      "vram_total_mib": 24576
+    },
+    {
+      "index": 1,
+      "utilization_pct": 17,
+      "vram_used_mib": 5345,
+      "vram_total_mib": 24576
+    },
+    {
+      "index": 2,
+      "utilization_pct": 57,
+      "vram_used_mib": 21463,
+      "vram_total_mib": 24576
+    }
+  ],
+  "gpu_rolling_hour": [
+    {
+      "index": 0,
+      "utilization_pct": 46.3,
+      "average_vram_mib": 8013
+    },
+    {
+      "index": 1,
+      "utilization_pct": 15.9,
+      "average_vram_mib": 5268
+    },
+    {
+      "index": 2,
+      "utilization_pct": 42.5,
+      "average_vram_mib": 14824
+    }
+  ],
+  "verified_returns": {
+    "curnm_wikipedia_seeds": [
+      0,
+      1
+    ],
+    "atnsf_wikipedia_seeds": [
+      0,
+      1,
+      2
+    ]
+  },
+  "gpu_sample_path": "logs/lab_gpu_samples_server_20261206_052248Z.csv",
+  "gpu_sample_sha256": "6d7783c868476ffa31a42c4233a199cde183202334b8d946d3242dabb77bf2ca"
+}
+_
