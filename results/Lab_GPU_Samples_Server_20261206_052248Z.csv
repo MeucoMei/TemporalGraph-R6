@@ -614,4 +614,3 @@ server_utc,gpu_index,gpu_utilization_pct,vram_used_mib,vram_total_mib
 2026-12-06T05:22:48Z,0,74,8015,24576
 2026-12-06T05:22:48Z,1,22,5345,24576
 2026-12-06T05:22:48Z,2,60,5323,24576
-_
