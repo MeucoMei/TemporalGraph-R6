@@ -1,0 +1,181 @@
+{
+  "snapshot_utc": "2026-12-06T09:22:38.395818Z",
+  "dataset": "Wikipedia",
+  "verified_direct_fits": 14,
+  "expected_direct_fits": 18,
+  "expected_test_method_seed_cells": 24,
+  "validation_lock_present": false,
+  "checkpoints_and_validation_ranks_rehashed": true,
+  "active": [
+    {
+      "job": "temporalgraph-r6-wiki-curnm-s1",
+      "epoch": 5,
+      "positive_count": 110232,
+      "loss_negative_slots": 881848,
+      "train_s": 91.34491461981088,
+      "validation_s": 9.284273972734809,
+      "native_schedule_ap_s": 36.82795347832143,
+      "selector_s": 52.938390146009624
+    },
+    {
+      "job": "temporalgraph-r6-wiki-curnm-s0",
+      "epoch": 8,
+      "positive_count": 110232,
+      "loss_negative_slots": 881848,
+      "train_s": 87.25310764089227,
+      "validation_s": 8.985745393671095,
+      "native_schedule_ap_s": 35.478776327334344,
+      "selector_s": 52.02868936304003
+    },
+    {
+      "job": "temporalgraph-r6-wiki-core-ens_linear-s2",
+      "epoch": 28,
+      "positive_count": 110232,
+      "loss_negative_slots": 881848,
+      "train_s": 57.51664157863706,
+      "validation_s": 9.055167777463794
+    }
+  ],
+  "fits": [
+    {
+      "method": "atnsf",
+      "seed": 0,
+      "status": "FIT_AND_VALIDATION_COMPLETE",
+      "epochs": 14,
+      "median_train_s": 50.5,
+      "total_train_s": 705.62,
+      "checkpoint_sha256": "a4ed69514ca78615106806cf00ee0545cd69f7c5925f44f31f59144d9822329a",
+      "validation_rank_sha256": "19b08961b178ed2064b4ee33c7a06443031850b45dac461f11dfb066390f72ea"
+    },
+    {
+      "method": "atnsf",
+      "seed": 1,
+      "status": "FIT_AND_VALIDATION_COMPLETE",
+      "epochs": 15,
+      "median_train_s": 48.41,
+      "total_train_s": 726.2,
+      "checkpoint_sha256": "a742a85cba71feb3f55d365f2237ac66d637ea63a875987e43b7a3e97c99f658",
+      "validation_rank_sha256": "832df9948abe1a6f8a478fc61d79d9b6037a29513a05f906ce226a846dd386bc"
+    },
+    {
+      "method": "atnsf",
+      "seed": 2,
+      "status": "FIT_AND_VALIDATION_COMPLETE",
+      "epochs": 17,
+      "median_train_s": 48.1,
+      "total_train_s": 830.74,
+      "checkpoint_sha256": "e9614a4820a1eaa7896f4d0fd7874501329c4c64a542c3bb491ebf3429bc0801",
+      "validation_rank_sha256": "3ee3d5eb240f3595a58986211f71c4db495f8be1bb8bac9264267438df1b6dbb"
+    },
+    {
+      "method": "ens_linear",
+      "seed": 0,
+      "status": "FIT_AND_VALIDATION_COMPLETE",
+      "epochs": 11,
+      "median_train_s": 56.5,
+      "total_train_s": 625.82,
+      "checkpoint_sha256": "1303b5965dc135ae23da2cb90b3c287b5a2ac53d2bfa5b206fb8b3936b0c6e58",
+      "validation_rank_sha256": "ece6dda464f4acaf31b7594f7b569ffc7d0627c3531f0c890642732fd84b7051"
+    },
+    {
+      "method": "ens_linear",
+      "seed": 1,
+      "status": "FIT_AND_VALIDATION_COMPLETE",
+      "epochs": 19,
+      "median_train_s": 57.4,
+      "total_train_s": 1091.91,
+      "checkpoint_sha256": "441cdac1dd131834aa3a2b6c65314053b513fb67ab542c527d6d29ff21e70142",
+      "validation_rank_sha256": "4c2389aeeffd95a6eecb0c085f4ee19c3a94709c63d035301ac3631116dc61e3"
+    },
+    {
+      "method": "fixed_50pct",
+      "seed": 0,
+      "status": "FIT_AND_VALIDATION_COMPLETE",
+      "epochs": 30,
+      "median_train_s": 60.88,
+      "total_train_s": 1837.37,
+      "checkpoint_sha256": "ad6b4394fbe89444011aff86c2a3efe17da4e2dcb1c23907cef9bc91c8ee14b8",
+      "validation_rank_sha256": "a66c30cd519dba8262006b8069a5ea17d5fa74acafbbe12e0b9f5c1c7410b9f3"
+    },
+    {
+      "method": "fixed_50pct",
+      "seed": 1,
+      "status": "FIT_AND_VALIDATION_COMPLETE",
+      "epochs": 28,
+      "median_train_s": 59.99,
+      "total_train_s": 1678.42,
+      "checkpoint_sha256": "c947034e10c4e6c4ee1c4f04ed065985ec87532c909a3c13b71ad5b2a93b0fe1",
+      "validation_rank_sha256": "5ca46ada9e431e58b0e959419ebf19905ff0810c7f09857d9754b5664a65d203"
+    },
+    {
+      "method": "fixed_50pct",
+      "seed": 2,
+      "status": "FIT_AND_VALIDATION_COMPLETE",
+      "epochs": 17,
+      "median_train_s": 60.46,
+      "total_train_s": 1029.94,
+      "checkpoint_sha256": "104dc5e3e003876dcbfe075c53d4d2cbfe0db406e2dce599561b389c141eb972",
+      "validation_rank_sha256": "774eaf2b6715829392f37c77d9cc9e85b890c1173eea3f3b39432a97498d45fc"
+    },
+    {
+      "method": "random",
+      "seed": 0,
+      "status": "FIT_AND_VALIDATION_COMPLETE",
+      "epochs": 8,
+      "median_train_s": 49.89,
+      "total_train_s": 407.02,
+      "checkpoint_sha256": "983d7a41671a45c3a8ba2c86f039ae3bbe3fefdd8a58937df3369bb43cff1c8d",
+      "validation_rank_sha256": "7754f273084fbad6a5637559610e1cf61352cb99c5f1d11616c667bc8dab8e2c"
+    },
+    {
+      "method": "random",
+      "seed": 1,
+      "status": "FIT_AND_VALIDATION_COMPLETE",
+      "epochs": 12,
+      "median_train_s": 48.77,
+      "total_train_s": 583.31,
+      "checkpoint_sha256": "b22647d536c91516966b206390f946f0720f24fc56f769a2aebccd9f1e177714",
+      "validation_rank_sha256": "df7e6ebbb3293f424016459e1c8d2e6b7b7ea6fe152a0c363739b85b1a152a68"
+    },
+    {
+      "method": "random",
+      "seed": 2,
+      "status": "FIT_AND_VALIDATION_COMPLETE",
+      "epochs": 27,
+      "median_train_s": 49.18,
+      "total_train_s": 1329.32,
+      "checkpoint_sha256": "aaaf8ddaf74e0b215b71c65a2bd579a3400366e6ccc6d4bac63246d7ee97123f",
+      "validation_rank_sha256": "ad9c4393452fcded49ad5d00f8702099c8b886d19720529931b9c6a313ef4199"
+    },
+    {
+      "method": "static_degree",
+      "seed": 0,
+      "status": "FIT_AND_VALIDATION_COMPLETE",
+      "epochs": 22,
+      "median_train_s": 53.08,
+      "total_train_s": 1162.71,
+      "checkpoint_sha256": "60fdb1bfb1cd5be990eaae7cd41d2aa0b4a953d7eb1837867c5a505a060094b8",
+      "validation_rank_sha256": "455eb12ba9b461922a23c8295d016d7b6f911b2c56610f1e67cb097a7e79a753"
+    },
+    {
+      "method": "static_degree",
+      "seed": 1,
+      "status": "FIT_AND_VALIDATION_COMPLETE",
+      "epochs": 20,
+      "median_train_s": 51.15,
+      "total_train_s": 1024.41,
+      "checkpoint_sha256": "70c85a766ff575ac8cfa2bf020a59874d390440c504459ca7c0c3cbe813b1fcf",
+      "validation_rank_sha256": "124140837493f66a951daca80a5c40ac1d7f33a044ab440f112e2ee86234a7aa"
+    },
+    {
+      "method": "static_degree",
+      "seed": 2,
+      "status": "FIT_AND_VALIDATION_COMPLETE",
+      "epochs": 15,
+      "median_train_s": 50.16,
+      "total_train_s": 756.1,
+      "checkpoint_sha256": "f40dce9f7f9a66dfa6c5739c2fcbd1dddfa5fce62b845db3550cc11f0a3121f5",
+      "validation_rank_sha256": "b714451e5229a5697cd01e007c848d512ca76c4c3bb9d7de15057ef0e01ad7bc"
+    }
+  ]
+}
