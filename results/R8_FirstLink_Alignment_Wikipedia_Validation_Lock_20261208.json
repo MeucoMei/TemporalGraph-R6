@@ -1,0 +1,30 @@
+{
+  "status": "R8_VALIDATION_LOCK",
+  "dataset": "Wikipedia",
+  "selection_uses_test": false,
+  "contract_sha256": "d2fe109d85b49823a99190d06e2cd4b3a0ecc94d442affbe22c1dfc406c841ad",
+  "fits": {
+    "0": {
+      "checkpoint_sha256": "9a3e08047acecc9a47ff6b56fd2f8ef3c0f94ac1a696df1c16e85900a78a6412",
+      "validation_rank_sha256": "0f19ca1086e91991ea1831ac05a44616c803ecbad6ab3b89bf24ba2e50f11076",
+      "fit_receipt_sha256": "9422b54c34ccf2d794860d059a1512af19cfcb13ec180b200733eca3efacfa83",
+      "epochs": 26,
+      "best_epoch": 20
+    },
+    "1": {
+      "checkpoint_sha256": "c49ef1552d59e7adfca96f2ae94655bf81a5f3b32c9eff71b2d0eba984e764f8",
+      "validation_rank_sha256": "7d4239fd7b34d4be94501b45cca79e641a04b7fca372b8ea8fd222afafc7dba7",
+      "fit_receipt_sha256": "cc6dc7aee10a755464fc4cdd4878e6169f387aea63923a356fddb4c5a71b8b8b",
+      "epochs": 20,
+      "best_epoch": 14
+    },
+    "2": {
+      "checkpoint_sha256": "dc5742f1b77c547a931838fbfb55c063ac6121f09609401fe91b0d3626d7e18f",
+      "validation_rank_sha256": "2515edf41c9e1a0fe17b2c8322c4d443aeb87a7d903a163db45708331e7a5ee0",
+      "fit_receipt_sha256": "140380ca27c1a2cf7dbf9033cdc7d8b99f9a5f84cfdde9107428dd924b09a960",
+      "epochs": 12,
+      "best_epoch": 6
+    }
+  },
+  "utc": "2026-12-07T14:21:01.218911+00:00"
+}

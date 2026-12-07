@@ -4,14 +4,16 @@
 
 **当前状态：Wikipedia 八方法受控核心实验已完成，R6 其他轨道尚未全部完成。** 18/18 直接拟合与验证、3/3 匹配诊断及 24/24 方法-种子结果已核验；冻结 fixed-mix 判据通过。固定 50% 相对静态度匹配的配对差未建立独立优势证据，因此暂不扩展到其他数据集。冻结标准与负面结果均保留。
 
-## R8 FRA-TAM 冻结对照（2026-12-07，进行中）
+## R8 FRA-TAM 冻结对照（2026-12-08，已完成）
 
-**状态：R8-A 双数据集六种子机制准入 PASS；R8-B 六次正式拟合均已启动，5/6 已完成（Wikipedia 3/3；LastFM seed0、seed2 完成，seed1 运行中）。截至 2026-12-08 01:09 SGT，LastFM seed1 最近完成 epoch 21、best epoch 20；Wikipedia 验证锁已封存，LastFM 验证锁尚未封存。锁定测试尚未开始，暂无 R8 性能结论。** 原 R6/R7 工件、冻结方法、参数和判据保持不变。
+**状态：NOT_SUPPORTED；12 项预登记联合验收端点 0 项通过，6/6 正式拟合和 6/6 锁定测试完成；R8-A 双数据集采样器/机制准入六项均 PASS。** 困难候选差和非劣端点的正负证据均已保留；FRA-TAM 未达到冻结优势判据，本轮不构成独立泛化确认。R6/R7、冻结方法、参数与验收标准均未修改。
 
-- [最新阶段快照（2026-12-08）](reports/R8_FirstLink_Alignment_Progress_20261208_CN.md) · [阶段报告](reports/R8_FirstLink_Alignment_Progress_CN.md) · [R8-A 准入回执](results/R8_FirstLink_Alignment_R8A_Gate_20261207.json) · [冻结协议](protocol/R8_FirstLink_Alignment_Protocol_CN.md)
-- [R8-A 完整日志与审计包](audit/R8_A_Public_Artifacts_20261207.tar.gz) · [SHA-256](audit/R8_A_Public_Artifacts_20261207.tar.gz.sha256) · [阶段状态 JSON](results/R8_FirstLink_Alignment_Status_20261207.json)
+- [最终中文报告](reports/R8_FirstLink_Alignment_Final_CN.md) · [联合判定 JSON](results/R8_FirstLink_Alignment_Combined_20261208.json) · [逐种子 MRR/Hits@K](results/R8_FirstLink_Alignment_Metrics_20261208.csv) · [12 项配对统计与 Holm 校正](results/R8_FirstLink_Alignment_Paired_Contrasts_20261208.csv)
+- [普通候选原始差异](results/R8_FirstLink_Alignment_Ordinary_Raw_Differences_20261208.csv) · [逐种子计算成本](results/R8_FirstLink_Alignment_Cost_20261208.csv) · [Wikipedia 验证锁](results/R8_FirstLink_Alignment_Wikipedia_Validation_Lock_20261208.json) · [LastFM 验证锁](results/R8_FirstLink_Alignment_LastFM_Validation_Lock_20261208.json) · [测试释放记录](results/R8_FirstLink_Alignment_Test_Release_20261208.json)
+- [执行审计 JSON](audit/R8_FirstLink_Execution_Audit_20261208.json) · [公开审计工件包](audit/R8_FirstLink_Public_Audit_20261208.tar.gz) · [公开包清单](audit/R8_FirstLink_Public_Export_Manifest_20261208.json) · [SHA-256](audit/R8_FirstLink_Public_Audit_20261208.tar.gz.sha256)
+- [2026-12-08 进度快照](reports/R8_FirstLink_Alignment_Progress_20261208_CN.md) · [R8-A 准入回执](results/R8_FirstLink_Alignment_R8A_Gate_20261207.json) · [冻结协议](protocol/R8_FirstLink_Alignment_Protocol_CN.md) · [R8-A 原始日志包](audit/R8_A_Public_Artifacts_20261207.tar.gz)
 
-R8-A 的 gate 仅证明预登记机制强度和 R6 采样器一致性，不代表预测提升。完整排名和模型权重保留在原服务器，未上传。
+公开包保存冻结源码、逐轮训练日志、CPU/GPU 遥测、验证锁、拟合/测试回执、统计和审计哈希；不包含原始数据、模型权重或原始排名数组。
 
 ## R7 CP-TAM 冻结对照（2026-12-07）
 
@@ -34,6 +36,7 @@ R8-A 的 gate 仅证明预登记机制强度和 R6 采样器一致性，不代�
 | R4 冻结判据复核 | PASS | 五个数据集共 540 次拟合；LastFM 外部复核 108 次拟合 |
 | CRAFT 共同候选评分 | PASS | 三个数据集、九个检查点完成普通与困难候选评分 |
 | Wikipedia 八方法公平对照（共同 TGN） | PASS（冻结判据） | 18/18 直接拟合与测试、3/3 匹配诊断、24/24 方法-种子及 48/48 候选行均已核验；冻结 fixed-mix 判据通过。相对静态度匹配的困难候选差 +0.008001，95% CI 跨 0，Holm p=0.3449；独立优势尚未建立。 |
+| R8 FRA-TAM（Wikipedia + LastFM） | NOT_SUPPORTED | 6/6 正式拟合与锁定测试完成；联合 Holm 12 项 0 项通过。困难比较的点估计均为负，LastFM/static_degree 普通 2% 非劣效应虽为正，但一致性与交叉区间未通过。正负结果和成本均已归档。 |
 | Wikipedia static_degree vs fixed_50pct 分组诊断 | EXPLORATORY | 六份原始排名 SHA-256 与查询身份核验通过。所有分组比较均为事后探索性；中活动变化组困难候选差 +0.021885（95% 簇 Bootstrap CI [0.008716, 0.036118]，Holm p=0.021326）；高−低增益差均未显示差异。冻结判据不变。 |
 | Wikipedia ENS TGAT | INCONCLUSIVE | `linear` seed 0 完成 21 轮，第 22 轮运行中；最近完整轮 360.65 秒，正式测试尚未开始 |
 | CurNM 原方法 CUDA 轨道 | INCONCLUSIVE | Wikipedia seed 0 八项原生测试及回执已核验；seed 1 日志到 epoch 48，其余种子和数据集继续 |

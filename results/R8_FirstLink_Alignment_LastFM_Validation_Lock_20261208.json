@@ -1,0 +1,30 @@
+{
+  "status": "R8_VALIDATION_LOCK",
+  "dataset": "LastFM",
+  "selection_uses_test": false,
+  "contract_sha256": "f4daa7983feba7a5feff6f2c5fa5ed67cb5c470c0182604dfee2d196d3dc2d6c",
+  "fits": {
+    "0": {
+      "checkpoint_sha256": "a2b514545d561da552002e201e1efc635c09f6321ec46b95e53e6d5a11f2cc9f",
+      "validation_rank_sha256": "dc9b99d7262cebd5c2825fe57fe898114929ceda125f655e611a1688429f7ed9",
+      "fit_receipt_sha256": "290f3d00a7695b63cd1048478d93e1c3ecea5272ccae31ed34cdb4f09700c0b6",
+      "epochs": 23,
+      "best_epoch": 17
+    },
+    "1": {
+      "checkpoint_sha256": "2a789305ae85e75523a26a1378747d2b025feed523849e6ee3c6301f672618c5",
+      "validation_rank_sha256": "9a1f08b0e8606f758be170ee2317924cb37fbbcee9d4ea230b5f750ecba2d1e2",
+      "fit_receipt_sha256": "b6a57d861032b7ecb6cd33f2edac177da55e039b760b7307ced2394b2227fc77",
+      "epochs": 26,
+      "best_epoch": 20
+    },
+    "2": {
+      "checkpoint_sha256": "38501961ae6edf459652044aaffb6146cc50e98c1acc8f162152ae0287657da3",
+      "validation_rank_sha256": "4735999f1e0495f412d6a88c0e8c2b87c9f5d61534527544fa3dfc95ae707033",
+      "fit_receipt_sha256": "0c819b323f6b07a4f1863511856f2a927b8c11339e039438e1e0e56d4f43ec9b",
+      "epochs": 15,
+      "best_epoch": 9
+    }
+  },
+  "utc": "2026-12-07T17:40:23.108770+00:00"
+}

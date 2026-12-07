@@ -1,0 +1,18 @@
+{
+  "status": "TEST_RELEASED",
+  "locks": {
+    "Wikipedia": "41199488fa768fffeee60f91eb2b98684054610b9c66f677366b1de3fa3f7679",
+    "LastFM": "dc8a29376c8371e0b6d4b9525cbef73ddb740b211c1b141e9096fe97fc919c17"
+  },
+  "code": {
+    "PROTOCOL_CN.md": "f52c33264b08572fd81389cb18d25cb2d607b52508c1d1e4035ba7273e3ea54b",
+    "fra_tam.py": "c3c138da9b056c14be9b2d9eba9316f65e954b08fa5209317770192841dd5943",
+    "mechanism.py": "ff4e4871b0f5331aa17ad9425c937e5b3dcb1db210cdd5cfe495eca230d71c3b",
+    "preregistration.sha256": "ef903f0f060eee3cf3f8b7bf675ce82bfc17ad4d4829de36ed2854191f3dc70c",
+    "r6_reference.py": "6e67dfafec791122597fb27858639465759bf7e447dbe7adc8f3ff931d96721e",
+    "replay_source.py": "f84fe3b9c714218f11e8b6e7795303913e0f7593bf6931a8de84c0890eb09a50",
+    "selftest.py": "6cc26b13b4e4e33c601098ecf194680a34df4baf3a70bc138d92f552cbe3c4a5",
+    "run_r8.py": "a5ab624e637c3fd4f6c82ca3385da431a0751b6d930d911d24f21355709a2a92"
+  },
+  "utc": "2026-12-07T17:40:39.206327+00:00"
+}
