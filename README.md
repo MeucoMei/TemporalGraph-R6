@@ -6,9 +6,9 @@
 
 ## R8 FRA-TAM 冻结对照（2026-12-07，进行中）
 
-**状态：R8-A 双数据集六种子机制准入 PASS；R8-B 正式拟合进行中（4/6 已启动）。截至 2026-12-07 21:51 SGT，锁定测试尚未开始，暂无 R8 性能结论。** 原 R6/R7 工件、冻结方法、参数和判据保持不变。
+**状态：R8-A 双数据集六种子机制准入 PASS；R8-B 六次正式拟合均已启动，5/6 已完成（Wikipedia 3/3；LastFM seed0、seed2 完成，seed1 运行中）。截至 2026-12-08 01:09 SGT，LastFM seed1 最近完成 epoch 21、best epoch 20；Wikipedia 验证锁已封存，LastFM 验证锁尚未封存。锁定测试尚未开始，暂无 R8 性能结论。** 原 R6/R7 工件、冻结方法、参数和判据保持不变。
 
-- [阶段报告](reports/R8_FirstLink_Alignment_Progress_CN.md) · [R8-A 准入回执](results/R8_FirstLink_Alignment_R8A_Gate_20261207.json) · [冻结协议](protocol/R8_FirstLink_Alignment_Protocol_CN.md)
+- [最新阶段快照（2026-12-08）](reports/R8_FirstLink_Alignment_Progress_20261208_CN.md) · [阶段报告](reports/R8_FirstLink_Alignment_Progress_CN.md) · [R8-A 准入回执](results/R8_FirstLink_Alignment_R8A_Gate_20261207.json) · [冻结协议](protocol/R8_FirstLink_Alignment_Protocol_CN.md)
 - [R8-A 完整日志与审计包](audit/R8_A_Public_Artifacts_20261207.tar.gz) · [SHA-256](audit/R8_A_Public_Artifacts_20261207.tar.gz.sha256) · [阶段状态 JSON](results/R8_FirstLink_Alignment_Status_20261207.json)
 
 R8-A 的 gate 仅证明预登记机制强度和 R6 采样器一致性，不代表预测提升。完整排名和模型权重保留在原服务器，未上传。
