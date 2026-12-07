@@ -1,0 +1,89 @@
+{
+  "status": "PASS",
+  "code": {
+    "PROTOCOL_CN.md": "f52c33264b08572fd81389cb18d25cb2d607b52508c1d1e4035ba7273e3ea54b",
+    "fra_tam.py": "c3c138da9b056c14be9b2d9eba9316f65e954b08fa5209317770192841dd5943",
+    "mechanism.py": "ff4e4871b0f5331aa17ad9425c937e5b3dcb1db210cdd5cfe495eca230d71c3b",
+    "preregistration.sha256": "ef903f0f060eee3cf3f8b7bf675ce82bfc17ad4d4829de36ed2854191f3dc70c",
+    "r6_reference.py": "6e67dfafec791122597fb27858639465759bf7e447dbe7adc8f3ff931d96721e",
+    "replay_source.py": "f84fe3b9c714218f11e8b6e7795303913e0f7593bf6931a8de84c0890eb09a50",
+    "selftest.py": "6cc26b13b4e4e33c601098ecf194680a34df4baf3a70bc138d92f552cbe3c4a5",
+    "run_r8.py": "a5ab624e637c3fd4f6c82ca3385da431a0751b6d930d911d24f21355709a2a92"
+  },
+  "rows": [
+    {
+      "dataset": "Wikipedia",
+      "seed": 0,
+      "receipt_sha256": "b4adf7ecfa68e9b87851bb5499efeffcb5ab9bc56c394e71b956445a45f5894c",
+      "binding_sha256": "e5c6a467fff8228356dabadec18c3be0634a13f7f88b5153ca10c7fc991b9c33",
+      "passed": true,
+      "first_rows": 6720,
+      "first_source_count": 1886,
+      "aligned_fraction": 1.0,
+      "history_query_fraction": 0.14092261904761905,
+      "changed_fraction": 0.17038690476190477
+    },
+    {
+      "dataset": "Wikipedia",
+      "seed": 1,
+      "receipt_sha256": "1fcf97b2f37e4097626bd13e69689bfc4ff2c687dc8ab484d8eb50a41a9ff882",
+      "binding_sha256": "b312538be85aa91d9fed451565b5d16852b756d38bec28bb111c592c81f995f7",
+      "passed": true,
+      "first_rows": 6720,
+      "first_source_count": 1886,
+      "aligned_fraction": 1.0,
+      "history_query_fraction": 0.14270833333333333,
+      "changed_fraction": 0.16875
+    },
+    {
+      "dataset": "Wikipedia",
+      "seed": 2,
+      "receipt_sha256": "340bb09aef55ba5bc007cf48fcbd9bc9dd7be221a739af30d063468213191a4c",
+      "binding_sha256": "83586c4182236596399688282aeb3669430120f229d80a4b580d7d6543fb0e8f",
+      "passed": true,
+      "first_rows": 6720,
+      "first_source_count": 1886,
+      "aligned_fraction": 1.0,
+      "history_query_fraction": 0.14404761904761904,
+      "changed_fraction": 0.17485119047619047
+    },
+    {
+      "dataset": "LastFM",
+      "seed": 0,
+      "receipt_sha256": "07ff08a0752ce679aba04c51d02c5bd1be0b6c3b0f32c40703894a15013b9e93",
+      "binding_sha256": "1464b41ff78887bac484b30cb3e8ca7f0dd55715fdfc86bdd56beb75a3f504a5",
+      "passed": true,
+      "first_rows": 115387,
+      "first_source_count": 806,
+      "aligned_fraction": 1.0,
+      "history_query_fraction": 0.5988196243944292,
+      "changed_fraction": 0.6660715678542644
+    },
+    {
+      "dataset": "LastFM",
+      "seed": 1,
+      "receipt_sha256": "cdf4768107603e46edcd250ba251cc41e71c913a6b091fb50e519bdaa84343e6",
+      "binding_sha256": "dd4bfca0e91784c5600b83ff5231c8b6882ef82da4eb1029baacde8487aed08b",
+      "passed": true,
+      "first_rows": 115387,
+      "first_source_count": 806,
+      "aligned_fraction": 1.0,
+      "history_query_fraction": 0.5984122994791441,
+      "changed_fraction": 0.6665135587197865
+    },
+    {
+      "dataset": "LastFM",
+      "seed": 2,
+      "receipt_sha256": "ee6cac2e8a6b28be5730899bee0e1a0e32217b2dc0c972aa22f5de64d142dc4b",
+      "binding_sha256": "62114582fd6255e6b56a74a056bd93f95a42fa363f8eaec61f92e0bcc67d408b",
+      "passed": true,
+      "first_rows": 115387,
+      "first_source_count": 806,
+      "aligned_fraction": 1.0,
+      "history_query_fraction": 0.5973896539471517,
+      "changed_fraction": 0.6657595743021311
+    }
+  ],
+  "utc": "2026-12-07T13:29:40.896116+00:00"
+}
+

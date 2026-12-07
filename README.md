@@ -4,6 +4,15 @@
 
 **当前状态：Wikipedia 八方法受控核心实验已完成，R6 其他轨道尚未全部完成。** 18/18 直接拟合与验证、3/3 匹配诊断及 24/24 方法-种子结果已核验；冻结 fixed-mix 判据通过。固定 50% 相对静态度匹配的配对差未建立独立优势证据，因此暂不扩展到其他数据集。冻结标准与负面结果均保留。
 
+## R8 FRA-TAM 冻结对照（2026-12-07，进行中）
+
+**状态：R8-A 双数据集六种子机制准入 PASS；R8-B 正式拟合进行中（4/6 已启动）。截至 2026-12-07 21:51 SGT，锁定测试尚未开始，暂无 R8 性能结论。** 原 R6/R7 工件、冻结方法、参数和判据保持不变。
+
+- [阶段报告](reports/R8_FirstLink_Alignment_Progress_CN.md) · [R8-A 准入回执](results/R8_FirstLink_Alignment_R8A_Gate_20261207.json) · [冻结协议](protocol/R8_FirstLink_Alignment_Protocol_CN.md)
+- [R8-A 完整日志与审计包](audit/R8_A_Public_Artifacts_20261207.tar.gz) · [SHA-256](audit/R8_A_Public_Artifacts_20261207.tar.gz.sha256) · [阶段状态 JSON](results/R8_FirstLink_Alignment_Status_20261207.json)
+
+R8-A 的 gate 仅证明预登记机制强度和 R6 采样器一致性，不代表预测提升。完整排名和模型权重保留在原服务器，未上传。
+
 ## R7 CP-TAM 冻结对照（2026-12-07）
 
 **状态：NOT_SUPPORTED；12 项联合 Holm 验收端点 0 项通过。** Wikipedia 与 LastFM 六个正式拟合、两份验证锁、六次锁定测试和预登记统计分析已完成。冻结判据、算法和参数未改，所有负面结果保留；本轮是开发性验证，不构成独立泛化确认。
