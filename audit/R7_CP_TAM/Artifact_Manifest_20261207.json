@@ -1,0 +1,757 @@
+{
+  "protocol": "R7_CP_TAM_AB_Kit",
+  "generated_utc": "2026-12-07T12:18:56.656371+00:00",
+  "included_files": 149,
+  "excluded_patterns": [
+    "*.npz",
+    "*.pt",
+    "*.tar.gz"
+  ],
+  "files": [
+    {
+      "path": "audit/server_preflight.txt",
+      "bytes": 2621,
+      "sha256": "5505bc53111b3d771ff0d11c6964f73de3f76a886cf613f34006e4c6df031538"
+    },
+    {
+      "path": "audit/r7b_remaining_pipeline.sha256",
+      "bytes": 152,
+      "sha256": "43bb1f3c232178b7ce4f3738eb6227da67939dd11feb56fcfd9c9fcdba5eb7c5"
+    },
+    {
+      "path": "audit/r7b_remaining_pipeline_v2.sha256",
+      "bytes": 155,
+      "sha256": "d5d5d6512883c9d515fdbe89b265a3eed5bac5f8aa2fe342bca624142daa2985"
+    },
+    {
+      "path": "audit/lastfm_seed0_epoch0_wall.script.sha256",
+      "bytes": 163,
+      "sha256": "d7c5176bebbfd90b525ff3a873f63757ac4e41ef0e0b5216a21b5f440a776bd9"
+    },
+    {
+      "path": "audit/lastfm_seed0_epoch0_wall.watch.log",
+      "bytes": 71,
+      "sha256": "d05a141d0c501c76c47de74f4c72a821f4baf14e237e99a66b9b17a2d49ec87b"
+    },
+    {
+      "path": "audit/lastfm_seed0_epoch0_wall.txt",
+      "bytes": 228,
+      "sha256": "d035f08106d6c23fd082106b6be88596b69fbfafc6ea55a3f08352fd41347548"
+    },
+    {
+      "path": "audit/run_r7b_gpu_serial_v1.sh",
+      "bytes": 2484,
+      "sha256": "690c98de4d3ca766bdc8f3198a4b3802a60e57d2c21538db2b2007d91f2760c6"
+    },
+    {
+      "path": "audit/parallel_cpu_core_schedule_20261207.md",
+      "bytes": 8630,
+      "sha256": "5c59e449da32a71b2024fac223ce11d9abe144d9144f10360c001c4f690d045b"
+    },
+    {
+      "path": "audit/R7_CP_TAM_Execution_Audit_20261207.json",
+      "bytes": 7102,
+      "sha256": "b78f5b3b45bc67c85473ab021cd10ca0724cb64b6e2e186635a67aa540be7abe"
+    },
+    {
+      "path": "logs/selftest.log",
+      "bytes": 541,
+      "sha256": "12e664f1e40d293df9c4da5350b0581366cc0cce81e6f6ddd670e0f005d7fe14"
+    },
+    {
+      "path": "logs/selftest_retry.log",
+      "bytes": 853,
+      "sha256": "1ac62c529af190be6d62ea295cea11f3db621f16b43afd4dd19f0bf6a4d0f795"
+    },
+    {
+      "path": "logs/r7a_mechanism_Wikipedia_seed2.log",
+      "bytes": 1509,
+      "sha256": "577f2078adba1a7c761b68ad3de2f13c30239a4090a2e57b076d7e058acf1a56"
+    },
+    {
+      "path": "logs/r7a_mechanism_Wikipedia_seed1.log",
+      "bytes": 1507,
+      "sha256": "f0aa06dc3bf7f51af9a81f5894191a9187a19d82c7a479c38345941141f71cf9"
+    },
+    {
+      "path": "logs/r7a_mechanism_Wikipedia_seed0.log",
+      "bytes": 1509,
+      "sha256": "0478a381af1937e9a60d56ebf038abcb357cea8a4a723a3c6d03a5c65a33eb29"
+    },
+    {
+      "path": "logs/r7a_mechanism_LastFM_seed1.log",
+      "bytes": 1509,
+      "sha256": "bf941dae84d232fd281d68155d92ed7ed2cf28db6a70b8b2ad4cac340662d343"
+    },
+    {
+      "path": "logs/r7a_mechanism_LastFM_seed2.log",
+      "bytes": 1503,
+      "sha256": "1c372b13d57caabf66c2ac1c2b245b976d1c83fab0a8780736ae34cb71c510fc"
+    },
+    {
+      "path": "logs/r7a_mechanism_LastFM_seed0.log",
+      "bytes": 1507,
+      "sha256": "346ba4d1ca7ce4ea6fdbc63d862fb07a515c0f3def73e8bdebba8b2a4c879ee2"
+    },
+    {
+      "path": "logs/r7a_gate.log",
+      "bytes": 5,
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "logs/contract_LastFM.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "logs/contract_Wikipedia.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "logs/r7b_pilot_Wikipedia_seed0_gpu0.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "logs/r7b_pilot_LastFM_seed0_gpu0.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "logs/r7b_fit_Wikipedia_seed0_gpu0.log",
+      "bytes": 20178,
+      "sha256": "916743d9fe48dd8086f30d55cf91f8940eae54691a11250d39b9c502b52c954e"
+    },
+    {
+      "path": "logs/r7b_remaining_pipeline.log",
+      "bytes": 76,
+      "sha256": "24453e15de829d768d9a9e6c7387111542c587eb2270b1cead5f4abd18831d4c"
+    },
+    {
+      "path": "logs/r7b_remaining_pipeline_v2.log",
+      "bytes": 285,
+      "sha256": "dd0a6e3ea39fa4eca13cf72e377cd5ce4405ea049956642317ceae0d4cd867d0"
+    },
+    {
+      "path": "logs/r7b_fit_Wikipedia_seed1_gpu0.log",
+      "bytes": 14681,
+      "sha256": "91f7ea859ad440247cdf6ef501a72068f1f9c7a477afb627aa1c1932e18c55f4"
+    },
+    {
+      "path": "logs/r7b_fit_Wikipedia_seed2_gpu0.log",
+      "bytes": 24776,
+      "sha256": "ad501376aa63c600ad10f4fa22d32314a68fc17fa993029b60881cc603ca3554"
+    },
+    {
+      "path": "logs/r7b_fit_LastFM_seed0_gpu0.log",
+      "bytes": 125,
+      "sha256": "5a3e4f4f6b1655ac3e623b9da6775bcc4720f15df5c416461723c4718d453c40"
+    },
+    {
+      "path": "logs/r7b_fit_LastFM_seed1_gpu0.log",
+      "bytes": 19266,
+      "sha256": "46cdc4672df995cf36b397168f281980a9e049a224c28fa74a72e1afd537de9e"
+    },
+    {
+      "path": "logs/r7b_fit_LastFM_seed2_gpu0.log",
+      "bytes": 12844,
+      "sha256": "e9a64f6197b195ecd157a40910af7c8da2f394c84d659e12c934b2e459a624d2"
+    },
+    {
+      "path": "logs/r7b_lock_Wikipedia.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "logs/r7b_lock_LastFM.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "logs/r7b_test_release.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "logs/r7b_score_Wikipedia_seed0_gpu0.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "logs/r7b_score_Wikipedia_seed1_gpu0.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "logs/r7b_score_Wikipedia_seed2_gpu0.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "logs/r7b_score_LastFM_seed0_gpu0.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "logs/r7b_score_LastFM_seed1_gpu0.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "logs/r7b_score_LastFM_seed2_gpu0.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "logs/analyze_Wikipedia.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "logs/analyze_LastFM.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "logs/combine_all.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "resources/r7a_mechanism_Wikipedia_seed2.status.txt",
+      "bytes": 72,
+      "sha256": "38852d2235e0d7a72c85c10736924845105bdfba52fb45c8429cecf27790188b"
+    },
+    {
+      "path": "resources/r7a_mechanism_Wikipedia_seed2.docker_stats.csv",
+      "bytes": 478,
+      "sha256": "c78f461a5c403442f203bae10cea852d5c12bb2808acddf4ccd311808237b0b0"
+    },
+    {
+      "path": "resources/r7a_mechanism_Wikipedia_seed1.status.txt",
+      "bytes": 72,
+      "sha256": "5ab8f380d5212c16ddb60ad9ff594cfc13553389296d702dd3f81a80b8f93cfe"
+    },
+    {
+      "path": "resources/r7a_mechanism_Wikipedia_seed1.docker_stats.csv",
+      "bytes": 477,
+      "sha256": "fa609c0fec7b1cf0a76097f20368f4a4c536ca500463bc10d1cb5a761a5ded3f"
+    },
+    {
+      "path": "resources/r7a_mechanism_Wikipedia_seed0.status.txt",
+      "bytes": 72,
+      "sha256": "dc68aea363f1003409f7001cc8fed9f5e094771ff1874d6d8a9102ecab389a2f"
+    },
+    {
+      "path": "resources/r7a_mechanism_Wikipedia_seed0.docker_stats.csv",
+      "bytes": 471,
+      "sha256": "a07cc67c85cf0a5008cbe3cc46d839c5f539efcbf912872ee8ee1f40760e54bd"
+    },
+    {
+      "path": "resources/r7a_mechanism_LastFM_seed1.status.txt",
+      "bytes": 72,
+      "sha256": "6a9c64a11a2b0cad230dc96becbf915a9fda9c1ba49520d26dddf3d466e82bdf"
+    },
+    {
+      "path": "resources/r7a_mechanism_LastFM_seed1.docker_stats.csv",
+      "bytes": 3840,
+      "sha256": "dabad2b1433aefa7c88fa03957f40f13aca51703983a5192998d35b4f1d5c84c"
+    },
+    {
+      "path": "resources/r7a_mechanism_LastFM_seed2.status.txt",
+      "bytes": 72,
+      "sha256": "b1a07a6a23c5537e36b29a2913a08df576e26651129cd6136ddc343e17346e4c"
+    },
+    {
+      "path": "resources/r7a_mechanism_LastFM_seed2.docker_stats.csv",
+      "bytes": 3884,
+      "sha256": "8700d53a9966b541a6ec079eb5b4da6d34357c21b010457236a990bffefa44ad"
+    },
+    {
+      "path": "resources/r7a_mechanism_LastFM_seed0.status.txt",
+      "bytes": 72,
+      "sha256": "1048e226ba4d20289edf8b1567dda7850f2dabe6820d59e0c31bf61abfaeaa16"
+    },
+    {
+      "path": "resources/r7a_mechanism_LastFM_seed0.docker_stats.csv",
+      "bytes": 3840,
+      "sha256": "cfd2904b166ee567b64c87dcfca195552de42a4a4e1c1f756e6b43d11f17dc28"
+    },
+    {
+      "path": "resources/r7b_pilot_Wikipedia_seed0_gpu0.status.txt",
+      "bytes": 72,
+      "sha256": "4a46c55a9eb0b2cdbc3da3efcad39e6fbb502a5fac94fa0afe41c8951f72a287"
+    },
+    {
+      "path": "resources/r7b_pilot_Wikipedia_seed0_gpu0.docker_stats.csv",
+      "bytes": 154,
+      "sha256": "9ffe212d20e6b0d4eb079381ba72ea10bfdb6da6291f2cec43382f070c19a7b2"
+    },
+    {
+      "path": "resources/r7b_pilot_Wikipedia_seed0_gpu0.gpu.csv",
+      "bytes": 740,
+      "sha256": "3d5422840a129808f470d87e6a2321a7be5c9196147a2591a02d892774a020ac"
+    },
+    {
+      "path": "resources/r7b_pilot_LastFM_seed0_gpu0.status.txt",
+      "bytes": 72,
+      "sha256": "4f57406138dab93b3de57d9c8eb4aca37b39ff3f0d9a5ad9b6c83e2d82ee619f"
+    },
+    {
+      "path": "resources/r7b_pilot_LastFM_seed0_gpu0.docker_stats.csv",
+      "bytes": 495,
+      "sha256": "61cd0ba40efe5923e574284336ab720871cd17bc490a55b3576479dca999197e"
+    },
+    {
+      "path": "resources/r7b_pilot_LastFM_seed0_gpu0.gpu.csv",
+      "bytes": 2539,
+      "sha256": "2c21335ec5d31b207365235d7650d75f28f51b5d74c125821235d5e83184ff36"
+    },
+    {
+      "path": "resources/r7b_fit_Wikipedia_seed0_gpu0.status.txt",
+      "bytes": 72,
+      "sha256": "56123da7e11265280664692f2793ddccc17ba50f8ae9ea1a605f96d727b4035b"
+    },
+    {
+      "path": "resources/r7b_fit_Wikipedia_seed0_gpu0.docker_stats.csv",
+      "bytes": 12314,
+      "sha256": "8fc9408d59594611a8f2d38005b50553ba8a1bc19475faffd01458cb424e9fb5"
+    },
+    {
+      "path": "resources/r7b_fit_Wikipedia_seed0_gpu0.gpu.csv",
+      "bytes": 66176,
+      "sha256": "a19c0d89bd1a9074aa51367a3a566c1c1f23844abcac8593f28195ae91a09f01"
+    },
+    {
+      "path": "resources/r7b_remaining_pipeline.status.txt",
+      "bytes": 72,
+      "sha256": "dabc06e032d846c0fdd5f97a05f3b0488cbf1d9343584b6d1d9750a0c4478417"
+    },
+    {
+      "path": "resources/r7b_remaining_pipeline_v2.status.txt",
+      "bytes": 74,
+      "sha256": "7ff19a5dab925c274412222ce6446c477f1f871244387eb99568d639602135b8"
+    },
+    {
+      "path": "resources/r7b_fit_Wikipedia_seed1_gpu0.status.txt",
+      "bytes": 72,
+      "sha256": "a6a96184a1b236540b7ac902406420cb9563bdc0ae2f10007836cd2219837355"
+    },
+    {
+      "path": "resources/r7b_fit_Wikipedia_seed1_gpu0.docker_stats.csv",
+      "bytes": 8956,
+      "sha256": "d9627ce7706e03e337740c243ac538f353941daeb347ab43c762922a350f051a"
+    },
+    {
+      "path": "resources/r7b_fit_Wikipedia_seed1_gpu0.gpu.csv",
+      "bytes": 48098,
+      "sha256": "12fbee99869069a6d2ce16e95b112be7552783ba4baa2c7a4eeaddd0e27e5b6a"
+    },
+    {
+      "path": "resources/r7b_fit_Wikipedia_seed2_gpu0.status.txt",
+      "bytes": 72,
+      "sha256": "773a870b876ea050f0867e4111faf108da9c543b5e80fe5579718906b2e3ec60"
+    },
+    {
+      "path": "resources/r7b_fit_Wikipedia_seed2_gpu0.docker_stats.csv",
+      "bytes": 15004,
+      "sha256": "9a3351dd3edc2451451ab9e4a56dc3f95b8076fb0e3ce75b2735285af5f97af9"
+    },
+    {
+      "path": "resources/r7b_fit_Wikipedia_seed2_gpu0.gpu.csv",
+      "bytes": 80569,
+      "sha256": "0669c3e302e63ee0b9172c53a59118bd2fdde072b6065f4ce42f7d8af50befde"
+    },
+    {
+      "path": "resources/r7b_fit_LastFM_seed0_gpu0.status.txt",
+      "bytes": 74,
+      "sha256": "c1ec8d3c33219c112dac1b2e753be040493d44c1489ffee4e32d19e8a98bab61"
+    },
+    {
+      "path": "resources/r7b_fit_LastFM_seed0_gpu0.docker_stats.csv",
+      "bytes": 53690,
+      "sha256": "9f29856574da8b931713f6834b1d782079ef34bf7c73cb43d5bd2644af877f42"
+    },
+    {
+      "path": "resources/r7b_fit_LastFM_seed0_gpu0.gpu.csv",
+      "bytes": 295282,
+      "sha256": "d283fee82e4f878d3b61b80408a01f7b17a69c38133f5f1f782ed14000ec7211"
+    },
+    {
+      "path": "resources/r7b_fit_LastFM_seed1_gpu0.status.txt",
+      "bytes": 72,
+      "sha256": "c73112ce3ea1cf63d9edabccae7c45070e6cb9ac172270986d48fdbca058f741"
+    },
+    {
+      "path": "resources/r7b_fit_LastFM_seed1_gpu0.docker_stats.csv",
+      "bytes": 72498,
+      "sha256": "2e69b2b16bf134ef37b6415210b47a205ce8dee740a17f2d87e478c858dd7960"
+    },
+    {
+      "path": "resources/r7b_fit_LastFM_seed1_gpu0.gpu.csv",
+      "bytes": 398234,
+      "sha256": "52df021d4c968d80437a70e4e3f4ff16bef521984406135d649161c4a4fb98ab"
+    },
+    {
+      "path": "resources/r7b_fit_LastFM_seed2_gpu0.status.txt",
+      "bytes": 72,
+      "sha256": "29c5c64258a236ed8d0454b1dec388e8bbf2816dc41164b3eb038508803db650"
+    },
+    {
+      "path": "resources/r7b_fit_LastFM_seed2_gpu0.docker_stats.csv",
+      "bytes": 49758,
+      "sha256": "cf605cc54ec425dd3ac1451a9ec51d79ef536843fc4a4c7ecf65706f57d40eb3"
+    },
+    {
+      "path": "resources/r7b_fit_LastFM_seed2_gpu0.gpu.csv",
+      "bytes": 273995,
+      "sha256": "760210c442108eed9aa5e98ba3691b1b26262094a6526cecf71ebe6bba74f954"
+    },
+    {
+      "path": "resources/r7b_score_Wikipedia_seed0_gpu0.status.txt",
+      "bytes": 72,
+      "sha256": "1d5d7ced48d781a28ecb1fc81a60f560a0049df90da81045bf82f2d53f374e24"
+    },
+    {
+      "path": "resources/r7b_score_Wikipedia_seed0_gpu0.docker_stats.csv",
+      "bytes": 297,
+      "sha256": "a17559065e2d4890be8d7c60d09e5133b2866e26614cb355626050e3f777b3d7"
+    },
+    {
+      "path": "resources/r7b_score_Wikipedia_seed0_gpu0.gpu.csv",
+      "bytes": 1499,
+      "sha256": "b62e2915ba4915f2e017e64d2179535947261358b68c788269815ae1bc819a3e"
+    },
+    {
+      "path": "resources/r7b_score_Wikipedia_seed1_gpu0.status.txt",
+      "bytes": 72,
+      "sha256": "e394fc40726e1e99322b3e6c8d297b34f92f65d35a4dc1a0cdcfb94e741fbd80"
+    },
+    {
+      "path": "resources/r7b_score_Wikipedia_seed1_gpu0.docker_stats.csv",
+      "bytes": 298,
+      "sha256": "5abb73edc145b02b072715a344d08a526d0784b80b768de5a08ceb3c56e5cce9"
+    },
+    {
+      "path": "resources/r7b_score_Wikipedia_seed1_gpu0.gpu.csv",
+      "bytes": 1497,
+      "sha256": "007ad3aa687782deb191a5d3c5d3929e214876af9e48868590138fd77a10d209"
+    },
+    {
+      "path": "resources/r7b_score_Wikipedia_seed2_gpu0.status.txt",
+      "bytes": 72,
+      "sha256": "ba6cfac60ef67a251010bf9d03a888fb8b344422f537f944b2b324311261e8de"
+    },
+    {
+      "path": "resources/r7b_score_Wikipedia_seed2_gpu0.docker_stats.csv",
+      "bytes": 249,
+      "sha256": "6655f2bab558d6b66c1c1d4f72ee23bb7768c5e08f9893d214f0190416157539"
+    },
+    {
+      "path": "resources/r7b_score_Wikipedia_seed2_gpu0.gpu.csv",
+      "bytes": 1457,
+      "sha256": "e498e0728e38182d5255a482863a3349fae8a6943d2cbfc102c67c6e56acd5e9"
+    },
+    {
+      "path": "resources/r7b_score_LastFM_seed0_gpu0.status.txt",
+      "bytes": 72,
+      "sha256": "90bf0c8134e00bb9553971799eb3169dcf4af02b5567354d3465708a14c8de89"
+    },
+    {
+      "path": "resources/r7b_score_LastFM_seed0_gpu0.docker_stats.csv",
+      "bytes": 883,
+      "sha256": "cd70c4f47c91847de2bcdaca00a70930c2b0f0d17fcc02598ad9720c1ecfe6af"
+    },
+    {
+      "path": "resources/r7b_score_LastFM_seed0_gpu0.gpu.csv",
+      "bytes": 4651,
+      "sha256": "3b23320bfcbd146b5e4d063114d1c796df6f21a90dd6eb0e143701fe41627b76"
+    },
+    {
+      "path": "resources/r7b_score_LastFM_seed1_gpu0.status.txt",
+      "bytes": 72,
+      "sha256": "fd5d975005110b0652907e3ae0b229c24bb077c76b33a627049a75c33d936d9c"
+    },
+    {
+      "path": "resources/r7b_score_LastFM_seed1_gpu0.docker_stats.csv",
+      "bytes": 883,
+      "sha256": "87456983c0aec1e31924d8a07f86b20f32d1246f914b78a2ec0f90a87368700f"
+    },
+    {
+      "path": "resources/r7b_score_LastFM_seed1_gpu0.gpu.csv",
+      "bytes": 4650,
+      "sha256": "ef1d231c6ad448233cf0a65b01133e6b2335e797658ec30a87fd4179b2481ea0"
+    },
+    {
+      "path": "resources/r7b_score_LastFM_seed2_gpu0.status.txt",
+      "bytes": 72,
+      "sha256": "a63d33902230cc7fb06cfe5aad68f704d5f31777345e157b8f859d987c552a39"
+    },
+    {
+      "path": "resources/r7b_score_LastFM_seed2_gpu0.docker_stats.csv",
+      "bytes": 886,
+      "sha256": "6ddef77a09b4c898c0514d79fe47ccdef23b65c866428daff0cb710a8f79c761"
+    },
+    {
+      "path": "resources/r7b_score_LastFM_seed2_gpu0.gpu.csv",
+      "bytes": 4652,
+      "sha256": "9cb8d66aca3e1bfeed0101082975d02dc3fc4e8e7a380b40c4c6dc2f44f4b63f"
+    },
+    {
+      "path": "resources/analyze_Wikipedia.status.txt",
+      "bytes": 72,
+      "sha256": "fd75427b8eacf5d824bd9312a79063c8e138387f3394802ab20e546957357f6b"
+    },
+    {
+      "path": "resources/analyze_LastFM.status.txt",
+      "bytes": 72,
+      "sha256": "35b04ab6a5987dc74b7a1f5924c6fa42c14215530061c2a2773b0e5020759aa9"
+    },
+    {
+      "path": "resources/combine_all.status.txt",
+      "bytes": 72,
+      "sha256": "9fcdf1e085b428c2f0c85c5ed6913774bd2845bbf6ad0c6e0aed5271ea593f90"
+    },
+    {
+      "path": "results/mechanism_gate.json",
+      "bytes": 2732,
+      "sha256": "a9f85e1700e54200063d86bd623b9ffa6aa87354db60e17ec470bffea312ec4d"
+    },
+    {
+      "path": "results/test_release.json",
+      "bytes": 813,
+      "sha256": "28c8aedbc85a4c5998386ee7c00c3e26b2cad9ed8aa2dd7757db455d26f7ecd1"
+    },
+    {
+      "path": "results/combined.json",
+      "bytes": 25422,
+      "sha256": "32e7eb55e7f5e7e380dc9607cf1710e774cb6f3a2e57e7773f36ab7eecbf60f1"
+    },
+    {
+      "path": "results/Wikipedia/contract.json",
+      "bytes": 2026,
+      "sha256": "31e8055d32c144709b6b40c7f84243f1297b2e9c090e049e422db6c91c1fcbf2"
+    },
+    {
+      "path": "results/Wikipedia/validation_lock.json",
+      "bytes": 1301,
+      "sha256": "504659b0b18e1b56b78d4b0fe5e1eb17678410d2a35d4d0636b509d58937bde6"
+    },
+    {
+      "path": "results/Wikipedia/statistics.json",
+      "bytes": 94282,
+      "sha256": "c2c87f82ea4b0a109c1ce8085b7a29a66060a57132d2727f32a0149f972d50ea"
+    },
+    {
+      "path": "results/Wikipedia/pilot/pilot.json",
+      "bytes": 2733,
+      "sha256": "b6975ce3e6d34b3a02d2e4859145f879a582dfbe7b0baba2a2a089d8e06e308d"
+    },
+    {
+      "path": "results/Wikipedia/cp_tam/seed0/best_validation.json",
+      "bytes": 431,
+      "sha256": "36edc78c4830862952f46eed8006f8db40f72add9877e1dc54824dc47f2a5b81"
+    },
+    {
+      "path": "results/Wikipedia/cp_tam/seed0/fit_receipt.json",
+      "bytes": 26910,
+      "sha256": "ff03c5be4f3202de02bc69df522fc304fe3114a6e500389c941fb0ba9615cff3"
+    },
+    {
+      "path": "results/Wikipedia/cp_tam/seed0/score_claim.json",
+      "bytes": 140,
+      "sha256": "5afff86cd872bbc7093bfb115172c2ce39221fb96e01cdf3f0c27775eb45fd43"
+    },
+    {
+      "path": "results/Wikipedia/cp_tam/seed0/test_receipt.json",
+      "bytes": 518,
+      "sha256": "347f17c8dc15a392cc3630544ea8d27c841b41b7efa4b8693da91d5f719e8f19"
+    },
+    {
+      "path": "results/Wikipedia/cp_tam/seed1/best_validation.json",
+      "bytes": 433,
+      "sha256": "a7af1fd5f3e2e2750c0bca3521ba76e10499d44e1545b7c3725e81943cc8be3d"
+    },
+    {
+      "path": "results/Wikipedia/cp_tam/seed1/fit_receipt.json",
+      "bytes": 20197,
+      "sha256": "cc709bc2657117bec2bcdd6fe1eaa10cf1cea1e83f7f32671e60a750a05386d7"
+    },
+    {
+      "path": "results/Wikipedia/cp_tam/seed1/score_claim.json",
+      "bytes": 140,
+      "sha256": "9ab1a4d2ad9ffa11b20eb8ab4f07fa8e35c602b017d11627e5162ecd01f5b801"
+    },
+    {
+      "path": "results/Wikipedia/cp_tam/seed1/test_receipt.json",
+      "bytes": 518,
+      "sha256": "91f9ea111b08bf07a4c1e94c31684b969d695653330787ddb8cebf040539f97c"
+    },
+    {
+      "path": "results/Wikipedia/cp_tam/seed2/best_validation.json",
+      "bytes": 433,
+      "sha256": "f442185d27d4c959ba12cb5b48816028cee79d08b63cff8b04a82be505570e41"
+    },
+    {
+      "path": "results/Wikipedia/cp_tam/seed2/fit_receipt.json",
+      "bytes": 32525,
+      "sha256": "d52ad1792f51e8d706541cb61a027dceae6b3df07b8e1a040d94fea7eac42e61"
+    },
+    {
+      "path": "results/Wikipedia/cp_tam/seed2/score_claim.json",
+      "bytes": 140,
+      "sha256": "e4831782439005f075525840eed724ada08dca38acccca3e3f3541b6a42b7b73"
+    },
+    {
+      "path": "results/Wikipedia/cp_tam/seed2/test_receipt.json",
+      "bytes": 518,
+      "sha256": "45013360fcc64b2192eae6fb9057db35d828bdf447c29ff56e4b61432c9de23e"
+    },
+    {
+      "path": "results/mechanism/Wikipedia_seed0.json",
+      "bytes": 1613,
+      "sha256": "8eed28c21c142ed08a0a39976ffa6f2ea1780621e3111746392a400a91795fa1"
+    },
+    {
+      "path": "results/mechanism/Wikipedia_seed0_binding.json",
+      "bytes": 1415,
+      "sha256": "0f63848db3e17e9c746440f2ef65ad572d2133ed89357a7428f332de9eaa5eb6"
+    },
+    {
+      "path": "results/mechanism/Wikipedia_seed2.json",
+      "bytes": 1613,
+      "sha256": "797de0dd125d7468e44d6dfc244d123425508494a14d3cb82ce469ec0011168c"
+    },
+    {
+      "path": "results/mechanism/Wikipedia_seed2_binding.json",
+      "bytes": 1415,
+      "sha256": "e523b9d74608f446e44a9da058759d0a25c73521c3d2a0950dc8abb8f2ccd173"
+    },
+    {
+      "path": "results/mechanism/Wikipedia_seed1.json",
+      "bytes": 1611,
+      "sha256": "6f8bbfcb16c4bfd7ff7324a820ea53dd6d9172a218e7e47c0c3f52f64eccf887"
+    },
+    {
+      "path": "results/mechanism/Wikipedia_seed1_binding.json",
+      "bytes": 1415,
+      "sha256": "9df91111d922aadbc17a0613d6b86c0a847c58240e49c3c443982ca951c268d6"
+    },
+    {
+      "path": "results/mechanism/LastFM_seed1.json",
+      "bytes": 1613,
+      "sha256": "f6f42e93fda668f4e551383bcc1277953e355ac000d5789040dd6bbc6de1d244"
+    },
+    {
+      "path": "results/mechanism/LastFM_seed1_binding.json",
+      "bytes": 1415,
+      "sha256": "4aa51b5ec196c2d15df1bec91c75a83caa13d70c628ea51aebb092534caf430c"
+    },
+    {
+      "path": "results/mechanism/LastFM_seed0.json",
+      "bytes": 1611,
+      "sha256": "b5226572ade59df1870440f4240e06490b4ae86d63e0c9551858fcff73f8f026"
+    },
+    {
+      "path": "results/mechanism/LastFM_seed0_binding.json",
+      "bytes": 1415,
+      "sha256": "2414ebd707319a540314adb55b3303a96e3db36caf02748a3fca924c4a1cf2d5"
+    },
+    {
+      "path": "results/mechanism/LastFM_seed2.json",
+      "bytes": 1607,
+      "sha256": "d22173548b1e9b6c7cb6e50715dd016df30da16fce0aa14b7ccb7f95413d67e6"
+    },
+    {
+      "path": "results/mechanism/LastFM_seed2_binding.json",
+      "bytes": 1415,
+      "sha256": "ea373d52cd7248867dd962798cd8dae0b16a269ea94df82bbb29c6d3d41a4be8"
+    },
+    {
+      "path": "results/LastFM/contract.json",
+      "bytes": 2023,
+      "sha256": "1291dbcc8e0175ff97ca1ce8bfe92ec0d7b5c84496f2daa265432f3461954e1a"
+    },
+    {
+      "path": "results/LastFM/validation_lock.json",
+      "bytes": 1296,
+      "sha256": "2abc7715557cb18fbe91e52d53720b3b000fcf2637d675b266be1079b53311e6"
+    },
+    {
+      "path": "results/LastFM/statistics.json",
+      "bytes": 75375,
+      "sha256": "72d87f7cec456996ea29c79e86445e9ddfbb886e5fe2236bc5278b1fe02e6459"
+    },
+    {
+      "path": "results/LastFM/pilot/pilot.json",
+      "bytes": 2736,
+      "sha256": "d62f56836d9a2c62fcb8b34cbf1554a856a6e0dafd1000aa5d5ef7202df92a97"
+    },
+    {
+      "path": "results/LastFM/cp_tam/seed0/best_validation.json",
+      "bytes": 430,
+      "sha256": "cc74e1431d36eaaf4126ad86d5b2d7efed1a38b22cd905a68a9ab8627277e7a0"
+    },
+    {
+      "path": "results/LastFM/cp_tam/seed0/fit_receipt.json",
+      "bytes": 19067,
+      "sha256": "8318174890a1e689c5ad1c6f95a6aa0fba89c6232f8dfc27b6477bc3575460e2"
+    },
+    {
+      "path": "results/LastFM/cp_tam/seed0/score_claim.json",
+      "bytes": 140,
+      "sha256": "12264930ecf8569fe1fc53f074518a5fa4b7e457743709ba6870863260315614"
+    },
+    {
+      "path": "results/LastFM/cp_tam/seed0/test_receipt.json",
+      "bytes": 515,
+      "sha256": "6edc76709a5e6fd8e8def316fee151270ee032e9d054ccad28e55da1b672ebc4"
+    },
+    {
+      "path": "results/LastFM/cp_tam/seed1/best_validation.json",
+      "bytes": 433,
+      "sha256": "5c170076bd550d7ee1108a14740cfa7c296b432bd514efe2c94f1e04c7a49406"
+    },
+    {
+      "path": "results/LastFM/cp_tam/seed1/fit_receipt.json",
+      "bytes": 25794,
+      "sha256": "57ca90133bcc7ac71529aeae13f9aaa1e719e5dc2c3b7d90e011c8e08d580bce"
+    },
+    {
+      "path": "results/LastFM/cp_tam/seed1/score_claim.json",
+      "bytes": 140,
+      "sha256": "e47c5befbf8f81b3180d84a20fabb71721b458672ccbf1e88caede788a13f6ff"
+    },
+    {
+      "path": "results/LastFM/cp_tam/seed1/test_receipt.json",
+      "bytes": 515,
+      "sha256": "f9ec9660282f4daeca5b4f58a7ef37df57a5f8483e38c2776c330909f83b8eed"
+    },
+    {
+      "path": "results/LastFM/cp_tam/seed2/best_validation.json",
+      "bytes": 430,
+      "sha256": "6bab4331e44f16dad9cb36304513b669f0f5280ed4038fc10ee9cda12868c829"
+    },
+    {
+      "path": "results/LastFM/cp_tam/seed2/fit_receipt.json",
+      "bytes": 17948,
+      "sha256": "4f809e1a2e9cff6d88be1bbca7223c575d121f3590a76c2d1dc4519dda421365"
+    },
+    {
+      "path": "results/LastFM/cp_tam/seed2/score_claim.json",
+      "bytes": 140,
+      "sha256": "ff95c19c6ecde231c31f453a6b788ba58ca78bea6be52546ccbee0377d3dcc1a"
+    },
+    {
+      "path": "results/LastFM/cp_tam/seed2/test_receipt.json",
+      "bytes": 515,
+      "sha256": "c0ba0a1a17016de0924b320c0d9fc099fa20047468f04c6466d5542ce022a3c8"
+    },
+    {
+      "path": "reports/R7_CP_TAM_Final_Report_CN.md",
+      "bytes": 8236,
+      "sha256": "f72cfab9fa5acc50ca59362b3fd74b09f40a0e874801980ae22f0732643d8e36"
+    }
+  ]
+}

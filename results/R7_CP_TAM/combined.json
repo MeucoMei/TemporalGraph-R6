@@ -1,0 +1,1003 @@
+{
+  "status": "NOT_SUPPORTED",
+  "supported_endpoints": 0,
+  "holm_family": 12,
+  "independent_confirmation": false,
+  "release_sha256": "28c8aedbc85a4c5998386ee7c00c3e26b2cad9ed8aa2dd7757db455d26f7ecd1",
+  "contrasts": [
+    {
+      "dataset": "Wikipedia",
+      "contrast": "CP-TAM - static_degree",
+      "endpoint": "difficult",
+      "effect": -0.0009620017110136056,
+      "source_ci": [
+        -0.00881203618371466,
+        0.0066387607097795325
+      ],
+      "crossed_ci": [
+        -0.019775217792311315,
+        0.01947795648810464
+      ],
+      "seed_effects": [
+        -0.01880060891801411,
+        -0.0020377964236111767,
+        0.017952400208584466
+      ],
+      "seed_t_ci": [
+        -0.04667040026851898,
+        0.044746396846491766
+      ],
+      "positive_seeds": 1,
+      "p_source": 0.8194361127774445,
+      "queries": 1632,
+      "source_clusters": 923,
+      "p_holm": 1.0,
+      "supported": false
+    },
+    {
+      "dataset": "Wikipedia",
+      "contrast": "CP-TAM - static_degree",
+      "endpoint": "ordinary_margin_2pct",
+      "effect": -0.005118525438070863,
+      "source_ci": [
+        -0.013227360723482148,
+        0.0027559018830303123
+      ],
+      "crossed_ci": [
+        -0.021297203781966628,
+        0.012616006773725236
+      ],
+      "seed_effects": [
+        -0.016779635486250104,
+        -0.009851048733076946,
+        0.01127510790511446
+      ],
+      "seed_t_ci": [
+        -0.041421352168771665,
+        0.03118430129262994
+      ],
+      "positive_seeds": 1,
+      "p_source": 0.20815836832633472,
+      "queries": 1632,
+      "source_clusters": 923,
+      "p_holm": 1.0,
+      "supported": false
+    },
+    {
+      "dataset": "Wikipedia",
+      "contrast": "CP-TAM - fixed_50pct",
+      "endpoint": "difficult",
+      "effect": -0.008963497372483892,
+      "source_ci": [
+        -0.016839215394392495,
+        -0.0015007070764876383
+      ],
+      "crossed_ci": [
+        -0.02566474861214135,
+        0.008174254348715958
+      ],
+      "seed_effects": [
+        -0.018132945817774245,
+        -0.01680058790847889,
+        0.008043041608801461
+      ],
+      "seed_t_ci": [
+        -0.04558752058373421,
+        0.02766052583876643
+      ],
+      "positive_seeds": 1,
+      "p_source": 0.01979604079184163,
+      "queries": 1632,
+      "source_clusters": 923,
+      "p_holm": 0.13857228554289142,
+      "supported": false
+    },
+    {
+      "dataset": "Wikipedia",
+      "contrast": "CP-TAM - fixed_50pct",
+      "endpoint": "ordinary_margin_2pct",
+      "effect": -0.0017795817836503333,
+      "source_ci": [
+        -0.009762933406769316,
+        0.0062260964766906865
+      ],
+      "crossed_ci": [
+        -0.02254064174417168,
+        0.019688322177949753
+      ],
+      "seed_effects": [
+        -0.007036184913269492,
+        -0.018635494110107852,
+        0.02033293367242634
+      ],
+      "seed_t_ci": [
+        -0.051484595014410606,
+        0.04792543144710994
+      ],
+      "positive_seeds": 1,
+      "p_source": 0.6640671865626875,
+      "queries": 1632,
+      "source_clusters": 923,
+      "p_holm": 1.0,
+      "supported": false
+    },
+    {
+      "dataset": "Wikipedia",
+      "contrast": "CP-TAM - rpns50_pool",
+      "endpoint": "difficult",
+      "effect": -0.0005988515881904723,
+      "source_ci": [
+        -0.008161756201298422,
+        0.006677537376072905
+      ],
+      "crossed_ci": [
+        -0.016201352393522488,
+        0.01511198692912202
+      ],
+      "seed_effects": [
+        -0.013090758041859584,
+        0.013926846342274538,
+        -0.0026326430649863714
+      ],
+      "seed_t_ci": [
+        -0.03444060960779738,
+        0.03324290643141643
+      ],
+      "positive_seeds": 1,
+      "p_source": 0.8666266746650669,
+      "queries": 1632,
+      "source_clusters": 923,
+      "p_holm": 1.0,
+      "supported": false
+    },
+    {
+      "dataset": "Wikipedia",
+      "contrast": "CP-TAM - rpns50_pool",
+      "endpoint": "ordinary_margin_2pct",
+      "effect": 0.0028949410693425793,
+      "source_ci": [
+        -0.005360408038149728,
+        0.011319099760312007
+      ],
+      "crossed_ci": [
+        -0.012933691312904587,
+        0.01995294720418989
+      ],
+      "seed_effects": [
+        -0.005955538774946152,
+        0.01912289847409734,
+        -0.004482536491123448
+      ],
+      "seed_t_ci": [
+        -0.032064598675663074,
+        0.03785448081434823
+      ],
+      "positive_seeds": 1,
+      "p_source": 0.5070985802839432,
+      "queries": 1632,
+      "source_clusters": 923,
+      "p_holm": 1.0,
+      "supported": false
+    },
+    {
+      "dataset": "LastFM",
+      "contrast": "CP-TAM - static_degree",
+      "endpoint": "difficult",
+      "effect": -0.001677483334497426,
+      "source_ci": [
+        -0.004751720256414737,
+        0.0013023921117415501
+      ],
+      "crossed_ci": [
+        -0.055428457002520734,
+        0.03320124949200529
+      ],
+      "seed_effects": [
+        0.03411513545777167,
+        0.01752563352197081,
+        -0.056673218983234755
+      ],
+      "seed_t_ci": [
+        -0.12177214660732551,
+        0.11841717993833066
+      ],
+      "positive_seeds": 2,
+      "p_source": 0.27394521095780844,
+      "queries": 18000,
+      "source_clusters": 698,
+      "p_holm": 1.0,
+      "supported": false
+    },
+    {
+      "dataset": "LastFM",
+      "contrast": "CP-TAM - static_degree",
+      "endpoint": "ordinary_margin_2pct",
+      "effect": 0.0039056692732709346,
+      "source_ci": [
+        0.000737731177091787,
+        0.006922600613039753
+      ],
+      "crossed_ci": [
+        -0.05507177154157178,
+        0.04610618765063406
+      ],
+      "seed_effects": [
+        0.047597110256270364,
+        0.020126726716340686,
+        -0.05600682915279824
+      ],
+      "seed_t_ci": [
+        -0.12942534224151947,
+        0.13723668078806134
+      ],
+      "positive_seeds": 2,
+      "p_source": 0.011597680463907219,
+      "queries": 18000,
+      "source_clusters": 698,
+      "p_holm": 0.09278144371125775,
+      "supported": false
+    },
+    {
+      "dataset": "LastFM",
+      "contrast": "CP-TAM - fixed_50pct",
+      "endpoint": "difficult",
+      "effect": -0.008521849255477268,
+      "source_ci": [
+        -0.012057369387662407,
+        -0.005062521415024818
+      ],
+      "crossed_ci": [
+        -0.028426557836132117,
+        0.007357089397163932
+      ],
+      "seed_effects": [
+        0.007199690443271896,
+        -0.003409914316691001,
+        -0.02935532389301269
+      ],
+      "seed_t_ci": [
+        -0.05523857882257723,
+        0.03819488031162269
+      ],
+      "positive_seeds": 1,
+      "p_source": 0.0001999600079984003,
+      "queries": 18000,
+      "source_clusters": 698,
+      "p_holm": 0.0023995200959808036,
+      "supported": false
+    },
+    {
+      "dataset": "LastFM",
+      "contrast": "CP-TAM - fixed_50pct",
+      "endpoint": "ordinary_margin_2pct",
+      "effect": -0.009467814826767654,
+      "source_ci": [
+        -0.013098354889240384,
+        -0.005861550282322376
+      ],
+      "crossed_ci": [
+        -0.03116733716200848,
+        0.008955166774512567
+      ],
+      "seed_effects": [
+        0.00919976534673248,
+        -0.0055786217937274195,
+        -0.03202458803330803
+      ],
+      "seed_t_ci": [
+        -0.06135039697364767,
+        0.042414767320112366
+      ],
+      "positive_seeds": 1,
+      "p_source": 0.0001999600079984003,
+      "queries": 18000,
+      "source_clusters": 698,
+      "p_holm": 0.0023995200959808036,
+      "supported": false
+    },
+    {
+      "dataset": "LastFM",
+      "contrast": "CP-TAM - rpns50_pool",
+      "endpoint": "difficult",
+      "effect": -0.013078513866265188,
+      "source_ci": [
+        -0.017308962368309182,
+        -0.008967722995257943
+      ],
+      "crossed_ci": [
+        -0.027573702575390234,
+        0.005988768239431816
+      ],
+      "seed_effects": [
+        0.007959388585263844,
+        -0.022395897653665543,
+        -0.024799032530393873
+      ],
+      "seed_t_ci": [
+        -0.0584362270722045,
+        0.03227919933967413
+      ],
+      "positive_seeds": 1,
+      "p_source": 0.0001999600079984003,
+      "queries": 18000,
+      "source_clusters": 698,
+      "p_holm": 0.0023995200959808036,
+      "supported": false
+    },
+    {
+      "dataset": "LastFM",
+      "contrast": "CP-TAM - rpns50_pool",
+      "endpoint": "ordinary_margin_2pct",
+      "effect": -0.010430885814789648,
+      "source_ci": [
+        -0.014659816926261886,
+        -0.006192628425447186
+      ],
+      "crossed_ci": [
+        -0.027030723626312644,
+        0.012901052656404767
+      ],
+      "seed_effects": [
+        0.014501286808311855,
+        -0.02159474980647527,
+        -0.024199194446205528
+      ],
+      "seed_t_ci": [
+        -0.06416558710121124,
+        0.043303815471631944
+      ],
+      "positive_seeds": 1,
+      "p_source": 0.0001999600079984003,
+      "queries": 18000,
+      "source_clusters": 698,
+      "p_holm": 0.0023995200959808036,
+      "supported": false
+    }
+  ],
+  "metrics": [
+    {
+      "dataset": "Wikipedia",
+      "method": "cp_tam",
+      "seed": 0,
+      "candidate": "ordinary",
+      "mrr": 0.22068301166158122,
+      "hits1": 0.11642156862745098,
+      "hits3": 0.22426470588235295,
+      "hits10": 0.4430147058823529
+    },
+    {
+      "dataset": "Wikipedia",
+      "method": "cp_tam",
+      "seed": 0,
+      "candidate": "difficult",
+      "mrr": 0.2036958444501871,
+      "hits1": 0.10294117647058823,
+      "hits3": 0.20526960784313725,
+      "hits10": 0.40808823529411764
+    },
+    {
+      "dataset": "Wikipedia",
+      "method": "cp_tam",
+      "seed": 1,
+      "candidate": "ordinary",
+      "mrr": 0.21869484003335363,
+      "hits1": 0.11887254901960784,
+      "hits3": 0.21875,
+      "hits10": 0.43443627450980393
+    },
+    {
+      "dataset": "Wikipedia",
+      "method": "cp_tam",
+      "seed": 1,
+      "candidate": "difficult",
+      "mrr": 0.20441125617018857,
+      "hits1": 0.1096813725490196,
+      "hits3": 0.20649509803921567,
+      "hits10": 0.3915441176470588
+    },
+    {
+      "dataset": "Wikipedia",
+      "method": "cp_tam",
+      "seed": 2,
+      "candidate": "ordinary",
+      "mrr": 0.22859183697007385,
+      "hits1": 0.12071078431372549,
+      "hits3": 0.24387254901960784,
+      "hits10": 0.4381127450980392
+    },
+    {
+      "dataset": "Wikipedia",
+      "method": "cp_tam",
+      "seed": 2,
+      "candidate": "difficult",
+      "mrr": 0.21470021545836923,
+      "hits1": 0.11274509803921569,
+      "hits3": 0.23039215686274508,
+      "hits10": 0.41605392156862747
+    },
+    {
+      "dataset": "Wikipedia",
+      "method": "static_degree",
+      "seed": 0,
+      "candidate": "ordinary",
+      "mrr": 0.24230882362023604,
+      "hits1": 0.1256127450980392,
+      "hits3": 0.27205882352941174,
+      "hits10": 0.4840686274509804
+    },
+    {
+      "dataset": "Wikipedia",
+      "method": "static_degree",
+      "seed": 0,
+      "candidate": "difficult",
+      "mrr": 0.22249645336820123,
+      "hits1": 0.11458333333333333,
+      "hits3": 0.23958333333333334,
+      "hits10": 0.4417892156862745
+    },
+    {
+      "dataset": "Wikipedia",
+      "method": "static_degree",
+      "seed": 1,
+      "candidate": "ordinary",
+      "mrr": 0.23321009057799036,
+      "hits1": 0.12745098039215685,
+      "hits3": 0.2512254901960784,
+      "hits10": 0.4417892156862745
+    },
+    {
+      "dataset": "Wikipedia",
+      "method": "static_degree",
+      "seed": 1,
+      "candidate": "difficult",
+      "mrr": 0.20644905259379973,
+      "hits1": 0.10355392156862746,
+      "hits3": 0.2193627450980392,
+      "hits10": 0.41911764705882354
+    },
+    {
+      "dataset": "Wikipedia",
+      "method": "static_degree",
+      "seed": 2,
+      "candidate": "ordinary",
+      "mrr": 0.22175176435199934,
+      "hits1": 0.12316176470588236,
+      "hits3": 0.2267156862745098,
+      "hits10": 0.41482843137254904
+    },
+    {
+      "dataset": "Wikipedia",
+      "method": "static_degree",
+      "seed": 2,
+      "candidate": "difficult",
+      "mrr": 0.19674781524978477,
+      "hits1": 0.10049019607843138,
+      "hits3": 0.19607843137254902,
+      "hits10": 0.38296568627450983
+    },
+    {
+      "dataset": "Wikipedia",
+      "method": "fixed_50pct",
+      "seed": 0,
+      "candidate": "ordinary",
+      "mrr": 0.23236652711719458,
+      "hits1": 0.125,
+      "hits3": 0.24693627450980393,
+      "hits10": 0.4534313725490196
+    },
+    {
+      "dataset": "Wikipedia",
+      "method": "fixed_50pct",
+      "seed": 0,
+      "candidate": "difficult",
+      "mrr": 0.22182879026796137,
+      "hits1": 0.12254901960784313,
+      "hits3": 0.23223039215686275,
+      "hits10": 0.41544117647058826
+    },
+    {
+      "dataset": "Wikipedia",
+      "method": "fixed_50pct",
+      "seed": 1,
+      "candidate": "ordinary",
+      "mrr": 0.2421738103504709,
+      "hits1": 0.13602941176470587,
+      "hits3": 0.2616421568627451,
+      "hits10": 0.4540441176470588
+    },
+    {
+      "dataset": "Wikipedia",
+      "method": "fixed_50pct",
+      "seed": 1,
+      "candidate": "difficult",
+      "mrr": 0.22121184407866745,
+      "hits1": 0.11887254901960784,
+      "hits3": 0.23590686274509803,
+      "hits10": 0.4221813725490196
+    },
+    {
+      "dataset": "Wikipedia",
+      "method": "fixed_50pct",
+      "seed": 2,
+      "candidate": "ordinary",
+      "mrr": 0.21250908499759946,
+      "hits1": 0.10294117647058823,
+      "hits3": 0.2261029411764706,
+      "hits10": 0.43075980392156865
+    },
+    {
+      "dataset": "Wikipedia",
+      "method": "fixed_50pct",
+      "seed": 2,
+      "candidate": "difficult",
+      "mrr": 0.20665717384956778,
+      "hits1": 0.10477941176470588,
+      "hits3": 0.2181372549019608,
+      "hits10": 0.4099264705882353
+    },
+    {
+      "dataset": "Wikipedia",
+      "method": "rpns50_pool",
+      "seed": 0,
+      "candidate": "ordinary",
+      "mrr": 0.23126382697604836,
+      "hits1": 0.12806372549019607,
+      "hits3": 0.2340686274509804,
+      "hits10": 0.4650735294117647
+    },
+    {
+      "dataset": "Wikipedia",
+      "method": "rpns50_pool",
+      "seed": 0,
+      "candidate": "difficult",
+      "mrr": 0.21678660249204668,
+      "hits1": 0.12009803921568628,
+      "hits3": 0.21875,
+      "hits10": 0.4172794117647059
+    },
+    {
+      "dataset": "Wikipedia",
+      "method": "rpns50_pool",
+      "seed": 1,
+      "candidate": "ordinary",
+      "mrr": 0.2036448383257717,
+      "hits1": 0.10784313725490197,
+      "hits3": 0.21262254901960784,
+      "hits10": 0.39705882352941174
+    },
+    {
+      "dataset": "Wikipedia",
+      "method": "rpns50_pool",
+      "seed": 1,
+      "candidate": "difficult",
+      "mrr": 0.190484409827914,
+      "hits1": 0.09191176470588236,
+      "hits3": 0.19791666666666666,
+      "hits10": 0.3805147058823529
+    },
+    {
+      "dataset": "Wikipedia",
+      "method": "rpns50_pool",
+      "seed": 2,
+      "candidate": "ordinary",
+      "mrr": 0.2378309933277523,
+      "hits1": 0.13174019607843138,
+      "hits3": 0.2506127450980392,
+      "hits10": 0.4534313725490196
+    },
+    {
+      "dataset": "Wikipedia",
+      "method": "rpns50_pool",
+      "seed": 2,
+      "candidate": "difficult",
+      "mrr": 0.21733285852335563,
+      "hits1": 0.11458333333333333,
+      "hits3": 0.23284313725490197,
+      "hits10": 0.41299019607843135
+    },
+    {
+      "dataset": "LastFM",
+      "method": "cp_tam",
+      "seed": 0,
+      "candidate": "ordinary",
+      "mrr": 0.13581021895909343,
+      "hits1": 0.05238888888888889,
+      "hits3": 0.12855555555555556,
+      "hits10": 0.2970555555555556
+    },
+    {
+      "dataset": "LastFM",
+      "method": "cp_tam",
+      "seed": 0,
+      "candidate": "difficult",
+      "mrr": 0.12432882743374751,
+      "hits1": 0.046,
+      "hits3": 0.11355555555555556,
+      "hits10": 0.27244444444444443
+    },
+    {
+      "dataset": "LastFM",
+      "method": "cp_tam",
+      "seed": 1,
+      "candidate": "ordinary",
+      "mrr": 0.13082625617899582,
+      "hits1": 0.050444444444444445,
+      "hits3": 0.12361111111111112,
+      "hits10": 0.285
+    },
+    {
+      "dataset": "LastFM",
+      "method": "cp_tam",
+      "seed": 1,
+      "candidate": "difficult",
+      "mrr": 0.12156032750492907,
+      "hits1": 0.04427777777777778,
+      "hits3": 0.11338888888888889,
+      "hits10": 0.2663888888888889
+    },
+    {
+      "dataset": "LastFM",
+      "method": "cp_tam",
+      "seed": 2,
+      "candidate": "ordinary",
+      "mrr": 0.09004648555675884,
+      "hits1": 0.024722222222222222,
+      "hits3": 0.07183333333333333,
+      "hits10": 0.2015
+    },
+    {
+      "dataset": "LastFM",
+      "method": "cp_tam",
+      "seed": 2,
+      "candidate": "difficult",
+      "mrr": 0.08224023641144733,
+      "hits1": 0.021055555555555557,
+      "hits3": 0.06094444444444445,
+      "hits10": 0.18522222222222223
+    },
+    {
+      "dataset": "LastFM",
+      "method": "static_degree",
+      "seed": 0,
+      "candidate": "ordinary",
+      "mrr": 0.09001337622737049,
+      "hits1": 0.0235,
+      "hits3": 0.07111111111111111,
+      "hits10": 0.21
+    },
+    {
+      "dataset": "LastFM",
+      "method": "static_degree",
+      "seed": 0,
+      "candidate": "difficult",
+      "mrr": 0.09021369197597584,
+      "hits1": 0.026722222222222224,
+      "hits3": 0.07272222222222222,
+      "hits10": 0.20055555555555554
+    },
+    {
+      "dataset": "LastFM",
+      "method": "static_degree",
+      "seed": 1,
+      "candidate": "ordinary",
+      "mrr": 0.11295870353332157,
+      "hits1": 0.041277777777777774,
+      "hits3": 0.09883333333333333,
+      "hits10": 0.2411111111111111
+    },
+    {
+      "dataset": "LastFM",
+      "method": "static_degree",
+      "seed": 1,
+      "candidate": "difficult",
+      "mrr": 0.10403469398295828,
+      "hits1": 0.035055555555555555,
+      "hits3": 0.08888888888888889,
+      "hits10": 0.22527777777777777
+    },
+    {
+      "dataset": "LastFM",
+      "method": "static_degree",
+      "seed": 2,
+      "candidate": "ordinary",
+      "mrr": 0.14903399460158887,
+      "hits1": 0.06072222222222222,
+      "hits3": 0.1461111111111111,
+      "hits10": 0.31822222222222224
+    },
+    {
+      "dataset": "LastFM",
+      "method": "static_degree",
+      "seed": 2,
+      "candidate": "difficult",
+      "mrr": 0.13891345539468208,
+      "hits1": 0.05583333333333333,
+      "hits3": 0.13255555555555557,
+      "hits10": 0.29794444444444446
+    },
+    {
+      "dataset": "LastFM",
+      "method": "fixed_50pct",
+      "seed": 0,
+      "candidate": "ordinary",
+      "mrr": 0.1291943404207765,
+      "hits1": 0.051555555555555556,
+      "hits3": 0.11966666666666667,
+      "hits10": 0.27394444444444443
+    },
+    {
+      "dataset": "LastFM",
+      "method": "fixed_50pct",
+      "seed": 0,
+      "candidate": "difficult",
+      "mrr": 0.1171291369904756,
+      "hits1": 0.044333333333333336,
+      "hits3": 0.10722222222222222,
+      "hits10": 0.24755555555555556
+    },
+    {
+      "dataset": "LastFM",
+      "method": "fixed_50pct",
+      "seed": 1,
+      "candidate": "ordinary",
+      "mrr": 0.13918865099257477,
+      "hits1": 0.05455555555555556,
+      "hits3": 0.13422222222222221,
+      "hits10": 0.30522222222222223
+    },
+    {
+      "dataset": "LastFM",
+      "method": "fixed_50pct",
+      "seed": 1,
+      "candidate": "difficult",
+      "mrr": 0.12497024182162009,
+      "hits1": 0.04533333333333334,
+      "hits3": 0.11611111111111111,
+      "hits10": 0.2778888888888889
+    },
+    {
+      "dataset": "LastFM",
+      "method": "fixed_50pct",
+      "seed": 2,
+      "candidate": "ordinary",
+      "mrr": 0.12456231998986417,
+      "hits1": 0.047,
+      "hits3": 0.11644444444444445,
+      "hits10": 0.2673333333333333
+    },
+    {
+      "dataset": "LastFM",
+      "method": "fixed_50pct",
+      "seed": 2,
+      "candidate": "difficult",
+      "mrr": 0.11159556030446004,
+      "hits1": 0.03916666666666667,
+      "hits3": 0.09638888888888889,
+      "hits10": 0.24805555555555556
+    },
+    {
+      "dataset": "LastFM",
+      "method": "rpns50_pool",
+      "seed": 0,
+      "candidate": "ordinary",
+      "mrr": 0.12378462464365468,
+      "hits1": 0.041666666666666664,
+      "hits3": 0.11177777777777778,
+      "hits10": 0.2851111111111111
+    },
+    {
+      "dataset": "LastFM",
+      "method": "rpns50_pool",
+      "seed": 0,
+      "candidate": "difficult",
+      "mrr": 0.11636943884848365,
+      "hits1": 0.03905555555555556,
+      "hits3": 0.10233333333333333,
+      "hits10": 0.2647777777777778
+    },
+    {
+      "dataset": "LastFM",
+      "method": "rpns50_pool",
+      "seed": 1,
+      "candidate": "ordinary",
+      "mrr": 0.15553163876068477,
+      "hits1": 0.06416666666666666,
+      "hits3": 0.15055555555555555,
+      "hits10": 0.3406666666666667
+    },
+    {
+      "dataset": "LastFM",
+      "method": "rpns50_pool",
+      "seed": 1,
+      "candidate": "difficult",
+      "mrr": 0.1439562251585946,
+      "hits1": 0.05527777777777778,
+      "hits3": 0.13894444444444445,
+      "hits10": 0.32283333333333336
+    },
+    {
+      "dataset": "LastFM",
+      "method": "rpns50_pool",
+      "seed": 2,
+      "candidate": "ordinary",
+      "mrr": 0.11657722449282078,
+      "hits1": 0.04138888888888889,
+      "hits3": 0.10316666666666667,
+      "hits10": 0.25733333333333336
+    },
+    {
+      "dataset": "LastFM",
+      "method": "rpns50_pool",
+      "seed": 2,
+      "candidate": "difficult",
+      "mrr": 0.1070392689418412,
+      "hits1": 0.03666666666666667,
+      "hits3": 0.08955555555555555,
+      "hits10": 0.2368888888888889
+    }
+  ],
+  "ordinary_raw_differences": [
+    {
+      "dataset": "Wikipedia",
+      "contrast": "CP-TAM - static_degree",
+      "endpoint": "ordinary",
+      "effect": -0.009766996628405704,
+      "source_ci": [
+        -0.017994498545632103,
+        -0.0017366587692162836
+      ],
+      "crossed_ci": [
+        -0.026255076546450182,
+        0.00814072192315975
+      ],
+      "seed_effects": [
+        -0.021625811958654824,
+        -0.014515250544636754,
+        0.0068400726180744735
+      ],
+      "seed_t_ci": [
+        -0.04656965257036783,
+        0.027035659313556427
+      ],
+      "positive_seeds": 1,
+      "p_source": 0.01859628074385123,
+      "queries": 1632,
+      "source_clusters": 923
+    },
+    {
+      "dataset": "Wikipedia",
+      "contrast": "CP-TAM - fixed_50pct",
+      "endpoint": "ordinary",
+      "effect": -0.006359911266752103,
+      "source_ci": [
+        -0.014458953636889404,
+        0.0016987855018551399
+      ],
+      "crossed_ci": [
+        -0.027306357149642954,
+        0.015492703206953373
+      ],
+      "seed_effects": [
+        -0.011683515455613382,
+        -0.02347897031711728,
+        0.016082751972474357
+      ],
+      "seed_t_ci": [
+        -0.05681531291974465,
+        0.044095490386240443
+      ],
+      "positive_seeds": 1,
+      "p_source": 0.11817636472705459,
+      "queries": 1632,
+      "source_clusters": 923
+    },
+    {
+      "dataset": "Wikipedia",
+      "contrast": "CP-TAM - rpns50_pool",
+      "endpoint": "ordinary",
+      "effect": -0.0015899899881879052,
+      "source_ci": [
+        -0.010040621085408503,
+        0.006923339099257622
+      ],
+      "crossed_ci": [
+        -0.017758676859346855,
+        0.01582684906424657
+      ],
+      "seed_effects": [
+        -0.01058081531446712,
+        0.015050001707581903,
+        -0.009239156357678496
+      ],
+      "seed_t_ci": [
+        -0.037426808848665415,
+        0.0342468288722896
+      ],
+      "positive_seeds": 1,
+      "p_source": 0.7096580683863227,
+      "queries": 1632,
+      "source_clusters": 923
+    },
+    {
+      "dataset": "LastFM",
+      "contrast": "CP-TAM - static_degree",
+      "endpoint": "ordinary",
+      "effect": 0.001558962110855732,
+      "source_ci": [
+        -0.0016395904500160262,
+        0.0045768213106876865
+      ],
+      "crossed_ci": [
+        -0.05803895934341758,
+        0.04428063125629062
+      ],
+      "seed_effects": [
+        0.04579684273172296,
+        0.01786755264567425,
+        -0.058987509044830015
+      ],
+      "seed_t_ci": [
+        -0.13323653260041413,
+        0.1363544568221256
+      ],
+      "positive_seeds": 2,
+      "p_source": 0.3137372525494901,
+      "queries": 18000,
+      "source_clusters": 698
+    },
+    {
+      "dataset": "LastFM",
+      "contrast": "CP-TAM - fixed_50pct",
+      "endpoint": "ordinary",
+      "effect": -0.012087450236122423,
+      "source_ci": [
+        -0.015771358819341944,
+        -0.00842226149433284
+      ],
+      "crossed_ci": [
+        -0.03359474860566379,
+        0.0063189489612989974
+      ],
+      "seed_effects": [
+        0.006615878538316949,
+        -0.008362394813578913,
+        -0.03451583443310531
+      ],
+      "seed_t_ci": [
+        -0.06380057985059724,
+        0.03962567937835239
+      ],
+      "positive_seeds": 1,
+      "p_source": 0.0001999600079984003,
+      "queries": 18000,
+      "source_clusters": 698
+    },
+    {
+      "dataset": "LastFM",
+      "contrast": "CP-TAM - rpns50_pool",
+      "endpoint": "ordinary",
+      "effect": -0.01307017573410405,
+      "source_ci": [
+        -0.01733270182044611,
+        -0.008803510393954045
+      ],
+      "crossed_ci": [
+        -0.029749255977114662,
+        0.010373077385665282
+      ],
+      "seed_effects": [
+        0.012025594315438764,
+        -0.024705382581688966,
+        -0.02653073893606194
+      ],
+      "seed_t_ci": [
+        -0.06710695122411692,
+        0.04096659975590882
+      ],
+      "positive_seeds": 1,
+      "p_source": 0.0001999600079984003,
+      "queries": 18000,
+      "source_clusters": 698
+    }
+  ]
+}

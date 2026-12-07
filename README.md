@@ -4,6 +4,17 @@
 
 **当前状态：Wikipedia 八方法受控核心实验已完成，R6 其他轨道尚未全部完成。** 18/18 直接拟合与验证、3/3 匹配诊断及 24/24 方法-种子结果已核验；冻结 fixed-mix 判据通过。固定 50% 相对静态度匹配的配对差未建立独立优势证据，因此暂不扩展到其他数据集。冻结标准与负面结果均保留。
 
+## R7 CP-TAM 冻结对照（2026-12-07）
+
+**状态：NOT_SUPPORTED；12 项联合 Holm 验收端点 0 项通过。** Wikipedia 与 LastFM 六个正式拟合、两份验证锁、六次锁定测试和预登记统计分析已完成。冻结判据、算法和参数未改，所有负面结果保留；本轮是开发性验证，不构成独立泛化确认。
+
+- [R7 CP-TAM 正式结果报告](reports/R7_CP_TAM_Final_Report_CN.md)
+- [联合判定 JSON](results/R7_CP_TAM/combined.json) · [Wikipedia 完整统计](results/R7_CP_TAM/Wikipedia_statistics.json) · [LastFM 完整统计](results/R7_CP_TAM/LastFM_statistics.json)
+- [执行审计 JSON](audit/R7_CP_TAM/Execution_Audit_20261207.json) · [GPU/CPU 排程审计](audit/R7_CP_TAM/Parallel_CPU_Schedule_20261207.md) · [文件哈希清单](audit/R7_CP_TAM/Artifact_Manifest_20261207.json)
+- [完整可审计工件包](audit/R7_CP_TAM/Audit_Package_20261207.tar.gz) · [公开包校验清单](audit/R7_CP_TAM/Public_Export_Manifest_20261207.json)
+
+工件包保留逐轮训练回执、测试回执、日志、资源时间序列、验证锁和冻结源码；原始排名数组与模型权重留在机房目录，回执仍含其 SHA-256。
+
 ## 当前实验进度
 
 | 轨道 | 状态 | 已核验结果 |

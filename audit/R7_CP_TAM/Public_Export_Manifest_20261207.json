@@ -1,0 +1,47 @@
+{
+  "protocol": "R7_CP_TAM_AB_Kit",
+  "generated_local_date": "2026-12-07",
+  "overall_status": "NOT_SUPPORTED",
+  "supported_endpoints": 0,
+  "holm_family": 12,
+  "files": {
+    "report": {
+      "path": "reports/R7_CP_TAM_Final_Report_CN.md",
+      "sha256": "f72cfab9fa5acc50ca59362b3fd74b09f40a0e874801980ae22f0732643d8e36"
+    },
+    "combined": {
+      "path": "results/R7_CP_TAM/combined.json",
+      "sha256": "32e7eb55e7f5e7e380dc9607cf1710e774cb6f3a2e57e7773f36ab7eecbf60f1"
+    },
+    "wikipedia_statistics": {
+      "path": "results/R7_CP_TAM/Wikipedia_statistics.json",
+      "sha256": "c2c87f82ea4b0a109c1ce8085b7a29a66060a57132d2727f32a0149f972d50ea"
+    },
+    "lastfm_statistics": {
+      "path": "results/R7_CP_TAM/LastFM_statistics.json",
+      "sha256": "72d87f7cec456996ea29c79e86445e9ddfbb886e5fe2236bc5278b1fe02e6459"
+    },
+    "execution_audit": {
+      "path": "audit/R7_CP_TAM/Execution_Audit_20261207.json",
+      "sha256": "b78f5b3b45bc67c85473ab021cd10ca0724cb64b6e2e186635a67aa540be7abe"
+    },
+    "parallel_resource_audit": {
+      "path": "audit/R7_CP_TAM/Parallel_CPU_Schedule_20261207.md",
+      "sha256": "5c59e449da32a71b2024fac223ce11d9abe144d9144f10360c001c4f690d045b"
+    },
+    "artifact_manifest": {
+      "path": "audit/R7_CP_TAM/Artifact_Manifest_20261207.json",
+      "sha256": "02247243b591b5c8ce25308937512e822072ca1b3cfb510a80b4541abcd17478"
+    },
+    "audit_package": {
+      "path": "audit/R7_CP_TAM/Audit_Package_20261207.tar.gz",
+      "bytes": 323926,
+      "sha256": "e3c75fe6fbf2d39fe6dd0458e13da1769fc28fcc9a8edcb19b2b96c8c70aa315"
+    }
+  },
+  "exclusions": [
+    "raw *.npz rank arrays",
+    "model *.pt checkpoints"
+  ],
+  "policy": "Raw ranks and weights remain on the original server; seed receipts bind the preserved files by SHA-256."
+}
