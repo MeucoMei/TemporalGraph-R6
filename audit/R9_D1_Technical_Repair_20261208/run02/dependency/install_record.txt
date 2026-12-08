@@ -1,0 +1,4 @@
+Install invocation used pinned image sha256:7693a9e0f67b5d94d15d694bbbc2fe4a8492f0de4186c3eb5a59f1f85ec8189a with --pull=never, --network none, --read-only, CUDA_VISIBLE_DEVICES=-1, NVIDIA_VISIBLE_DEVICES=void, a read-only wheelhouse mount, and the isolated writable target mount only during installation.
+Command: python -m pip install --no-index --no-deps --no-compile --disable-pip-version-check --target /deps /wheelhouse/pandas-2.2.3-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl
+Installer output: Successfully installed pandas-2.2.3.
+The surrounding shell later returned nonzero while printing a file inventory because a CR character from a PowerShell here-string remained on the sort command. The pandas installation itself was verified afterward by imports, version checks, dependency metadata checks, CSV roundtrip, the frozen D1 preflight, and synthetic selftests. A complete 1,512-file SHA-256 manifest was generated and its hash recorded.
