@@ -1,0 +1,27 @@
+{
+  "observed_date": "2026-12-08",
+  "status": "BLOCKED_BEFORE_RUN02_START",
+  "gpu0": {
+    "index": 0,
+    "uuid": "GPU-04b094ba-46d1-4676-63a4-32d4f7729f2c",
+    "name": "RTX 3090",
+    "memory_used_mib": 3414,
+    "utilization_percent": 20,
+    "compute_process_count": 4
+  },
+  "gpu1": {
+    "memory_used_mib": 23441,
+    "utilization_percent": 83
+  },
+  "gpu2": {
+    "memory_used_mib": 23301,
+    "utilization_percent": 98
+  },
+  "run02_output_existed": false,
+  "run01_modified": false,
+  "transient_utilization_review_started": false,
+  "hard_gate": "no compute processes and memory_used_mib <= 256",
+  "hard_conflict": "compute processes present and memory above 256 MiB",
+  "test_scores_read": false,
+  "tgn_retrained": false
+}
