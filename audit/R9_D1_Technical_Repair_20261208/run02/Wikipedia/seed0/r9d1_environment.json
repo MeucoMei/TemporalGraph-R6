@@ -1,0 +1,14 @@
+{
+  "python": "3.11.11",
+  "platform": "Linux-3.10.0-1160.119.1.el7.x86_64-x86_64-with-glibc2.35",
+  "torch": "2.6.0+cu124",
+  "torch_cuda_build": "12.4",
+  "numpy": "1.26.4",
+  "scipy": "1.17.1",
+  "pandas": "2.2.3",
+  "visible_cuda_devices": 0,
+  "image_pin": "sha256:7693a9e0f67b5d94d15d694bbbc2fe4a8492f0de4186c3eb5a59f1f85ec8189a",
+  "image_verified_by_host_launcher": true,
+  "cpu_threads": 2,
+  "interop_threads": 1
+}
