@@ -1,36 +1,50 @@
 {
   "observed_date": "2026-12-08",
   "status": "BLOCKED_BEFORE_RUN02_OUTPUT",
-  "attempts": [
-    {
-      "stage": "prelaunch_read_only_snapshot",
-      "timestamp_precision": "date only",
-      "gpu0": {"memory_used_mib": 3414, "utilization_percent": 20, "compute_process_count": 4},
-      "gpu1": {"memory_used_mib": 23441, "utilization_percent": 83},
-      "gpu2": {"memory_used_mib": 23301, "utilization_percent": 98},
-      "result": "HARD_GATE_BLOCKED"
-    },
-    {
-      "stage": "run02_launcher_gate",
-      "observed_at_utc": "2026-12-08T05:15:42Z",
-      "gpu0": {"memory_used_mib": 4460, "utilization_percent": 20, "compute_process_count": 6},
-      "d2_frozen_package_sha256_checks": "14/14_PASS",
-      "transient_utilization_review_started": false,
-      "result": "HARD_GATE_BLOCKED_BEFORE_OUTPUT_CREATION"
-    },
-    {
-      "stage": "followup_ssh",
-      "result": "REMOTE_CLOSED_BEFORE_KEY_EXCHANGE",
-      "remote_command_executed": false
-    }
-  ],
+  "hard_gate": "no compute processes and memory_used_mib <= 256",
   "run02_output_exists": false,
   "run01_modified": false,
-  "seed0_copied_to_run02": false,
-  "new_gpu_inferences": 0,
-  "cpu_readout_fits": 0,
-  "joint_statistics": 0,
-  "tgn_retrained": false,
   "test_scores_read": false,
-  "pids_published": false
+  "tgn_retrained": false,
+  "attempts": [
+    {
+      "name": "initial_read_only_gate",
+      "timestamp_precision": "date only; initial command did not print time",
+      "gpu0": {
+        "index": 0,
+        "uuid": "GPU-04b094ba-46d1-4676-63a4-32d4f7729f2c",
+        "memory_used_mib": 3414,
+        "utilization_percent": 20,
+        "compute_process_count": 4
+      },
+      "gpu1": {"memory_used_mib": 23441, "utilization_percent": 83},
+      "gpu2": {"memory_used_mib": 23301, "utilization_percent": 98},
+      "result": "stopped_before_run02_setup",
+      "transient_utilization_review_started": false
+    },
+    {
+      "name": "run02_launcher_guard",
+      "observed_at_utc": "2026-12-08T05:15:42Z",
+      "gpu0": {
+        "index": 0,
+        "uuid": "GPU-04b094ba-46d1-4676-63a4-32d4f7729f2c",
+        "memory_used_mib": 4460,
+        "utilization_percent": 20,
+        "compute_process_count": 6
+      },
+      "d2_frozen_package_hashes": "14/14 passed",
+      "result": "immediate_stop_compute_processes_present",
+      "transient_utilization_review_started": false,
+      "docker_container_started": false,
+      "run02_output_created": false,
+      "seed0_reuse_executed": false
+    }
+  ],
+  "progress": {
+    "run01_wikipedia_seed0": "preserved from run01",
+    "run02_new_gpu_inferences": "0/5",
+    "run02_exports": "0/6",
+    "cpu_readout_fits": "0/12",
+    "joint_statistics": "0/8"
+  }
 }
