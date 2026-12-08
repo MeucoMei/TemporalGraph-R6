@@ -1,0 +1,1 @@
+PASS: bash -n run_r9d2.sh; Python compile; six local synthetic tests (see selftest.log).
