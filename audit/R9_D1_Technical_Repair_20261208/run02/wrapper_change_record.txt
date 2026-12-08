@@ -1,0 +1,4 @@
+Frozen launcher SHA256: 763f804bb79db7233738b80647aecf892ac7efb229c4fba78286f299cbd28927
+Wrapper SHA256: c20adbc6c2d099b46abcb06df75815b618f977183a04507f05cbe4bd7dae9ff6
+Changes only: resolve KIT from R9D1_KIT; require and resolve R9D1_DEPS; set container PYTHONPATH=/r9d1_deps; add a read-only bind mount of R9D1_DEPS at /r9d1_deps.
+Line endings normalized to LF for Bash. The original D1 package launcher and package manifest remain unchanged.
