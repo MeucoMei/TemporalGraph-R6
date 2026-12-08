@@ -1,0 +1,8 @@
+{
+  "status": "TECHNICAL_STOP",
+  "message": "CPU vs frozen GPU rank parity failed; technical stop",
+  "parity_passed": false,
+  "fit_calls": 0,
+  "neural_fit": false,
+  "test_scores_read": false
+}
