@@ -1,0 +1,48 @@
+{
+  "status": "ALL_SIX_VALIDATION_EXPORTS_VERIFIED",
+  "r9_gate_sha256": "053a1fe5999e994d985a2ef56d5ea63622bc2a6e951aaf7b6c5feb9578b5b820",
+  "exports": [
+    {
+      "dataset": "Wikipedia",
+      "seed": 0,
+      "receipt_sha256": "f22bdf02c0fc40090fe14701c1399a0d58d980e26ce9b2166d557bb4a36ae18c",
+      "logits_sha256": "aae9d797b816347dc0842df515b46db0457f4612c6250095c0b926dcbbd27b00",
+      "parity_sha256": "ffc8379256f6590ac912721e92d61acc6959cfdcac05fae22c9197708e7e7a8b"
+    },
+    {
+      "dataset": "Wikipedia",
+      "seed": 1,
+      "receipt_sha256": "1ca22ac6d0c8a2d0bac03d554e2b1490c363941b980d171579304f822f5ed1c6",
+      "logits_sha256": "afc9d3f85a456ec37258ba58df62779519567804c1b9f144fb6b71abf9992cd3",
+      "parity_sha256": "9bae32bb1eb4201f756ba97426623181eafd38e258c284e4fcd00c30b2c0c150"
+    },
+    {
+      "dataset": "Wikipedia",
+      "seed": 2,
+      "receipt_sha256": "6ea2e7b4b3b2b00a5ba3181a69c14b1d55f2537f87ebbcbc1dde69db64bb5403",
+      "logits_sha256": "f3b057776132aad77a1e04ad96b05c72f07bc09b0194f2afbb02d3e9adb6edbb",
+      "parity_sha256": "b53278d31efb7083b6032242851eeadb9c4b4a17e140aa3910e6c52c66dc47c2"
+    },
+    {
+      "dataset": "LastFM",
+      "seed": 0,
+      "receipt_sha256": "3c28a85eb645d577802047e35437e776cbb32777f00ea202354dd7a1251f938e",
+      "logits_sha256": "d050a336e424dd4959f4aa38724449081773e2adc0e2501e1bc40f648d911d47",
+      "parity_sha256": "517ef0bd79bcd50a7424c2607afb6d1c87928d4739ae7939e78b14e962c6d2f3"
+    },
+    {
+      "dataset": "LastFM",
+      "seed": 1,
+      "receipt_sha256": "0834a4c2f52fd3f5e66ccfe92cece82d508c2c780a57dc7db44603d186dcfd12",
+      "logits_sha256": "cc7febd56bf7433aebaeaad95177f2ca3c4c10ed725cf3efc9835c835517198c",
+      "parity_sha256": "52ad27ebbd7fcb26279f6275c070114e949a4f69b00987fd603bbc00eaf30aea"
+    },
+    {
+      "dataset": "LastFM",
+      "seed": 2,
+      "receipt_sha256": "247dfbce9fd3fa1626c8b3389889a63fb84d97383e6a55b53cc45dd38eb80345",
+      "logits_sha256": "38060470e54dd6afcbace049f21e58a27981eb7370a86ed3c4f607cfa70ca958",
+      "parity_sha256": "667d3d2b4c94ac0e5be3f062f626c794c555dc07055748e76f1c52aaf7a213f8"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "status": "COMPLETE",
+  "dataset": "Wikipedia",
+  "seed": 1,
+  "r9_summary_sha256": "053a1fe5999e994d985a2ef56d5ea63622bc2a6e951aaf7b6c5feb9578b5b820",
+  "early_queries": 672,
+  "late_queries": 673,
+  "cutoff": 2050206.0,
+  "test_scores_read": false,
+  "gpu_used": false,
+  "neural_fit": false,
+  "upstream_gpu_inference": true,
+  "gpu_release_sha256": "8aad1da492bb2c1d91a1ec8b8492d10c90b0bfe71635d6c7e5b93c5da2d1e380",
+  "export_receipt_sha256": "1ca22ac6d0c8a2d0bac03d554e2b1490c363941b980d171579304f822f5ed1c6",
+  "metrics_sha256": "d71544a862c02e8c249bf78ea30a6bf2d4d4b54895925661c4ac922a582718b0",
+  "parity_sha256": "e5f7f36d918f15859465b7104cf07fcb0f9e2fa29ea91026e11e3b07c315e0a8",
+  "fit_sha256": {
+    "B": "3eae325d350d561d42fb7e161660c894479d21617b059ba05ee9ea5ec44d84ff",
+    "D": "0f0499897498e7af10d6d4d3ed1d8f475e3154bbddf935d534883c2671f70ee6"
+  }
+}

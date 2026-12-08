@@ -1,0 +1,20 @@
+{
+  "status": "VALIDATION_LOGITS_SEALED",
+  "dataset": "Wikipedia",
+  "seed": 2,
+  "r9_gate_sha256": "053a1fe5999e994d985a2ef56d5ea63622bc2a6e951aaf7b6c5feb9578b5b820",
+  "bindings": {
+    "old_lock_sha256": "2d7817608f8c9578097f1f75e1c79241c3e09460a0f19260326b35dcb788f542",
+    "checkpoint_sha256": "104dc5e3e003876dcbfe075c53d4d2cbfe0db406e2dce599561b389c141eb972",
+    "fit_receipt_sha256": "a9471bc9d68c8772234371f9677c27e4eba831fe743cad14e33b56da5d1dc633",
+    "original_validation_rank_sha256": "774eaf2b6715829392f37c77d9cc9e85b890c1173eea3f3b39432a97498d45fc",
+    "event_sha256": "316beed120ff17518c07cc511504b700ba863b4e7e123829d8ce20e253c8d618",
+    "candidate_sha256": "70ae9e8bb1e0c9dcd3ae77100383b1998f2c862b15ef4dbd54928453e6b424c7"
+  },
+  "gpu_inference_only": true,
+  "neural_fit": false,
+  "test_scores_read": false,
+  "logits_sha256": "f3b057776132aad77a1e04ad96b05c72f07bc09b0194f2afbb02d3e9adb6edbb",
+  "parity_sha256": "b53278d31efb7083b6032242851eeadb9c4b4a17e140aa3910e6c52c66dc47c2",
+  "environment_sha256": "f192dc4ae4d74ab10b658d0dbb3ddb4f0d0ae29d0e9c7d9551089b919e220884"
+}

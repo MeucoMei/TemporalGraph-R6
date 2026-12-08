@@ -1,0 +1,21 @@
+{
+  "status": "COMPLETE",
+  "dataset": "LastFM",
+  "seed": 1,
+  "r9_summary_sha256": "053a1fe5999e994d985a2ef56d5ea63622bc2a6e951aaf7b6c5feb9578b5b820",
+  "early_queries": 9824,
+  "late_queries": 9824,
+  "cutoff": 113105787.0,
+  "test_scores_read": false,
+  "gpu_used": false,
+  "neural_fit": false,
+  "upstream_gpu_inference": true,
+  "gpu_release_sha256": "8aad1da492bb2c1d91a1ec8b8492d10c90b0bfe71635d6c7e5b93c5da2d1e380",
+  "export_receipt_sha256": "0834a4c2f52fd3f5e66ccfe92cece82d508c2c780a57dc7db44603d186dcfd12",
+  "metrics_sha256": "f63c928ec66e271490d5ebbf488cd7f69daa0b3f8eaec805901e455f99fb104e",
+  "parity_sha256": "3752e6d5408638b0747a404789969ff86b4958309540e47ff8b6d3273042bcd8",
+  "fit_sha256": {
+    "B": "a48f62b8353ea4602e912ad5073e27e9bfe72ccc7c78f899a9fb219aa471649a",
+    "D": "41ff17899db71d1fd9dab375875f5f190f4ea5a1d60bd4a666f3d367081ffa3f"
+  }
+}

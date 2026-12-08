@@ -1,0 +1,20 @@
+{
+  "status": "VALIDATION_LOGITS_SEALED",
+  "dataset": "LastFM",
+  "seed": 2,
+  "r9_gate_sha256": "053a1fe5999e994d985a2ef56d5ea63622bc2a6e951aaf7b6c5feb9578b5b820",
+  "bindings": {
+    "old_lock_sha256": "69975c8ba13090619672e708c7ae4f2b2bb1e1168a3c2df5e944df3787b67606",
+    "checkpoint_sha256": "cc0ad6c261cf3142e32eebf38d440259449b8d56d4f1bd3a8f1bb258a554c8a6",
+    "fit_receipt_sha256": "113aa2188c1990c897f41a81ba905619b92d9d68fb3132379c061e262c2a0670",
+    "original_validation_rank_sha256": "adbd6dffc06d00199931e06610910ac1a3818c99bf6957e4f82ac54cc5330f1f",
+    "event_sha256": "ae7ed620795d178941a0dba8e638ce77b132551ddeed0aaca8e5255b39f48318",
+    "candidate_sha256": "196a0076709289cacd2238109d4348463b61ac64aa319d126daca916bd16cf96"
+  },
+  "gpu_inference_only": true,
+  "neural_fit": false,
+  "test_scores_read": false,
+  "logits_sha256": "38060470e54dd6afcbace049f21e58a27981eb7370a86ed3c4f607cfa70ca958",
+  "parity_sha256": "667d3d2b4c94ac0e5be3f062f626c794c555dc07055748e76f1c52aaf7a213f8",
+  "environment_sha256": "f192dc4ae4d74ab10b658d0dbb3ddb4f0d0ae29d0e9c7d9551089b919e220884"
+}

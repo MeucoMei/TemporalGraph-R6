@@ -1,40 +1,117 @@
 {
   "observed_date": "2026-12-08",
-  "status": "BLOCKED_BEFORE_RUN02_OUTPUT",
-  "hard_gate": "no compute processes and memory_used_mib <= 256",
-  "observations": [
+  "status": "COMPLETE_EXECUTION_SCIENTIFIC_NOT_SUPPORTED",
+  "scientific_result": {
+    "joint_status": "NOT_SUPPORTED",
+    "supported_endpoints": 6,
+    "endpoint_count": 8,
+    "independent_confirmation": false
+  },
+  "hard_gate": "GPU0: no compute processes and memory_used_mib <= 256",
+  "gpu0_gate_observations": [
     {
-      "type": "manual_read_only_precheck",
-      "timestamp_precision": "date only",
-      "gpu0": {"memory_used_mib": 3414, "utilization_percent": 20, "compute_process_count": 4},
-      "gpu1": {"memory_used_mib": 23441, "utilization_percent": 83},
-      "gpu2": {"memory_used_mib": 23301, "utilization_percent": 98},
-      "action": "blocked"
-    },
-    {
-      "type": "run02_launcher_gate",
       "utc": "2026-12-08T05:15:42Z",
-      "gpu0": {"memory_used_mib": 4460, "utilization_percent": 20, "compute_process_count": 6},
-      "transient_utilization_review_started": false,
+      "memory_used_mib": 4460,
+      "utilization_percent": 20,
+      "compute_process_count": 6,
       "action": "immediate_stop"
     },
     {
-      "type": "run02_launcher_gate",
-      "utc": "2026-12-08T07:39:51Z",
-      "gpu0": {"memory_used_mib": 9875, "utilization_percent": 100, "compute_process_count": 8},
-      "transient_utilization_review_started": false,
+      "utc": "2026-12-08T06:32:20Z",
+      "memory_used_mib": 1818,
+      "utilization_percent": 11,
+      "compute_process_count": 2,
       "action": "immediate_stop"
+    },
+    {
+      "utc": "2026-12-08T07:39:51Z",
+      "memory_used_mib": 9875,
+      "utilization_percent": 100,
+      "compute_process_count": 9,
+      "action": "immediate_stop"
+    },
+    {
+      "utc": "2026-12-08T09:33:54Z",
+      "memory_used_mib": 28,
+      "utilization_percent": 0,
+      "compute_process_count": 0,
+      "action": "gate_pass"
     }
   ],
-  "run02_output_created": false,
-  "run01_modified": false,
-  "run01_seed0_reused_in_run02": false,
-  "additional_gpu_inferences_completed": 0,
-  "cpu_readout_fits_completed": 0,
-  "joint_statistics_completed": 0,
-  "d2_sha256_manifest_check_passed": true,
-  "d1_dependency_preflight_started": false,
-  "tgn_retrained": false,
+  "transient_utilization_reviews": [
+    {
+      "utc": "2026-12-08T09:34:18Z",
+      "initial_utilization_percent": 22,
+      "memory_used_mib": 28,
+      "compute_process_count": 0,
+      "zero_percent_confirmations": 3,
+      "within_30_seconds": true,
+      "action": "gate_pass"
+    },
+    {
+      "utc": "2026-12-08T09:34:41Z",
+      "initial_utilization_percent": 22,
+      "memory_used_mib": 28,
+      "compute_process_count": 0,
+      "zero_percent_confirmations": 3,
+      "within_30_seconds": true,
+      "action": "gate_pass"
+    },
+    {
+      "utc": "2026-12-08T09:40:25Z",
+      "initial_utilization_percent": 23,
+      "memory_used_mib": 28,
+      "compute_process_count": 0,
+      "zero_percent_confirmations": 3,
+      "within_30_seconds": true,
+      "action": "gate_pass"
+    },
+    {
+      "utc": "2026-12-08T09:41:26Z",
+      "initial_utilization_percent": 23,
+      "memory_used_mib": 28,
+      "compute_process_count": 0,
+      "zero_percent_confirmations": 3,
+      "within_30_seconds": true,
+      "action": "gate_pass"
+    }
+  ],
+  "run02_attempt_1": {
+    "exit_code": 1,
+    "ended_utc": "2026-12-08T09:34:44Z",
+    "cause": "Bash set -u expansion of empty optional array extra[@] in separate run02 launcher",
+    "valid_wikipedia_exports_preserved": true,
+    "run01_modified": false
+  },
+  "final_run": {
+    "exit_code": 0,
+    "ended_utc": "2026-12-08T09:43:33Z",
+    "run01_wikipedia_seed0_reused_and_verified": true,
+    "additional_gpu_inferences_completed": 5,
+    "validation_exports_verified": 6,
+    "cpu_readout_fits_completed": 12,
+    "joint_statistics_completed": 8,
+    "gpu_inference_seconds_added": 176.4478130741045,
+    "full_six_export_gpu_inference_seconds_including_reused_seed0": 186.7884898307045,
+    "observed_wall_window_seconds_from_first_successful_gate_to_completion": 579,
+    "cpu_fit_individual_runtime_recorded": false
+  },
+  "integrity": {
+    "d2_package_sha256": "4813ff339545bccd84007c2f670fabc81d54f4f73b75a6b8986c87834c7ab880",
+    "r9_gate_sha256": "053a1fe5999e994d985a2ef56d5ea63622bc2a6e951aaf7b6c5feb9578b5b820",
+    "d1_readonly_dependency_files": 1512,
+    "d1_readonly_dependency_manifest_sha256": "3766985a676e226027c2faaf580fe07ae2155cdde4c0284b00ccad56256ea903",
+    "container_image_digest": "sha256:7693a9e0f67b5d94d15d694bbbc2fe4a8492f0de4186c3eb5a59f1f85ec8189a",
+    "resume_script_sha256": "c5735cf81143730a2366bbdd60609f82e1912d1258e0d9cdcc450248214b4eac",
+    "partial_export_validator_sha256": "d84227dfb6e70aa6e45f46bdcbcf4cafacee83cd7a4625788f6c1648fd8897f2"
+  },
   "test_scores_read": false,
-  "public_pids_included": false
+  "tgn_retrained": false,
+  "cpu_readout_gpu_used": false,
+  "dependencies_installed_or_upgraded": false,
+  "private_logits_uploaded": false,
+  "late_metrics_uploaded": false,
+  "test_files_uploaded": false,
+  "raw_process_ids_uploaded": false,
+  "run01_modified": false
 }

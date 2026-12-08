@@ -1,0 +1,31 @@
+{
+  "queries": 1345,
+  "exact_rank_fraction": [
+    1.0,
+    1.0
+  ],
+  "mrr_absolute_error": [
+    0.0,
+    0.0
+  ],
+  "mismatched_queries": [
+    0,
+    0
+  ],
+  "max_abs_rank_shift": [
+    0.0,
+    0.0
+  ],
+  "passed": true,
+  "seconds": 10.716106726787984,
+  "test_scores_read": false,
+  "neural_fit": false,
+  "bindings": {
+    "old_lock_sha256": "2d7817608f8c9578097f1f75e1c79241c3e09460a0f19260326b35dcb788f542",
+    "checkpoint_sha256": "c947034e10c4e6c4ee1c4f04ed065985ec87532c909a3c13b71ad5b2a93b0fe1",
+    "fit_receipt_sha256": "22a4f8ff514a9f8afe3dce3db91dd9f22b6113e8d8d687e32c56b242637ca1f1",
+    "original_validation_rank_sha256": "5ca46ada9e431e58b0e959419ebf19905ff0810c7f09857d9754b5664a65d203",
+    "event_sha256": "316beed120ff17518c07cc511504b700ba863b4e7e123829d8ce20e253c8d618",
+    "candidate_sha256": "70ae9e8bb1e0c9dcd3ae77100383b1998f2c862b15ef4dbd54928453e6b424c7"
+  }
+}

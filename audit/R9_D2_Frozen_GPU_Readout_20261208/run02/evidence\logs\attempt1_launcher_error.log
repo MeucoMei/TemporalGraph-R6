@@ -1,0 +1,3 @@
+run_status_attempt1=exit_code_1
+error=run02_launcher.sh: line 112: extra[@]: unbound variable
+recovery=separate resume helper; original D2 kit and run01 artifacts unchanged

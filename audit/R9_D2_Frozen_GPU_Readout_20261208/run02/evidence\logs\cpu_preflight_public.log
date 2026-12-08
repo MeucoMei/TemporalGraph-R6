@@ -1,0 +1,3 @@
+status=PASS_SYNTHETIC_ONLY
+no_real_tgn_inference=true
+raw_synthetic_preflight_log_sha256=7386a8dd1a2877a629ca38aedcb64a0d0a44bea1dfa75796c0fd516429d14c17

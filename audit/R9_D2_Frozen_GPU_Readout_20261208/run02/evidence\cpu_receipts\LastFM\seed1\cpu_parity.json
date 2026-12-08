@@ -1,0 +1,20 @@
+{
+  "queries": 19648,
+  "exact_rank_fraction": [
+    1.0,
+    1.0
+  ],
+  "mrr_absolute_error": [
+    0.0,
+    0.0
+  ],
+  "mismatched_queries": [
+    0,
+    0
+  ],
+  "max_abs_rank_shift": [
+    0.0,
+    0.0
+  ],
+  "passed": true
+}

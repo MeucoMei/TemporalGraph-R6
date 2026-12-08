@@ -1,0 +1,12 @@
+{
+  "python": "3.11.11",
+  "torch": "2.6.0+cu124",
+  "numpy": "1.26.4",
+  "cuda_build": "12.4",
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "visible_devices": 1,
+  "image_pin": "sha256:7693a9e0f67b5d94d15d694bbbc2fe4a8492f0de4186c3eb5a59f1f85ec8189a",
+  "allow_tf32_matmul": false,
+  "allow_tf32_cudnn": true,
+  "deterministic_algorithms": false
+}
