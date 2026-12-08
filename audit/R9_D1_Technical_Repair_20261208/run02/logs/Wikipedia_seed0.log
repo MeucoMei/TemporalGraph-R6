@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "/kit/r9d1.py", line 180, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/kit/r9d1.py", line 179, in main
+    extract(a,ro,env)
+  File "/kit/r9d1.py", line 135, in extract
+    ro.extract(a)
+  File "/kit/source/readout.py", line 122, in extract
+    require(np.all(parity>=.999) and np.all(error<=.0001),'CPU vs frozen GPU rank parity failed; technical stop')
+  File "/kit/source/readout.py", line 22, in require
+    if not ok: raise RuntimeError(msg)
+               ^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: CPU vs frozen GPU rank parity failed; technical stop
