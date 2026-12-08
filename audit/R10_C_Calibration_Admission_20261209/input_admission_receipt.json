@@ -1,0 +1,123 @@
+{
+  "protocol": "R10-C Coverage-Constrained Calibration CPU Admission",
+  "run_date": "2026-12-09",
+  "timezone": "Asia/Singapore",
+  "status": "R10_C_INPUT_PASS_CPU_ONLY",
+  "gpu_pilot_authorized": false,
+  "gpu_used": false,
+  "neural_fit_or_inference": false,
+  "readout_fit": false,
+  "test_scores_computed": false,
+  "test_input_arrays_opened": false,
+  "parent_original_r10_status": {
+    "sx-askubuntu": "ADEQUACY_STOP",
+    "sx-superuser": "ADEQUACY_STOP",
+    "CollegeMsg": "BLOCKED",
+    "Email-Eu-core-temporal": "BLOCKED",
+    "R9-D2": "NOT_SUPPORTED_6_OF_8"
+  },
+  "science_protocol_changed": false,
+  "candidate_files_regenerated": false,
+  "parent_candidate_artifact_hashes_matched": 8,
+  "frozen_calibration": {
+    "minimum_time_seconds": 604800,
+    "minimum_strict_past_targets": 4,
+    "scale_floor": 0.1,
+    "std_ddof": 0,
+    "independent_dictionary_scale_recalculation": "PASS_BOTH_DATASETS",
+    "strict_same_timestamp_exclusion": "PASS_BOTH_DATASETS",
+    "post_calibration_scale_frozen": "PASS_ALL_SEEDS"
+  },
+  "run": {
+    "container_image": "sha256:7693a9e0f67b5d94d15d694bbbc2fe4a8492f0de4186c3eb5a59f1f85ec8189a",
+    "python": "3.11.11",
+    "pytorch": "2.6.0+cu124",
+    "numpy": "1.26.4",
+    "visible_cuda_devices": 0,
+    "gpu_mapped": false,
+    "cpu_limit": 2,
+    "memory_limit_gib": 8,
+    "started_utc": "2026-12-08T16:02:23Z",
+    "ended_utc": "2026-12-08T16:02:44Z",
+    "exit_code": 0,
+    "synthetic_checks_passed": 11,
+    "kit_sha256_manifest_entries_passed": 17
+  },
+  "datasets": [
+    {
+      "dataset": "sx-askubuntu",
+      "raw_sha256": "54af4be03bf77030e8894e445679c4e20614f0b82d68fc8cb49431f70e07a0f6",
+      "parent_input_sha256": "4bbb167dda7f4b89fa2d942211ccfe69f5b8b24f0df37e2278827b6608946b13",
+      "parent_status": "ADEQUACY_STOP",
+      "original_first_week_targets": 1,
+      "t_cal_relative_seconds": 16893854,
+      "origin_unix_seconds": 1231431607,
+      "t_cal_unix_seconds": 1248325461,
+      "t_cal_utc": "2009-07-23T05:04:21+00:00",
+      "t_cal_singapore": "2009-07-23T13:04:21+08:00",
+      "strict_past_events": 8,
+      "strict_past_targets": 4,
+      "calibration_timestamp_group_size": 1,
+      "raw_std_ddof0": [0.47031943289605915, 0.026796415603870815, 1.3551038351271816],
+      "scale": [0.47031943289605915, 0.1, 1.3551038351271816],
+      "floor_applied": [false, true, false],
+      "warmup_train_events": 8,
+      "warmup_fraction": 1.57275366163503464e-05,
+      "postcal_train_events": 508654,
+      "independent_scale_match": true,
+      "seed_probes": [
+        {"seed": 0, "timestamp_batches": 20, "events": 4000, "valid_negative_slots": 31992, "extra_boundary_probes": [], "scale_equal": true, "violations": 0, "full_epoch_replay": false},
+        {"seed": 1, "timestamp_batches": 20, "events": 4000, "valid_negative_slots": 31992, "extra_boundary_probes": [], "scale_equal": true, "violations": 0, "full_epoch_replay": false},
+        {"seed": 2, "timestamp_batches": 20, "events": 4000, "valid_negative_slots": 31992, "extra_boundary_probes": [], "scale_equal": true, "violations": 0, "full_epoch_replay": false}
+      ],
+      "admission_status": "R10_C_DATASET_PASS_CPU_ONLY",
+      "admission_seconds": 7.1682064300403
+    },
+    {
+      "dataset": "sx-superuser",
+      "raw_sha256": "35367fa1357d28ba92b06f75a2616cdf983e0c5b70b9560f36440e39648cc928",
+      "parent_input_sha256": "126b2d55d0253c167c0c71e996ae21f76057e7771551e1d6db9aadd147c6aa9a",
+      "parent_status": "ADEQUACY_STOP",
+      "original_first_week_targets": 3,
+      "t_cal_relative_seconds": 1372363,
+      "origin_unix_seconds": 1217651565,
+      "t_cal_unix_seconds": 1219023928,
+      "t_cal_utc": "2008-08-18T01:45:28+00:00",
+      "t_cal_singapore": "2008-08-18T09:45:28+08:00",
+      "strict_past_events": 11,
+      "strict_past_targets": 4,
+      "calibration_timestamp_group_size": 1,
+      "raw_std_ddof0": [0.3001415334632359, 0.07833991431911447, 1.6796439441694926],
+      "scale": [0.3001415334632359, 0.1, 1.6796439441694926],
+      "floor_applied": [false, true, false],
+      "warmup_train_events": 11,
+      "warmup_fraction": 1.41731208005239416e-05,
+      "postcal_train_events": 776106,
+      "independent_scale_match": true,
+      "seed_probes": [
+        {"seed": 0, "timestamp_batches": 20, "events": 4001, "valid_negative_slots": 31976, "extra_boundary_probes": [], "scale_equal": true, "violations": 0, "full_epoch_replay": false},
+        {"seed": 1, "timestamp_batches": 20, "events": 4001, "valid_negative_slots": 31976, "extra_boundary_probes": [], "scale_equal": true, "violations": 0, "full_epoch_replay": false},
+        {"seed": 2, "timestamp_batches": 20, "events": 4001, "valid_negative_slots": 31976, "extra_boundary_probes": [], "scale_equal": true, "violations": 0, "full_epoch_replay": false}
+      ],
+      "admission_status": "R10_C_DATASET_PASS_CPU_ONLY",
+      "admission_seconds": 8.400537027977407
+    }
+  ],
+  "binding_hashes": {
+    "parent_protocol_sha256": "dd918e8430524960bfd6d7c47b4bf52cc4ceadf50db4ce7f0cca2dcb8a06ebc3",
+    "parent_audit_bundle_sha256": "070e0010ad60b3e7ebacb337abe338e1a26143417e461000f13579206e7c775d",
+    "prior_use_audit_sha256": "c42c0b2071adcf94df3a09cc0e288b45620dc21d50a296e4a3c966887ba37f87",
+    "calibration_code_sha256": "ec76199cbcf6f3cee8d25abbb8a8468854824ca978df2fd73e0d1a54b8432c58",
+    "admission_code_sha256": "ae6fc489fc792274fa7a9b35c28555785a578cc244a7a88f481c2c24a4da9ea8",
+    "r6_sampler_sha256": "1d62d11c00e6df99d7037eee35a38e511911d58d8c59787220ae6e0c615641e2"
+  },
+  "audit_bundle": {
+    "sha256": "2f5e51c812cc32b3ffbeebf20e616f668b9c20120e915e349eac5bb003662204",
+    "bytes": 108281,
+    "run_file_manifest_sha256": "e255169bca9c63834ddcaf023052c6663ac54b55284be12d1c53a7f439317461",
+    "raw_events_included": false,
+    "npz_arrays_included": false,
+    "weights_included": false
+  }
+}
+
