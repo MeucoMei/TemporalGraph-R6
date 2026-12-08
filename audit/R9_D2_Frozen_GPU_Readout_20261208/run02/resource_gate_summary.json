@@ -1,50 +1,39 @@
 {
   "observed_date": "2026-12-08",
-  "status": "BLOCKED_BEFORE_RUN02_OUTPUT",
+  "status": "BLOCKED_BEFORE_RUN02_START",
   "hard_gate": "no compute processes and memory_used_mib <= 256",
-  "run02_output_exists": false,
-  "run01_modified": false,
-  "test_scores_read": false,
-  "tgn_retrained": false,
+  "transient_utilization_rule": "only after hard gate passes, allow up to 30 seconds and require three consecutive 0% samples",
   "attempts": [
     {
-      "name": "initial_read_only_gate",
-      "timestamp_precision": "date only; initial command did not print time",
-      "gpu0": {
-        "index": 0,
-        "uuid": "GPU-04b094ba-46d1-4676-63a4-32d4f7729f2c",
-        "memory_used_mib": 3414,
-        "utilization_percent": 20,
-        "compute_process_count": 4
-      },
+      "stage": "initial_read_only_gate",
+      "timestamp_precision": "date only; command did not emit UTC timestamp",
+      "gpu0": {"index": 0, "uuid": "GPU-04b094ba-46d1-4676-63a4-32d4f7729f2c", "name": "RTX 3090", "memory_used_mib": 3414, "utilization_percent": 20, "compute_process_count": 4},
       "gpu1": {"memory_used_mib": 23441, "utilization_percent": 83},
       "gpu2": {"memory_used_mib": 23301, "utilization_percent": 98},
-      "result": "stopped_before_run02_setup",
-      "transient_utilization_review_started": false
+      "outcome": "hard_gate_failed_immediate_stop"
     },
     {
-      "name": "run02_launcher_guard",
+      "stage": "run02_launcher_guard",
       "observed_at_utc": "2026-12-08T05:15:42Z",
-      "gpu0": {
-        "index": 0,
-        "uuid": "GPU-04b094ba-46d1-4676-63a4-32d4f7729f2c",
-        "memory_used_mib": 4460,
-        "utilization_percent": 20,
-        "compute_process_count": 6
-      },
-      "d2_frozen_package_hashes": "14/14 passed",
-      "result": "immediate_stop_compute_processes_present",
+      "gpu0": {"memory_used_mib": 4460, "utilization_percent": 20, "compute_process_count": 6},
       "transient_utilization_review_started": false,
-      "docker_container_started": false,
-      "run02_output_created": false,
-      "seed0_reuse_executed": false
+      "outcome": "hard_gate_failed_immediate_stop"
+    },
+    {
+      "stage": "run02_launcher_guard",
+      "observed_at_utc": "2026-12-08T06:32:20Z",
+      "gpu0": {"memory_used_mib": 1818, "utilization_percent": 11, "compute_process_count": 2},
+      "transient_utilization_review_started": false,
+      "outcome": "hard_gate_failed_immediate_stop"
     }
   ],
-  "progress": {
-    "run01_wikipedia_seed0": "preserved from run01",
-    "run02_new_gpu_inferences": "0/5",
-    "run02_exports": "0/6",
-    "cpu_readout_fits": "0/12",
-    "joint_statistics": "0/8"
-  }
+  "run02_output_existed": false,
+  "run01_modified": false,
+  "run01_seed0_copied_to_run02": false,
+  "gpu_inferences_started": 0,
+  "cpu_readout_fits_started": 0,
+  "joint_statistics_started": 0,
+  "tgn_retrained": false,
+  "test_scores_read": false,
+  "public_pid_details": false
 }
