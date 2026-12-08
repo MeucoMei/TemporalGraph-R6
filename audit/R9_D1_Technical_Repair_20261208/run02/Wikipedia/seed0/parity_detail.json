@@ -1,0 +1,50 @@
+{
+  "pools": [
+    {
+      "pool": "ordinary",
+      "queries": 1345,
+      "mismatched_queries": 12,
+      "exact_rank_fraction": 0.9910780669144982,
+      "mrr_absolute_error": 8.640826229533438e-08,
+      "max_allowed_mismatches": 1,
+      "max_abs_rank_shift": 1.0,
+      "mismatch_min_margin_counts": {
+        "1e-07": 0,
+        "1e-06": 0,
+        "1e-05": 1,
+        "0.0001": 5
+      },
+      "all_query_min_margin_counts": {
+        "1e-07": 0,
+        "1e-06": 0,
+        "1e-05": 2,
+        "0.0001": 7
+      }
+    },
+    {
+      "pool": "difficult",
+      "queries": 1345,
+      "mismatched_queries": 5,
+      "exact_rank_fraction": 0.9962825278810409,
+      "mrr_absolute_error": 3.1501225708219227e-06,
+      "max_allowed_mismatches": 1,
+      "max_abs_rank_shift": 1.0,
+      "mismatch_min_margin_counts": {
+        "1e-07": 0,
+        "1e-06": 0,
+        "1e-05": 0,
+        "0.0001": 1
+      },
+      "all_query_min_margin_counts": {
+        "1e-07": 0,
+        "1e-06": 0,
+        "1e-05": 0,
+        "0.0001": 1
+      }
+    }
+  ],
+  "passed_original_gate": false,
+  "old_gpu_logits_available": false,
+  "margin_diagnosis": "CPU margins alone are descriptive; they cannot establish cause of GPU/CPU differences.",
+  "test_scores_read": false
+}
