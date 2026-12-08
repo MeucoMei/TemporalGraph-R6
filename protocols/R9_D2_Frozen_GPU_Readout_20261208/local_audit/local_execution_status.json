@@ -1,0 +1,25 @@
+{
+  "status": "LOCAL_KIT_VALIDATED_REAL_EXECUTION_BLOCKED",
+  "python": "3.13.5",
+  "torch": "2.10.0+cpu",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "pandas": "2.2.3",
+  "cuda_devices": 0,
+  "real_gpu_validation_exports": 0,
+  "real_cpu_readout_fits": 0,
+  "real_joint_endpoints_evaluated": 0,
+  "synthetic_unittest_passed": 6,
+  "scientific_conclusion": null,
+  "no_tgn_training": true,
+  "no_test_scores_read": true,
+  "blockers": [
+    "original R6 runtime and checkpoints not accessible from current environment",
+    "no CUDA device in current environment"
+  ],
+  "decisions": [
+    "all six original rank-parity exports required before any CPU readout fitting",
+    "serial single-idle-GPU scheduling; host idle guard <=256 MiB and 0% utilization",
+    "reuse D1 run02 frozen dependency tree, no new installs"
+  ]
+}
