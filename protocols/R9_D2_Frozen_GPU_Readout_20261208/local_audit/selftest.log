@@ -1,0 +1,12 @@
+test_complete_seal_only (__main__.Tests.test_complete_seal_only) ... ok
+test_exact_tie (__main__.Tests.test_exact_tie) ... ok
+test_failed_parity_rejected_even_with_valid_hash (__main__.Tests.test_failed_parity_rejected_even_with_valid_hash) ... ok
+test_frozen_readout (__main__.Tests.test_frozen_readout) ... ok
+test_gate_boundary (__main__.Tests.test_gate_boundary) ... ok
+test_original_sources_and_split (__main__.Tests.test_original_sources_and_split) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 1.653s
+
+OK
+{"status": "PASS_SYNTHETIC_ONLY", "mrr_A": 0.3386982537478861, "mrr_B": 0.32925188577762105, "mrr_D": 0.535819212037962, "coefficients_D": [0.7452328361296332, 0.01640113515167569, 0.05732155663669529, 0.06267572769040666, -0.043231490117993834, -0.012587346775956776, 0.037197289286531404, 1.335176947035293], "no_real_tgn_inference": true}
