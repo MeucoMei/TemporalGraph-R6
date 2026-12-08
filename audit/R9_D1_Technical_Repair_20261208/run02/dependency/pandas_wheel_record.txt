@@ -1,0 +1,9 @@
+pandas wheel: pandas-2.2.3-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl
+SHA-256: c124333816c3a9b03fbeef3a9f230ba9a737e9e5bb4060aa2107a86cc0a497fc
+Size: 13058505 bytes
+Source: pre-existing offline wheelhouse on the Windows host; no network download.
+Install target: /home/book/R9_D1_Technical_Repair_20261208/dependency_repair/run02/site
+Install mode: fixed image Python 3.11; pip --no-index --no-deps --no-compile --target; no existing image packages were upgraded, replaced, or installed into the image.
+Mount: read-only at /r9d1_deps; PYTHONPATH=/r9d1_deps.
+Base runtime dependencies already satisfied and unchanged: python-dateutil 4.0.0, pytz 2024.2, tzdata 2026.6, NumPy 1.26.4. SciPy 1.17.1 and PyTorch 2.6.0+cu124 also remained unchanged.
+Installed pandas site tree: 1,512 files; manifest SHA-256 3766985a676e226027c2faaf580fe07ae2155cdde4c0284b00ccad56256ea903.
