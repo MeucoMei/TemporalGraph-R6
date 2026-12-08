@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/kit/r9d1.py", line 180, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/kit/r9d1.py", line 166, in main
+    a=p.parse_args();ro,env=load_readout(a.action!='selftest')
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/kit/r9d1.py", line 82, in load_readout
+    import scipy,pandas
+ModuleNotFoundError: No module named 'pandas'
