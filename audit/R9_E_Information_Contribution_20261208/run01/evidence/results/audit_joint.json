@@ -1,0 +1,1241 @@
+{
+  "status": "COMPLETE_EXPLORATORY_ATTRIBUTION",
+  "original_d2_status": "NOT_SUPPORTED",
+  "original_d2_supported_endpoints": 6,
+  "original_d2_endpoint_count": 8,
+  "independent_confirmation": false,
+  "original_d2_joint_sha256": "b845662b14e13944770fb0481dddd187ef2f01a5707814c4dbf62b9709eca541",
+  "original_gpu_release_sha256": "8aad1da492bb2c1d91a1ec8b8492d10c90b0bfe71635d6c7e5b93c5da2d1e380",
+  "new_cpu_fits": 18,
+  "new_tgn_fits": 0,
+  "new_tgn_inference": 0,
+  "gpu_used": false,
+  "test_scores_read": false,
+  "holm_family": 32,
+  "metrics": [
+    {
+      "dataset": "Wikipedia",
+      "pool": "ordinary",
+      "arm": "A",
+      "mrr": 0.22801844589099557,
+      "auc": 0.765418524021793,
+      "nll": 4.298516559919666,
+      "seed_mrr": [
+        0.23071021306300665,
+        0.24990380957125996,
+        0.20344131503872
+      ]
+    },
+    {
+      "dataset": "Wikipedia",
+      "pool": "ordinary",
+      "arm": "T",
+      "mrr": 0.22801844589099557,
+      "auc": 0.765418524021793,
+      "nll": 3.953884532658632,
+      "seed_mrr": [
+        0.23071021306300665,
+        0.24990380957125996,
+        0.20344131503872
+      ]
+    },
+    {
+      "dataset": "Wikipedia",
+      "pool": "ordinary",
+      "arm": "TC",
+      "mrr": 0.24961779181939414,
+      "auc": 0.7746706290242694,
+      "nll": 3.8907323328482337,
+      "seed_mrr": [
+        0.25202245011267876,
+        0.26500219680116155,
+        0.23182872854434175
+      ]
+    },
+    {
+      "dataset": "Wikipedia",
+      "pool": "ordinary",
+      "arm": "TG",
+      "mrr": 0.24713331482640108,
+      "auc": 0.7779395740465577,
+      "nll": 3.8944284806284237,
+      "seed_mrr": [
+        0.2554038987700473,
+        0.26308269578930316,
+        0.22291334991985318
+      ]
+    },
+    {
+      "dataset": "Wikipedia",
+      "pool": "ordinary",
+      "arm": "B",
+      "mrr": 0.26653359929790443,
+      "auc": 0.7864536899455176,
+      "nll": 3.8227302700693055,
+      "seed_mrr": [
+        0.27776708613597195,
+        0.27537342399640014,
+        0.24646028776134116
+      ]
+    },
+    {
+      "dataset": "Wikipedia",
+      "pool": "ordinary",
+      "arm": "D",
+      "mrr": 0.31263491326139153,
+      "auc": 0.8232937097573056,
+      "nll": 3.592965925753812,
+      "seed_mrr": [
+        0.3089234218870973,
+        0.32195200104206245,
+        0.30702931685501417
+      ]
+    },
+    {
+      "dataset": "Wikipedia",
+      "pool": "difficult",
+      "arm": "A",
+      "mrr": 0.21117491373129804,
+      "auc": 0.7622585438335809,
+      "nll": 4.373868277339784,
+      "seed_mrr": [
+        0.20762645220378673,
+        0.2288241832305437,
+        0.19707410575956347
+      ]
+    },
+    {
+      "dataset": "Wikipedia",
+      "pool": "difficult",
+      "arm": "T",
+      "mrr": 0.21117491373129804,
+      "auc": 0.7622585438335809,
+      "nll": 3.9937447622882667,
+      "seed_mrr": [
+        0.20762645220378673,
+        0.2288241832305437,
+        0.19707410575956347
+      ]
+    },
+    {
+      "dataset": "Wikipedia",
+      "pool": "difficult",
+      "arm": "TC",
+      "mrr": 0.23382591804038436,
+      "auc": 0.7754284299158,
+      "nll": 3.9108281438709613,
+      "seed_mrr": [
+        0.22943305298175826,
+        0.24880823327494472,
+        0.22323646786444992
+      ]
+    },
+    {
+      "dataset": "Wikipedia",
+      "pool": "difficult",
+      "arm": "TG",
+      "mrr": 0.22853075625863858,
+      "auc": 0.7746904408122833,
+      "nll": 3.9241953503267175,
+      "seed_mrr": [
+        0.2286671849936086,
+        0.2503177367408683,
+        0.20660734704143877
+      ]
+    },
+    {
+      "dataset": "Wikipedia",
+      "pool": "difficult",
+      "arm": "B",
+      "mrr": 0.2489469354014676,
+      "auc": 0.7839078751857356,
+      "nll": 3.858056138933618,
+      "seed_mrr": [
+        0.2506022436249352,
+        0.2646898678705869,
+        0.23154869470888031
+      ]
+    },
+    {
+      "dataset": "Wikipedia",
+      "pool": "difficult",
+      "arm": "D",
+      "mrr": 0.25675684016891,
+      "auc": 0.7982367508667657,
+      "nll": 3.8091505255918667,
+      "seed_mrr": [
+        0.2513410372279024,
+        0.2707983075049993,
+        0.24813117577382773
+      ]
+    },
+    {
+      "dataset": "LastFM",
+      "pool": "ordinary",
+      "arm": "A",
+      "mrr": 0.19677811074048351,
+      "auc": 0.7332362920738329,
+      "nll": 4.132929664796843,
+      "seed_mrr": [
+        0.1952748150652306,
+        0.2119192643816178,
+        0.18314025277458928
+      ]
+    },
+    {
+      "dataset": "LastFM",
+      "pool": "ordinary",
+      "arm": "T",
+      "mrr": 0.19677811074048351,
+      "auc": 0.7332362920738329,
+      "nll": 4.131126662922752,
+      "seed_mrr": [
+        0.1952748150652306,
+        0.2119192643816178,
+        0.18314025277458928
+      ]
+    },
+    {
+      "dataset": "LastFM",
+      "pool": "ordinary",
+      "arm": "TC",
+      "mrr": 0.2029967002318785,
+      "auc": 0.7371084419109664,
+      "nll": 4.108753736664141,
+      "seed_mrr": [
+        0.20524279432830958,
+        0.21509968995797646,
+        0.18864761640933628
+      ]
+    },
+    {
+      "dataset": "LastFM",
+      "pool": "ordinary",
+      "arm": "TG",
+      "mrr": 0.20264415148359952,
+      "auc": 0.7431694489685126,
+      "nll": 4.081750929301234,
+      "seed_mrr": [
+        0.20906015835981565,
+        0.21309965643997936,
+        0.1857726396509886
+      ]
+    },
+    {
+      "dataset": "LastFM",
+      "pool": "ordinary",
+      "arm": "B",
+      "mrr": 0.20542796539276556,
+      "auc": 0.7452493892508143,
+      "nll": 4.07464539550561,
+      "seed_mrr": [
+        0.21251964482982869,
+        0.2170402632981356,
+        0.18672398805031978
+      ]
+    },
+    {
+      "dataset": "LastFM",
+      "pool": "ordinary",
+      "arm": "D",
+      "mrr": 0.20503202077096383,
+      "auc": 0.7453684853420195,
+      "nll": 4.073764723221778,
+      "seed_mrr": [
+        0.21128270428949059,
+        0.21670503737197444,
+        0.18710832065141378
+      ]
+    },
+    {
+      "dataset": "LastFM",
+      "pool": "difficult",
+      "arm": "A",
+      "mrr": 0.1799057085558788,
+      "auc": 0.7158957654723127,
+      "nll": 4.20023040885225,
+      "seed_mrr": [
+        0.17796392856260865,
+        0.19158099228929876,
+        0.17017220481571574
+      ]
+    },
+    {
+      "dataset": "LastFM",
+      "pool": "difficult",
+      "arm": "T",
+      "mrr": 0.1799057085558788,
+      "auc": 0.7158957654723127,
+      "nll": 4.197442301705584,
+      "seed_mrr": [
+        0.17796392856260865,
+        0.19158099228929876,
+        0.17017220481571574
+      ]
+    },
+    {
+      "dataset": "LastFM",
+      "pool": "difficult",
+      "arm": "TC",
+      "mrr": 0.18775099712329835,
+      "auc": 0.7219713626492942,
+      "nll": 4.168069152865651,
+      "seed_mrr": [
+        0.1886568366257115,
+        0.19697017527993574,
+        0.1776259794642343
+      ]
+    },
+    {
+      "dataset": "LastFM",
+      "pool": "difficult",
+      "arm": "TG",
+      "mrr": 0.19177503195272738,
+      "auc": 0.7326170602605864,
+      "nll": 4.121801604975199,
+      "seed_mrr": [
+        0.19567514188866636,
+        0.20115761750879252,
+        0.17849233646070856
+      ]
+    },
+    {
+      "dataset": "LastFM",
+      "pool": "difficult",
+      "arm": "B",
+      "mrr": 0.19566401160323452,
+      "auc": 0.7360460776330076,
+      "nll": 4.113303821250917,
+      "seed_mrr": [
+        0.19937391664803045,
+        0.2053641872854961,
+        0.1822539308761629
+      ]
+    },
+    {
+      "dataset": "LastFM",
+      "pool": "difficult",
+      "arm": "D",
+      "mrr": 0.19849483714154997,
+      "auc": 0.7382322204125951,
+      "nll": 4.107040523743252,
+      "seed_mrr": [
+        0.2015505308585383,
+        0.2076696391104694,
+        0.18626434145562856
+      ]
+    }
+  ],
+  "contrasts": [
+    {
+      "dataset": "Wikipedia",
+      "pool": "ordinary",
+      "effect_name": "C_without_G",
+      "mrr_effect": 0.02159934592839858,
+      "seed_effects": [
+        0.021312237049672503,
+        0.015098387229901342,
+        0.028387413505621892
+      ],
+      "positive_seeds": 3,
+      "negative_seeds": 0,
+      "source_ci": [
+        0.011701166304919451,
+        0.03182140547111598
+      ],
+      "cross_ci": [
+        0.01003334472955434,
+        0.03550074248901644
+      ],
+      "source_clusters": 411,
+      "p_source": 0.0009995002498750624,
+      "auc_effect": 0.009252105002476474,
+      "nll_effect": -0.06315219981039806,
+      "p_holm": 0.031984007996002,
+      "directional_evidence": "POSITIVE"
+    },
+    {
+      "dataset": "Wikipedia",
+      "pool": "ordinary",
+      "effect_name": "G_without_C",
+      "mrr_effect": 0.01911486893540552,
+      "seed_effects": [
+        0.024693685707040607,
+        0.013178886218042843,
+        0.019472034881133117
+      ],
+      "positive_seeds": 3,
+      "negative_seeds": 0,
+      "source_ci": [
+        0.008101897669384668,
+        0.031197832907686265
+      ],
+      "cross_ci": [
+        0.005583969024254044,
+        0.03321937368054752
+      ],
+      "source_clusters": 411,
+      "p_source": 0.001999000499750125,
+      "auc_effect": 0.012521050024764736,
+      "nll_effect": -0.059456052030207825,
+      "p_holm": 0.03398300849575212,
+      "directional_evidence": "POSITIVE"
+    },
+    {
+      "dataset": "Wikipedia",
+      "pool": "ordinary",
+      "effect_name": "C_given_G",
+      "mrr_effect": 0.019400284471503316,
+      "seed_effects": [
+        0.022363187365924873,
+        0.012290728207096969,
+        0.023546937841488116
+      ],
+      "positive_seeds": 3,
+      "negative_seeds": 0,
+      "source_ci": [
+        0.011271774913869529,
+        0.02738145274865599
+      ],
+      "cross_ci": [
+        0.008844047473001937,
+        0.02926144252855655
+      ],
+      "source_clusters": 411,
+      "p_source": 0.0009995002498750624,
+      "auc_effect": 0.00851411589895988,
+      "nll_effect": -0.07169821055911804,
+      "p_holm": 0.031984007996002,
+      "directional_evidence": "POSITIVE"
+    },
+    {
+      "dataset": "Wikipedia",
+      "pool": "ordinary",
+      "effect_name": "G_given_C",
+      "mrr_effect": 0.016915807478510257,
+      "seed_effects": [
+        0.025744636023292976,
+        0.010371227195238466,
+        0.014631559216999343
+      ],
+      "positive_seeds": 3,
+      "negative_seeds": 0,
+      "source_ci": [
+        0.004609477299592562,
+        0.030289528787759586
+      ],
+      "cross_ci": [
+        0.002378023478039651,
+        0.033040401832325754
+      ],
+      "source_clusters": 411,
+      "p_source": 0.008995502248875561,
+      "auc_effect": 0.011783060921248142,
+      "nll_effect": -0.0680020627789278,
+      "p_holm": 0.09895052473763118,
+      "directional_evidence": "INCONCLUSIVE"
+    },
+    {
+      "dataset": "Wikipedia",
+      "pool": "ordinary",
+      "effect_name": "C_group_average",
+      "mrr_effect": 0.02049981519995095,
+      "seed_effects": [
+        0.02183771220779869,
+        0.013694557718499157,
+        0.025967175673555005
+      ],
+      "positive_seeds": 3,
+      "negative_seeds": 0,
+      "source_ci": [
+        0.012757344841495419,
+        0.028742509118905107
+      ],
+      "cross_ci": [
+        0.010513136806734415,
+        0.0314190653840288
+      ],
+      "source_clusters": 411,
+      "p_source": 0.0009995002498750624,
+      "auc_effect": 0.008883110450718176,
+      "nll_effect": -0.06742520518475804,
+      "p_holm": 0.031984007996002,
+      "directional_evidence": "POSITIVE"
+    },
+    {
+      "dataset": "Wikipedia",
+      "pool": "ordinary",
+      "effect_name": "G_group_average",
+      "mrr_effect": 0.018015338206957894,
+      "seed_effects": [
+        0.025219160865166793,
+        0.011775056706640653,
+        0.01705179704906623
+      ],
+      "positive_seeds": 3,
+      "negative_seeds": 0,
+      "source_ci": [
+        0.006548935383749001,
+        0.030504808526956577
+      ],
+      "cross_ci": [
+        0.004506726381664362,
+        0.031746522370209605
+      ],
+      "source_clusters": 411,
+      "p_source": 0.0029985007496251873,
+      "auc_effect": 0.012152055473006441,
+      "nll_effect": -0.06372905740456782,
+      "p_holm": 0.041979010494752625,
+      "directional_evidence": "POSITIVE"
+    },
+    {
+      "dataset": "Wikipedia",
+      "pool": "ordinary",
+      "effect_name": "C_minus_G",
+      "mrr_effect": 0.002484476992993057,
+      "seed_effects": [
+        -0.0033814486573681044,
+        0.001919501011858498,
+        0.00891537862448878
+      ],
+      "positive_seeds": 2,
+      "negative_seeds": 1,
+      "source_ci": [
+        -0.012362530662683049,
+        0.01660913297380877
+      ],
+      "cross_ci": [
+        -0.013259562031395162,
+        0.018746012001013064
+      ],
+      "source_clusters": 411,
+      "p_source": 0.7056471764117941,
+      "auc_effect": -0.003268945022288262,
+      "nll_effect": -0.0036961477801902296,
+      "p_holm": 1.0,
+      "directional_evidence": "INCONCLUSIVE"
+    },
+    {
+      "dataset": "Wikipedia",
+      "pool": "ordinary",
+      "effect_name": "C_G_interaction",
+      "mrr_effect": -0.002199061456895259,
+      "seed_effects": [
+        0.0010509503162523701,
+        -0.0028076590228043757,
+        -0.004840475664133774
+      ],
+      "positive_seeds": 1,
+      "negative_seeds": 2,
+      "source_ci": [
+        -0.0089051847415275,
+        0.0049305082647100274
+      ],
+      "cross_ci": [
+        -0.010983200413336258,
+        0.006121205333567853
+      ],
+      "source_clusters": 411,
+      "p_source": 0.5217391304347826,
+      "auc_effect": -0.000737989103516594,
+      "nll_effect": -0.008546010748719976,
+      "p_holm": 1.0,
+      "directional_evidence": "INCONCLUSIVE"
+    },
+    {
+      "dataset": "Wikipedia",
+      "pool": "difficult",
+      "effect_name": "C_without_G",
+      "mrr_effect": 0.022651004309086297,
+      "seed_effects": [
+        0.021806600777971644,
+        0.019984050044400962,
+        0.026162362104886292
+      ],
+      "positive_seeds": 3,
+      "negative_seeds": 0,
+      "source_ci": [
+        0.01548012450269639,
+        0.029951409517443458
+      ],
+      "cross_ci": [
+        0.014852128917004812,
+        0.03088741084465492
+      ],
+      "source_clusters": 411,
+      "p_source": 0.0009995002498750624,
+      "auc_effect": 0.01316988608221892,
+      "nll_effect": -0.08291661841730509,
+      "p_holm": 0.031984007996002,
+      "directional_evidence": "POSITIVE"
+    },
+    {
+      "dataset": "Wikipedia",
+      "pool": "difficult",
+      "effect_name": "G_without_C",
+      "mrr_effect": 0.017355842527340522,
+      "seed_effects": [
+        0.021040732789821937,
+        0.021493553510324667,
+        0.009533241281874967
+      ],
+      "positive_seeds": 3,
+      "negative_seeds": 0,
+      "source_ci": [
+        0.007669824063947686,
+        0.02742678881109862
+      ],
+      "cross_ci": [
+        0.004623020413802081,
+        0.02946578708209222
+      ],
+      "source_clusters": 411,
+      "p_source": 0.001999000499750125,
+      "auc_effect": 0.012431896978702329,
+      "nll_effect": -0.0695494119615489,
+      "p_holm": 0.03398300849575212,
+      "directional_evidence": "POSITIVE"
+    },
+    {
+      "dataset": "Wikipedia",
+      "pool": "difficult",
+      "effect_name": "C_given_G",
+      "mrr_effect": 0.020416179142829,
+      "seed_effects": [
+        0.021935058631326557,
+        0.01437213112971845,
+        0.024941347667442007
+      ],
+      "positive_seeds": 3,
+      "negative_seeds": 0,
+      "source_ci": [
+        0.014112598837109856,
+        0.027600023353037694
+      ],
+      "cross_ci": [
+        0.011881971032137645,
+        0.03044868476895268
+      ],
+      "source_clusters": 411,
+      "p_source": 0.0009995002498750624,
+      "auc_effect": 0.009217434373452203,
+      "nll_effect": -0.06613921139310008,
+      "p_holm": 0.031984007996002,
+      "directional_evidence": "POSITIVE"
+    },
+    {
+      "dataset": "Wikipedia",
+      "pool": "difficult",
+      "effect_name": "G_given_C",
+      "mrr_effect": 0.01512101736108323,
+      "seed_effects": [
+        0.02116919064317685,
+        0.01588163459564216,
+        0.008312226844430686
+      ],
+      "positive_seeds": 3,
+      "negative_seeds": 0,
+      "source_ci": [
+        0.004239787149452759,
+        0.026987752148025575
+      ],
+      "cross_ci": [
+        0.002019892851453672,
+        0.029160937856644767
+      ],
+      "source_clusters": 411,
+      "p_source": 0.004997501249375313,
+      "auc_effect": 0.008479445269935612,
+      "nll_effect": -0.052772004937343894,
+      "p_holm": 0.05997001499250375,
+      "directional_evidence": "INCONCLUSIVE"
+    },
+    {
+      "dataset": "Wikipedia",
+      "pool": "difficult",
+      "effect_name": "C_group_average",
+      "mrr_effect": 0.02153359172595765,
+      "seed_effects": [
+        0.0218708297046491,
+        0.017178090587059703,
+        0.025551854886164144
+      ],
+      "positive_seeds": 3,
+      "negative_seeds": 0,
+      "source_ci": [
+        0.01542381052503102,
+        0.028047357869129545
+      ],
+      "cross_ci": [
+        0.013743955747779483,
+        0.030085469488232576
+      ],
+      "source_clusters": 411,
+      "p_source": 0.0009995002498750624,
+      "auc_effect": 0.01119366022783556,
+      "nll_effect": -0.0745279149052026,
+      "p_holm": 0.031984007996002,
+      "directional_evidence": "POSITIVE"
+    },
+    {
+      "dataset": "Wikipedia",
+      "pool": "difficult",
+      "effect_name": "G_group_average",
+      "mrr_effect": 0.01623842994421188,
+      "seed_effects": [
+        0.021104961716499393,
+        0.018687594052983415,
+        0.008922734063152828
+      ],
+      "positive_seeds": 3,
+      "negative_seeds": 0,
+      "source_ci": [
+        0.006614021237593591,
+        0.026700823746653314
+      ],
+      "cross_ci": [
+        0.00392289375123135,
+        0.02893553244574752
+      ],
+      "source_clusters": 411,
+      "p_source": 0.001999000499750125,
+      "auc_effect": 0.01045567112431897,
+      "nll_effect": -0.061160708449446405,
+      "p_holm": 0.03398300849575212,
+      "directional_evidence": "POSITIVE"
+    },
+    {
+      "dataset": "Wikipedia",
+      "pool": "difficult",
+      "effect_name": "C_minus_G",
+      "mrr_effect": 0.0052951617817457745,
+      "seed_effects": [
+        0.0007658679881497103,
+        -0.0015095034659237101,
+        0.016629120823011323
+      ],
+      "positive_seeds": 2,
+      "negative_seeds": 1,
+      "source_ci": [
+        -0.006062386102227831,
+        0.017168293359798078
+      ],
+      "cross_ci": [
+        -0.009727247937220846,
+        0.021333087922371825
+      ],
+      "source_clusters": 411,
+      "p_source": 0.36281859070464767,
+      "auc_effect": 0.0007379891035165916,
+      "nll_effect": -0.013367206455756188,
+      "p_holm": 1.0,
+      "directional_evidence": "INCONCLUSIVE"
+    },
+    {
+      "dataset": "Wikipedia",
+      "pool": "difficult",
+      "effect_name": "C_G_interaction",
+      "mrr_effect": -0.0022348251662572902,
+      "seed_effects": [
+        0.0001284578533549153,
+        -0.005611918914682509,
+        -0.0012210144374442784
+      ],
+      "positive_seeds": 1,
+      "negative_seeds": 2,
+      "source_ci": [
+        -0.008754535023434496,
+        0.0039743863592140456
+      ],
+      "cross_ci": [
+        -0.009965059767234545,
+        0.005531830946250329
+      ],
+      "source_clusters": 411,
+      "p_source": 0.47276361819090457,
+      "auc_effect": -0.003952451708766717,
+      "nll_effect": 0.01677740702420502,
+      "p_holm": 1.0,
+      "directional_evidence": "INCONCLUSIVE"
+    },
+    {
+      "dataset": "LastFM",
+      "pool": "ordinary",
+      "effect_name": "C_without_G",
+      "mrr_effect": 0.006218589491394968,
+      "seed_effects": [
+        0.009967979263079109,
+        0.003180425576358711,
+        0.0055073636347470825
+      ],
+      "positive_seeds": 3,
+      "negative_seeds": 0,
+      "source_ci": [
+        0.0028127520465401385,
+        0.01002850520328615
+      ],
+      "cross_ci": [
+        0.0017718629054494848,
+        0.011671887269035156
+      ],
+      "source_clusters": 562,
+      "p_source": 0.0009995002498750624,
+      "auc_effect": 0.0038721498371335505,
+      "nll_effect": -0.022372926258612088,
+      "p_holm": 0.031984007996002,
+      "directional_evidence": "POSITIVE"
+    },
+    {
+      "dataset": "LastFM",
+      "pool": "ordinary",
+      "effect_name": "G_without_C",
+      "mrr_effect": 0.005866040743115991,
+      "seed_effects": [
+        0.013785343294586283,
+        0.0011803920583616664,
+        0.002632386876400025
+      ],
+      "positive_seeds": 3,
+      "negative_seeds": 0,
+      "source_ci": [
+        0.0013060900615370374,
+        0.011100614390858677
+      ],
+      "cross_ci": [
+        -0.0013112262109685018,
+        0.014800027225906608
+      ],
+      "source_clusters": 562,
+      "p_source": 0.010994502748625687,
+      "auc_effect": 0.009933156894679695,
+      "nll_effect": -0.04937573362151924,
+      "p_holm": 0.10994502748625687,
+      "directional_evidence": "INCONCLUSIVE"
+    },
+    {
+      "dataset": "LastFM",
+      "pool": "ordinary",
+      "effect_name": "C_given_G",
+      "mrr_effect": 0.0027838139091660424,
+      "seed_effects": [
+        0.003459486470011618,
+        0.003940606858155975,
+        0.000951348399330533
+      ],
+      "positive_seeds": 3,
+      "negative_seeds": 0,
+      "source_ci": [
+        0.0009346669590975537,
+        0.004647862239099477
+      ],
+      "cross_ci": [
+        7.020468785781241e-05,
+        0.005251206815771333
+      ],
+      "source_clusters": 562,
+      "p_source": 0.00399800099950025,
+      "auc_effect": 0.002079940282301846,
+      "nll_effect": -0.007105533795624311,
+      "p_holm": 0.051974012993503245,
+      "directional_evidence": "INCONCLUSIVE"
+    },
+    {
+      "dataset": "LastFM",
+      "pool": "ordinary",
+      "effect_name": "G_given_C",
+      "mrr_effect": 0.002431265160887066,
+      "seed_effects": [
+        0.0072768505015187905,
+        0.001940573340158931,
+        -0.0019236283590165248
+      ],
+      "positive_seeds": 2,
+      "negative_seeds": 1,
+      "source_ci": [
+        -0.0005037285866625955,
+        0.005377611489654643
+      ],
+      "cross_ci": [
+        -0.0030766265412511063,
+        0.007778035435905612
+      ],
+      "source_clusters": 562,
+      "p_source": 0.10594702648675662,
+      "auc_effect": 0.00814094733984799,
+      "nll_effect": -0.03410834115853145,
+      "p_holm": 0.7416291854072964,
+      "directional_evidence": "INCONCLUSIVE"
+    },
+    {
+      "dataset": "LastFM",
+      "pool": "ordinary",
+      "effect_name": "C_group_average",
+      "mrr_effect": 0.004501201700280504,
+      "seed_effects": [
+        0.006713732866545363,
+        0.0035605162172573433,
+        0.0032293560170388075
+      ],
+      "positive_seeds": 3,
+      "negative_seeds": 0,
+      "source_ci": [
+        0.002918599771735,
+        0.006098992507692134
+      ],
+      "cross_ci": [
+        0.002154408120339999,
+        0.0071504725312761756
+      ],
+      "source_clusters": 562,
+      "p_source": 0.0009995002498750624,
+      "auc_effect": 0.0029760450597176983,
+      "nll_effect": -0.014739230027118199,
+      "p_holm": 0.031984007996002,
+      "directional_evidence": "POSITIVE"
+    },
+    {
+      "dataset": "LastFM",
+      "pool": "ordinary",
+      "effect_name": "G_group_average",
+      "mrr_effect": 0.004148652952001528,
+      "seed_effects": [
+        0.010531096898052537,
+        0.0015604826992602983,
+        0.0003543792586917501
+      ],
+      "positive_seeds": 3,
+      "negative_seeds": 0,
+      "source_ci": [
+        0.0008626359276981279,
+        0.007729987324027419
+      ],
+      "cross_ci": [
+        -0.0015541484988700319,
+        0.010697417066069127
+      ],
+      "source_clusters": 562,
+      "p_source": 0.014992503748125937,
+      "auc_effect": 0.009037052117263843,
+      "nll_effect": -0.04174203739002535,
+      "p_holm": 0.13493253373313344,
+      "directional_evidence": "INCONCLUSIVE"
+    },
+    {
+      "dataset": "LastFM",
+      "pool": "ordinary",
+      "effect_name": "C_minus_G",
+      "mrr_effect": 0.0003525487482789763,
+      "seed_effects": [
+        -0.003817364031507173,
+        0.002000033517997044,
+        0.0028749767583470575
+      ],
+      "positive_seeds": 2,
+      "negative_seeds": 1,
+      "source_ci": [
+        -0.002700362276157449,
+        0.003153102149421573
+      ],
+      "cross_ci": [
+        -0.004166198639150914,
+        0.0045193828056853584
+      ],
+      "source_clusters": 562,
+      "p_source": 0.8285857071464268,
+      "auc_effect": -0.006061007057546145,
+      "nll_effect": 0.027002807362907142,
+      "p_holm": 1.0,
+      "directional_evidence": "INCONCLUSIVE"
+    },
+    {
+      "dataset": "LastFM",
+      "pool": "ordinary",
+      "effect_name": "C_G_interaction",
+      "mrr_effect": -0.003434775582228925,
+      "seed_effects": [
+        -0.006508492793067491,
+        0.0007601812817972651,
+        -0.004556015235416549
+      ],
+      "positive_seeds": 1,
+      "negative_seeds": 2,
+      "source_ci": [
+        -0.00820657260723909,
+        0.000960703588447254
+      ],
+      "cross_ci": [
+        -0.00974078990762118,
+        0.002424473468093577
+      ],
+      "source_clusters": 562,
+      "p_source": 0.13793103448275862,
+      "auc_effect": -0.001792209554831705,
+      "nll_effect": 0.015267392462987776,
+      "p_holm": 0.8275862068965517,
+      "directional_evidence": "INCONCLUSIVE"
+    },
+    {
+      "dataset": "LastFM",
+      "pool": "difficult",
+      "effect_name": "C_without_G",
+      "mrr_effect": 0.007845288567419506,
+      "seed_effects": [
+        0.01069290806310306,
+        0.005389182990637112,
+        0.007453774648518346
+      ],
+      "positive_seeds": 3,
+      "negative_seeds": 0,
+      "source_ci": [
+        0.005318788526874173,
+        0.010623126344758125
+      ],
+      "cross_ci": [
+        0.004406911897352148,
+        0.011697473164693016
+      ],
+      "source_clusters": 562,
+      "p_source": 0.0009995002498750624,
+      "auc_effect": 0.006075597176981542,
+      "nll_effect": -0.029373148839933486,
+      "p_holm": 0.031984007996002,
+      "directional_evidence": "POSITIVE"
+    },
+    {
+      "dataset": "LastFM",
+      "pool": "difficult",
+      "effect_name": "G_without_C",
+      "mrr_effect": 0.011869323396848581,
+      "seed_effects": [
+        0.01771121332605824,
+        0.009576625219494534,
+        0.008320131644992965
+      ],
+      "positive_seeds": 3,
+      "negative_seeds": 0,
+      "source_ci": [
+        0.008201649520489353,
+        0.015883581809608135
+      ],
+      "cross_ci": [
+        0.006171668487175915,
+        0.01854165724342786
+      ],
+      "source_clusters": 562,
+      "p_source": 0.0009995002498750624,
+      "auc_effect": 0.016721294788273614,
+      "nll_effect": -0.07564069673038462,
+      "p_holm": 0.031984007996002,
+      "directional_evidence": "POSITIVE"
+    },
+    {
+      "dataset": "LastFM",
+      "pool": "difficult",
+      "effect_name": "C_given_G",
+      "mrr_effect": 0.0038889796505071415,
+      "seed_effects": [
+        0.00369877475936456,
+        0.004206569776702757,
+        0.0037615944154541087
+      ],
+      "positive_seeds": 3,
+      "negative_seeds": 0,
+      "source_ci": [
+        0.0023029480325811396,
+        0.005394524257386274
+      ],
+      "cross_ci": [
+        0.002142732254848748,
+        0.00550436819573889
+      ],
+      "source_clusters": 562,
+      "p_source": 0.0009995002498750624,
+      "auc_effect": 0.0034290173724212812,
+      "nll_effect": -0.008497783724281754,
+      "p_holm": 0.031984007996002,
+      "directional_evidence": "POSITIVE"
+    },
+    {
+      "dataset": "LastFM",
+      "pool": "difficult",
+      "effect_name": "G_given_C",
+      "mrr_effect": 0.007913014479936215,
+      "seed_effects": [
+        0.010717080022319738,
+        0.00839401200556018,
+        0.004627951411928727
+      ],
+      "positive_seeds": 3,
+      "negative_seeds": 0,
+      "source_ci": [
+        0.005683362743823051,
+        0.010346135338239637
+      ],
+      "cross_ci": [
+        0.004098590552122481,
+        0.01175733865514296
+      ],
+      "source_clusters": 562,
+      "p_source": 0.0009995002498750624,
+      "auc_effect": 0.014074714983713356,
+      "nll_effect": -0.05476533161473289,
+      "p_holm": 0.031984007996002,
+      "directional_evidence": "POSITIVE"
+    },
+    {
+      "dataset": "LastFM",
+      "pool": "difficult",
+      "effect_name": "C_group_average",
+      "mrr_effect": 0.005867134108963325,
+      "seed_effects": [
+        0.007195841411233811,
+        0.004797876383669934,
+        0.005607684531986227
+      ],
+      "positive_seeds": 3,
+      "negative_seeds": 0,
+      "source_ci": [
+        0.004592068744152375,
+        0.007324182889569848
+      ],
+      "cross_ci": [
+        0.003982813869402482,
+        0.007836514725913376
+      ],
+      "source_clusters": 562,
+      "p_source": 0.0009995002498750624,
+      "auc_effect": 0.004752307274701412,
+      "nll_effect": -0.01893546628210762,
+      "p_holm": 0.031984007996002,
+      "directional_evidence": "POSITIVE"
+    },
+    {
+      "dataset": "LastFM",
+      "pool": "difficult",
+      "effect_name": "G_group_average",
+      "mrr_effect": 0.009891168938392397,
+      "seed_effects": [
+        0.014214146674188988,
+        0.008985318612527358,
+        0.006474041528460847
+      ],
+      "positive_seeds": 3,
+      "negative_seeds": 0,
+      "source_ci": [
+        0.007213484254640245,
+        0.012708247859944125
+      ],
+      "cross_ci": [
+        0.005538867606945843,
+        0.01453102115420713
+      ],
+      "source_clusters": 562,
+      "p_source": 0.0009995002498750624,
+      "auc_effect": 0.015398004885993485,
+      "nll_effect": -0.06520301417255876,
+      "p_holm": 0.031984007996002,
+      "directional_evidence": "POSITIVE"
+    },
+    {
+      "dataset": "LastFM",
+      "pool": "difficult",
+      "effect_name": "C_minus_G",
+      "mrr_effect": -0.004024034829429074,
+      "seed_effects": [
+        -0.0070183052629551775,
+        -0.004187442228857424,
+        -0.0008663569964746195
+      ],
+      "positive_seeds": 0,
+      "negative_seeds": 3,
+      "source_ci": [
+        -0.006465998558478959,
+        -0.001842938421067873
+      ],
+      "cross_ci": [
+        -0.007947593917065166,
+        -0.0002299050035672437
+      ],
+      "source_clusters": 562,
+      "p_source": 0.0009995002498750624,
+      "auc_effect": -0.010645697611292073,
+      "nll_effect": 0.046267547890451136,
+      "p_holm": 0.031984007996002,
+      "directional_evidence": "NEGATIVE"
+    },
+    {
+      "dataset": "LastFM",
+      "pool": "difficult",
+      "effect_name": "C_G_interaction",
+      "mrr_effect": -0.003956308916912364,
+      "seed_effects": [
+        -0.006994133303738502,
+        -0.0011826132139343534,
+        -0.003692180233064237
+      ],
+      "positive_seeds": 0,
+      "negative_seeds": 3,
+      "source_ci": [
+        -0.007510182098524042,
+        -0.0007799892882548266
+      ],
+      "cross_ci": [
+        -0.008812759393444539,
+        0.00019014707342385393
+      ],
+      "source_clusters": 562,
+      "p_source": 0.017991004497751123,
+      "auc_effect": -0.0026465798045602605,
+      "nll_effect": 0.02087536511565173,
+      "p_holm": 0.14392803598200898,
+      "directional_evidence": "INCONCLUSIVE"
+    }
+  ],
+  "decomposition": [
+    {
+      "dataset": "Wikipedia",
+      "pool": "ordinary",
+      "B_minus_A_mrr": 0.03851515340690884,
+      "T_minus_A_mrr": 0.0,
+      "T_minus_A_nll": -0.3446320272610344,
+      "C_group_average_mrr": 0.02049981519995095,
+      "G_group_average_mrr": 0.018015338206957894,
+      "interaction_mrr": -0.002199061456895259,
+      "D_minus_B_mrr": 0.04610131396348711
+    },
+    {
+      "dataset": "Wikipedia",
+      "pool": "difficult",
+      "B_minus_A_mrr": 0.03777202167016953,
+      "T_minus_A_mrr": 0.0,
+      "T_minus_A_nll": -0.38012351505151754,
+      "C_group_average_mrr": 0.02153359172595765,
+      "G_group_average_mrr": 0.01623842994421188,
+      "interaction_mrr": -0.0022348251662572902,
+      "D_minus_B_mrr": 0.007809904767442371
+    },
+    {
+      "dataset": "LastFM",
+      "pool": "ordinary",
+      "B_minus_A_mrr": 0.008649854652282034,
+      "T_minus_A_mrr": 0.0,
+      "T_minus_A_nll": -0.0018030018740903316,
+      "C_group_average_mrr": 0.004501201700280504,
+      "G_group_average_mrr": 0.004148652952001528,
+      "interaction_mrr": -0.003434775582228925,
+      "D_minus_B_mrr": -0.0003959446218017325
+    },
+    {
+      "dataset": "LastFM",
+      "pool": "difficult",
+      "B_minus_A_mrr": 0.01575830304735572,
+      "T_minus_A_mrr": 0.0,
+      "T_minus_A_nll": -0.002788107146666987,
+      "C_group_average_mrr": 0.005867134108963325,
+      "G_group_average_mrr": 0.009891168938392397,
+      "interaction_mrr": -0.003956308916912364,
+      "D_minus_B_mrr": 0.0028308255383154434
+    }
+  ]
+}

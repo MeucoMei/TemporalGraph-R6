@@ -1,0 +1,193 @@
+{
+  "status": "COMPLETE",
+  "new_fits": 18,
+  "converged": 18,
+  "new_gpu_inference": 0,
+  "neural_fit": false,
+  "gpu_used": false,
+  "test_scores_read": false,
+  "independent_confirmation": false,
+  "original_d2_status": "NOT_SUPPORTED",
+  "receipts": [
+    {
+      "dataset": "Wikipedia",
+      "seed": 0,
+      "status": "COMPLETE",
+      "new_fits": 3,
+      "new_fits_converged": 3,
+      "reused_B_D": true,
+      "rank_auc_exact_A_B_D": true,
+      "positive_temperature_rank_invariant": true,
+      "early_queries": 672,
+      "late_queries": 673,
+      "cutoff": 2050206.0,
+      "old_cpu_receipt_sha256": "d8990fa7c1fb1fb5246283f0682214d50bf7d2a86303234e6d669fffdb2b604d",
+      "logits_sha256": "aae9d797b816347dc0842df515b46db0457f4612c6250095c0b926dcbbd27b00",
+      "metrics_sha256": "95136c1a884cb613ec0a21129f8d2fb4a346fc34b41dd01045b56cee87121470",
+      "new_fit_sha256": {
+        "T": "a36248aeaf1536ee7f03095829f014894f342f79dfc331ce44b7dd83f8e1f9ec",
+        "TC": "27cbefc51ffc7163de24bc6fdd611eb3c7fb462884151a3f67abd8dce4330c85",
+        "TG": "34ed3a70032836f1762725ab210a72d6a1b4a407a7b14bb97c2834965ca4eeb3"
+      },
+      "test_scores_read": false,
+      "gpu_used": false,
+      "neural_fit": false,
+      "new_tgn_inference": false,
+      "fit_seconds": {
+        "T": 0.007237600162625313,
+        "TC": 0.04726224672049284,
+        "TG": 0.05874783266335726
+      }
+    },
+    {
+      "dataset": "Wikipedia",
+      "seed": 1,
+      "status": "COMPLETE",
+      "new_fits": 3,
+      "new_fits_converged": 3,
+      "reused_B_D": true,
+      "rank_auc_exact_A_B_D": true,
+      "positive_temperature_rank_invariant": true,
+      "early_queries": 672,
+      "late_queries": 673,
+      "cutoff": 2050206.0,
+      "old_cpu_receipt_sha256": "3fa80408400283e05e5161210daecf229a5a09041c82cfb6b265c0715ab61b7b",
+      "logits_sha256": "afc9d3f85a456ec37258ba58df62779519567804c1b9f144fb6b71abf9992cd3",
+      "metrics_sha256": "b967ee8514b77fb797b15c6e964359f3289a82b2340beff990526eacf93cf4de",
+      "new_fit_sha256": {
+        "T": "7e9a3d8798ad08be8c784c023b8bd1a522de23893df2d91e839638354b45e30c",
+        "TC": "848824b599582bf601b3c2e69e438c6c17032385cc3c6beef3f2e301e0fbf737",
+        "TG": "8ab2e3c9e2182e64d808161267b56b73ce166296b5b21c16c8cec66bcf36b184"
+      },
+      "test_scores_read": false,
+      "gpu_used": false,
+      "neural_fit": false,
+      "new_tgn_inference": false,
+      "fit_seconds": {
+        "T": 0.006960466504096985,
+        "TC": 0.0917142191901803,
+        "TG": 0.05722745694220066
+      }
+    },
+    {
+      "dataset": "Wikipedia",
+      "seed": 2,
+      "status": "COMPLETE",
+      "new_fits": 3,
+      "new_fits_converged": 3,
+      "reused_B_D": true,
+      "rank_auc_exact_A_B_D": true,
+      "positive_temperature_rank_invariant": true,
+      "early_queries": 672,
+      "late_queries": 673,
+      "cutoff": 2050206.0,
+      "old_cpu_receipt_sha256": "ad939696d27d89d2016069ce8713c09c9a7def08de6d18bbf7331d277ac23ccd",
+      "logits_sha256": "f3b057776132aad77a1e04ad96b05c72f07bc09b0194f2afbb02d3e9adb6edbb",
+      "metrics_sha256": "4c1f74d53e36de9aba8cc42784430c8dc5013f027e878276be52978b22d1d9c3",
+      "new_fit_sha256": {
+        "T": "6cf67eda5607b6f900c3352ab511af3b0eeea38e3b7876c5a671fb35e7f40bc5",
+        "TC": "0ada99ba466e0c9691e33b70680bfa8c4a488e4726995f6c3001019e6517d998",
+        "TG": "059a527d18e02ec5edd1a64752eaf809e1f31f84617bad3a732797a3421b8c01"
+      },
+      "test_scores_read": false,
+      "gpu_used": false,
+      "neural_fit": false,
+      "new_tgn_inference": false,
+      "fit_seconds": {
+        "T": 0.038173834793269634,
+        "TC": 0.049994006752967834,
+        "TG": 0.027863284572958946
+      }
+    },
+    {
+      "dataset": "LastFM",
+      "seed": 0,
+      "status": "COMPLETE",
+      "new_fits": 3,
+      "new_fits_converged": 3,
+      "reused_B_D": true,
+      "rank_auc_exact_A_B_D": true,
+      "positive_temperature_rank_invariant": true,
+      "early_queries": 9824,
+      "late_queries": 9824,
+      "cutoff": 113105787.0,
+      "old_cpu_receipt_sha256": "16c4fd0d2bc166e7ae1ea4499480382a78257adf6fa1fdc7538bfd3a6d144bde",
+      "logits_sha256": "d050a336e424dd4959f4aa38724449081773e2adc0e2501e1bc40f648d911d47",
+      "metrics_sha256": "ebb83f8cd665ce9041ab7fa374ed866b8d58d0e5ed948a659f73dbbdc12827a7",
+      "new_fit_sha256": {
+        "T": "e3236654581ccbff36f1d5ba7a38b65ce9e82f6112852add7cd8b520d3b7961a",
+        "TC": "d5964592a2cba1652ca52adcc139ed9c64255bc5d8f70eb8e31192dd6f3ce2ad",
+        "TG": "61d79f27585d296e6dc09ea42296ad37e8fa1f910f9bf111a8731830423451b9"
+      },
+      "test_scores_read": false,
+      "gpu_used": false,
+      "neural_fit": false,
+      "new_tgn_inference": false,
+      "fit_seconds": {
+        "T": 0.14616992976516485,
+        "TC": 1.2289013797417283,
+        "TG": 0.41007636673748493
+      }
+    },
+    {
+      "dataset": "LastFM",
+      "seed": 1,
+      "status": "COMPLETE",
+      "new_fits": 3,
+      "new_fits_converged": 3,
+      "reused_B_D": true,
+      "rank_auc_exact_A_B_D": true,
+      "positive_temperature_rank_invariant": true,
+      "early_queries": 9824,
+      "late_queries": 9824,
+      "cutoff": 113105787.0,
+      "old_cpu_receipt_sha256": "cf881336d7073fcfc6d249a7525c30850254beda0b031b0decb45c4687c850eb",
+      "logits_sha256": "cc7febd56bf7433aebaeaad95177f2ca3c4c10ed725cf3efc9835c835517198c",
+      "metrics_sha256": "eb79e7729fd37be5a82c776650d38915bdf8d436bbceb25f5b09e37550659b96",
+      "new_fit_sha256": {
+        "T": "837d120748c1e1eb72d35e8422f9c5eca0c8333e9fb987d059bffe34080461f1",
+        "TC": "f139d8d6a1f945eae73395e7b4be3330316cc6258e8287ca61681f93ec37d2c0",
+        "TG": "6eab1be1bf18e17a2be01497c28623ee7fcb06cd9142dd384c37171db3043214"
+      },
+      "test_scores_read": false,
+      "gpu_used": false,
+      "neural_fit": false,
+      "new_tgn_inference": false,
+      "fit_seconds": {
+        "T": 0.13497507944703102,
+        "TC": 1.3187458124011755,
+        "TG": 0.3884753817692399
+      }
+    },
+    {
+      "dataset": "LastFM",
+      "seed": 2,
+      "status": "COMPLETE",
+      "new_fits": 3,
+      "new_fits_converged": 3,
+      "reused_B_D": true,
+      "rank_auc_exact_A_B_D": true,
+      "positive_temperature_rank_invariant": true,
+      "early_queries": 9824,
+      "late_queries": 9824,
+      "cutoff": 113105787.0,
+      "old_cpu_receipt_sha256": "6cdd2fd3733d2a891c5d574aca481bd4f2a034212ca3f1222037faa5107298ef",
+      "logits_sha256": "38060470e54dd6afcbace049f21e58a27981eb7370a86ed3c4f607cfa70ca958",
+      "metrics_sha256": "25221ea6db24b8e551541203a77b1d3b8232a728a4a9e06a64437183e0fab04e",
+      "new_fit_sha256": {
+        "T": "3add2ba59e653a77042e64a17a2c28246c3c4764029ff83c0691154e6627d73f",
+        "TC": "eb42dc85478aab2fe5b628c35691cefae50179c0b406490076616b0a3bbc0439",
+        "TG": "d613b20522347fb07e404d8adf9fb5cb58d3c070e62c350482e3bc7d7d0e4423"
+      },
+      "test_scores_read": false,
+      "gpu_used": false,
+      "neural_fit": false,
+      "new_tgn_inference": false,
+      "fit_seconds": {
+        "T": 0.13840838242322206,
+        "TC": 1.5163248088210821,
+        "TG": 0.36739426106214523
+      }
+    }
+  ]
+}

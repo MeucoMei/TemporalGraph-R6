@@ -1,0 +1,63 @@
+{
+  "observed_date": "2026-12-08",
+  "r9e_kit_zip_sha256": "8b7cfce4dcbf76f535efa281c07c506a772d6c39e7cbeb5e455ad603e2df6fca",
+  "r9e_kit_sha256_manifest_files": 19,
+  "r9e_kit_manifest_verified": 19,
+  "d2_source_manifest_entries": 14,
+  "d2_source_manifest_verified": 14,
+  "original_d2_commit": "e6efcf961162627f0080813a21b673d4e763bea4",
+  "original_d2_status": "NOT_SUPPORTED",
+  "original_d2_supported_endpoints": 6,
+  "original_d2_endpoint_count": 8,
+  "original_d2_gpu_release_sha256": "8aad1da492bb2c1d91a1ec8b8492d10c90b0bfe71635d6c7e5b93c5da2d1e380",
+  "original_d2_joint_sha256": "b845662b14e13944770fb0481dddd187ef2f01a5707814c4dbf62b9709eca541",
+  "d1_dependency_manifest_sha256": "3766985a676e226027c2faaf580fe07ae2155cdde4c0284b00ccad56256ea903",
+  "d1_dependency_file_count": 1512,
+  "d1_dependency_symlink_count": 0,
+  "image_id": "sha256:7693a9e0f67b5d94d15d694bbbc2fe4a8492f0de4186c3eb5a59f1f85ec8189a",
+  "cpu_runtime": {
+    "python": "3.11.11",
+    "torch": "2.6.0+cu124",
+    "numpy": "1.26.4",
+    "pandas": "2.2.3",
+    "scipy": "1.17.1",
+    "cuda_devices": 0
+  },
+  "cpu_limits": {
+    "cpus": 2,
+    "memory_gib": 8,
+    "network": "none"
+  },
+  "execution": {
+    "started_utc": "2026-12-08T11:27:38Z",
+    "ended_utc": "2026-12-08T11:28:00Z",
+    "exit_code": 0,
+    "wall_seconds": 22,
+    "fit_seconds": {
+      "T": 0.47192529309540987,
+      "TC": 4.252942473627627,
+      "TG": 1.309784583747387,
+      "total": 6.034652350470424
+    }
+  },
+  "results": {
+    "new_cpu_fits": 18,
+    "converged": 18,
+    "metrics_rows": 24,
+    "contrasts": 32,
+    "decompositions": 4,
+    "holm_family_size": 32,
+    "positive": 18,
+    "negative": 1,
+    "inconclusive": 13
+  },
+  "boundaries": {
+    "gpu_used": false,
+    "new_tgn_fit": 0,
+    "new_tgn_inference": 0,
+    "test_scores_read": false,
+    "original_d2_modified": false,
+    "private_arrays_uploaded": false,
+    "new_fit_coefficients_uploaded": false
+  }
+}

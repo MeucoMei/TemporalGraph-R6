@@ -1,0 +1,8 @@
+{"status": "PASS_SYNTHETIC_ONLY", "new_fits_converged": 3, "temperature_invariance": true, "tie_invariance": true, "B_D_reconstruction": true, "modified_metric_rejected": true, "additive_group_decomposition": true, "real_logits_read": false}
+Wikipedia 0 COMPLETE
+Wikipedia 1 COMPLETE
+Wikipedia 2 COMPLETE
+LastFM 0 COMPLETE
+LastFM 1 COMPLETE
+LastFM 2 COMPLETE
+COMPLETE_EXPLORATORY_ATTRIBUTION

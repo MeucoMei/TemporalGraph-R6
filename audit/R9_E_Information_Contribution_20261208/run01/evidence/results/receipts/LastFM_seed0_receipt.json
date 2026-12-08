@@ -1,0 +1,30 @@
+{
+  "dataset": "LastFM",
+  "seed": 0,
+  "status": "COMPLETE",
+  "new_fits": 3,
+  "new_fits_converged": 3,
+  "reused_B_D": true,
+  "rank_auc_exact_A_B_D": true,
+  "positive_temperature_rank_invariant": true,
+  "early_queries": 9824,
+  "late_queries": 9824,
+  "cutoff": 113105787.0,
+  "old_cpu_receipt_sha256": "16c4fd0d2bc166e7ae1ea4499480382a78257adf6fa1fdc7538bfd3a6d144bde",
+  "logits_sha256": "d050a336e424dd4959f4aa38724449081773e2adc0e2501e1bc40f648d911d47",
+  "metrics_sha256": "ebb83f8cd665ce9041ab7fa374ed866b8d58d0e5ed948a659f73dbbdc12827a7",
+  "new_fit_sha256": {
+    "T": "e3236654581ccbff36f1d5ba7a38b65ce9e82f6112852add7cd8b520d3b7961a",
+    "TC": "d5964592a2cba1652ca52adcc139ed9c64255bc5d8f70eb8e31192dd6f3ce2ad",
+    "TG": "61d79f27585d296e6dc09ea42296ad37e8fa1f910f9bf111a8731830423451b9"
+  },
+  "test_scores_read": false,
+  "gpu_used": false,
+  "neural_fit": false,
+  "new_tgn_inference": false,
+  "fit_seconds": {
+    "T": 0.14616992976516485,
+    "TC": 1.2289013797417283,
+    "TG": 0.41007636673748493
+  }
+}

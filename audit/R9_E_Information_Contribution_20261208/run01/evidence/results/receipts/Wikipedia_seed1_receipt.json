@@ -1,0 +1,30 @@
+{
+  "dataset": "Wikipedia",
+  "seed": 1,
+  "status": "COMPLETE",
+  "new_fits": 3,
+  "new_fits_converged": 3,
+  "reused_B_D": true,
+  "rank_auc_exact_A_B_D": true,
+  "positive_temperature_rank_invariant": true,
+  "early_queries": 672,
+  "late_queries": 673,
+  "cutoff": 2050206.0,
+  "old_cpu_receipt_sha256": "3fa80408400283e05e5161210daecf229a5a09041c82cfb6b265c0715ab61b7b",
+  "logits_sha256": "afc9d3f85a456ec37258ba58df62779519567804c1b9f144fb6b71abf9992cd3",
+  "metrics_sha256": "b967ee8514b77fb797b15c6e964359f3289a82b2340beff990526eacf93cf4de",
+  "new_fit_sha256": {
+    "T": "7e9a3d8798ad08be8c784c023b8bd1a522de23893df2d91e839638354b45e30c",
+    "TC": "848824b599582bf601b3c2e69e438c6c17032385cc3c6beef3f2e301e0fbf737",
+    "TG": "8ab2e3c9e2182e64d808161267b56b73ce166296b5b21c16c8cec66bcf36b184"
+  },
+  "test_scores_read": false,
+  "gpu_used": false,
+  "neural_fit": false,
+  "new_tgn_inference": false,
+  "fit_seconds": {
+    "T": 0.006960466504096985,
+    "TC": 0.0917142191901803,
+    "TG": 0.05722745694220066
+  }
+}
