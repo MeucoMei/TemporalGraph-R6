@@ -1,0 +1,44 @@
+{
+  "task": "R9-D CPU parity admission audit",
+  "r9_summary_sha256": "053a1fe5999e994d985a2ef56d5ea63622bc2a6e951aaf7b6c5feb9578b5b820",
+  "original_r9_gates": {
+    "Wikipedia_CT-C": true,
+    "LastFM_CT-C": true,
+    "Reddit_CT-C": false
+  },
+  "cpu_guard": {
+    "runtime": "PyTorch 2.7.1+cu128",
+    "process_started_with_CUDA_VISIBLE_DEVICES": "-1",
+    "visible_cuda_devices": 0,
+    "TGN_device": "cpu",
+    "GPU_used": false
+  },
+  "performed": {
+    "dataset": "Wikipedia",
+    "seed": 0,
+    "frozen_rank_replay_seconds": 52.39330190000328,
+    "readout_fit_started": false,
+    "other_seeds_run": false,
+    "LastFM_R9D_started": false,
+    "test_scores_read": false
+  },
+  "parity_thresholds": {
+    "exact_rank_fraction_min": 0.999,
+    "mrr_absolute_error_max": 0.0001
+  },
+  "observed": {
+    "exact_rank_fraction": [
+      0.9940520446096655,
+      0.9933085501858736
+    ],
+    "mrr_absolute_error": [
+      2.3848802214399e-05,
+      4.3263462658621465e-05
+    ],
+    "old_lock_sha256": "2d7817608f8c9578097f1f75e1c79241c3e09460a0f19260326b35dcb788f542",
+    "checkpoint_sha256": "ad6b4394fbe89444011aff86c2a3efe17da4e2dcb1c23907cef9bc91c8ee14b8",
+    "original_validation_rank_sha256": "a66c30cd519dba8262006b8069a5ea17d5fa74acafbbe12e0b9f5c1c7410b9f3"
+  },
+  "status": "TECHNICAL_STOP",
+  "stop_reason": "Exact rank agreement failed the frozen >=0.999 threshold for both pools. MRR error passed but cannot substitute. No threshold or source change, and no retry/other seed."
+}

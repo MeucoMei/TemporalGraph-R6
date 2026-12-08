@@ -1,0 +1,14 @@
+{
+  "exact_rank_fraction": [
+    0.9940520446096655,
+    0.9933085501858736
+  ],
+  "mrr_absolute_error": [
+    2.3848802214399e-05,
+    4.3263462658621465e-05
+  ],
+  "seconds": 52.39330190000328,
+  "old_lock_sha256": "2d7817608f8c9578097f1f75e1c79241c3e09460a0f19260326b35dcb788f542",
+  "checkpoint_sha256": "ad6b4394fbe89444011aff86c2a3efe17da4e2dcb1c23907cef9bc91c8ee14b8",
+  "original_validation_rank_sha256": "a66c30cd519dba8262006b8069a5ea17d5fa74acafbbe12e0b9f5c1c7410b9f3"
+}

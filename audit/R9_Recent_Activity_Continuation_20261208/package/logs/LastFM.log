@@ -1,0 +1,23 @@
+LastFM input {'source': 'D:\\Games\\R9_Recent_Activity_Continuation_CPU_Kit_20261208\\R9_LastFM_CPU_Complete\\R6_ROOT\\protocol\\r6_candidates\\LastFM\\all_positive_events.npz', 'sha256': 'ae7ed620795d178941a0dba8e638ce77b132551ddeed0aaca8e5255b39f48318', 'r6_validation_sha256': '196a0076709289cacd2238109d4348463b61ac64aa319d126daca916bd16cf96', 'split_counts': [905172, 193965, 193966], 'train_end_seconds': 103764800.0, 'val_end_seconds': 120235298.0}
+LastFM {'train_first': 115387, 'val_first': 19648, 'train_n30_eq_count': 3511, 'val_n30_eq_count': 435, 'train_eligible': 115370, 'val_eligible': 19648, 'r6_validation_query_count': 19648, 'r6_query_overlap': 19648, 'val_used': 8000, 'train_used': [12000, 12000, 12000], 'val_sources': 616}
+LastFM 0 C True 23
+LastFM 0 C1 True 20
+LastFM 0 CT True 43
+LastFM 0 CTS True 67
+LastFM 0 CA True 41
+LastFM 0 CAT True 65
+LastFM 0 CATS True 65
+LastFM 1 C True 25
+LastFM 1 C1 True 20
+LastFM 1 CT True 38
+LastFM 1 CTS True 59
+LastFM 1 CA True 26
+LastFM 1 CAT True 66
+LastFM 1 CATS True 111
+LastFM 2 C True 22
+LastFM 2 C1 True 22
+LastFM 2 CT True 38
+LastFM 2 CTS True 51
+LastFM 2 CA True 30
+LastFM 2 CAT True 70
+LastFM 2 CATS True 89

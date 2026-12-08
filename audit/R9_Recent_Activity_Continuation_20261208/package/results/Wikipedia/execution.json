@@ -1,0 +1,10 @@
+{
+  "status": "COMPLETE",
+  "dataset": "Wikipedia",
+  "runtime_seconds": 44.77365290199998,
+  "fits": 21,
+  "converged": 21,
+  "gpu_used": false,
+  "test_scores_read": false,
+  "test_rows_processed": 0
+}

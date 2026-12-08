@@ -1,0 +1,26 @@
+[
+  {
+    "seed": 0,
+    "exact_queries": 1043,
+    "exact_recent_var_queries": 1025,
+    "uniform_slots": 134500,
+    "uniform_n30_eq_count": 134500,
+    "exact_pairs": 6464
+  },
+  {
+    "seed": 1,
+    "exact_queries": 1043,
+    "exact_recent_var_queries": 1025,
+    "uniform_slots": 134500,
+    "uniform_n30_eq_count": 134500,
+    "exact_pairs": 6464
+  },
+  {
+    "seed": 2,
+    "exact_queries": 1043,
+    "exact_recent_var_queries": 1025,
+    "uniform_slots": 134500,
+    "uniform_n30_eq_count": 134500,
+    "exact_pairs": 6464
+  }
+]

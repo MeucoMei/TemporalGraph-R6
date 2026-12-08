@@ -1,0 +1,10 @@
+{
+  "status": "COMPLETE",
+  "dataset": "Reddit",
+  "runtime_seconds": 79.47887865900003,
+  "fits": 21,
+  "converged": 21,
+  "gpu_used": false,
+  "test_scores_read": false,
+  "test_rows_processed": 0
+}

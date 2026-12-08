@@ -1,0 +1,57 @@
+{
+  "completed_datasets": [
+    "LastFM",
+    "Reddit",
+    "Wikipedia"
+  ],
+  "core_holm_family": 24,
+  "core_pass": 10,
+  "diagnostic_gates": [
+    {
+      "dataset": "LastFM",
+      "contrast": "CT-C",
+      "both_pools_pass": true,
+      "age_sensitivity_both_positive": true,
+      "diagnostic_pass": true
+    },
+    {
+      "dataset": "LastFM",
+      "contrast": "CTS-CT",
+      "both_pools_pass": false,
+      "age_sensitivity_both_positive": true,
+      "diagnostic_pass": false
+    },
+    {
+      "dataset": "Reddit",
+      "contrast": "CT-C",
+      "both_pools_pass": false,
+      "age_sensitivity_both_positive": false,
+      "diagnostic_pass": false
+    },
+    {
+      "dataset": "Reddit",
+      "contrast": "CTS-CT",
+      "both_pools_pass": false,
+      "age_sensitivity_both_positive": false,
+      "diagnostic_pass": false
+    },
+    {
+      "dataset": "Wikipedia",
+      "contrast": "CT-C",
+      "both_pools_pass": true,
+      "age_sensitivity_both_positive": true,
+      "diagnostic_pass": true
+    },
+    {
+      "dataset": "Wikipedia",
+      "contrast": "CTS-CT",
+      "both_pools_pass": false,
+      "age_sensitivity_both_positive": true,
+      "diagnostic_pass": false
+    }
+  ],
+  "lastfm_pending": false,
+  "test_scores_read": false,
+  "neural_network_fit": false,
+  "not_independent_confirmation": true
+}

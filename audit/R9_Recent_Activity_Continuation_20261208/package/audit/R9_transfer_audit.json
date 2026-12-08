@@ -1,0 +1,38 @@
+{
+  "LastFM_input_transfer": {
+    "source_host": "book@10.2.15.137",
+    "source_root": "/home/book/temporalgraph-r6-20261206/p0p1-research/protocol/r6_candidates/LastFM",
+    "files": [
+      "all_positive_events.npz",
+      "validation_candidates.npz"
+    ],
+    "sha256": [
+      "ae7ed620795d178941a0dba8e638ce77b132551ddeed0aaca8e5255b39f48318",
+      "196a0076709289cacd2238109d4348463b61ac64aa319d126daca916bd16cf96"
+    ],
+    "source_unchanged": true
+  },
+  "R9D_old_run_copy": {
+    "method": "read-only scp into new R9D_INPUTS folder",
+    "copied_files": 45,
+    "copied_bytes": 326154706,
+    "contents_used_for_replay": [
+      "fixed_50pct/seed0/best.pt",
+      "fixed_50pct/seed0/fit_receipt.json",
+      "fixed_50pct/seed0/validation_ranks.npz",
+      "dataset validation lock",
+      "Wikipedia frozen gate receipt"
+    ],
+    "test_rank_files_present_in_temporary_copy": true,
+    "test_rank_contents_opened_or_hashed": false,
+    "test_rank_files_used_by_readout": false,
+    "not_uploaded_to_github": true
+  },
+  "technical_environment": {
+    "server": "CentOS Linux 7",
+    "server_python": "3.7.1",
+    "server_dns_to_pypi_and_github": "failed",
+    "R9_CPU_execution": "isolated Windows Python 3.12.10 per pinned requirements",
+    "R9D_CPU_execution": "PyTorch with zero visible CUDA devices"
+  }
+}

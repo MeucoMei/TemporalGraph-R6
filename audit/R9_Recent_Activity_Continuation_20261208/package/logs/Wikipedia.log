@@ -1,0 +1,23 @@
+Wikipedia input {'source': '/mnt/data/wikipedia.zip', 'sha256': 'ce2a39948c466a8e25055e119a187cc76742109769c3ea4dd6e63d55a7cee6a2', 'reconstructed_r6_csv_sha256': '291b44d59abe3d28c744ba6ae74d246699dc5fee334028d8140a28a13103eecf', 'split_counts': [110232, 23621, 23621], 'train_end_seconds': 1862652.0, 'val_end_seconds': 2218288.0}
+Wikipedia {'train_first': 6720, 'val_first': 1345, 'train_n30_eq_count': 6720, 'val_n30_eq_count': 1345, 'train_eligible': 6714, 'val_eligible': 1345, 'val_used': 1345, 'train_used': [6714, 6714, 6714], 'val_sources': 743}
+Wikipedia 0 C True 25
+Wikipedia 0 C1 True 22
+Wikipedia 0 CT True 36
+Wikipedia 0 CTS True 40
+Wikipedia 0 CA True 25
+Wikipedia 0 CAT True 73
+Wikipedia 0 CATS True 77
+Wikipedia 1 C True 22
+Wikipedia 1 C1 True 22
+Wikipedia 1 CT True 34
+Wikipedia 1 CTS True 42
+Wikipedia 1 CA True 34
+Wikipedia 1 CAT True 48
+Wikipedia 1 CATS True 71
+Wikipedia 2 C True 22
+Wikipedia 2 C1 True 22
+Wikipedia 2 CT True 42
+Wikipedia 2 CTS True 45
+Wikipedia 2 CA True 26
+Wikipedia 2 CAT True 54
+Wikipedia 2 CATS True 52

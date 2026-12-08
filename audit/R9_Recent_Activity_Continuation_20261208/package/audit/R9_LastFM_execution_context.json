@@ -1,0 +1,22 @@
+{
+  "task": "R9 LastFM CPU diagnostic",
+  "execution_platform": "Windows CPU-only local execution, using exact frozen R6 inputs copied read-only from original server after server Python 3.7/DNS limitation",
+  "server_source": "/home/book/temporalgraph-r6-20261206/p0p1-research/protocol/r6_candidates/LastFM",
+  "local_input_root": "D:\\Games\\R9_Recent_Activity_Continuation_CPU_Kit_20261208\\R9_LastFM_CPU_Complete\\R6_ROOT\\protocol\\r6_candidates\\LastFM",
+  "source_event_sha256": "ae7ed620795d178941a0dba8e638ce77b132551ddeed0aaca8e5255b39f48318",
+  "source_validation_candidates_sha256": "196a0076709289cacd2238109d4348463b61ac64aa319d126daca916bd16cf96",
+  "python_version": "3.12.10",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "pandas": "2.2.3",
+  "cuda_visible_devices": "",
+  "no_gpu_libraries_or_calls": true,
+  "cpu_name": "AMD Ryzen 5 5600X 6-Core Processor             ",
+  "logical_cpu_count": 12,
+  "r9_protocol_sha256": "cb7cbdd0e682594b5b0a8e62d890e9c9363eb35e080c10f0d15c27f73f6489a4",
+  "diagnose_sha256": "2af2fc359d54014d11cd1aa94bd19aa327eeba5fdb0c171744e112a013cda0e4",
+  "fits_planned": 21,
+  "fit_design": "7 arms x 3 fixed seeds",
+  "data_transfer_bytes": 14386982,
+  "notes": "Raw data and validation candidates are excluded from GitHub upload."
+}

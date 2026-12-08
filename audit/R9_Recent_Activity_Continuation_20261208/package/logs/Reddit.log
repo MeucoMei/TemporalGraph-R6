@@ -1,0 +1,23 @@
+Reddit input {'source': '/mnt/data/ml_reddit.csv', 'sha256': '9bbee6439a8839ee543d06904d586d6e81c865930ebb938c501c53c56cfa8f4a', 'split_counts': [470713, 100867, 100867], 'train_end_seconds': 1882468.745, 'val_end_seconds': 2261811.988}
+Reddit {'train_first': 53316, 'val_first': 7724, 'train_n30_eq_count': 53316, 'val_n30_eq_count': 7724, 'train_eligible': 53312, 'val_eligible': 7724, 'val_used': 7724, 'train_used': [12000, 12000, 12000], 'val_sources': 3262}
+Reddit 0 C True 17
+Reddit 0 C1 True 29
+Reddit 0 CT True 44
+Reddit 0 CTS True 63
+Reddit 0 CA True 30
+Reddit 0 CAT True 74
+Reddit 0 CATS True 75
+Reddit 1 C True 21
+Reddit 1 C1 True 31
+Reddit 1 CT True 45
+Reddit 1 CTS True 59
+Reddit 1 CA True 31
+Reddit 1 CAT True 69
+Reddit 1 CATS True 71
+Reddit 2 C True 25
+Reddit 2 C1 True 28
+Reddit 2 CT True 52
+Reddit 2 CTS True 73
+Reddit 2 CA True 33
+Reddit 2 CAT True 65
+Reddit 2 CATS True 101

@@ -1,0 +1,18 @@
+{
+  "Wikipedia": {
+    "status": "PASS",
+    "brute_force_strict_history_checks": 100,
+    "metrics_recomputed": 42,
+    "validation_query_count": 1345,
+    "query_metrics_sha256": "ee0d5b047223593ec80b4eac1370777b1a504cc864c084694e0c3e6139bfcbbd",
+    "exact_count_baseline_ties": "PASS"
+  },
+  "Reddit": {
+    "status": "PASS",
+    "brute_force_strict_history_checks": 100,
+    "metrics_recomputed": 42,
+    "validation_query_count": 7724,
+    "query_metrics_sha256": "6c76ac79b8f1f87e0a789f4e49609695755d294d13ec2749469913abdcfb686c",
+    "exact_count_baseline_ties": "PASS"
+  }
+}

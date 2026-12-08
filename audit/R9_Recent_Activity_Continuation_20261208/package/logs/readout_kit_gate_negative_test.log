@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "/mnt/data/R9_Recent_Activity_Continuation/readout.py", line 178, in <module>
+    require(a.r9_results is not None and a.out is not None,'Provide R9 results and new output directory');a.r9_gate_sha=gate(a.r9_results)
+                                                                                                                        ~~~~^^^^^^^^^^^^^^
+  File "/mnt/data/R9_Recent_Activity_Continuation/readout.py", line 28, in gate
+    s=read(root/'summary.json');require(set(s['completed_datasets'])=={'Wikipedia','LastFM','Reddit'} and s['core_holm_family']==24 and not s['lastfm_pending'],'Complete original R9 first')
+                                ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/data/R9_Recent_Activity_Continuation/readout.py", line 22, in require
+    if not ok: raise RuntimeError(msg)
+               ^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Complete original R9 first
+
+PASS: incomplete R9 rejected before readout. exit=1

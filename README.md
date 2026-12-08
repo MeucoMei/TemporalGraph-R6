@@ -15,6 +15,15 @@
 
 公开包保存冻结源码、逐轮训练日志、CPU/GPU 遥测、验证锁、拟合/测试回执、统计和审计哈希；不包含原始数据、模型权重或原始排名数组。
 
+## R9 Recent Activity CPU 诊断（2026-12-08）
+
+**原 R9 LastFM 补齐完成：21/21 轻量拟合收敛，Wikipedia、Reddit、LastFM 三数据集 24 项联合 Holm 统计完成（10/24 端点通过）。Wikipedia 与 LastFM 的 CT-C 诊断准入通过，Reddit 未通过。**
+
+- [R9 完整中文报告](reports/R9_Recent_Activity_Continuation_20261208_CN.md) · [完整结果与审计工件包](audit/R9_Recent_Activity_Continuation_20261208/package/README.md)
+- [24 项联合统计](audit/R9_Recent_Activity_Continuation_20261208/package/results/contrasts.csv) · [LastFM 三种子拟合回执](audit/R9_Recent_Activity_Continuation_20261208/package/results/LastFM/fit_receipts.json) · [工件 SHA-256 清单](audit/R9_Recent_Activity_Continuation_20261208/package/COMPLETION_SHA256SUMS.txt)
+
+条件性 R9-D 在 Wikipedia seed 0 的冻结 CPU 重放中，普通/困难池精确排名一致率为 99.405%/99.331%，低于冻结 99.9% 准入阈值，按协议技术停止；未开始读出拟合或运行其余种子。无测试排名读取、GPU 运算或旧模型训练。
+
 ## R7 CP-TAM 冻结对照（2026-12-07）
 
 **状态：NOT_SUPPORTED；12 项联合 Holm 验收端点 0 项通过。** Wikipedia 与 LastFM 六个正式拟合、两份验证锁、六次锁定测试和预登记统计分析已完成。冻结判据、算法和参数未改，所有负面结果保留；本轮是开发性验证，不构成独立泛化确认。

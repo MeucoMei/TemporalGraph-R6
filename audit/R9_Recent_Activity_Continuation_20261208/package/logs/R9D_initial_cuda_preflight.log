@@ -1,0 +1,1 @@
+Empty CUDA_VISIBLE_DEVICES on this Windows PyTorch build still returned cuda_available=True during preflight. The process stopped before loading the R6 model. No GPU work occurred. The actual R9-D run used CUDA_VISIBLE_DEVICES=-1 before importing PyTorch and verified zero visible devices.

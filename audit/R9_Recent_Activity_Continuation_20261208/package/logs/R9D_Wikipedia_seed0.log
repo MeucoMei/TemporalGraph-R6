@@ -1,0 +1,16 @@
+CPU_GUARD_VISIBLE_DEVICES='-1'; torch=2.7.1+cu128; cuda_devices=0
+Traceback (most recent call last):
+  File "D:\Games\R9_Recent_Activity_Continuation_CPU_Kit_20261208\R9_LastFM_CPU_Complete\r9d_cpu_launcher.py", line 13, in <module>
+    runpy.run_path(str(script), run_name="__main__")
+  File "<frozen runpy>", line 287, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "D:\Games\R9_Recent_Activity_Continuation_CPU_Kit_20261208\R9_Recent_Activity_Continuation\readout.py", line 182, in <module>
+    a.out=a.out/a.dataset/f'seed{a.seed}';a.out.mkdir(parents=True,exist_ok=False);extract(a)
+                                                                                   ^^^^^^^^^^
+  File "D:\Games\R9_Recent_Activity_Continuation_CPU_Kit_20261208\R9_Recent_Activity_Continuation\readout.py", line 122, in extract
+    require(np.all(parity>=.999) and np.all(error<=.0001),'CPU vs frozen GPU rank parity failed; technical stop')
+  File "D:\Games\R9_Recent_Activity_Continuation_CPU_Kit_20261208\R9_Recent_Activity_Continuation\readout.py", line 22, in require
+    if not ok: raise RuntimeError(msg)
+               ^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: CPU vs frozen GPU rank parity failed; technical stop

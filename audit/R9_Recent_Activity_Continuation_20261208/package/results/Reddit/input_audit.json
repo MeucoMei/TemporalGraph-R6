@@ -1,0 +1,29 @@
+{
+  "source": "/mnt/data/ml_reddit.csv",
+  "sha256": "9bbee6439a8839ee543d06904d586d6e81c865930ebb938c501c53c56cfa8f4a",
+  "split_counts": [
+    470713,
+    100867,
+    100867
+  ],
+  "train_end_seconds": 1882468.745,
+  "val_end_seconds": 2261811.988,
+  "train_first": 53316,
+  "val_first": 7724,
+  "train_n30_eq_count": 53316,
+  "val_n30_eq_count": 7724,
+  "train_eligible": 53312,
+  "val_eligible": 7724,
+  "val_used": 7724,
+  "train_used": [
+    12000,
+    12000,
+    12000
+  ],
+  "val_sources": 3262,
+  "protocol_sha256": "cb7cbdd0e682594b5b0a8e62d890e9c9363eb35e080c10f0d15c27f73f6489a4",
+  "test_scores_read": false,
+  "test_rows_processed": 0,
+  "np": "2.3.5",
+  "scipy": "1.17.0"
+}

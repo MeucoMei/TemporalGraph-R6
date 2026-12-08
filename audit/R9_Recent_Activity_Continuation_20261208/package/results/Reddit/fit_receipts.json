@@ -1,0 +1,614 @@
+[
+  {
+    "seed": 0,
+    "arm": "C",
+    "success": true,
+    "status": 0,
+    "iterations": 17,
+    "objective": 3.57096141504147,
+    "gradient_inf": 2.2077986318536297e-07,
+    "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+    "coefficients": [
+      0.6035819945645726,
+      0.041105746775104444,
+      -0.0035854491522533476,
+      -0.021174522060269877
+    ],
+    "features": [
+      "log_count",
+      "log_count_sq",
+      "log_count_cube",
+      "count_x_calendar"
+    ]
+  },
+  {
+    "seed": 0,
+    "arm": "C1",
+    "success": true,
+    "status": 0,
+    "iterations": 29,
+    "objective": 3.567602957809771,
+    "gradient_inf": 3.2758618281978485e-08,
+    "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+    "coefficients": [
+      0.40495952637521404,
+      0.03191745252917939,
+      -0.00333929191930996,
+      -0.0034564906581910208,
+      0.2486527984184128
+    ],
+    "features": [
+      "log_count",
+      "log_count_sq",
+      "log_count_cube",
+      "count_x_calendar",
+      "recent1d"
+    ]
+  },
+  {
+    "seed": 0,
+    "arm": "CT",
+    "success": true,
+    "status": 0,
+    "iterations": 44,
+    "objective": 3.5664895141179356,
+    "gradient_inf": 1.5171851191321279e-05,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+    "coefficients": [
+      0.0898965645329959,
+      0.011761198484560063,
+      -0.0028290921148099533,
+      0.03653578419473036,
+      0.3412413672067392,
+      0.3368136484205961,
+      -0.08207722832087119
+    ],
+    "features": [
+      "log_count",
+      "log_count_sq",
+      "log_count_cube",
+      "count_x_calendar",
+      "recent1d",
+      "recent30d",
+      "trend"
+    ]
+  },
+  {
+    "seed": 0,
+    "arm": "CTS",
+    "success": true,
+    "status": 0,
+    "iterations": 63,
+    "objective": 3.5628587059879826,
+    "gradient_inf": 5.541815706675468e-05,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+    "coefficients": [
+      0.14091402134050796,
+      -0.0008479133540693941,
+      -0.0024342935137126333,
+      0.04673692498054428,
+      0.30514159963464293,
+      0.3922103763938345,
+      -0.04255649470974523,
+      -0.038917097391938126,
+      0.025032604387648892,
+      0.07162108338652932
+    ],
+    "features": [
+      "log_count",
+      "log_count_sq",
+      "log_count_cube",
+      "count_x_calendar",
+      "recent1d",
+      "recent30d",
+      "trend",
+      "source_recent_x_target_recent",
+      "source_trend_x_target_trend",
+      "abs_recent_diff"
+    ]
+  },
+  {
+    "seed": 0,
+    "arm": "CA",
+    "success": true,
+    "status": 0,
+    "iterations": 30,
+    "objective": 3.570878730565181,
+    "gradient_inf": 3.587373787878028e-07,
+    "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+    "coefficients": [
+      0.5676374290911836,
+      0.04590413112080119,
+      -0.0038288948904425073,
+      -0.01859608093829356,
+      0.39165318460333737,
+      -0.08544929739052567
+    ],
+    "features": [
+      "log_count",
+      "log_count_sq",
+      "log_count_cube",
+      "count_x_calendar",
+      "target_log_age",
+      "target_log_age_sq"
+    ]
+  },
+  {
+    "seed": 0,
+    "arm": "CAT",
+    "success": true,
+    "status": 0,
+    "iterations": 74,
+    "objective": 3.5661030579389714,
+    "gradient_inf": 1.4352157647886743e-06,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+    "coefficients": [
+      -0.03947102382315364,
+      0.01584475959429277,
+      -0.002982384865493161,
+      0.03494639757598505,
+      0.3478992914127913,
+      0.4293813550009465,
+      -0.08133301902804997,
+      -0.053692284446101204,
+      0.17003771675901982
+    ],
+    "features": [
+      "log_count",
+      "log_count_sq",
+      "log_count_cube",
+      "count_x_calendar",
+      "recent1d",
+      "recent30d",
+      "trend",
+      "target_log_age",
+      "target_log_age_sq"
+    ]
+  },
+  {
+    "seed": 0,
+    "arm": "CATS",
+    "success": true,
+    "status": 0,
+    "iterations": 75,
+    "objective": 3.5624769292607517,
+    "gradient_inf": 5.049091303133699e-06,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+    "coefficients": [
+      0.014772043777141633,
+      0.003236072615486421,
+      -0.002588197806404123,
+      0.04515086081977238,
+      0.3090457084341877,
+      0.4824213539161763,
+      -0.04073680498275881,
+      -0.03842483269824873,
+      0.025128819783546866,
+      0.07300745215671449,
+      -0.04649511379658653,
+      0.16703162756213738
+    ],
+    "features": [
+      "log_count",
+      "log_count_sq",
+      "log_count_cube",
+      "count_x_calendar",
+      "recent1d",
+      "recent30d",
+      "trend",
+      "source_recent_x_target_recent",
+      "source_trend_x_target_trend",
+      "abs_recent_diff",
+      "target_log_age",
+      "target_log_age_sq"
+    ]
+  },
+  {
+    "seed": 1,
+    "arm": "C",
+    "success": true,
+    "status": 0,
+    "iterations": 21,
+    "objective": 3.5927153367730216,
+    "gradient_inf": 9.290512285688656e-06,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+    "coefficients": [
+      0.5554842498212846,
+      0.041225449849748776,
+      -0.003429711242889601,
+      -0.012288447704632596
+    ],
+    "features": [
+      "log_count",
+      "log_count_sq",
+      "log_count_cube",
+      "count_x_calendar"
+    ]
+  },
+  {
+    "seed": 1,
+    "arm": "C1",
+    "success": true,
+    "status": 0,
+    "iterations": 31,
+    "objective": 3.5898296867268527,
+    "gradient_inf": 8.037427080023708e-07,
+    "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+    "coefficients": [
+      0.3719547919833906,
+      0.03286858762602761,
+      -0.0032105157250395394,
+      0.004152326128143578,
+      0.2289071498887121
+    ],
+    "features": [
+      "log_count",
+      "log_count_sq",
+      "log_count_cube",
+      "count_x_calendar",
+      "recent1d"
+    ]
+  },
+  {
+    "seed": 1,
+    "arm": "CT",
+    "success": true,
+    "status": 0,
+    "iterations": 45,
+    "objective": 3.588622606492872,
+    "gradient_inf": 2.8474454046589943e-05,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+    "coefficients": [
+      0.005893792939775077,
+      0.011219387308231995,
+      -0.002662839395885965,
+      0.04766738976771343,
+      0.2797603477070914,
+      0.4374292075673123,
+      -0.056045951966768884
+    ],
+    "features": [
+      "log_count",
+      "log_count_sq",
+      "log_count_cube",
+      "count_x_calendar",
+      "recent1d",
+      "recent30d",
+      "trend"
+    ]
+  },
+  {
+    "seed": 1,
+    "arm": "CTS",
+    "success": true,
+    "status": 0,
+    "iterations": 59,
+    "objective": 3.5854936545359184,
+    "gradient_inf": 7.946356232418992e-06,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+    "coefficients": [
+      0.03516130557635267,
+      -0.00027867779848971956,
+      -0.0022686266724871074,
+      0.05559716427273578,
+      0.2708970463979533,
+      0.4993829872975054,
+      -0.028473957726447337,
+      -0.03993327859748827,
+      0.02331646319722449,
+      0.050345130630029676
+    ],
+    "features": [
+      "log_count",
+      "log_count_sq",
+      "log_count_cube",
+      "count_x_calendar",
+      "recent1d",
+      "recent30d",
+      "trend",
+      "source_recent_x_target_recent",
+      "source_trend_x_target_trend",
+      "abs_recent_diff"
+    ]
+  },
+  {
+    "seed": 1,
+    "arm": "CA",
+    "success": true,
+    "status": 0,
+    "iterations": 31,
+    "objective": 3.5925100960810328,
+    "gradient_inf": 2.9608513439405336e-07,
+    "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+    "coefficients": [
+      0.5109075648345656,
+      0.04692753758005011,
+      -0.003764201542817902,
+      -0.005296762802707855,
+      0.6515939634564589,
+      -0.18857435416742482
+    ],
+    "features": [
+      "log_count",
+      "log_count_sq",
+      "log_count_cube",
+      "count_x_calendar",
+      "target_log_age",
+      "target_log_age_sq"
+    ]
+  },
+  {
+    "seed": 1,
+    "arm": "CAT",
+    "success": true,
+    "status": 0,
+    "iterations": 69,
+    "objective": 3.5883172816970825,
+    "gradient_inf": 9.126325496288675e-06,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+    "coefficients": [
+      -0.1057825979220955,
+      0.01776111160056327,
+      -0.002948892136487328,
+      0.047462220230839194,
+      0.2826899609882347,
+      0.4987048135781424,
+      -0.052382791846469816,
+      0.21228898047789657,
+      0.06361052986122565
+    ],
+    "features": [
+      "log_count",
+      "log_count_sq",
+      "log_count_cube",
+      "count_x_calendar",
+      "recent1d",
+      "recent30d",
+      "trend",
+      "target_log_age",
+      "target_log_age_sq"
+    ]
+  },
+  {
+    "seed": 1,
+    "arm": "CATS",
+    "success": true,
+    "status": 0,
+    "iterations": 71,
+    "objective": 3.5852001248157848,
+    "gradient_inf": 2.0912639769087688e-05,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+    "coefficients": [
+      -0.07403713953248559,
+      0.006032819525308361,
+      -0.002547677532686848,
+      0.055445164299643794,
+      0.2705021091464747,
+      0.5610140250559161,
+      -0.023889174142685664,
+      -0.039314249139098575,
+      0.023526561191865143,
+      0.052149446919352034,
+      0.19263680325425725,
+      0.06748315131114091
+    ],
+    "features": [
+      "log_count",
+      "log_count_sq",
+      "log_count_cube",
+      "count_x_calendar",
+      "recent1d",
+      "recent30d",
+      "trend",
+      "source_recent_x_target_recent",
+      "source_trend_x_target_trend",
+      "abs_recent_diff",
+      "target_log_age",
+      "target_log_age_sq"
+    ]
+  },
+  {
+    "seed": 2,
+    "arm": "C",
+    "success": true,
+    "status": 0,
+    "iterations": 25,
+    "objective": 3.571151799776491,
+    "gradient_inf": 4.3422237386032264e-08,
+    "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+    "coefficients": [
+      0.5549383548280423,
+      0.048416511353332414,
+      -0.003839378952009355,
+      -0.024216620813756612
+    ],
+    "features": [
+      "log_count",
+      "log_count_sq",
+      "log_count_cube",
+      "count_x_calendar"
+    ]
+  },
+  {
+    "seed": 2,
+    "arm": "C1",
+    "success": true,
+    "status": 0,
+    "iterations": 28,
+    "objective": 3.567546848051702,
+    "gradient_inf": 9.685408233263437e-07,
+    "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+    "coefficients": [
+      0.3497246916610737,
+      0.0388054559115443,
+      -0.0035844247300146426,
+      -0.005580612085512331,
+      0.2576506170733009
+    ],
+    "features": [
+      "log_count",
+      "log_count_sq",
+      "log_count_cube",
+      "count_x_calendar",
+      "recent1d"
+    ]
+  },
+  {
+    "seed": 2,
+    "arm": "CT",
+    "success": true,
+    "status": 0,
+    "iterations": 52,
+    "objective": 3.566550490959536,
+    "gradient_inf": 5.423383558966332e-06,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+    "coefficients": [
+      0.048891168089218236,
+      0.019059750291256165,
+      -0.0030705028127870444,
+      0.032826011146278006,
+      0.3382114306934683,
+      0.33187456653768854,
+      -0.07332117047828723
+    ],
+    "features": [
+      "log_count",
+      "log_count_sq",
+      "log_count_cube",
+      "count_x_calendar",
+      "recent1d",
+      "recent30d",
+      "trend"
+    ]
+  },
+  {
+    "seed": 2,
+    "arm": "CTS",
+    "success": true,
+    "status": 0,
+    "iterations": 73,
+    "objective": 3.562502450067579,
+    "gradient_inf": 8.508431354596147e-06,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+    "coefficients": [
+      0.10909115309565079,
+      0.006945160428860477,
+      -0.0027082897298289217,
+      0.04177303132990619,
+      0.28921246042208926,
+      0.38413270538511235,
+      -0.027446338586733385,
+      -0.03857835133660496,
+      0.009655524328468697,
+      0.07849199359242418
+    ],
+    "features": [
+      "log_count",
+      "log_count_sq",
+      "log_count_cube",
+      "count_x_calendar",
+      "recent1d",
+      "recent30d",
+      "trend",
+      "source_recent_x_target_recent",
+      "source_trend_x_target_trend",
+      "abs_recent_diff"
+    ]
+  },
+  {
+    "seed": 2,
+    "arm": "CA",
+    "success": true,
+    "status": 0,
+    "iterations": 33,
+    "objective": 3.5710892580105256,
+    "gradient_inf": 1.1241992174340133e-05,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+    "coefficients": [
+      0.5311727710738388,
+      0.051435554940251996,
+      -0.004019491362208117,
+      -0.020245173952654766,
+      0.3582882449875899,
+      -0.10598415167579008
+    ],
+    "features": [
+      "log_count",
+      "log_count_sq",
+      "log_count_cube",
+      "count_x_calendar",
+      "target_log_age",
+      "target_log_age_sq"
+    ]
+  },
+  {
+    "seed": 2,
+    "arm": "CAT",
+    "success": true,
+    "status": 0,
+    "iterations": 65,
+    "objective": 3.5662849517685897,
+    "gradient_inf": 7.1643288361833955e-06,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+    "coefficients": [
+      -0.05991532341447765,
+      0.022366868464296023,
+      -0.0031977050433425196,
+      0.031659959031060884,
+      0.34383663431772815,
+      0.4108957783336803,
+      -0.07246926426034346,
+      -0.04868193415399574,
+      0.1379140282974029
+    ],
+    "features": [
+      "log_count",
+      "log_count_sq",
+      "log_count_cube",
+      "count_x_calendar",
+      "recent1d",
+      "recent30d",
+      "trend",
+      "target_log_age",
+      "target_log_age_sq"
+    ]
+  },
+  {
+    "seed": 2,
+    "arm": "CATS",
+    "success": true,
+    "status": 0,
+    "iterations": 101,
+    "objective": 3.5622353468639245,
+    "gradient_inf": 1.1779725222263302e-05,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+    "coefficients": [
+      0.0006635542745796989,
+      0.010334757686053643,
+      -0.0028420099969352418,
+      0.040785693965433065,
+      0.29252647916931407,
+      0.46287126241123844,
+      -0.02567503192482844,
+      -0.038219833124627615,
+      0.00973296977007576,
+      0.07969789752763042,
+      -0.03949449670009447,
+      0.1357600768592236
+    ],
+    "features": [
+      "log_count",
+      "log_count_sq",
+      "log_count_cube",
+      "count_x_calendar",
+      "recent1d",
+      "recent30d",
+      "trend",
+      "source_recent_x_target_recent",
+      "source_trend_x_target_trend",
+      "abs_recent_diff",
+      "target_log_age",
+      "target_log_age_sq"
+    ]
+  }
+]

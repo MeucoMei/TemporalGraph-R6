@@ -1,0 +1,10 @@
+{
+  "status": "COMPLETE",
+  "dataset": "LastFM",
+  "runtime_seconds": 82.95300000000134,
+  "fits": 21,
+  "converged": 21,
+  "gpu_used": false,
+  "test_scores_read": false,
+  "test_rows_processed": 0
+}

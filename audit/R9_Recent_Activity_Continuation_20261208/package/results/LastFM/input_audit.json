@@ -1,0 +1,32 @@
+{
+  "source": "D:\\Games\\R9_Recent_Activity_Continuation_CPU_Kit_20261208\\R9_LastFM_CPU_Complete\\R6_ROOT\\protocol\\r6_candidates\\LastFM\\all_positive_events.npz",
+  "sha256": "ae7ed620795d178941a0dba8e638ce77b132551ddeed0aaca8e5255b39f48318",
+  "r6_validation_sha256": "196a0076709289cacd2238109d4348463b61ac64aa319d126daca916bd16cf96",
+  "split_counts": [
+    905172,
+    193965,
+    193966
+  ],
+  "train_end_seconds": 103764800.0,
+  "val_end_seconds": 120235298.0,
+  "train_first": 115387,
+  "val_first": 19648,
+  "train_n30_eq_count": 3511,
+  "val_n30_eq_count": 435,
+  "train_eligible": 115370,
+  "val_eligible": 19648,
+  "r6_validation_query_count": 19648,
+  "r6_query_overlap": 19648,
+  "val_used": 8000,
+  "train_used": [
+    12000,
+    12000,
+    12000
+  ],
+  "val_sources": 616,
+  "protocol_sha256": "cb7cbdd0e682594b5b0a8e62d890e9c9363eb35e080c10f0d15c27f73f6489a4",
+  "test_scores_read": false,
+  "test_rows_processed": 0,
+  "np": "2.3.5",
+  "scipy": "1.17.0"
+}
