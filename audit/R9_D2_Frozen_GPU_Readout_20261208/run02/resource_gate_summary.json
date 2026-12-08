@@ -1,33 +1,40 @@
 {
   "observed_date": "2026-12-08",
   "status": "BLOCKED_BEFORE_RUN02_OUTPUT",
-  "attempts": [
+  "hard_gate": "no compute processes and memory_used_mib <= 256",
+  "observations": [
     {
-      "type": "initial_read_only_gate",
-      "timestamp_precision": "date only; timestamp not captured",
-      "gpu0": {"uuid":"GPU-04b094ba-46d1-4676-63a4-32d4f7729f2c","memory_used_mib":3414,"utilization_percent":20,"compute_process_count":4},
-      "gpu1": {"memory_used_mib":23441,"utilization_percent":83},
-      "gpu2": {"memory_used_mib":23301,"utilization_percent":98},
-      "result": "HARD_GATE_FAILED"
+      "type": "manual_read_only_precheck",
+      "timestamp_precision": "date only",
+      "gpu0": {"memory_used_mib": 3414, "utilization_percent": 20, "compute_process_count": 4},
+      "gpu1": {"memory_used_mib": 23441, "utilization_percent": 83},
+      "gpu2": {"memory_used_mib": 23301, "utilization_percent": 98},
+      "action": "blocked"
     },
     {
       "type": "run02_launcher_gate",
-      "observed_at_utc": "2026-12-08T05:15:42Z",
-      "gpu0": {"index":0,"uuid":"GPU-04b094ba-46d1-4676-63a4-32d4f7729f2c","name":"RTX 3090","memory_used_mib":4460,"utilization_percent":20,"compute_process_count":6},
-      "other_process_details": "redacted from public record; preserved in private log",
+      "utc": "2026-12-08T05:15:42Z",
+      "gpu0": {"memory_used_mib": 4460, "utilization_percent": 20, "compute_process_count": 6},
       "transient_utilization_review_started": false,
-      "result": "IMMEDIATE_STOP_COMPUTE_PROCESSES_PRESENT"
+      "action": "immediate_stop"
+    },
+    {
+      "type": "run02_launcher_gate",
+      "utc": "2026-12-08T07:39:51Z",
+      "gpu0": {"memory_used_mib": 9875, "utilization_percent": 100, "compute_process_count": 8},
+      "transient_utilization_review_started": false,
+      "action": "immediate_stop"
     }
   ],
   "run02_output_created": false,
   "run01_modified": false,
-  "run01_seed0_copied": false,
-  "gpu_inferences_completed": 0,
-  "cpu_fits_completed": 0,
-  "joint_endpoints_completed": 0,
+  "run01_seed0_reused_in_run02": false,
+  "additional_gpu_inferences_completed": 0,
+  "cpu_readout_fits_completed": 0,
+  "joint_statistics_completed": 0,
+  "d2_sha256_manifest_check_passed": true,
+  "d1_dependency_preflight_started": false,
   "tgn_retrained": false,
   "test_scores_read": false,
-  "dependencies_installed_or_upgraded": false,
-  "d2_frozen_kit_hashes_passed": true,
-  "docker_image_pin_passed": true
+  "public_pids_included": false
 }
