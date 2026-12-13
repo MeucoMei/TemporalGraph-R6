@@ -1,0 +1,9 @@
+R10 run05 causal completion via controlled CPU continuation
+Original formal queue stopped at 2026-12-13T10:47:02+0800 exit=1 because evaluate container lacked pandas.
+Original stop bytes archived unchanged at logs/formal_queue.stop.original and logs/formal_queue_stop_preserved.log; SHA256=5ced0eb8f27669a6ff4916978f8194684f257279d5d53e23cbbeb35a97495a63.
+No training, model, candidate, calibration, feature, parameter, threshold, locked input, or numerical library was changed.
+Reused read-only R9-D1 pandas 2.2.3; pandas-site manifest SHA256=3766985a676e226027c2faaf580fe07ae2155cdde4c0284b00ccad56256ea903.
+Frozen image retained; CPU runtime Python 3.11.11, torch 2.6.0+cu124, NumPy 1.26.4, SciPy 1.17.1; CUDA visible devices=0.
+Both evaluate actions completed with fits_after_release=0; frozen analyze action returned exit 0; 20/20 endpoints and all three registered claims supported; R9-D2 remains NOT_SUPPORTED_6_OF_8_UNCHANGED.
+See per-action output/logs and test_evaluation receipts; no further neural fitting or inference was run.
+recovery_completed=2026-12-13T11:14:15+0800

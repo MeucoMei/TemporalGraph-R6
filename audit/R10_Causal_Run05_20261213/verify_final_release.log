@@ -1,0 +1,55 @@
+{
+  "status": "PASS",
+  "release_sha256": "84072c9c32b677761c0b2fb19ee7e26845ca03b4296555cfabe1640b1e551d25",
+  "test_receipts": [
+    {
+      "dataset": "sx-askubuntu",
+      "seed": 0,
+      "queries": 45284,
+      "claim_utc": "2026-12-12T16:51:32.663988+00:00",
+      "test_seconds": 801.7238703258336
+    },
+    {
+      "dataset": "sx-askubuntu",
+      "seed": 1,
+      "queries": 45284,
+      "claim_utc": "2026-12-12T18:48:18.959802+00:00",
+      "test_seconds": 843.6573176821694
+    },
+    {
+      "dataset": "sx-askubuntu",
+      "seed": 2,
+      "queries": 45284,
+      "claim_utc": "2026-12-13T02:21:20.976384+00:00",
+      "test_seconds": 785.9752318095416
+    },
+    {
+      "dataset": "sx-superuser",
+      "seed": 0,
+      "queries": 77512,
+      "claim_utc": "2026-12-12T17:18:02.814341+00:00",
+      "test_seconds": 1470.824020396918
+    },
+    {
+      "dataset": "sx-superuser",
+      "seed": 1,
+      "queries": 77512,
+      "claim_utc": "2026-12-12T18:49:00.788769+00:00",
+      "test_seconds": 1581.706817543134
+    },
+    {
+      "dataset": "sx-superuser",
+      "seed": 2,
+      "queries": 77512,
+      "claim_utc": "2026-12-12T18:04:03.419219+00:00",
+      "test_seconds": 1470.2708967309445
+    }
+  ],
+  "joint_decision": "SUPPORTED",
+  "criteria_passed": 20,
+  "joint_endpoint_count": 20,
+  "public_manifest_entries": 126,
+  "public_manifest_sha256": "252be7a619437f58775ea023bdc5808edebbb0a5d2dae4c69797f583d464d577",
+  "lock_chain_digests_verified": 24,
+  "verified_utc": "2026-12-13T03:15:02.371131+00:00"
+}

@@ -1,0 +1,41 @@
+{
+  "status": "TEST_RELEASED",
+  "identity": {
+    "frozen_r10_sx_identity": {
+      "PROTOCOL_CN.md": "dd918e8430524960bfd6d7c47b4bf52cc4ceadf50db4ce7f0cca2dcb8a06ebc3",
+      "R10_SX_DATASET_SUBSTITUTION_ADDENDUM_CN.md": "9f35b7c67b6e25243921bdf7f973d12a2e09225c1ce10ffd53e8d8eb08ec5d1c",
+      "r10.py": "0b583c362824842d95b3d0859315e1b2390edcbcf3774f5ae62c743ff624e435",
+      "prepare.py": "1746e40fc7a0b4fd3253dda9c1ce328ae9d0ed98a3d37fb36e1834a7466d8832"
+    },
+    "r10c_training_contract_sha256": "583648a50884a5bd3942be83880f5400761bb7d7ad89933e2e637a1f463453b4",
+    "r10c_adapter_sha256": "e7f8d2a192c0b49ab9380332dc6ed5f31dcb8cdcb07687b3d422b181ff725ed8",
+    "r10c_calibration_code_sha256": "ec76199cbcf6f3cee8d25abbb8a8468854824ca978df2fd73e0d1a54b8432c58",
+    "r10c_protocol_sha256": "6ef6954ad815fbf2de53e1f92c1257ec01086f39dd4bdbaf899b22e12cdcfa97",
+    "r10c_joint_receipt_sha256": "2612c64981a02160dde24667b03b85ebb6651072238c5ff039b580cbee1c9e2c",
+    "r10c_dataset_receipt_sha256": {
+      "sx-askubuntu": "0dbe745bd51dca2b7450a94e04826a3d5ad1e5feaed8f8a4312af6ac335405e1",
+      "sx-superuser": "9496ab3ee37887b7dcd26d137bff4a06cad665f81926718dd8e71adf8ef8c7f8"
+    }
+  },
+  "selection_uses_test": false,
+  "datasets": {
+    "sx-askubuntu": {
+      "input_sha256": "4bbb167dda7f4b89fa2d942211ccfe69f5b8b24f0df37e2278827b6608946b13",
+      "readout_receipt_sha256": "a1cfbb12e8939a1c5b365e70360b8d4c59027db9efe1c358dc9f75047779817f",
+      "exports": {
+        "0": "14ea5ec247848c9e635ecf62c57d77a40fd0b7771d3a66c643297dc6c6bc9859",
+        "1": "f126a87feebad1ff565927b8d76a54c3135474c8e7c2d58cce6ce5ffeeadcf07",
+        "2": "70961360df697e8e660598c2d8f4cb546a809d640a32cd0171c0144062842a9c"
+      }
+    },
+    "sx-superuser": {
+      "input_sha256": "126b2d55d0253c167c0c71e996ae21f76057e7771551e1d6db9aadd147c6aa9a",
+      "readout_receipt_sha256": "aad65c6206de7534c23dd02d508545a866f7efe749ec6a2996132346801d9bc4",
+      "exports": {
+        "0": "df166307597ba46a848519a4a5a1a46217c07fa40c44fb2f48e310d5fca8c5f4",
+        "1": "33ecf9cd461b8a5feb241298780283f2160fd6d42e856d24c9f2b0d46531427e",
+        "2": "ae5e0457d9a396838c343614b7b5413751985785cfce79a4886029fb351e302a"
+      }
+    }
+  }
+}

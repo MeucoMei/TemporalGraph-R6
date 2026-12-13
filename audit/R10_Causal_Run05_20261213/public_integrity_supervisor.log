@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "public_files": 127,
+  "fit_exports": 6,
+  "cpu_readouts": 22,
+  "locked_tests": 6,
+  "metrics_rows": 132,
+  "joint_endpoints": 20,
+  "supported_endpoints": 20,
+  "decision": "SUPPORTED",
+  "release_sha256": "84072c9c32b677761c0b2fb19ee7e26845ca03b4296555cfabe1640b1e551d25",
+  "manifest_sha256": "252be7a619437f58775ea023bdc5808edebbb0a5d2dae4c69797f583d464d577"
+}
