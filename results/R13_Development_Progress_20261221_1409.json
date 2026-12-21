@@ -1,0 +1,503 @@
+{
+  "snapshot_at": "2026-12-21T14:09:28+08:00",
+  "overall_status": "IN_PROGRESS",
+  "evidence_scope": "development_validation_only",
+  "r13_a": {
+    "status": "PASS_BOTH_EXACT",
+    "conclusion": "NO_EFFECT_FOR_ALL_QUERIES",
+    "scores_read": false,
+    "models_loaded": false,
+    "inputs_written": false,
+    "datasets": [
+      {
+        "dataset": "Wikipedia",
+        "events": 157474,
+        "source_nodes": 8227,
+        "target_nodes": 1000,
+        "incidences": 314948,
+        "old_unsorted_nodes": 0,
+        "changed_nodes": 0,
+        "all_incidence_order_equal": true,
+        "all_index_arrays_equal": true,
+        "event_input_sha256": "316beed120ff17518c07cc511504b700ba863b4e7e123829d8ce20e253c8d618",
+        "audit_seconds": 0.10275519266724586
+      },
+      {
+        "dataset": "LastFM",
+        "events": 1293103,
+        "source_nodes": 980,
+        "target_nodes": 1000,
+        "incidences": 2586206,
+        "old_unsorted_nodes": 0,
+        "changed_nodes": 0,
+        "all_incidence_order_equal": true,
+        "all_index_arrays_equal": true,
+        "event_input_sha256": "ae7ed620795d178941a0dba8e638ce77b132551ddeed0aaca8e5255b39f48318",
+        "audit_seconds": 0.8882496589794755
+      }
+    ]
+  },
+  "r13_b": {
+    "ppr_configurations_completed": 24,
+    "base3_configurations_completed": 6,
+    "ppr_base3_receipts": [
+      {
+        "dataset": "sx-askubuntu",
+        "method": "base3",
+        "config_count": 3,
+        "selected_config_index": 1,
+        "selected_config": {
+          "K": 1000,
+          "method": "multi_conf",
+          "decay": 0.95,
+          "time_window": 1000000,
+          "co_weight": 1,
+          "mem_span": 0.1
+        },
+        "validation_queries": 46890,
+        "validation_mrr_pool": [
+          0.4923399325496772,
+          0.47824059070626784
+        ],
+        "validation_hits1_pool": [
+          0.28445297504798467,
+          0.2775005331627213
+        ],
+        "validation_hits3_pool": [
+          0.6310513968863297,
+          0.6148005971422478
+        ],
+        "validation_hits10_pool": [
+          0.6351674130944764,
+          0.6351674130944764
+        ],
+        "elapsed_seconds": 2641.204207925126,
+        "receipt_sha256": "f4f96fe57d996e3b94a8dbb0c8ffed3accc04d284c462be3fcd5dc32b5c2ab55",
+        "test_arrays_opened": false,
+        "selection_uses_test": false
+      },
+      {
+        "dataset": "sx-askubuntu",
+        "method": "time_decay_ppr",
+        "config_count": 12,
+        "selected_config_index": 1,
+        "selected_config": {
+          "half_life_days": 7,
+          "aggregation": "last",
+          "steps": 3,
+          "restart": 0.15
+        },
+        "validation_queries": 46890,
+        "validation_mrr_pool": [
+          0.5154242090653903,
+          0.49932765512582167
+        ],
+        "validation_hits1_pool": [
+          0.409746214544679,
+          0.399189592663681
+        ],
+        "validation_hits3_pool": [
+          0.5715930902111325,
+          0.5494135210066112
+        ],
+        "validation_hits10_pool": [
+          0.7104713158455961,
+          0.6835572616762636
+        ],
+        "elapsed_seconds": 9939.682398553006,
+        "receipt_sha256": "c1d7d25916331657f05c5562c5801e86e9df5480a94e9c614c30dabfb5793b2c",
+        "test_arrays_opened": false,
+        "selection_uses_test": false
+      },
+      {
+        "dataset": "sx-superuser",
+        "method": "base3",
+        "config_count": 3,
+        "selected_config_index": 0,
+        "selected_config": {
+          "K": 100,
+          "method": "multi_conf",
+          "decay": 0.95,
+          "time_window": 1000000,
+          "co_weight": 1,
+          "mem_span": 0.1
+        },
+        "validation_queries": 79345,
+        "validation_mrr_pool": [
+          0.4801498099162963,
+          0.4765133944489132
+        ],
+        "validation_hits1_pool": [
+          0.4439221122944105,
+          0.4365240405822673
+        ],
+        "validation_hits3_pool": [
+          0.48553784107379167,
+          0.48532358686747745
+        ],
+        "validation_hits10_pool": [
+          0.48553784107379167,
+          0.48553784107379167
+        ],
+        "elapsed_seconds": 4122.598010476679,
+        "receipt_sha256": "c372b5b2463ccc25cc8639076e1212f013bd6d9e30bfbe7334c749dd62e1f3ed",
+        "test_arrays_opened": false,
+        "selection_uses_test": false
+      },
+      {
+        "dataset": "sx-superuser",
+        "method": "time_decay_ppr",
+        "config_count": 12,
+        "selected_config_index": 1,
+        "selected_config": {
+          "half_life_days": 7,
+          "aggregation": "last",
+          "steps": 3,
+          "restart": 0.15
+        },
+        "validation_queries": 79345,
+        "validation_mrr_pool": [
+          0.4634303475848549,
+          0.445806863217317
+        ],
+        "validation_hits1_pool": [
+          0.36187535446467956,
+          0.35000315079715166
+        ],
+        "validation_hits3_pool": [
+          0.507870691284895,
+          0.48423971264729976
+        ],
+        "validation_hits10_pool": [
+          0.6560085701682525,
+          0.6251685676476149
+        ],
+        "elapsed_seconds": 24688.17124911584,
+        "receipt_sha256": "05e8f8c2c43f409fa83dbd70747106239f91d027b40963485d9e1add49c8b2e2",
+        "test_arrays_opened": false,
+        "selection_uses_test": false
+      }
+    ],
+    "dygformer": {
+      "planned_fits": 12,
+      "parallel_shards_total": 10,
+      "parallel_receipts_verified": 8,
+      "parallel_shards_running": 2,
+      "parallel_pending": 0,
+      "parallel_failed": 0,
+      "serial_seed0_handover_status": "SERIAL_BOUNDARY_REACHED_PENDING_FULL_VERIFY",
+      "locked_validation_status": "NOT_CREATED",
+      "locked_test_receipts": 0,
+      "completed_receipts": [
+        {
+          "dataset": "sx-askubuntu",
+          "config_index": 0,
+          "config": {
+            "seq_len": 32,
+            "patch_size": 2
+          },
+          "seed": 1,
+          "best_epoch_zero_based": 3,
+          "epochs_completed": 9,
+          "validation_queries": 46890,
+          "validation_mrr_pool": [
+            0.4135739962617805,
+            0.36741631850335515
+          ],
+          "validation_hits1_pool": [
+            0.33220302836425675,
+            0.3043506078055022
+          ],
+          "validation_hits3_pool": [
+            0.4272126252932395,
+            0.3620174877372574
+          ],
+          "validation_hits10_pool": [
+            0.5860098101940713,
+            0.4835572616762636
+          ],
+          "elapsed_seconds": 1731266.4286379814,
+          "receipt_sha256": "465c1813e0a62cbb465de1da01e9d24f60e51ec30b51caf50debd46cba0f8a76",
+          "test_arrays_opened": false,
+          "selection_uses_test": false
+        },
+        {
+          "dataset": "sx-askubuntu",
+          "config_index": 0,
+          "config": {
+            "seq_len": 32,
+            "patch_size": 2
+          },
+          "seed": 2,
+          "best_epoch_zero_based": 3,
+          "epochs_completed": 9,
+          "validation_queries": 46890,
+          "validation_mrr_pool": [
+            0.4068557184456409,
+            0.3658963690483426
+          ],
+          "validation_hits1_pool": [
+            0.3220089571337172,
+            0.299872040946897
+          ],
+          "validation_hits3_pool": [
+            0.4214757944124547,
+            0.364214118148859
+          ],
+          "validation_hits10_pool": [
+            0.5885050117295799,
+            0.4831733845169546
+          ],
+          "elapsed_seconds": 2160611.2338836193,
+          "receipt_sha256": "caaa5c8b4d727d9203dd1a0bb3083a70901f72582f3ff9d66a91fca2ef3d2782",
+          "test_arrays_opened": false,
+          "selection_uses_test": false
+        },
+        {
+          "dataset": "sx-askubuntu",
+          "config_index": 1,
+          "config": {
+            "seq_len": 64,
+            "patch_size": 4
+          },
+          "seed": 0,
+          "best_epoch_zero_based": 7,
+          "epochs_completed": 13,
+          "validation_queries": 46890,
+          "validation_mrr_pool": [
+            0.4359590215045456,
+            0.3928521952166778
+          ],
+          "validation_hits1_pool": [
+            0.34994668372787374,
+            0.31887396033269355
+          ],
+          "validation_hits3_pool": [
+            0.4607165706973377,
+            0.3967370441458733
+          ],
+          "validation_hits10_pool": [
+            0.6071870334826189,
+            0.5474088291746642
+          ],
+          "elapsed_seconds": 2704338.1279041767,
+          "receipt_sha256": "07cf12aba2133748a92c0dc98c26141d7f28d11eb654083dc8b2ceeb5aaa5400",
+          "test_arrays_opened": false,
+          "selection_uses_test": false
+        },
+        {
+          "dataset": "sx-askubuntu",
+          "config_index": 1,
+          "config": {
+            "seq_len": 64,
+            "patch_size": 4
+          },
+          "seed": 1,
+          "best_epoch_zero_based": 14,
+          "epochs_completed": 20,
+          "validation_queries": 46890,
+          "validation_mrr_pool": [
+            0.42589919579081487,
+            0.38083114466383067
+          ],
+          "validation_hits1_pool": [
+            0.3402217956920452,
+            0.3054169332480273
+          ],
+          "validation_hits3_pool": [
+            0.4522499466883729,
+            0.38475154617189167
+          ],
+          "validation_hits10_pool": [
+            0.5902751119641715,
+            0.5375773085945831
+          ],
+          "elapsed_seconds": 3114446.948350668,
+          "receipt_sha256": "7ce6630a790c96306b62d6085aa41579c53bdd839b0f575e95e9a01dbeab7d54",
+          "test_arrays_opened": false,
+          "selection_uses_test": false
+        },
+        {
+          "dataset": "sx-superuser",
+          "config_index": 0,
+          "config": {
+            "seq_len": 32,
+            "patch_size": 2
+          },
+          "seed": 2,
+          "best_epoch_zero_based": 11,
+          "epochs_completed": 17,
+          "validation_queries": 79345,
+          "validation_mrr_pool": [
+            0.3980308183170755,
+            0.3537393718311417
+          ],
+          "validation_hits1_pool": [
+            0.32295670804713594,
+            0.3001197302917638
+          ],
+          "validation_hits3_pool": [
+            0.3984246014241603,
+            0.3439032075115004
+          ],
+          "validation_hits10_pool": [
+            0.5687062826895205,
+            0.44189299892872896
+          ],
+          "elapsed_seconds": 5745591.414898634,
+          "receipt_sha256": "1b3fb3bc2d1d24881cb60e8f25f587f7d9eb4ad4cce00f8da4ca6f05bfd75d80",
+          "test_arrays_opened": false,
+          "selection_uses_test": false
+        },
+        {
+          "dataset": "sx-superuser",
+          "config_index": 1,
+          "config": {
+            "seq_len": 64,
+            "patch_size": 4
+          },
+          "seed": 0,
+          "best_epoch_zero_based": 1,
+          "epochs_completed": 7,
+          "validation_queries": 79345,
+          "validation_mrr_pool": [
+            0.38297519802720575,
+            0.33662637605740275
+          ],
+          "validation_hits1_pool": [
+            0.2990988720146197,
+            0.27343878001134286
+          ],
+          "validation_hits3_pool": [
+            0.39623164660665916,
+            0.32808620581007
+          ],
+          "validation_hits10_pool": [
+            0.5562165227802635,
+            0.4563110466948138
+          ],
+          "elapsed_seconds": 2583055.8908629417,
+          "receipt_sha256": "7fef1ec58e85c23f902eae12d427e3b955369b56171bdf072d482c994e32f7a3",
+          "test_arrays_opened": false,
+          "selection_uses_test": false
+        },
+        {
+          "dataset": "sx-superuser",
+          "config_index": 1,
+          "config": {
+            "seq_len": 64,
+            "patch_size": 4
+          },
+          "seed": 1,
+          "best_epoch_zero_based": 1,
+          "epochs_completed": 7,
+          "validation_queries": 79345,
+          "validation_mrr_pool": [
+            0.38865204652336216,
+            0.33772375327848336
+          ],
+          "validation_hits1_pool": [
+            0.30692545213939126,
+            0.27530405192513707
+          ],
+          "validation_hits3_pool": [
+            0.4012351124883458,
+            0.32807360262146323
+          ],
+          "validation_hits10_pool": [
+            0.5567458567017456,
+            0.45602117335685927
+          ],
+          "elapsed_seconds": 2590744.245167494,
+          "receipt_sha256": "dcb080b23d312c5bc6617c5144fd78694f2bb8f1dba778764b588db8b271d966",
+          "test_arrays_opened": false,
+          "selection_uses_test": false
+        },
+        {
+          "dataset": "sx-superuser",
+          "config_index": 1,
+          "config": {
+            "seq_len": 64,
+            "patch_size": 4
+          },
+          "seed": 2,
+          "best_epoch_zero_based": 4,
+          "epochs_completed": 10,
+          "validation_queries": 79345,
+          "validation_mrr_pool": [
+            0.38150215377871294,
+            0.3364886421669684
+          ],
+          "validation_hits1_pool": [
+            0.2963387737097486,
+            0.2695822042976873
+          ],
+          "validation_hits3_pool": [
+            0.3970508538660028,
+            0.32966160438590963
+          ],
+          "validation_hits10_pool": [
+            0.5549183943537715,
+            0.4665700422206818
+          ],
+          "elapsed_seconds": 4246227.563990116,
+          "receipt_sha256": "00687a744ee172735445c7b5fa038c0928a1acd160ddbeab48972af5c220cdb3",
+          "test_arrays_opened": false,
+          "selection_uses_test": false
+        }
+      ],
+      "running": [
+        {
+          "dataset": "sx-askubuntu",
+          "config_index": 1,
+          "seed": 2,
+          "latest_logged_epoch_zero_based": 18,
+          "latest_log_at": "2026-12-21T03:01:14Z"
+        },
+        {
+          "dataset": "sx-superuser",
+          "config_index": 0,
+          "seed": 1,
+          "latest_logged_epoch_zero_based": 17,
+          "latest_log_at": "2026-12-21T03:30:09Z"
+        }
+      ]
+    }
+  },
+  "resource_snapshot": {
+    "time": "2026-12-21T14:09:28+08:00",
+    "gpus": [
+      {
+        "gpu": 0,
+        "free_mib": 21065,
+        "utilization_percent": 73,
+        "r13_processes": 0,
+        "other_processes": 1
+      },
+      {
+        "gpu": 1,
+        "free_mib": 14016,
+        "utilization_percent": 100,
+        "r13_processes": 0,
+        "other_processes": 1
+      },
+      {
+        "gpu": 2,
+        "free_mib": 12608,
+        "utilization_percent": 100,
+        "r13_processes": 2,
+        "other_processes": 1
+      }
+    ],
+    "host_available_memory_mib": 226463,
+    "host_load_average_1m": 24.08,
+    "disk_free_gib": 87
+  },
+  "published_artifact_boundary": {
+    "raw_events_uploaded": false,
+    "candidate_arrays_uploaded": false,
+    "rank_arrays_uploaded": false,
+    "model_weights_uploaded": false,
+    "locked_test_scores_uploaded": false
+  }
+}
