@@ -1,0 +1,26 @@
+{
+  "registration_commit": "884c7e47a0be3d2cefd4bbf795686145f44cf6f7",
+  "github_created_utc": "2026-12-28T07:33:24Z",
+  "server_ntp_synchronized": false,
+  "server_protocol_file_mtime_utc": "2026-12-28T07:26:32Z",
+  "server_driver_mtime_utc": "2026-12-28T07:29:37Z",
+  "server_record": {
+    "log/exit.code": "0\n",
+    "log/started.utc": "2026-12-28T07:29:59Z\n",
+    "log/ended.utc": "2026-12-28T07:30:25Z\n",
+    "log/registered.txt": "protocol 884c7e47a0be3d2cefd4bbf795686145f44cf6f7 e1a39efed8afd9eff3ece50022cbdae627a4f736e7d69750f6b48fa7b7409d5a  work/protocol.md 2026-12-28T07:27:09Z\n"
+  },
+  "observed_brackets_utc": [
+    {
+      "local_before": "2026-12-28T07:42:00.0941860+00:00",
+      "server": "2026-12-28T07:32:29.397268032Z",
+      "local_after": "2026-12-28T07:42:01.0071489+00:00"
+    },
+    {
+      "local_before": "2026-12-28T07:43:47.0519178+00:00",
+      "server": "2026-12-28T07:34:16.360363549Z",
+      "local_after": "2026-12-28T07:43:47.9413183+00:00"
+    }
+  ],
+  "notes": "GitHub and host clocks differ. No changes to clocks or original times. Both post-run observations put the server about 571 seconds behind the client. The server record and the pre-load digest check link to the already-returned registration commit. No claim of independent prospective validation."
+}

@@ -1,0 +1,50 @@
+{
+  "image": "sha256:7693a9e0f67b5d94d15d694bbbc2fe4a8492f0de4186c3eb5a59f1f85ec8189a",
+  "cpu_limit": 2.0,
+  "memory_limit": 6442450944,
+  "readonly_root": true,
+  "network": "none",
+  "visible_devices": [
+    "NVIDIA_VISIBLE_DEVICES=void",
+    "CUDA_VISIBLE_DEVICES="
+  ],
+  "device_requests": null,
+  "mount_modes": {
+    "/description": "ro",
+    "/published": "ro",
+    "/r6scripts": "ro",
+    "/work": "ro",
+    "/family/dev": "ro",
+    "/r10": "ro",
+    "/out": "rw",
+    "/DyGLib": "ro",
+    "/family/test": "ro",
+    "/frozen": "ro",
+    "/Base3": "ro",
+    "/reference": "ro",
+    "/devchecks.json": "ro",
+    "/runner": "ro",
+    "/inputs": "ro",
+    "/locks": "ro",
+    "/r13": "ro"
+  },
+  "exit": {
+    "StartedAt": "2026-12-28T07:30:00.407308785Z",
+    "FinishedAt": "2026-12-28T07:30:25.135745159Z",
+    "ExitCode": 0,
+    "OOMKilled": false,
+    "Status": "exited"
+  },
+  "upstream": {
+    "Base3": {
+      "head": "f3b0d95efd844a4494c49893125f472633394598",
+      "tracked_diff_empty": true,
+      "untracked_nonignored_count": 0
+    },
+    "DyGLib": {
+      "head": "3aacc36b94b8d2d8293d70a74fdf6d39089b4163",
+      "tracked_diff_empty": true,
+      "untracked_nonignored_count": 0
+    }
+  }
+}

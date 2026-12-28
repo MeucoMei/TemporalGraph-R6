@@ -1,0 +1,271 @@
+{
+  "status": "BOTH_DATASETS_PASS",
+  "started_utc": "2026-12-28T07:30:00.537557+00:00",
+  "admitted_utc": "2026-12-28T07:30:11.282357+00:00",
+  "datasets": {
+    "sx-askubuntu": {
+      "status": "PASS",
+      "queries": 45284,
+      "clusters": 8717,
+      "dev_queries": 46890,
+      "train_events": 508662,
+      "validation_end": 617662,
+      "total_events": 726661,
+      "q_order_match": true,
+      "src_match": true,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "pools": [
+        "ordinary",
+        "difficult"
+      ],
+      "arms": [
+        "A",
+        "T",
+        "B",
+        "D",
+        "H_B",
+        "H_D",
+        "Count",
+        "Day",
+        "Month",
+        "Recency",
+        "EdgeMemory"
+      ],
+      "input_sha256": {
+        "dev/events.npz": "aefa7f549a334f4d870afa1510bd4650a7d8b335965edf8ff95e0a2bbefa9973",
+        "dev/candidates.npz": "76890297c524510d5f1a2ccb742fc80167220c154f16c426bf50a2f259b3d4d3",
+        "sealed_test/events.npz": "3704f244ee20cff32f577db99d5dd2548a3e0356ded40fc814426c7772a8720f",
+        "sealed_test/candidates.npz": "266654bf540f7c03472f7294b93cef2ca5b9771c89ac70cd51a271e91053b720"
+      },
+      "legal_negative_slots_checked": {
+        "dev": 9378000,
+        "sealed_test": 9056800
+      },
+      "strict_timestamp_boundaries": true,
+      "metrics_shape": [
+        3,
+        11,
+        45284,
+        2,
+        6
+      ],
+      "metric_dtype": "float64",
+      "metrics_sha256": "156a2145ad7946a1075c02cc45b61d98af4ea3c8cda6ee2796d1f47f52250ba8",
+      "reciprocal_support_ok": true,
+      "D_seed_pool_means": [
+        [
+          0.6591873483047181,
+          0.634650655087821
+        ],
+        [
+          0.6608821135638272,
+          0.6348582404672755
+        ],
+        [
+          0.6599776255454565,
+          0.632484226610172
+        ]
+      ],
+      "max_abs_error": {
+        "R10_D": 2.120525977034049e-14,
+        "R13_D": 4.731770530952417e-13,
+        "baseline": 0.0,
+        "published_summary": 1.092459456231154e-13
+      },
+      "baselines": {
+        "ppr": {
+          "seed_pool_means": [
+            [
+              0.5085608350338228,
+              0.49186228259143633
+            ]
+          ],
+          "rank_file_count": 1,
+          "tied_to_lock": true
+        },
+        "base3": {
+          "seed_pool_means": [
+            [
+              0.4956497073130318,
+              0.48347603030575953
+            ]
+          ],
+          "rank_file_count": 1,
+          "tied_to_lock": true
+        },
+        "dygformer": {
+          "seed_pool_means": [
+            [
+              0.4285239070950937,
+              0.38262343927384845
+            ],
+            [
+              0.4173376283283714,
+              0.3694636084866439
+            ],
+            [
+              0.42409317803275925,
+              0.37915498588369817
+            ]
+          ],
+          "rank_file_count": 3,
+          "tied_to_lock": true
+        }
+      }
+    },
+    "sx-superuser": {
+      "status": "PASS",
+      "queries": 77512,
+      "clusters": 14565,
+      "dev_queries": 79345,
+      "train_events": 776117,
+      "validation_end": 942428,
+      "total_events": 1108739,
+      "q_order_match": true,
+      "src_match": true,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "pools": [
+        "ordinary",
+        "difficult"
+      ],
+      "arms": [
+        "A",
+        "T",
+        "B",
+        "D",
+        "H_B",
+        "H_D",
+        "Count",
+        "Day",
+        "Month",
+        "Recency",
+        "EdgeMemory"
+      ],
+      "input_sha256": {
+        "dev/events.npz": "624a7f02730055768de92d2d9b9a4d01fca21acc4870f4525862515bcab6412a",
+        "dev/candidates.npz": "b7ede3d75522b779417edd621ae3204b607c191d71513cf53f8ed04d4e4f6c04",
+        "sealed_test/events.npz": "7d73881477efa102b1e87b4b0289701e7f351eccb499821727199a57e092504d",
+        "sealed_test/candidates.npz": "ba40f713619d06e7633a441f29de1d3a840e5a3304500af1a9a65556e33d7bec"
+      },
+      "legal_negative_slots_checked": {
+        "dev": 15869000,
+        "sealed_test": 15502400
+      },
+      "strict_timestamp_boundaries": true,
+      "metrics_shape": [
+        3,
+        11,
+        77512,
+        2,
+        6
+      ],
+      "metric_dtype": "float64",
+      "metrics_sha256": "ac4076093dc6ecdb3a067fd31f484be8b3f7755295999b3c7014696f126d5e9c",
+      "reciprocal_support_ok": true,
+      "D_seed_pool_means": [
+        [
+          0.6434291989079551,
+          0.620615680956061
+        ],
+        [
+          0.6397143076843873,
+          0.6140725609107298
+        ],
+        [
+          0.6435412684426047,
+          0.620241125790956
+        ]
+      ],
+      "max_abs_error": {
+        "R10_D": 2.375877272697835e-14,
+        "R13_D": 4.0523140398818214e-13,
+        "baseline": 0.0,
+        "published_summary": 6.17284001691587e-14
+      },
+      "baselines": {
+        "ppr": {
+          "seed_pool_means": [
+            [
+              0.47739679324737877,
+              0.4629537346294481
+            ]
+          ],
+          "rank_file_count": 1,
+          "tied_to_lock": true
+        },
+        "base3": {
+          "seed_pool_means": [
+            [
+              0.46467271819863126,
+              0.46152706806639293
+            ]
+          ],
+          "rank_file_count": 1,
+          "tied_to_lock": true
+        },
+        "dygformer": {
+          "seed_pool_means": [
+            [
+              0.3713291729553304,
+              0.32842574642912664
+            ],
+            [
+              0.3821194887182572,
+              0.34420643690795333
+            ],
+            [
+              0.38935180680996045,
+              0.3456311874711713
+            ]
+          ],
+          "rank_file_count": 3,
+          "tied_to_lock": true
+        }
+      }
+    }
+  },
+  "bindings": {
+    "R10_private_manifest": "e06e243b5ded007966637394077e2e50df12c2597b78125bddb520bbdf7efc14",
+    "R10_public_manifest": "252be7a619437f58775ea023bdc5808edebbb0a5d2dae4c69797f583d464d577",
+    "R10_release": "84072c9c32b677761c0b2fb19ee7e26845ca03b4296555cfabe1640b1e551d25",
+    "R13_audit": "10578119a7f15aaa7210c8f65b83416001b6ac5439317e75cfd03d2e01aeec53",
+    "R13_description": "55ba7bbdd5dd2d639c935def564abd3a7b1238714ea1f236559d7970aa166f78",
+    "R13_dev": "0584be7f6387bf30a8df8be50c8dabc5fd8ef698045f40779725fadbfda51052",
+    "R13_mrr": "b80d5a180ddb31aa9ffdf9342f3b6f23eeb1c869fd051edfe62a0fc41fd2571e",
+    "R13_release": "c5dab7ad84992e145155414378fc8f9617d305415875ef64d40c9a1ac9304483",
+    "R13_tests": {
+      "sx-askubuntu/base3": "54a059a272939a982af081e8231180da70e91d019f1382ebd74acae6614808e0",
+      "sx-askubuntu/dygformer": "66a0f06e35660cfa12c89ead98312c36e7fa625cdb1546d135f22a6fadd4c42e",
+      "sx-askubuntu/ppr": "3f03b99d242808023dec973291db00f64823a6e40ea68a108998205cc4f2e94f",
+      "sx-superuser/base3": "be20b25d8df3c18efb3f9458faf5805401ba192114b4847233602c85bc9d61fd",
+      "sx-superuser/dygformer": "6f9cefd02daa9d1b32ac5795fa1903da8e3a051161edd0aa931bcc238a4741f2",
+      "sx-superuser/ppr": "8beb596c58a998952d6592be73c12f377967981bc4cc16830e8d3a4290b3457d"
+    },
+    "protocol_commit": "884c7e47a0be3d2cefd4bbf795686145f44cf6f7",
+    "protocol_sha256": "e1a39efed8afd9eff3ece50022cbdae627a4f736e7d69750f6b48fa7b7409d5a",
+    "upstream": {
+      "Base3/Base3.py": "57b9bbcb71483a072469f5ecf8df8d1cf3bb90c4c19401110ae75d117f725e90",
+      "DyGLib/models/DyGFormer.py": "0e1598f1f059500a1521e40f457c0e8c11724efb593bb2112aebc28c325e0b32",
+      "DyGLib/models/modules.py": "647da1e52595a33279a9f8018d0651112b94cbbe7e4da853996304997fa41b82"
+    }
+  },
+  "sha256_files_before": 144,
+  "driver_sha256": "26c4c05ee875f0b8eac1c65456a1dec7d7f3f2470be2dfd59bb91375a30dd2e2",
+  "dev_files": 38,
+  "python": "3.11.11",
+  "numpy": "1.26.4",
+  "gpu_devices": 0,
+  "training": false,
+  "inference": false,
+  "torch_imported": false,
+  "private_arrays_exported": false,
+  "source_and_release_checks": true
+}

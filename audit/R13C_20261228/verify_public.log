@@ -1,0 +1,3 @@
+PUBLIC_RECONCILIATION_PASS 12 of 12 post hoc endpoints passed
+36 seed contrasts, 12 Holm decisions, 6 selections and unique dispatches, 12 unchanged DyGFormer early MRRs
+The two intervals and source-tail p values require the private paired data for recomputation.

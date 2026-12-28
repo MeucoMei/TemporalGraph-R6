@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1140" height="643" viewBox="0 0 1140 643" role="img" aria-labelledby="title desc">
+<title id="title">R13-C paired effects and two 95% intervals</title>
+<desc id="desc">Six noninferiority contrasts and six raw difficult-pool contrasts. All intervals lie above zero. Post hoc analysis.</desc>
+<rect width="1140" height="643" fill="white"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#132D40">
+<text x="34" y="38" fill="#132D40" font-size="24" font-weight="700" text-anchor="start">R13-C   /   Paired effects in first-link ranking</text>
+<text x="34" y="66" fill="#466073" font-size="15" font-weight="400" text-anchor="start">Post hoc supplement  •  3 seeds  •  2,000 paired bootstrap draws per contrast  •  12 tests in one Holm family</text>
+<path d="M37.00 97L71.00 97" fill="none" stroke="#086C80" stroke-width="3"/>
+<circle cx="54.00" cy="97" r="4" fill="#086C80"/>
+<text x="80" y="102" fill="#132D40" font-size="14" font-weight="400" text-anchor="start">Source clusters  ·  95% CI</text>
+<path d="M243.00 97L277.00 97" fill="none" stroke="#B44724" stroke-width="3"/>
+<circle cx="260.00" cy="97" r="4" fill="#B44724"/>
+<text x="286" y="102" fill="#132D40" font-size="14" font-weight="400" text-anchor="start">Source clusters × seeds  ·  95% CI</text>
+<text x="1100" y="102" fill="#466073" font-size="14" font-weight="400" text-anchor="end">Point values are the tested effects</text>
+<text x="34" y="203" fill="#132D40" font-size="16" font-weight="700" text-anchor="start">Ask Ubuntu</text>
+<text x="34" y="224" fill="#466073" font-size="13" font-weight="400" text-anchor="start">45,284 queries</text>
+<text x="165" y="216" fill="#132D40" font-size="15" font-weight="400" text-anchor="start">PPR</text>
+<path d="M165.00 233L1100.00 233" fill="none" stroke="#E5EAEE" stroke-width="1"/>
+<text x="165" y="260" fill="#132D40" font-size="15" font-weight="400" text-anchor="start">Base3</text>
+<path d="M165.00 277L1100.00 277" fill="none" stroke="#E5EAEE" stroke-width="1"/>
+<text x="165" y="304" fill="#132D40" font-size="15" font-weight="400" text-anchor="start">DyGFormer</text>
+<path d="M165.00 321L1100.00 321" fill="none" stroke="#E5EAEE" stroke-width="1"/>
+<text x="34" y="367" fill="#132D40" font-size="16" font-weight="700" text-anchor="start">Super User</text>
+<text x="34" y="388" fill="#466073" font-size="13" font-weight="400" text-anchor="start">77,512 queries</text>
+<text x="165" y="380" fill="#132D40" font-size="15" font-weight="400" text-anchor="start">PPR</text>
+<path d="M165.00 397L1100.00 397" fill="none" stroke="#E5EAEE" stroke-width="1"/>
+<text x="165" y="424" fill="#132D40" font-size="15" font-weight="400" text-anchor="start">Base3</text>
+<path d="M165.00 441L1100.00 441" fill="none" stroke="#E5EAEE" stroke-width="1"/>
+<text x="165" y="468" fill="#132D40" font-size="15" font-weight="400" text-anchor="start">DyGFormer</text>
+<path d="M165.00 485L1100.00 485" fill="none" stroke="#E5EAEE" stroke-width="1"/>
+<text x="295" y="144" fill="#132D40" font-size="17" font-weight="700" text-anchor="start">Ordinary   /   2% noninferiority</text>
+<text x="295" y="165" fill="#466073" font-size="14" font-weight="400" text-anchor="start">D − 0.98 × baseline MRR</text>
+<path d="M295.00 181L295.00 491" fill="none" stroke="#728999" stroke-width="1.5"/>
+<text x="295" y="513" fill="#466073" font-size="13" font-weight="400" text-anchor="middle">0.0</text>
+<path d="M398.00 181L398.00 491" fill="none" stroke="#DCE4EA" stroke-width="1"/>
+<text x="398.0" y="513" fill="#466073" font-size="13" font-weight="400" text-anchor="middle">0.1</text>
+<path d="M501.00 181L501.00 491" fill="none" stroke="#DCE4EA" stroke-width="1"/>
+<text x="501.0" y="513" fill="#466073" font-size="13" font-weight="400" text-anchor="middle">0.2</text>
+<path d="M604.00 181L604.00 491" fill="none" stroke="#DCE4EA" stroke-width="1"/>
+<text x="604.0" y="513" fill="#466073" font-size="13" font-weight="400" text-anchor="middle">0.3</text>
+<path d="M454.33 206L468.24 206" fill="none" stroke="#086C80" stroke-width="2.5"/>
+<path d="M454.33 203L454.33 209" fill="none" stroke="#086C80" stroke-width="1.6"/>
+<path d="M468.24 203L468.24 209" fill="none" stroke="#086C80" stroke-width="1.6"/>
+<circle cx="461.47" cy="206" r="3.4" fill="#086C80"/>
+<path d="M454.50 216L468.09 216" fill="none" stroke="#B44724" stroke-width="2.5"/>
+<path d="M454.50 213L454.50 219" fill="none" stroke="#B44724" stroke-width="1.6"/>
+<path d="M468.09 213L468.09 219" fill="none" stroke="#B44724" stroke-width="1.6"/>
+<circle cx="461.47" cy="216" r="3.4" fill="#B44724"/>
+<text x="676" y="216" fill="#132D40" font-size="14" font-weight="700" text-anchor="end">+0.1616</text>
+<path d="M469.81 250L478.99 250" fill="none" stroke="#086C80" stroke-width="2.5"/>
+<path d="M469.81 247L469.81 253" fill="none" stroke="#086C80" stroke-width="1.6"/>
+<path d="M478.99 247L478.99 253" fill="none" stroke="#086C80" stroke-width="1.6"/>
+<circle cx="474.51" cy="250" r="3.4" fill="#086C80"/>
+<path d="M469.71 260L478.96 260" fill="none" stroke="#B44724" stroke-width="2.5"/>
+<path d="M469.71 257L469.71 263" fill="none" stroke="#B44724" stroke-width="1.6"/>
+<path d="M478.96 257L478.96 263" fill="none" stroke="#B44724" stroke-width="1.6"/>
+<circle cx="474.51" cy="260" r="3.4" fill="#B44724"/>
+<text x="676" y="260" fill="#132D40" font-size="14" font-weight="700" text-anchor="end">+0.1743</text>
+<path d="M531.16 294L562.71 294" fill="none" stroke="#086C80" stroke-width="2.5"/>
+<path d="M531.16 291L531.16 297" fill="none" stroke="#086C80" stroke-width="1.6"/>
+<path d="M562.71 291L562.71 297" fill="none" stroke="#086C80" stroke-width="1.6"/>
+<circle cx="547.52" cy="294" r="3.4" fill="#086C80"/>
+<path d="M529.86 304L563.53 304" fill="none" stroke="#B44724" stroke-width="2.5"/>
+<path d="M529.86 301L529.86 307" fill="none" stroke="#B44724" stroke-width="1.6"/>
+<path d="M563.53 301L563.53 307" fill="none" stroke="#B44724" stroke-width="1.6"/>
+<circle cx="547.52" cy="304" r="3.4" fill="#B44724"/>
+<text x="676" y="304" fill="#132D40" font-size="14" font-weight="700" text-anchor="end">+0.2452</text>
+<path d="M468.46 370L480.79 370" fill="none" stroke="#086C80" stroke-width="2.5"/>
+<path d="M468.46 367L468.46 373" fill="none" stroke="#086C80" stroke-width="1.6"/>
+<path d="M480.79 367L480.79 373" fill="none" stroke="#086C80" stroke-width="1.6"/>
+<circle cx="474.61" cy="370" r="3.4" fill="#086C80"/>
+<path d="M467.83 380L481.04 380" fill="none" stroke="#B44724" stroke-width="2.5"/>
+<path d="M467.83 377L467.83 383" fill="none" stroke="#B44724" stroke-width="1.6"/>
+<path d="M481.04 377L481.04 383" fill="none" stroke="#B44724" stroke-width="1.6"/>
+<circle cx="474.61" cy="380" r="3.4" fill="#B44724"/>
+<text x="676" y="380" fill="#132D40" font-size="14" font-weight="700" text-anchor="end">+0.1744</text>
+<path d="M481.88 414L493.57 414" fill="none" stroke="#086C80" stroke-width="2.5"/>
+<path d="M481.88 411L481.88 417" fill="none" stroke="#086C80" stroke-width="1.6"/>
+<path d="M493.57 411L493.57 417" fill="none" stroke="#086C80" stroke-width="1.6"/>
+<circle cx="487.45" cy="414" r="3.4" fill="#086C80"/>
+<path d="M481.41 424L493.67 424" fill="none" stroke="#B44724" stroke-width="2.5"/>
+<path d="M481.41 421L481.41 427" fill="none" stroke="#B44724" stroke-width="1.6"/>
+<path d="M493.67 421L493.67 427" fill="none" stroke="#B44724" stroke-width="1.6"/>
+<circle cx="487.45" cy="424" r="3.4" fill="#B44724"/>
+<text x="676" y="424" fill="#132D40" font-size="14" font-weight="700" text-anchor="end">+0.1868</text>
+<path d="M559.13 458L585.75 458" fill="none" stroke="#086C80" stroke-width="2.5"/>
+<path d="M559.13 455L559.13 461" fill="none" stroke="#086C80" stroke-width="1.6"/>
+<path d="M585.75 455L585.75 461" fill="none" stroke="#086C80" stroke-width="1.6"/>
+<circle cx="571.98" cy="458" r="3.4" fill="#086C80"/>
+<path d="M556.91 468L589.14 468" fill="none" stroke="#B44724" stroke-width="2.5"/>
+<path d="M556.91 465L556.91 471" fill="none" stroke="#B44724" stroke-width="1.6"/>
+<path d="M589.14 465L589.14 471" fill="none" stroke="#B44724" stroke-width="1.6"/>
+<circle cx="571.98" cy="468" r="3.4" fill="#B44724"/>
+<text x="676" y="468" fill="#132D40" font-size="14" font-weight="700" text-anchor="end">+0.2689</text>
+<text x="716" y="144" fill="#132D40" font-size="17" font-weight="700" text-anchor="start">Difficult   /   absolute gain</text>
+<text x="716" y="165" fill="#466073" font-size="14" font-weight="400" text-anchor="start">D − baseline MRR</text>
+<path d="M716.00 181L716.00 491" fill="none" stroke="#728999" stroke-width="1.5"/>
+<text x="716" y="513" fill="#466073" font-size="13" font-weight="400" text-anchor="middle">0.0</text>
+<path d="M819.00 181L819.00 491" fill="none" stroke="#DCE4EA" stroke-width="1"/>
+<text x="819.0" y="513" fill="#466073" font-size="13" font-weight="400" text-anchor="middle">0.1</text>
+<path d="M922.00 181L922.00 491" fill="none" stroke="#DCE4EA" stroke-width="1"/>
+<text x="922.0" y="513" fill="#466073" font-size="13" font-weight="400" text-anchor="middle">0.2</text>
+<path d="M1025.00 181L1025.00 491" fill="none" stroke="#DCE4EA" stroke-width="1"/>
+<text x="1025.0" y="513" fill="#466073" font-size="13" font-weight="400" text-anchor="middle">0.3</text>
+<path d="M855.30 206L869.30 206" fill="none" stroke="#086C80" stroke-width="2.5"/>
+<path d="M855.30 203L855.30 209" fill="none" stroke="#086C80" stroke-width="1.6"/>
+<path d="M869.30 203L869.30 209" fill="none" stroke="#086C80" stroke-width="1.6"/>
+<circle cx="862.40" cy="206" r="3.4" fill="#086C80"/>
+<path d="M855.02 216L869.39 216" fill="none" stroke="#B44724" stroke-width="2.5"/>
+<path d="M855.02 213L855.02 219" fill="none" stroke="#B44724" stroke-width="1.6"/>
+<path d="M869.39 213L869.39 219" fill="none" stroke="#B44724" stroke-width="1.6"/>
+<circle cx="862.40" cy="216" r="3.4" fill="#B44724"/>
+<text x="1097" y="216" fill="#132D40" font-size="14" font-weight="700" text-anchor="end">+0.1421</text>
+<path d="M866.53 250L875.23 250" fill="none" stroke="#086C80" stroke-width="2.5"/>
+<path d="M866.53 247L866.53 253" fill="none" stroke="#086C80" stroke-width="1.6"/>
+<path d="M875.23 247L875.23 253" fill="none" stroke="#086C80" stroke-width="1.6"/>
+<circle cx="871.04" cy="250" r="3.4" fill="#086C80"/>
+<path d="M866.39 260L875.51 260" fill="none" stroke="#B44724" stroke-width="2.5"/>
+<path d="M866.39 257L866.39 263" fill="none" stroke="#B44724" stroke-width="1.6"/>
+<path d="M875.51 257L875.51 263" fill="none" stroke="#B44724" stroke-width="1.6"/>
+<circle cx="871.04" cy="260" r="3.4" fill="#B44724"/>
+<text x="1097" y="260" fill="#132D40" font-size="14" font-weight="700" text-anchor="end">+0.1505</text>
+<path d="M965.47 294L995.44 294" fill="none" stroke="#086C80" stroke-width="2.5"/>
+<path d="M965.47 291L965.47 297" fill="none" stroke="#086C80" stroke-width="1.6"/>
+<path d="M995.44 291L995.44 297" fill="none" stroke="#086C80" stroke-width="1.6"/>
+<circle cx="980.62" cy="294" r="3.4" fill="#086C80"/>
+<path d="M964.20 304L996.87 304" fill="none" stroke="#B44724" stroke-width="2.5"/>
+<path d="M964.20 301L964.20 307" fill="none" stroke="#B44724" stroke-width="1.6"/>
+<path d="M996.87 301L996.87 307" fill="none" stroke="#B44724" stroke-width="1.6"/>
+<circle cx="980.62" cy="304" r="3.4" fill="#B44724"/>
+<text x="1097" y="304" fill="#132D40" font-size="14" font-weight="700" text-anchor="end">+0.2569</text>
+<path d="M869.81 370L882.00 370" fill="none" stroke="#086C80" stroke-width="2.5"/>
+<path d="M869.81 367L869.81 373" fill="none" stroke="#086C80" stroke-width="1.6"/>
+<path d="M882.00 367L882.00 373" fill="none" stroke="#086C80" stroke-width="1.6"/>
+<circle cx="876.02" cy="370" r="3.4" fill="#086C80"/>
+<path d="M868.81 380L882.85 380" fill="none" stroke="#B44724" stroke-width="2.5"/>
+<path d="M868.81 377L868.81 383" fill="none" stroke="#B44724" stroke-width="1.6"/>
+<path d="M882.85 377L882.85 383" fill="none" stroke="#B44724" stroke-width="1.6"/>
+<circle cx="876.02" cy="380" r="3.4" fill="#B44724"/>
+<text x="1097" y="380" fill="#132D40" font-size="14" font-weight="700" text-anchor="end">+0.1554</text>
+<path d="M871.55 414L884.07 414" fill="none" stroke="#086C80" stroke-width="2.5"/>
+<path d="M871.55 411L871.55 417" fill="none" stroke="#086C80" stroke-width="1.6"/>
+<path d="M884.07 411L884.07 417" fill="none" stroke="#086C80" stroke-width="1.6"/>
+<circle cx="877.49" cy="414" r="3.4" fill="#086C80"/>
+<path d="M870.17 424L884.73 424" fill="none" stroke="#B44724" stroke-width="2.5"/>
+<path d="M870.17 421L870.17 427" fill="none" stroke="#B44724" stroke-width="1.6"/>
+<path d="M884.73 421L884.73 427" fill="none" stroke="#B44724" stroke-width="1.6"/>
+<circle cx="877.49" cy="424" r="3.4" fill="#B44724"/>
+<text x="1097" y="424" fill="#132D40" font-size="14" font-weight="700" text-anchor="end">+0.1568</text>
+<path d="M990.20 458L1017.27 458" fill="none" stroke="#086C80" stroke-width="2.5"/>
+<path d="M990.20 455L990.20 461" fill="none" stroke="#086C80" stroke-width="1.6"/>
+<path d="M1017.27 455L1017.27 461" fill="none" stroke="#086C80" stroke-width="1.6"/>
+<circle cx="1003.26" cy="458" r="3.4" fill="#086C80"/>
+<path d="M986.75 468L1021.61 468" fill="none" stroke="#B44724" stroke-width="2.5"/>
+<path d="M986.75 465L986.75 471" fill="none" stroke="#B44724" stroke-width="1.6"/>
+<path d="M1021.61 465L1021.61 471" fill="none" stroke="#B44724" stroke-width="1.6"/>
+<circle cx="1003.26" cy="468" r="3.4" fill="#B44724"/>
+<text x="1097" y="468" fill="#132D40" font-size="14" font-weight="700" text-anchor="end">+0.2789</text>
+<path d="M34.00 538L1100.00 538" fill="none" stroke="#D5DEE6" stroke-width="1"/>
+<text x="34" y="568" fill="#132D40" font-size="15" font-weight="700" text-anchor="start">Interpretation</text>
+<text x="161" y="568" fill="#132D40" font-size="15" font-weight="400" text-anchor="start">The ordinary-pool intervals apply to the noninferiority contrast. They do not test superiority.</text>
+<text x="34" y="595" fill="#466073" font-size="14" font-weight="400" text-anchor="start">The difficult-pool minimum gain of 0.005 applies to the point estimate. Both interval lower bounds are compared with zero.</text>
+<text x="34" y="618" fill="#466073" font-size="14" font-weight="400" text-anchor="start">PPR and Base3 use one deterministic score vector per dataset. Reusing it across three D seeds creates no additional replicates.</text>
+</g></svg>

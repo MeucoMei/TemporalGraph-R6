@@ -1,0 +1,20 @@
+{
+  "status": "COMPLETE",
+  "started_utc": "2026-12-28T07:30:00.537557+00:00",
+  "ended_utc": "2026-12-28T07:30:25.069301+00:00",
+  "wall_s": 24.531845960009377,
+  "paired_s": 13.434005639050156,
+  "user_cpu_s": 23.735278,
+  "system_cpu_s": 0.8361989999999999,
+  "peak_rss_kib": 628256,
+  "sha256_files_verified_after": 144,
+  "protocol_commit": "884c7e47a0be3d2cefd4bbf795686145f44cf6f7",
+  "original_R13_paired": "BLOCKED",
+  "scope": "POST_HOC",
+  "outputs_sha256": {
+    "admission.json": "8d9b8afc957724398857a3764986badd51bb626887ede200435d47102c8e0c77",
+    "fairness.json": "143a14d58b9eb3f9eb5940a2926bbef996c9500734056a752ae72b5e46536944",
+    "paired.csv": "fc8c22c86a4bce6510715185a9f0ee85c7122aab0d0b1660631e532d414a1ad1",
+    "paired.json": "da7f91042fa8963bdd6cf7e876d225973802604c07281bac6ae635b74ec66375"
+  }
+}

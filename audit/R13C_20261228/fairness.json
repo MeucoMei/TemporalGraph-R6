@@ -1,0 +1,742 @@
+{
+  "sx-askubuntu": {
+    "TGN": [
+      {
+        "seed": 0,
+        "epochs": 7,
+        "best_epoch": 1,
+        "early_mrr": [
+          0.5326566696166992,
+          0.49793508648872375
+        ],
+        "config": {
+          "batch": 200,
+          "dropout": 0.1,
+          "epochs": 50,
+          "heads": 2,
+          "layers": 1,
+          "loss": "mean_positive_BCE_plus_mean_negative_BCE",
+          "lr": 0.0001,
+          "neighbors": 10,
+          "patience": 5,
+          "training_negatives": 8
+        },
+        "zero_risk": [
+          1
+        ],
+        "repeated": [
+          77
+        ]
+      },
+      {
+        "seed": 1,
+        "epochs": 12,
+        "best_epoch": 6,
+        "early_mrr": [
+          0.5358943939208984,
+          0.5009946823120117
+        ],
+        "config": {
+          "batch": 200,
+          "dropout": 0.1,
+          "epochs": 50,
+          "heads": 2,
+          "layers": 1,
+          "loss": "mean_positive_BCE_plus_mean_negative_BCE",
+          "lr": 0.0001,
+          "neighbors": 10,
+          "patience": 5,
+          "training_negatives": 8
+        },
+        "zero_risk": [
+          1
+        ],
+        "repeated": [
+          77
+        ]
+      },
+      {
+        "seed": 2,
+        "epochs": 11,
+        "best_epoch": 5,
+        "early_mrr": [
+          0.5407519936561584,
+          0.5067048668861389
+        ],
+        "config": {
+          "batch": 200,
+          "dropout": 0.1,
+          "epochs": 50,
+          "heads": 2,
+          "layers": 1,
+          "loss": "mean_positive_BCE_plus_mean_negative_BCE",
+          "lr": 0.0001,
+          "neighbors": 10,
+          "patience": 5,
+          "training_negatives": 8
+        },
+        "zero_risk": [
+          1
+        ],
+        "repeated": [
+          77
+        ]
+      }
+    ],
+    "early_validation_queries": 23445,
+    "calibration_s": 16893854.0,
+    "nominal_slots": 4069296,
+    "valid_slots_per_epoch": 4069288,
+    "ppr": {
+      "grid": [
+        {
+          "config": {
+            "half_life_days": 7.0,
+            "aggregation": "last",
+            "steps": 2,
+            "restart": 0.15
+          },
+          "early_mrr": [
+            0.35594618475831646,
+            0.33300754217686096
+          ]
+        },
+        {
+          "config": {
+            "half_life_days": 7.0,
+            "aggregation": "last",
+            "steps": 3,
+            "restart": 0.15
+          },
+          "early_mrr": [
+            0.496407443219659,
+            0.48143278219148333
+          ]
+        },
+        {
+          "config": {
+            "half_life_days": 7.0,
+            "aggregation": "sum",
+            "steps": 2,
+            "restart": 0.15
+          },
+          "early_mrr": [
+            0.3544082579003978,
+            0.33232788532005425
+          ]
+        },
+        {
+          "config": {
+            "half_life_days": 7.0,
+            "aggregation": "sum",
+            "steps": 3,
+            "restart": 0.15
+          },
+          "early_mrr": [
+            0.4899634023301105,
+            0.47563325030925435
+          ]
+        },
+        {
+          "config": {
+            "half_life_days": 30.0,
+            "aggregation": "last",
+            "steps": 2,
+            "restart": 0.15
+          },
+          "early_mrr": [
+            0.33959613812347766,
+            0.31836974510621613
+          ]
+        },
+        {
+          "config": {
+            "half_life_days": 30.0,
+            "aggregation": "last",
+            "steps": 3,
+            "restart": 0.15
+          },
+          "early_mrr": [
+            0.45523243858086654,
+            0.44476963572872397
+          ]
+        },
+        {
+          "config": {
+            "half_life_days": 30.0,
+            "aggregation": "sum",
+            "steps": 2,
+            "restart": 0.15
+          },
+          "early_mrr": [
+            0.33760197462402425,
+            0.3165988300092887
+          ]
+        },
+        {
+          "config": {
+            "half_life_days": 30.0,
+            "aggregation": "sum",
+            "steps": 3,
+            "restart": 0.15
+          },
+          "early_mrr": [
+            0.44294260295812143,
+            0.43299998182529925
+          ]
+        },
+        {
+          "config": {
+            "half_life_days": null,
+            "aggregation": "last",
+            "steps": 2,
+            "restart": 0.15
+          },
+          "early_mrr": [
+            0.2727524657126461,
+            0.24576035506463692
+          ]
+        },
+        {
+          "config": {
+            "half_life_days": null,
+            "aggregation": "last",
+            "steps": 3,
+            "restart": 0.15
+          },
+          "early_mrr": [
+            0.33799286475780144,
+            0.30506671312326106
+          ]
+        },
+        {
+          "config": {
+            "half_life_days": null,
+            "aggregation": "sum",
+            "steps": 2,
+            "restart": 0.15
+          },
+          "early_mrr": [
+            0.2763984434471118,
+            0.24825506784316226
+          ]
+        },
+        {
+          "config": {
+            "half_life_days": null,
+            "aggregation": "sum",
+            "steps": 3,
+            "restart": 0.15
+          },
+          "early_mrr": [
+            0.3339692293996422,
+            0.2981112268179161
+          ]
+        }
+      ],
+      "selected": 1
+    },
+    "base3": {
+      "grid": [
+        {
+          "config": {
+            "K": 100,
+            "method": "multi_conf",
+            "decay": 0.95,
+            "time_window": 1000000,
+            "co_weight": 1.0,
+            "mem_span": 0.1
+          },
+          "early_mrr": [
+            0.4628420933570097,
+            0.4587512888802652
+          ]
+        },
+        {
+          "config": {
+            "K": 1000,
+            "method": "multi_conf",
+            "decay": 0.95,
+            "time_window": 1000000,
+            "co_weight": 1.0,
+            "mem_span": 0.1
+          },
+          "early_mrr": [
+            0.4802453653425154,
+            0.4707273640066673
+          ]
+        },
+        {
+          "config": {
+            "K": 10000,
+            "method": "multi_conf",
+            "decay": 0.95,
+            "time_window": 1000000,
+            "co_weight": 1.0,
+            "mem_span": 0.1
+          },
+          "early_mrr": [
+            0.18632878261209043,
+            0.19585723645943728
+          ]
+        }
+      ],
+      "selected": 1
+    },
+    "dygformer": {
+      "grid": [
+        {
+          "config": {
+            "seq_len": 32,
+            "patch_size": 2,
+            "time_dim": 100,
+            "channel_dim": 50,
+            "layers": 2,
+            "heads": 2,
+            "dropout": 0.1
+          },
+          "fits": [
+            {
+              "seed": 0,
+              "epochs": 20,
+              "best_epoch": 14,
+              "early_mrr": [
+                0.40214350847871677,
+                0.35726784401565864
+              ]
+            },
+            {
+              "seed": 1,
+              "epochs": 9,
+              "best_epoch": 3,
+              "early_mrr": [
+                0.4011311626803848,
+                0.3542008622010913
+              ]
+            },
+            {
+              "seed": 2,
+              "epochs": 9,
+              "best_epoch": 3,
+              "early_mrr": [
+                0.39386742318208534,
+                0.3521511765462359
+              ]
+            }
+          ]
+        },
+        {
+          "config": {
+            "seq_len": 64,
+            "patch_size": 4,
+            "time_dim": 100,
+            "channel_dim": 50,
+            "layers": 2,
+            "heads": 2,
+            "dropout": 0.1
+          },
+          "fits": [
+            {
+              "seed": 0,
+              "epochs": 13,
+              "best_epoch": 7,
+              "early_mrr": [
+                0.42049199524113096,
+                0.37639797368086414
+              ]
+            },
+            {
+              "seed": 1,
+              "epochs": 20,
+              "best_epoch": 14,
+              "early_mrr": [
+                0.41039166300305246,
+                0.3652339486923102
+              ]
+            },
+            {
+              "seed": 2,
+              "epochs": 24,
+              "best_epoch": 18,
+              "early_mrr": [
+                0.4167220765288645,
+                0.3734348229931657
+              ]
+            }
+          ]
+        }
+      ],
+      "selected": 1
+    }
+  },
+  "sx-superuser": {
+    "TGN": [
+      {
+        "seed": 0,
+        "epochs": 9,
+        "best_epoch": 3,
+        "early_mrr": [
+          0.5182108283042908,
+          0.4773936867713928
+        ],
+        "config": {
+          "batch": 200,
+          "dropout": 0.1,
+          "epochs": 50,
+          "heads": 2,
+          "layers": 1,
+          "loss": "mean_positive_BCE_plus_mean_negative_BCE",
+          "lr": 0.0001,
+          "neighbors": 10,
+          "patience": 5,
+          "training_negatives": 8
+        },
+        "zero_risk": [
+          4
+        ],
+        "repeated": [
+          80
+        ]
+      },
+      {
+        "seed": 1,
+        "epochs": 14,
+        "best_epoch": 8,
+        "early_mrr": [
+          0.5230850577354431,
+          0.48533177375793457
+        ],
+        "config": {
+          "batch": 200,
+          "dropout": 0.1,
+          "epochs": 50,
+          "heads": 2,
+          "layers": 1,
+          "loss": "mean_positive_BCE_plus_mean_negative_BCE",
+          "lr": 0.0001,
+          "neighbors": 10,
+          "patience": 5,
+          "training_negatives": 8
+        },
+        "zero_risk": [
+          4
+        ],
+        "repeated": [
+          80
+        ]
+      },
+      {
+        "seed": 2,
+        "epochs": 24,
+        "best_epoch": 18,
+        "early_mrr": [
+          0.5258436799049377,
+          0.4886615574359894
+        ],
+        "config": {
+          "batch": 200,
+          "dropout": 0.1,
+          "epochs": 50,
+          "heads": 2,
+          "layers": 1,
+          "loss": "mean_positive_BCE_plus_mean_negative_BCE",
+          "lr": 0.0001,
+          "neighbors": 10,
+          "patience": 5,
+          "training_negatives": 8
+        },
+        "zero_risk": [
+          4
+        ],
+        "repeated": [
+          80
+        ]
+      }
+    ],
+    "early_validation_queries": 39672,
+    "calibration_s": 1372363.0,
+    "nominal_slots": 6208936,
+    "valid_slots_per_epoch": 6208904,
+    "ppr": {
+      "grid": [
+        {
+          "config": {
+            "half_life_days": 7.0,
+            "aggregation": "last",
+            "steps": 2,
+            "restart": 0.15
+          },
+          "early_mrr": [
+            0.321444259810853,
+            0.29972941966639655
+          ]
+        },
+        {
+          "config": {
+            "half_life_days": 7.0,
+            "aggregation": "last",
+            "steps": 3,
+            "restart": 0.15
+          },
+          "early_mrr": [
+            0.4596864839476776,
+            0.44295591429217956
+          ]
+        },
+        {
+          "config": {
+            "half_life_days": 7.0,
+            "aggregation": "sum",
+            "steps": 2,
+            "restart": 0.15
+          },
+          "early_mrr": [
+            0.32082268036574496,
+            0.29900937860070953
+          ]
+        },
+        {
+          "config": {
+            "half_life_days": 7.0,
+            "aggregation": "sum",
+            "steps": 3,
+            "restart": 0.15
+          },
+          "early_mrr": [
+            0.45366524037606476,
+            0.43829537028505977
+          ]
+        },
+        {
+          "config": {
+            "half_life_days": 30.0,
+            "aggregation": "last",
+            "steps": 2,
+            "restart": 0.15
+          },
+          "early_mrr": [
+            0.30840256741317656,
+            0.2865326243198481
+          ]
+        },
+        {
+          "config": {
+            "half_life_days": 30.0,
+            "aggregation": "last",
+            "steps": 3,
+            "restart": 0.15
+          },
+          "early_mrr": [
+            0.4234592092667764,
+            0.4113070905041392
+          ]
+        },
+        {
+          "config": {
+            "half_life_days": 30.0,
+            "aggregation": "sum",
+            "steps": 2,
+            "restart": 0.15
+          },
+          "early_mrr": [
+            0.30743513290399044,
+            0.285204601665098
+          ]
+        },
+        {
+          "config": {
+            "half_life_days": 30.0,
+            "aggregation": "sum",
+            "steps": 3,
+            "restart": 0.15
+          },
+          "early_mrr": [
+            0.4138157625713531,
+            0.40159986421815685
+          ]
+        },
+        {
+          "config": {
+            "half_life_days": null,
+            "aggregation": "last",
+            "steps": 2,
+            "restart": 0.15
+          },
+          "early_mrr": [
+            0.25365209596537747,
+            0.22511492239685596
+          ]
+        },
+        {
+          "config": {
+            "half_life_days": null,
+            "aggregation": "last",
+            "steps": 3,
+            "restart": 0.15
+          },
+          "early_mrr": [
+            0.3173965782968813,
+            0.28242947415897834
+          ]
+        },
+        {
+          "config": {
+            "half_life_days": null,
+            "aggregation": "sum",
+            "steps": 2,
+            "restart": 0.15
+          },
+          "early_mrr": [
+            0.2570422584703571,
+            0.22711800586834938
+          ]
+        },
+        {
+          "config": {
+            "half_life_days": null,
+            "aggregation": "sum",
+            "steps": 3,
+            "restart": 0.15
+          },
+          "early_mrr": [
+            0.31574878179834304,
+            0.2773638189177831
+          ]
+        }
+      ],
+      "selected": 1
+    },
+    "base3": {
+      "grid": [
+        {
+          "config": {
+            "K": 100,
+            "method": "multi_conf",
+            "decay": 0.95,
+            "time_window": 1000000,
+            "co_weight": 1.0,
+            "mem_span": 0.1
+          },
+          "early_mrr": [
+            0.4856106714090527,
+            0.4821877507654786
+          ]
+        },
+        {
+          "config": {
+            "K": 1000,
+            "method": "multi_conf",
+            "decay": 0.95,
+            "time_window": 1000000,
+            "co_weight": 1.0,
+            "mem_span": 0.1
+          },
+          "early_mrr": [
+            0.480236147346958,
+            0.46713506873780175
+          ]
+        },
+        {
+          "config": {
+            "K": 10000,
+            "method": "multi_conf",
+            "decay": 0.95,
+            "time_window": 1000000,
+            "co_weight": 1.0,
+            "mem_span": 0.1
+          },
+          "early_mrr": [
+            0.18018877350846327,
+            0.19516260778350977
+          ]
+        }
+      ],
+      "selected": 0
+    },
+    "dygformer": {
+      "grid": [
+        {
+          "config": {
+            "seq_len": 32,
+            "patch_size": 2,
+            "time_dim": 100,
+            "channel_dim": 50,
+            "layers": 2,
+            "heads": 2,
+            "dropout": 0.1
+          },
+          "fits": [
+            {
+              "seed": 0,
+              "epochs": 7,
+              "best_epoch": 1,
+              "early_mrr": [
+                0.38760259610917436,
+                0.3458898551273168
+              ]
+            },
+            {
+              "seed": 1,
+              "epochs": 23,
+              "best_epoch": 17,
+              "early_mrr": [
+                0.3974172869819976,
+                0.3600010558994145
+              ]
+            },
+            {
+              "seed": 2,
+              "epochs": 17,
+              "best_epoch": 11,
+              "early_mrr": [
+                0.4045769403502878,
+                0.3607258618100423
+              ]
+            }
+          ]
+        },
+        {
+          "config": {
+            "seq_len": 64,
+            "patch_size": 4,
+            "time_dim": 100,
+            "channel_dim": 50,
+            "layers": 2,
+            "heads": 2,
+            "dropout": 0.1
+          },
+          "fits": [
+            {
+              "seed": 0,
+              "epochs": 7,
+              "best_epoch": 1,
+              "early_mrr": [
+                0.3899749056282725,
+                0.34390243299016754
+              ]
+            },
+            {
+              "seed": 1,
+              "epochs": 7,
+              "best_epoch": 1,
+              "early_mrr": [
+                0.39630078645586697,
+                0.34430092859878825
+              ]
+            },
+            {
+              "seed": 2,
+              "epochs": 10,
+              "best_epoch": 4,
+              "early_mrr": [
+                0.38842006096793363,
+                0.3437034613088039
+              ]
+            }
+          ]
+        }
+      ],
+      "selected": 0
+    }
+  }
+}

@@ -1,0 +1,14 @@
+Verified original worker, collector and model sources
+sx-askubuntu 0 0 SERIAL_HANDOVER delta=0,0
+sx-askubuntu 0 1 PARALLEL_BODY_MATCH delta=0,0
+sx-askubuntu 0 2 PARALLEL_BODY_MATCH delta=0,0
+sx-askubuntu 1 0 PARALLEL_BODY_MATCH delta=0,0
+sx-askubuntu 1 1 PARALLEL_BODY_MATCH delta=0,0
+sx-askubuntu 1 2 PARALLEL_BODY_MATCH delta=0,0
+sx-superuser 0 0 SERIAL_HANDOVER delta=0,0
+sx-superuser 0 1 PARALLEL_BODY_MATCH delta=0,0
+sx-superuser 0 2 PARALLEL_BODY_MATCH delta=0,0
+sx-superuser 1 0 PARALLEL_BODY_MATCH delta=0,0
+sx-superuser 1 1 PARALLEL_BODY_MATCH delta=0,0
+sx-superuser 1 2 PARALLEL_BODY_MATCH delta=0,0
+PASS
