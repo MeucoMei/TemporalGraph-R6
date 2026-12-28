@@ -1,0 +1,39 @@
+{
+  "status": "PASS_BOTH_EXACT",
+  "datasets": {
+    "Wikipedia": {
+      "events": 157474,
+      "source_nodes": 8227,
+      "target_nodes": 1000,
+      "role_overlap": 0,
+      "old_unsorted_nodes": 0,
+      "changed_nodes": 0,
+      "incidences": 314948,
+      "all_incidence_order_equal": true,
+      "all_index_arrays_equal": true,
+      "counterexample": null,
+      "status": "NO_EFFECT_FOR_ALL_QUERIES",
+      "sha256": "316beed120ff17518c07cc511504b700ba863b4e7e123829d8ce20e253c8d618",
+      "seconds": 0.10275519266724586
+    },
+    "LastFM": {
+      "events": 1293103,
+      "source_nodes": 980,
+      "target_nodes": 1000,
+      "role_overlap": 0,
+      "old_unsorted_nodes": 0,
+      "changed_nodes": 0,
+      "incidences": 2586206,
+      "all_incidence_order_equal": true,
+      "all_index_arrays_equal": true,
+      "counterexample": null,
+      "status": "NO_EFFECT_FOR_ALL_QUERIES",
+      "sha256": "ae7ed620795d178941a0dba8e638ce77b132551ddeed0aaca8e5255b39f48318",
+      "seconds": 0.8882496589794755
+    }
+  },
+  "seconds": 0.9916062355041504,
+  "scores_read": false,
+  "models_loaded": false,
+  "inputs_written": false
+}

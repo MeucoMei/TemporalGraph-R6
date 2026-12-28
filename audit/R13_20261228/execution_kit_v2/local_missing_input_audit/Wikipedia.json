@@ -1,0 +1,5 @@
+{
+  "status": "BLOCKED_OR_INVALID",
+  "error": "BLOCKED_MISSING_INPUT: /mnt/data/R6_frozen_missing/protocol/r6_candidates/Wikipedia/all_positive_events.npz",
+  "seconds": 3.8145999951666454e-05
+}

@@ -1,0 +1,19 @@
+{
+  "status": "NOT_ALL_CLEARED",
+  "datasets": {
+    "Wikipedia": {
+      "status": "BLOCKED_OR_INVALID",
+      "error": "BLOCKED_MISSING_INPUT: /mnt/data/R6_frozen_missing/protocol/r6_candidates/Wikipedia/all_positive_events.npz",
+      "seconds": 3.8145999951666454e-05
+    },
+    "LastFM": {
+      "status": "BLOCKED_OR_INVALID",
+      "error": "BLOCKED_MISSING_INPUT: /mnt/data/R6_frozen_missing/protocol/r6_candidates/LastFM/all_positive_events.npz",
+      "seconds": 3.0113999855529983e-05
+    }
+  },
+  "seconds": 0.0005308690001584182,
+  "scores_read": false,
+  "models_loaded": false,
+  "inputs_written": false
+}

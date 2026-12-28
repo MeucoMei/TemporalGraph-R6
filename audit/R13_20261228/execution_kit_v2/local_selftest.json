@@ -1,0 +1,19 @@
+{
+  "status": "PASS_SYNTHETIC_ONLY",
+  "random_graphs": 24,
+  "role_disjoint_identical": 24,
+  "mixed_role_graphs_with_unsorted_old_index": 24,
+  "dygformer_history_queries_vs_direct_reference": 1440,
+  "ppr_dense_reference_comparisons": 1152,
+  "max_abs_ppr_error": 5.551115123125783e-16,
+  "tie_rank_test": "PASS",
+  "timestamp_batch_test": "PASS",
+  "fixed_padding_and_float64_test": "PASS",
+  "paired_bootstrap_and_holm_smoke": "PASS",
+  "strict_timestamp_replay_test": "PASS",
+  "hash_and_missing_input_rejection": "PASS",
+  "incomplete_release_rejection": "PASS",
+  "actual_base3_import_or_fit": "NOT_RUN_NO_UPSTREAM_CHECKOUT",
+  "actual_dygformer_fit": "NOT_RUN_NO_UPSTREAM_CHECKOUT_OR_CUDA",
+  "actual_r10_input_replay": "NOT_RUN_NO_PRIVATE_INPUT"
+}

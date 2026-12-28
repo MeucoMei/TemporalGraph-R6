@@ -1,0 +1,14 @@
+{
+  "note": "EXAMPLE ONLY: replace paths and SHA-256 with pre-existing private R10 audit bindings. Do not treat placeholders as evidence.",
+  "original_release_sha256": "84072c9c32b677761c0b2fb19ee7e26845ca03b4296555cfabe1640b1e551d25",
+  "datasets": {
+    "sx-askubuntu": {
+      "candidate_sha256": "266654bf540f7c03472f7294b93cef2ca5b9771c89ac70cd51a271e91053b720",
+      "seeds": [{"seed":0,"path":"REPLACE_WITH_EXISTING_PRIVATE_D_RANK_FILE_SEED0","sha256":"ORIGINAL_RECORDED_SHA256"},{"seed":1,"path":"REPLACE_WITH_EXISTING_PRIVATE_D_RANK_FILE_SEED1","sha256":"ORIGINAL_RECORDED_SHA256"},{"seed":2,"path":"REPLACE_WITH_EXISTING_PRIVATE_D_RANK_FILE_SEED2","sha256":"ORIGINAL_RECORDED_SHA256"}]
+    },
+    "sx-superuser": {
+      "candidate_sha256": "ba40f713619d06e7633a441f29de1d3a840e5a3304500af1a9a65556e33d7bec",
+      "seeds": [{"seed":0,"path":"REPLACE_WITH_EXISTING_PRIVATE_D_RANK_FILE_SEED0","sha256":"ORIGINAL_RECORDED_SHA256"},{"seed":1,"path":"REPLACE_WITH_EXISTING_PRIVATE_D_RANK_FILE_SEED1","sha256":"ORIGINAL_RECORDED_SHA256"},{"seed":2,"path":"REPLACE_WITH_EXISTING_PRIVATE_D_RANK_FILE_SEED2","sha256":"ORIGINAL_RECORDED_SHA256"}]
+    }
+  }
+}

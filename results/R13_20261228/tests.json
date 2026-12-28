@@ -1,0 +1,590 @@
+{
+  "sx-askubuntu/ppr": {
+    "status": "LOCKED_TEST_COMPLETE",
+    "selected": {
+      "half_life_days": 7.0,
+      "aggregation": "last",
+      "steps": 3,
+      "restart": 0.15
+    },
+    "test_results": [
+      {
+        "seed": null,
+        "metrics": {
+          "queries": 45284,
+          "mrr": [
+            0.5085608350338228,
+            0.49186228259143633
+          ],
+          "hits1": [
+            0.4025925271619115,
+            0.39168359685540144
+          ],
+          "hits3": [
+            0.5641948591113859,
+            0.5401245473014752
+          ],
+          "hits10": [
+            0.7021243706386362,
+            0.6739466478226305
+          ],
+          "auc": [
+            0.8593809071637241,
+            0.8469928672379121
+          ]
+        },
+        "cost": {
+          "seconds": 1146.349235331989,
+          "queries": 45284,
+          "full_replay": true
+        }
+      }
+    ],
+    "rank_files": [
+      {
+        "path": "deterministic_ranks.npz",
+        "sha256": "f29020139b7faaaf86a83650b8669da1778197ecbbc1cadafc06f62d0bf3e466"
+      }
+    ],
+    "action": "test",
+    "dataset": "sx-askubuntu",
+    "method": "ppr",
+    "source_hashes": {
+      "audit_old.py": "0361cd4fb4857e6f9d63ef5b92cc49cc0eb459c56935ce3e70aa6393fdcdd7ee",
+      "compare_locked.py": "b032228609bf9db6fe9fa1a949390287f11e5cfe90e9e1501988f277656c486b",
+      "dygformer.py": "a0738df18c764fdf2f8ca4ecf5afb4928d3c3e3ec2215404508f532c65978a21",
+      "r13_common.py": "50eeaf22a67d09a4bab0df77ff7682f22b4a3102ee0d28c355fea41e5a6dcb09",
+      "run_baselines.py": "216bb7370321326d37ddd946aeac6312de72ecedc6e37e960a5b8ef0d5fb1c84",
+      "selftest.py": "031211fc56724f14b4d962af1453f431bfb58012cc2de3cfbaf654570850196a",
+      "structural.py": "c109e88c4569f3ec7209c3976697bc66595dca4f413cb980cbf4cdb2674b113e"
+    },
+    "release_sha256": "c5dab7ad84992e145155414378fc8f9617d305415875ef64d40c9a1ac9304483",
+    "original_r10_modified": false,
+    "input_hashes": {
+      "dev/events.npz": "aefa7f549a334f4d870afa1510bd4650a7d8b335965edf8ff95e0a2bbefa9973",
+      "dev/candidates.npz": "76890297c524510d5f1a2ccb742fc80167220c154f16c426bf50a2f259b3d4d3",
+      "sealed_test/events.npz": "3704f244ee20cff32f577db99d5dd2548a3e0356ded40fc814426c7772a8720f",
+      "sealed_test/candidates.npz": "266654bf540f7c03472f7294b93cef2ca5b9771c89ac70cd51a271e91053b720"
+    },
+    "upstream_commit": null,
+    "selection_uses_test": false,
+    "test_arrays_opened": true,
+    "seconds": 1147.5731103799772,
+    "scope": "POST_R10_EXTENDED_COMPARISON_NOT_NEW_INDEPENDENT_CONFIRMATION"
+  },
+  "sx-askubuntu/base3": {
+    "status": "LOCKED_TEST_COMPLETE",
+    "selected": {
+      "K": 1000,
+      "method": "multi_conf",
+      "decay": 0.95,
+      "time_window": 1000000,
+      "co_weight": 1.0,
+      "mem_span": 0.1
+    },
+    "test_results": [
+      {
+        "seed": null,
+        "metrics": {
+          "queries": 45284,
+          "mrr": [
+            0.4956497073130318,
+            0.48347603030575953
+          ],
+          "hits1": [
+            0.3057592085504814,
+            0.29878102641109444
+          ],
+          "hits3": [
+            0.6135058740393958,
+            0.6043414892677326
+          ],
+          "hits10": [
+            0.6160012366398728,
+            0.6160012366398728
+          ],
+          "auc": [
+            0.8039091069694176,
+            0.8028655816624719
+          ]
+        },
+        "cost": {
+          "seconds": 964.0175085549708,
+          "queries": 45284,
+          "full_replay": true
+        }
+      }
+    ],
+    "rank_files": [
+      {
+        "path": "deterministic_ranks.npz",
+        "sha256": "6739cc26ef9c0c2c3aec9848f33efa3ba01bb301c9480c5db235069dc84c4c25"
+      }
+    ],
+    "action": "test",
+    "dataset": "sx-askubuntu",
+    "method": "base3",
+    "source_hashes": {
+      "audit_old.py": "0361cd4fb4857e6f9d63ef5b92cc49cc0eb459c56935ce3e70aa6393fdcdd7ee",
+      "compare_locked.py": "b032228609bf9db6fe9fa1a949390287f11e5cfe90e9e1501988f277656c486b",
+      "dygformer.py": "a0738df18c764fdf2f8ca4ecf5afb4928d3c3e3ec2215404508f532c65978a21",
+      "r13_common.py": "50eeaf22a67d09a4bab0df77ff7682f22b4a3102ee0d28c355fea41e5a6dcb09",
+      "run_baselines.py": "216bb7370321326d37ddd946aeac6312de72ecedc6e37e960a5b8ef0d5fb1c84",
+      "selftest.py": "031211fc56724f14b4d962af1453f431bfb58012cc2de3cfbaf654570850196a",
+      "structural.py": "c109e88c4569f3ec7209c3976697bc66595dca4f413cb980cbf4cdb2674b113e"
+    },
+    "release_sha256": "c5dab7ad84992e145155414378fc8f9617d305415875ef64d40c9a1ac9304483",
+    "original_r10_modified": false,
+    "input_hashes": {
+      "dev/events.npz": "aefa7f549a334f4d870afa1510bd4650a7d8b335965edf8ff95e0a2bbefa9973",
+      "dev/candidates.npz": "76890297c524510d5f1a2ccb742fc80167220c154f16c426bf50a2f259b3d4d3",
+      "sealed_test/events.npz": "3704f244ee20cff32f577db99d5dd2548a3e0356ded40fc814426c7772a8720f",
+      "sealed_test/candidates.npz": "266654bf540f7c03472f7294b93cef2ca5b9771c89ac70cd51a271e91053b720"
+    },
+    "upstream_commit": "f3b0d95efd844a4494c49893125f472633394598",
+    "selection_uses_test": false,
+    "test_arrays_opened": true,
+    "seconds": 965.1342847589985,
+    "scope": "POST_R10_EXTENDED_COMPARISON_NOT_NEW_INDEPENDENT_CONFIRMATION"
+  },
+  "sx-askubuntu/dygformer": {
+    "status": "LOCKED_TEST_COMPLETE",
+    "selected": {
+      "seq_len": 64,
+      "patch_size": 4,
+      "time_dim": 100,
+      "channel_dim": 50,
+      "layers": 2,
+      "heads": 2,
+      "dropout": 0.1
+    },
+    "test_results": [
+      {
+        "seed": 0,
+        "metrics": {
+          "queries": 45284,
+          "mrr": [
+            0.4285239070950937,
+            0.38262343927384845
+          ],
+          "hits1": [
+            0.34040720784383005,
+            0.30759208550481404
+          ],
+          "hits3": [
+            0.45563554456320116,
+            0.38642787739598977
+          ],
+          "hits10": [
+            0.6016694638282837,
+            0.5408532815122339
+          ],
+          "auc": [
+            0.8115611474251662,
+            0.7981653564172865
+          ],
+          "nll": [
+            3.0928524500441017,
+            3.1977981749873376
+          ]
+        },
+        "seconds": 2955.222121544997
+      },
+      {
+        "seed": 1,
+        "metrics": {
+          "queries": 45284,
+          "mrr": [
+            0.4173376283283714,
+            0.3694636084866439
+          ],
+          "hits1": [
+            0.3298295203603922,
+            0.29317198127373906
+          ],
+          "hits3": [
+            0.4439537143361894,
+            0.37158819892235667
+          ],
+          "hits10": [
+            0.5851514883844183,
+            0.5316447310308277
+          ],
+          "auc": [
+            0.8052647734299347,
+            0.794440420457569
+          ],
+          "nll": [
+            3.142350304575903,
+            3.2388732698688427
+          ]
+        },
+        "seconds": 2948.8757339940057
+      },
+      {
+        "seed": 2,
+        "metrics": {
+          "queries": 45284,
+          "mrr": [
+            0.42409317803275925,
+            0.37915498588369817
+          ],
+          "hits1": [
+            0.3363439625474781,
+            0.30094514618849927
+          ],
+          "hits3": [
+            0.4500044165709743,
+            0.38594205458881725
+          ],
+          "hits10": [
+            0.5960383358360569,
+            0.5431940641286106
+          ],
+          "auc": [
+            0.808970055648825,
+            0.7971938212172249
+          ],
+          "nll": [
+            3.1164804916370037,
+            3.2158745212176787
+          ]
+        },
+        "seconds": 2951.3120021710056
+      }
+    ],
+    "rank_files": [
+      {
+        "path": "seed0_ranks.npz",
+        "sha256": "afacc17babaa85d70c5451f63da351f168e6ec6fa9d689bfab84e9411aef1356"
+      },
+      {
+        "path": "seed1_ranks.npz",
+        "sha256": "0c3b6c68b39636f784525bad6b12129e582a734422223a5c31f7663229f53988"
+      },
+      {
+        "path": "seed2_ranks.npz",
+        "sha256": "46f5ca9e55400a318fd9216f3ff46ad156e19a9ae5aa2821e9ce1ceb61ba4df9"
+      }
+    ],
+    "action": "test",
+    "dataset": "sx-askubuntu",
+    "method": "dygformer",
+    "source_hashes": {
+      "audit_old.py": "0361cd4fb4857e6f9d63ef5b92cc49cc0eb459c56935ce3e70aa6393fdcdd7ee",
+      "compare_locked.py": "b032228609bf9db6fe9fa1a949390287f11e5cfe90e9e1501988f277656c486b",
+      "dygformer.py": "a0738df18c764fdf2f8ca4ecf5afb4928d3c3e3ec2215404508f532c65978a21",
+      "r13_common.py": "50eeaf22a67d09a4bab0df77ff7682f22b4a3102ee0d28c355fea41e5a6dcb09",
+      "run_baselines.py": "216bb7370321326d37ddd946aeac6312de72ecedc6e37e960a5b8ef0d5fb1c84",
+      "selftest.py": "031211fc56724f14b4d962af1453f431bfb58012cc2de3cfbaf654570850196a",
+      "structural.py": "c109e88c4569f3ec7209c3976697bc66595dca4f413cb980cbf4cdb2674b113e"
+    },
+    "release_sha256": "c5dab7ad84992e145155414378fc8f9617d305415875ef64d40c9a1ac9304483",
+    "original_r10_modified": false,
+    "input_hashes": {
+      "dev/events.npz": "aefa7f549a334f4d870afa1510bd4650a7d8b335965edf8ff95e0a2bbefa9973",
+      "dev/candidates.npz": "76890297c524510d5f1a2ccb742fc80167220c154f16c426bf50a2f259b3d4d3",
+      "sealed_test/events.npz": "3704f244ee20cff32f577db99d5dd2548a3e0356ded40fc814426c7772a8720f",
+      "sealed_test/candidates.npz": "266654bf540f7c03472f7294b93cef2ca5b9771c89ac70cd51a271e91053b720"
+    },
+    "upstream_commit": "3aacc36b94b8d2d8293d70a74fdf6d39089b4163",
+    "selection_uses_test": false,
+    "test_arrays_opened": true,
+    "seconds": 8859.530863010033,
+    "scope": "POST_R10_EXTENDED_COMPARISON_NOT_NEW_INDEPENDENT_CONFIRMATION"
+  },
+  "sx-superuser/ppr": {
+    "status": "LOCKED_TEST_COMPLETE",
+    "selected": {
+      "half_life_days": 7.0,
+      "aggregation": "last",
+      "steps": 3,
+      "restart": 0.15
+    },
+    "test_results": [
+      {
+        "seed": null,
+        "metrics": {
+          "queries": 77512,
+          "mrr": [
+            0.47739679324737877,
+            0.4629537346294481
+          ],
+          "hits1": [
+            0.37319382805243057,
+            0.36489833832180824
+          ],
+          "hits3": [
+            0.5251831974403963,
+            0.505612034265662
+          ],
+          "hits10": [
+            0.6731860873155124,
+            0.6454097430075343
+          ],
+          "auc": [
+            0.8485510630612128,
+            0.8351463644339107
+          ]
+        },
+        "cost": {
+          "seconds": 3003.065112331009,
+          "queries": 77512,
+          "full_replay": true
+        }
+      }
+    ],
+    "rank_files": [
+      {
+        "path": "deterministic_ranks.npz",
+        "sha256": "fce5d50fe2b6baa96b8ade050e484ea7237191c9ae0a314b706b093ee25b6497"
+      }
+    ],
+    "action": "test",
+    "dataset": "sx-superuser",
+    "method": "ppr",
+    "source_hashes": {
+      "audit_old.py": "0361cd4fb4857e6f9d63ef5b92cc49cc0eb459c56935ce3e70aa6393fdcdd7ee",
+      "compare_locked.py": "b032228609bf9db6fe9fa1a949390287f11e5cfe90e9e1501988f277656c486b",
+      "dygformer.py": "a0738df18c764fdf2f8ca4ecf5afb4928d3c3e3ec2215404508f532c65978a21",
+      "r13_common.py": "50eeaf22a67d09a4bab0df77ff7682f22b4a3102ee0d28c355fea41e5a6dcb09",
+      "run_baselines.py": "216bb7370321326d37ddd946aeac6312de72ecedc6e37e960a5b8ef0d5fb1c84",
+      "selftest.py": "031211fc56724f14b4d962af1453f431bfb58012cc2de3cfbaf654570850196a",
+      "structural.py": "c109e88c4569f3ec7209c3976697bc66595dca4f413cb980cbf4cdb2674b113e"
+    },
+    "release_sha256": "c5dab7ad84992e145155414378fc8f9617d305415875ef64d40c9a1ac9304483",
+    "original_r10_modified": false,
+    "input_hashes": {
+      "dev/events.npz": "624a7f02730055768de92d2d9b9a4d01fca21acc4870f4525862515bcab6412a",
+      "dev/candidates.npz": "b7ede3d75522b779417edd621ae3204b607c191d71513cf53f8ed04d4e4f6c04",
+      "sealed_test/events.npz": "7d73881477efa102b1e87b4b0289701e7f351eccb499821727199a57e092504d",
+      "sealed_test/candidates.npz": "ba40f713619d06e7633a441f29de1d3a840e5a3304500af1a9a65556e33d7bec"
+    },
+    "upstream_commit": null,
+    "selection_uses_test": false,
+    "test_arrays_opened": true,
+    "seconds": 3004.8540287170326,
+    "scope": "POST_R10_EXTENDED_COMPARISON_NOT_NEW_INDEPENDENT_CONFIRMATION"
+  },
+  "sx-superuser/base3": {
+    "status": "LOCKED_TEST_COMPLETE",
+    "selected": {
+      "K": 100,
+      "method": "multi_conf",
+      "decay": 0.95,
+      "time_window": 1000000,
+      "co_weight": 1.0,
+      "mem_span": 0.1
+    },
+    "test_results": [
+      {
+        "seed": null,
+        "metrics": {
+          "queries": 77512,
+          "mrr": [
+            0.46467271819863126,
+            0.46152706806639293
+          ],
+          "hits1": [
+            0.43473268655175973,
+            0.4279982454329652
+          ],
+          "hits3": [
+            0.4656698317679843,
+            0.46556662194240894
+          ],
+          "hits10": [
+            0.46568273299618124,
+            0.46568273299618124
+          ],
+          "auc": [
+            0.7323722778409107,
+            0.7322052714419138
+          ]
+        },
+        "cost": {
+          "seconds": 1702.7641875199624,
+          "queries": 77512,
+          "full_replay": true
+        }
+      }
+    ],
+    "rank_files": [
+      {
+        "path": "deterministic_ranks.npz",
+        "sha256": "5430e55df3dae2bfd22e0f29a0f8980e4bee064cfdabd6140a832cfe85d313ea"
+      }
+    ],
+    "action": "test",
+    "dataset": "sx-superuser",
+    "method": "base3",
+    "source_hashes": {
+      "audit_old.py": "0361cd4fb4857e6f9d63ef5b92cc49cc0eb459c56935ce3e70aa6393fdcdd7ee",
+      "compare_locked.py": "b032228609bf9db6fe9fa1a949390287f11e5cfe90e9e1501988f277656c486b",
+      "dygformer.py": "a0738df18c764fdf2f8ca4ecf5afb4928d3c3e3ec2215404508f532c65978a21",
+      "r13_common.py": "50eeaf22a67d09a4bab0df77ff7682f22b4a3102ee0d28c355fea41e5a6dcb09",
+      "run_baselines.py": "216bb7370321326d37ddd946aeac6312de72ecedc6e37e960a5b8ef0d5fb1c84",
+      "selftest.py": "031211fc56724f14b4d962af1453f431bfb58012cc2de3cfbaf654570850196a",
+      "structural.py": "c109e88c4569f3ec7209c3976697bc66595dca4f413cb980cbf4cdb2674b113e"
+    },
+    "release_sha256": "c5dab7ad84992e145155414378fc8f9617d305415875ef64d40c9a1ac9304483",
+    "original_r10_modified": false,
+    "input_hashes": {
+      "dev/events.npz": "624a7f02730055768de92d2d9b9a4d01fca21acc4870f4525862515bcab6412a",
+      "dev/candidates.npz": "b7ede3d75522b779417edd621ae3204b607c191d71513cf53f8ed04d4e4f6c04",
+      "sealed_test/events.npz": "7d73881477efa102b1e87b4b0289701e7f351eccb499821727199a57e092504d",
+      "sealed_test/candidates.npz": "ba40f713619d06e7633a441f29de1d3a840e5a3304500af1a9a65556e33d7bec"
+    },
+    "upstream_commit": "f3b0d95efd844a4494c49893125f472633394598",
+    "selection_uses_test": false,
+    "test_arrays_opened": true,
+    "seconds": 1704.6578302339767,
+    "scope": "POST_R10_EXTENDED_COMPARISON_NOT_NEW_INDEPENDENT_CONFIRMATION"
+  },
+  "sx-superuser/dygformer": {
+    "status": "LOCKED_TEST_COMPLETE",
+    "selected": {
+      "seq_len": 32,
+      "patch_size": 2,
+      "time_dim": 100,
+      "channel_dim": 50,
+      "layers": 2,
+      "heads": 2,
+      "dropout": 0.1
+    },
+    "test_results": [
+      {
+        "seed": 0,
+        "metrics": {
+          "queries": 77512,
+          "mrr": [
+            0.3713291729553304,
+            0.32842574642912664
+          ],
+          "hits1": [
+            0.29333522551346886,
+            0.27233202600887607
+          ],
+          "hits3": [
+            0.3724068531324182,
+            0.31727990504696046
+          ],
+          "hits10": [
+            0.5480054701207555,
+            0.42505676540406645
+          ],
+          "auc": [
+            0.7901421715347483,
+            0.7601836489833896
+          ],
+          "nll": [
+            3.2632055145062826,
+            3.3769383173217813
+          ]
+        },
+        "seconds": 4823.381838676985
+      },
+      {
+        "seed": 1,
+        "metrics": {
+          "queries": 77512,
+          "mrr": [
+            0.3821194887182572,
+            0.34420643690795333
+          ],
+          "hits1": [
+            0.30368201052740224,
+            0.2843301682320157
+          ],
+          "hits3": [
+            0.38450820518113327,
+            0.3367478583961193
+          ],
+          "hits10": [
+            0.559681081638972,
+            0.4487563216018165
+          ],
+          "auc": [
+            0.7992651460419223,
+            0.7749348487976144
+          ],
+          "nll": [
+            3.2060775657731093,
+            3.321735006283898
+          ]
+        },
+        "seconds": 10997.129529872967
+      },
+      {
+        "seed": 2,
+        "metrics": {
+          "queries": 77512,
+          "mrr": [
+            0.38935180680996045,
+            0.3456311874711713
+          ],
+          "hits1": [
+            0.3127773764062339,
+            0.29023893074620705
+          ],
+          "hits3": [
+            0.3920167199917432,
+            0.33611569821447
+          ],
+          "hits10": [
+            0.5618226855196615,
+            0.43902879554133556
+          ],
+          "auc": [
+            0.7962543864176046,
+            0.7654277402208854
+          ],
+          "nll": [
+            3.1785229725464994,
+            3.3047924863431155
+          ]
+        },
+        "seconds": 37983.73930411
+      }
+    ],
+    "rank_files": [
+      {
+        "path": "seed0_ranks.npz",
+        "sha256": "16c01b0a4d7d30dc1198e2d5c7668f649b69536d9ed7a3d1aca191ff2b523c52"
+      },
+      {
+        "path": "seed1_ranks.npz",
+        "sha256": "4a31b77ba57fe8822b22cd797e589024aa0e91f288087cbbf3fc154610da3783"
+      },
+      {
+        "path": "seed2_ranks.npz",
+        "sha256": "2a725390765dbc099322228efc131135aa0e10165991cd0eda2daf8b358dcea1"
+      }
+    ],
+    "action": "test",
+    "dataset": "sx-superuser",
+    "method": "dygformer",
+    "source_hashes": {
+      "audit_old.py": "0361cd4fb4857e6f9d63ef5b92cc49cc0eb459c56935ce3e70aa6393fdcdd7ee",
+      "compare_locked.py": "b032228609bf9db6fe9fa1a949390287f11e5cfe90e9e1501988f277656c486b",
+      "dygformer.py": "a0738df18c764fdf2f8ca4ecf5afb4928d3c3e3ec2215404508f532c65978a21",
+      "r13_common.py": "50eeaf22a67d09a4bab0df77ff7682f22b4a3102ee0d28c355fea41e5a6dcb09",
+      "run_baselines.py": "216bb7370321326d37ddd946aeac6312de72ecedc6e37e960a5b8ef0d5fb1c84",
+      "selftest.py": "031211fc56724f14b4d962af1453f431bfb58012cc2de3cfbaf654570850196a",
+      "structural.py": "c109e88c4569f3ec7209c3976697bc66595dca4f413cb980cbf4cdb2674b113e"
+    },
+    "release_sha256": "c5dab7ad84992e145155414378fc8f9617d305415875ef64d40c9a1ac9304483",
+    "original_r10_modified": false,
+    "input_hashes": {
+      "dev/events.npz": "624a7f02730055768de92d2d9b9a4d01fca21acc4870f4525862515bcab6412a",
+      "dev/candidates.npz": "b7ede3d75522b779417edd621ae3204b607c191d71513cf53f8ed04d4e4f6c04",
+      "sealed_test/events.npz": "7d73881477efa102b1e87b4b0289701e7f351eccb499821727199a57e092504d",
+      "sealed_test/candidates.npz": "ba40f713619d06e7633a441f29de1d3a840e5a3304500af1a9a65556e33d7bec"
+    },
+    "upstream_commit": "3aacc36b94b8d2d8293d70a74fdf6d39089b4163",
+    "selection_uses_test": false,
+    "test_arrays_opened": true,
+    "seconds": 53808.892262067006,
+    "scope": "POST_R10_EXTENDED_COMPARISON_NOT_NEW_INDEPENDENT_CONFIRMATION"
+  }
+}

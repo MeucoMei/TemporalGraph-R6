@@ -1,0 +1,584 @@
+{
+  "costs": {
+    "sx-askubuntu/ppr": {
+      "ended": 1798378459.5963109,
+      "log_sha256": "d78869472e3433e6783a01fb5dbfccc412df4ff18d9e5a38b722091935bbec8c",
+      "returncode": 0,
+      "seconds": 1148.5174815654755,
+      "started": 1798377311.0788293
+    },
+    "sx-askubuntu/base3": {
+      "ended": 1798378277.3620296,
+      "log_sha256": "10e338c0a7750fc0069a73b6df5946e4b7ba7a11f0469e394e9fa7e119190d82",
+      "returncode": 0,
+      "seconds": 966.1289982795715,
+      "started": 1798377311.2330313
+    },
+    "sx-askubuntu/dygformer": {
+      "ended": 1798407681.656039,
+      "log_sha256": "ea484a8d62e4a6b05c973829f44d8f60a2d890a8d3f3ebdd6005df9ac8991ff9",
+      "returncode": 0,
+      "seconds": 8861.573530435562,
+      "started": 1798398820.0825086
+    },
+    "sx-superuser/ppr": {
+      "ended": 1798380316.798793,
+      "log_sha256": "1aed4a0177559309bce46850e391d7f13d928a8a864074d505688e3022ac8dca",
+      "returncode": 0,
+      "seconds": 3005.7974376678467,
+      "started": 1798377311.0013554
+    },
+    "sx-superuser/base3": {
+      "ended": 1798379016.751644,
+      "log_sha256": "336568838bc8d602e77cbf072dad7d21aa849f52c37d314198bd24a56d545341",
+      "returncode": 0,
+      "seconds": 1705.57928109169,
+      "started": 1798377311.1723628
+    },
+    "sx-superuser/dygformer": {
+      "ended": 1798431126.392899,
+      "log_sha256": "e90dbdaa50300833a1c97836f1cde2a0ccf539df42f6c8e9079ed35450d6f53d",
+      "returncode": 0,
+      "seconds": 53810.78230237961,
+      "started": 1798377315.6105967
+    }
+  },
+  "comparison": {
+    "status": "COMPLETE_DESCRIPTIVE_ONLY",
+    "original_R10_decision_unchanged": true,
+    "post_R10_extension": true,
+    "paired_endpoints": [],
+    "scope_note": "No independent claim from this previously evaluated test corpus. Ordinary effect is 2% noninferiority, not superiority. Paired mode assumes D private hashes were obtained from original audit, not newly selected outputs."
+  },
+  "events": [
+    {
+      "state": "FULL_DEVELOPMENT_VERIFIED",
+      "at": 1798377298.075406
+    },
+    {
+      "state": "WAITING_FOR_DEVELOPMENT_VERIFICATION",
+      "at": 1798377307.6076329
+    },
+    {
+      "state": "UNIFIED_LOCK_VERIFIED",
+      "sha256": "c5dab7ad84992e145155414378fc8f9617d305415875ef64d40c9a1ac9304483",
+      "at": 1798377310.7741613
+    },
+    {
+      "state": "LOCKED_TEST_DISPATCH",
+      "dataset": "sx-superuser",
+      "method": "ppr",
+      "gpu": null,
+      "at": 1798377310.9997654
+    },
+    {
+      "state": "LOCKED_TEST_DISPATCH",
+      "dataset": "sx-askubuntu",
+      "method": "ppr",
+      "gpu": null,
+      "at": 1798377311.0781708
+    },
+    {
+      "state": "LOCKED_TEST_DISPATCH",
+      "dataset": "sx-superuser",
+      "method": "base3",
+      "gpu": null,
+      "at": 1798377311.1715224
+    },
+    {
+      "state": "LOCKED_TEST_DISPATCH",
+      "dataset": "sx-askubuntu",
+      "method": "base3",
+      "gpu": null,
+      "at": 1798377311.2323637
+    },
+    {
+      "state": "LOCKED_TEST_DISPATCH",
+      "dataset": "sx-superuser",
+      "method": "dygformer",
+      "gpu": "2",
+      "at": 1798377315.6087642
+    },
+    {
+      "state": "LOCKED_TEST_VERIFIED",
+      "dataset": "sx-askubuntu",
+      "method": "base3",
+      "gpu": null,
+      "sha256": "54a059a272939a982af081e8231180da70e91d019f1382ebd74acae6614808e0",
+      "at": 1798378277.3991833
+    },
+    {
+      "state": "LOCKED_TEST_VERIFIED",
+      "dataset": "sx-askubuntu",
+      "method": "ppr",
+      "gpu": null,
+      "sha256": "3f03b99d242808023dec973291db00f64823a6e40ea68a108998205cc4f2e94f",
+      "at": 1798378459.6425662
+    },
+    {
+      "state": "LOCKED_TEST_VERIFIED",
+      "dataset": "sx-superuser",
+      "method": "base3",
+      "gpu": null,
+      "sha256": "be20b25d8df3c18efb3f9458faf5805401ba192114b4847233602c85bc9d61fd",
+      "at": 1798379016.808843
+    },
+    {
+      "state": "LOCKED_TEST_VERIFIED",
+      "dataset": "sx-superuser",
+      "method": "ppr",
+      "gpu": null,
+      "sha256": "8beb596c58a998952d6592be73c12f377967981bc4cc16830e8d3a4290b3457d",
+      "at": 1798380316.8475811
+    },
+    {
+      "state": "LOCKED_TEST_DISPATCH",
+      "dataset": "sx-askubuntu",
+      "method": "dygformer",
+      "gpu": "0",
+      "at": 1798398820.0814664
+    },
+    {
+      "state": "LOCKED_TEST_VERIFIED",
+      "dataset": "sx-askubuntu",
+      "method": "dygformer",
+      "gpu": "0",
+      "sha256": "66a0f06e35660cfa12c89ead98312c36e7fa625cdb1546d135f22a6fadd4c42e",
+      "at": 1798407681.7196038
+    },
+    {
+      "state": "LOCKED_TEST_VERIFIED",
+      "dataset": "sx-superuser",
+      "method": "dygformer",
+      "gpu": "2",
+      "sha256": "6f9cefd02daa9d1b32ac5795fa1903da8e3a051161edd0aa931bcc238a4741f2",
+      "at": 1798431126.4430592
+    },
+    {
+      "state": "DESCRIPTIVE_VERIFIED_CHECK_ORIGINAL_PRIVATE_D_BINDINGS",
+      "at": 1798431128.2509124
+    }
+  ],
+  "audit": {
+    "cpu_validation.json": {
+      "dataset": "sx-superuser",
+      "config_index": 0,
+      "seed": 1,
+      "checkpoint_sha256": "c87debeef2712848177b797d192441f39df8a7f0b6504de5174bb2bfd38256bd",
+      "input_hashes": {
+        "dev/events.npz": "624a7f02730055768de92d2d9b9a4d01fca21acc4870f4525862515bcab6412a",
+        "dev/candidates.npz": "b7ede3d75522b779417edd621ae3204b607c191d71513cf53f8ed04d4e4f6c04"
+      },
+      "train_log_sha256": "85dcc8c0feefeb00f99e2f17456ee0088cd3e1fafe200c84be1246b04e60b168",
+      "claim_sha256": "5bdef3d24998ce84de0b9679dc955ffeedb67aac1d1c09aa9699c1068ae8e771",
+      "script_sha256": "bee8cc9cb97138cb11bd34e833dae7aa7e3f9bb4eea55153d37767f56397ee0e",
+      "original_worker_sha256": "2f972de688a1cd139bd7c389a1eb4e5ab73916825d5f3ac3bcd2316120612ab5",
+      "original_fit_sha256": "7a36029b97e0d75c51a95d8dfcb295443c1ae67de3d2e7cee6a9d28eebf4b134",
+      "epochs": 23,
+      "best_epoch": 17,
+      "last_epoch": 22,
+      "zero_risk_positives": 4,
+      "nominal_slots": 6208936,
+      "valid_slots": 6208904,
+      "early_queries": 39672,
+      "full_queries": 79345,
+      "training_performed": false,
+      "test_arrays_opened": false,
+      "strict_load": true,
+      "state_entries": 44,
+      "torch_version": "2.6.0+cu124",
+      "device": "cpu",
+      "started": 1798274131.2659924,
+      "status": "PREFLIGHT_PASS",
+      "ended": 1798274136.9245486
+    },
+    "r13rec01-validation.exit.json": {
+      "ended": 1798344281.3290815,
+      "log_sha256": "ee4e69e0e95858c2317900512e7ca0a3223f7cedb0d1d01d89c3b407be9d6066",
+      "returncode": 0,
+      "seconds": 5052.734487295151,
+      "started": 1798339228.5945942
+    },
+    "permission_after.json": {
+      "gid": 1004,
+      "inode": 432123289,
+      "mode": "0o100600",
+      "sha256": "ee24ca5f5e2bd79516dfa8b006045502f1982509f374e36472ef6f27c63b72b5",
+      "success": true,
+      "time": 1798377222.3157768,
+      "uid": 1004
+    },
+    "r13rec01-collect.exit.json": {
+      "ended": 1798377279.6365964,
+      "log_sha256": "122b44948bb8d52543d731e51fe3c8489e96f959c9a03641ac254b9257141cbb",
+      "returncode": 0,
+      "seconds": 13.991949558258057,
+      "started": 1798377265.644647
+    },
+    "recovered_dev.json": {
+      "at": 1798377298.0750406,
+      "continuation_sha256": "b7947d0a25800a454d56b323a56a2b87be849138fde4f53ff88143f4757ccfde",
+      "dev_checks_sha256": "0584be7f6387bf30a8df8be50c8dabc5fd8ef698045f40779725fadbfda51052",
+      "identical_files": 38,
+      "preflight_sha256": "9f4f7e3c56497ade24c373af798c4c010f9bff9bc655d8b8586da8665de8a63f",
+      "status": "FULL_DEVELOPMENT_VERIFIED",
+      "tests": false,
+      "training": false,
+      "validation_receipt_sha256": "7fa659e82276f6d2a84a8c83d10a0be9236834889dafb69abd748201ba1ff654"
+    },
+    "r13rec01-lock.exit.json": {
+      "ended": 1798377308.905251,
+      "log_sha256": "814675bda7ca1cf81ed354e10d5454180215962c1a95c93b400666cd2726306f",
+      "returncode": 0,
+      "seconds": 0.8638451099395752,
+      "started": 1798377308.041406
+    },
+    "r13rec01-verify-lock.exit.json": {
+      "ended": 1798377310.3441155,
+      "log_sha256": "84347c116e505dba2b0cda91c4918b18cc204244e041c5cb3a8c00feefeb404f",
+      "returncode": 0,
+      "seconds": 1.4344055652618408,
+      "started": 1798377308.90971
+    },
+    "lock_verified.json": {
+      "checks": "0584be7f6387bf30a8df8be50c8dabc5fd8ef698045f40779725fadbfda51052",
+      "no_test_mount": true,
+      "sha256": "c5dab7ad84992e145155414378fc8f9617d305415875ef64d40c9a1ac9304483",
+      "time": 1798377310.7739034,
+      "verified_entries": 6
+    },
+    "r13rec01-test-sx-askubuntu-base3.exit.json": {
+      "ended": 1798378277.3620296,
+      "log_sha256": "10e338c0a7750fc0069a73b6df5946e4b7ba7a11f0469e394e9fa7e119190d82",
+      "returncode": 0,
+      "seconds": 966.1289982795715,
+      "started": 1798377311.2330313
+    },
+    "r13rec01-test-sx-askubuntu-ppr.exit.json": {
+      "ended": 1798378459.5963109,
+      "log_sha256": "d78869472e3433e6783a01fb5dbfccc412df4ff18d9e5a38b722091935bbec8c",
+      "returncode": 0,
+      "seconds": 1148.5174815654755,
+      "started": 1798377311.0788293
+    },
+    "r13rec01-test-sx-superuser-base3.exit.json": {
+      "ended": 1798379016.751644,
+      "log_sha256": "336568838bc8d602e77cbf072dad7d21aa849f52c37d314198bd24a56d545341",
+      "returncode": 0,
+      "seconds": 1705.57928109169,
+      "started": 1798377311.1723628
+    },
+    "r13rec01-test-sx-superuser-ppr.exit.json": {
+      "ended": 1798380316.798793,
+      "log_sha256": "1aed4a0177559309bce46850e391d7f13d928a8a864074d505688e3022ac8dca",
+      "returncode": 0,
+      "seconds": 3005.7974376678467,
+      "started": 1798377311.0013554
+    },
+    "r13rec01-test-sx-askubuntu-dygformer.exit.json": {
+      "ended": 1798407681.656039,
+      "log_sha256": "ea484a8d62e4a6b05c973829f44d8f60a2d890a8d3f3ebdd6005df9ac8991ff9",
+      "returncode": 0,
+      "seconds": 8861.573530435562,
+      "started": 1798398820.0825086
+    },
+    "r13rec01-test-sx-superuser-dygformer.exit.json": {
+      "ended": 1798431126.392899,
+      "log_sha256": "e90dbdaa50300833a1c97836f1cde2a0ccf539df42f6c8e9079ed35450d6f53d",
+      "returncode": 0,
+      "seconds": 53810.78230237961,
+      "started": 1798377315.6105967
+    },
+    "all_tests_verified.json": {
+      "receipts": {
+        "sx-askubuntu/base3": "54a059a272939a982af081e8231180da70e91d019f1382ebd74acae6614808e0",
+        "sx-askubuntu/dygformer": "66a0f06e35660cfa12c89ead98312c36e7fa625cdb1546d135f22a6fadd4c42e",
+        "sx-askubuntu/ppr": "3f03b99d242808023dec973291db00f64823a6e40ea68a108998205cc4f2e94f",
+        "sx-superuser/base3": "be20b25d8df3c18efb3f9458faf5805401ba192114b4847233602c85bc9d61fd",
+        "sx-superuser/dygformer": "6f9cefd02daa9d1b32ac5795fa1903da8e3a051161edd0aa931bcc238a4741f2",
+        "sx-superuser/ppr": "8beb596c58a998952d6592be73c12f377967981bc4cc16830e8d3a4290b3457d"
+      },
+      "release_sha256": "c5dab7ad84992e145155414378fc8f9617d305415875ef64d40c9a1ac9304483",
+      "time": 1798431127.1785123
+    },
+    "r13rec01-compare.exit.json": {
+      "ended": 1798431128.2063527,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "returncode": 0,
+      "seconds": 0.9815175533294678,
+      "started": 1798431127.2248352
+    },
+    "descriptive_verified.json": {
+      "count": 12,
+      "release_sha256": "c5dab7ad84992e145155414378fc8f9617d305415875ef64d40c9a1ac9304483",
+      "sha256": {
+        "comparison.json": "45daac02c4155281447676ba53e287f5a6765f298f665e111a6c8a004170626e",
+        "descriptive.csv": "55ba7bbdd5dd2d639c935def564abd3a7b1238714ea1f236559d7970aa166f78"
+      },
+      "time": 1798431128.2505085
+    }
+  },
+  "manifest": {
+    "status": "DEVELOPMENT_CHECKS_COMPLETE",
+    "test_released": false,
+    "hashes": {
+      "dev/sx-askubuntu/base3/claim.json": "0cc6b15d5c6196bf51a30b0efdbdee9b7cea39b9daefde6aa9db638a4b4abff6",
+      "dev/sx-askubuntu/base3/receipt.json": "f4f96fe57d996e3b94a8dbb0c8ffed3accc04d284c462be3fcd5dc32b5c2ab55",
+      "dev/sx-askubuntu/base3/validation_ranks.npz": "aba74c9fdcc81c56be25041bd6d6cd3aea38d572511b5a24d630b8adbad00128",
+      "dev/sx-askubuntu/dygformer/config0/seed0/best.pt": "5125222f5628d1f2aa1191f3be625038e3a602784b8dbadceea73216b2d2235f",
+      "dev/sx-askubuntu/dygformer/config0/seed0/validation_ranks.npz": "fd9ebf0dcc6c612be462693b202d031e3f36c7e8852c10e2ae6d682543928ca6",
+      "dev/sx-askubuntu/dygformer/config0/seed1/best.pt": "62a09ff867755ca0b82f7e50e068ec948031c6c72a51dbc37dc86f67a3e27d23",
+      "dev/sx-askubuntu/dygformer/config0/seed1/validation_ranks.npz": "f1831f2ec66199333bc9a88a7982212bba0ef3bdac3117c79e293b2c13858e82",
+      "dev/sx-askubuntu/dygformer/config0/seed2/best.pt": "b419de5d1ac3141f1b9bb610eae29ae447963a44ea3490b90605b0de58828aa5",
+      "dev/sx-askubuntu/dygformer/config0/seed2/validation_ranks.npz": "2e2af399f02ead054aef1521e85aab5712e0dc8f5e907621620142670f61bdc7",
+      "dev/sx-askubuntu/dygformer/config1/seed0/best.pt": "0f0b3fdd180d1f6073fe9eebf3aa2936deca44cd965e67b31b222dafb2234b2b",
+      "dev/sx-askubuntu/dygformer/config1/seed0/validation_ranks.npz": "f5a2555af9be3529a03b8c8dfefc7f52f7b80b60d2aead204b2484422ec3b6c3",
+      "dev/sx-askubuntu/dygformer/config1/seed1/best.pt": "7519adb774bbef806851b9b2b4c3814549aefb7e88f2aea5c182b448caa22ad7",
+      "dev/sx-askubuntu/dygformer/config1/seed1/validation_ranks.npz": "018439a3c024e3289fab639626da6b38e5760ab444ef3820d957ffd804accb8d",
+      "dev/sx-askubuntu/dygformer/config1/seed2/best.pt": "612d817bdd86f69621165355d5f9d492072c1fbdedeba81483eb3050cd7a67de",
+      "dev/sx-askubuntu/dygformer/config1/seed2/validation_ranks.npz": "0fd4e61341ff07fc4a22393d78bd4cfd32ff4951b9a9cabc97e6133cc9ca3278",
+      "dev/sx-askubuntu/dygformer/receipt.json": "e9054f0eb18a1a74b6c03a84de2a481aa026a40185bf67f3973fa8a9ab25951f",
+      "dev/sx-askubuntu/ppr/claim.json": "62d9a7b4356370e17162d355143c4a3d0b7a97d61f17fc8ccd35d9189efcd5d8",
+      "dev/sx-askubuntu/ppr/receipt.json": "c1d7d25916331657f05c5562c5801e86e9df5480a94e9c614c30dabfb5793b2c",
+      "dev/sx-askubuntu/ppr/validation_ranks.npz": "d62a9d0f565b9547139bf9a8052a54e9c1730129bb456bc9f7229ad0d283b3c6",
+      "dev/sx-superuser/base3/claim.json": "8dfe2bbe780f564798ad0f24ec340df9e55eecf514965de1a6b7b8c2e8658147",
+      "dev/sx-superuser/base3/receipt.json": "c372b5b2463ccc25cc8639076e1212f013bd6d9e30bfbe7334c749dd62e1f3ed",
+      "dev/sx-superuser/base3/validation_ranks.npz": "a4d5d48063a615f6000997e1f3d724802d9b10d90d4b30a9122b52a742a63702",
+      "dev/sx-superuser/dygformer/config0/seed0/best.pt": "6e38512965cfbf14b48789294eeba5a7c2bb78923f501256651059274a5c4803",
+      "dev/sx-superuser/dygformer/config0/seed0/validation_ranks.npz": "3969c876fa133403496defea32d49649db8da656ec4f945187db2b1d4e087326",
+      "dev/sx-superuser/dygformer/config0/seed1/best.pt": "c87debeef2712848177b797d192441f39df8a7f0b6504de5174bb2bfd38256bd",
+      "dev/sx-superuser/dygformer/config0/seed1/validation_ranks.npz": "ee24ca5f5e2bd79516dfa8b006045502f1982509f374e36472ef6f27c63b72b5",
+      "dev/sx-superuser/dygformer/config0/seed2/best.pt": "f3aad6e8ee914d6c925f791cc24840848ac01fc0e622ca92c71775a56d0c90ed",
+      "dev/sx-superuser/dygformer/config0/seed2/validation_ranks.npz": "d105421c1ffc95aff0d5f134ec67300ade64042a3b48c4e92180a78da100b31c",
+      "dev/sx-superuser/dygformer/config1/seed0/best.pt": "38374415123224aeef4ed6fff0d1d11d4ec2d63f1fc25a95ec2bb55553477768",
+      "dev/sx-superuser/dygformer/config1/seed0/validation_ranks.npz": "d7eb35d951a30d3cb341dfd434d0b9c20b11557834aba54ae33af9e86a991230",
+      "dev/sx-superuser/dygformer/config1/seed1/best.pt": "c729517824f998ef4a985191700c8214f5f079278e332cf69310cf60859e1986",
+      "dev/sx-superuser/dygformer/config1/seed1/validation_ranks.npz": "4379c81c0d13121162e70c4d11dda46b7048709c680b6fb98bafbde897391eb7",
+      "dev/sx-superuser/dygformer/config1/seed2/best.pt": "5bcaeedcfff381c48077fef1b0685f2577b12baa56bf24315f27f97b73f0cadd",
+      "dev/sx-superuser/dygformer/config1/seed2/validation_ranks.npz": "3c63a292bb42a2a17e3b0b133084a13b83a533a4a6c75317d40063e815dbab58",
+      "dev/sx-superuser/dygformer/receipt.json": "6e426a52ce4b02c56c7367ee3e3a788df137478fe238c199c9e31d0d867dcb2f",
+      "dev/sx-superuser/ppr/claim.json": "cd5b6ca0896023ed45d15f351c5ed8f51fb83da369ad808e1016148c56964849",
+      "dev/sx-superuser/ppr/receipt.json": "05e8f8c2c43f409fa83dbd70747106239f91d027b40963485d9e1add49c8b2e2",
+      "dev/sx-superuser/ppr/validation_ranks.npz": "fa7728b22fd545db4eccfd7560eb1d9fceb05a618b380c8d5ee23c787cd3055e"
+    }
+  },
+  "release": {
+    "status": "R13_BASELINE_TEST_RELEASED",
+    "reference_commit": "ebeb93672f29a6f3c3577961a82da9cf8c267d04",
+    "source_hashes": {
+      "audit_old.py": "0361cd4fb4857e6f9d63ef5b92cc49cc0eb459c56935ce3e70aa6393fdcdd7ee",
+      "compare_locked.py": "b032228609bf9db6fe9fa1a949390287f11e5cfe90e9e1501988f277656c486b",
+      "dygformer.py": "a0738df18c764fdf2f8ca4ecf5afb4928d3c3e3ec2215404508f532c65978a21",
+      "r13_common.py": "50eeaf22a67d09a4bab0df77ff7682f22b4a3102ee0d28c355fea41e5a6dcb09",
+      "run_baselines.py": "216bb7370321326d37ddd946aeac6312de72ecedc6e37e960a5b8ef0d5fb1c84",
+      "selftest.py": "031211fc56724f14b4d962af1453f431bfb58012cc2de3cfbaf654570850196a",
+      "structural.py": "c109e88c4569f3ec7209c3976697bc66595dca4f413cb980cbf4cdb2674b113e"
+    },
+    "selection_uses_test": false,
+    "test_design_after_r10_results": true,
+    "entries": {
+      "sx-askubuntu/ppr": {
+        "receipt": "/family/dev/sx-askubuntu/ppr/receipt.json",
+        "receipt_sha256": "c1d7d25916331657f05c5562c5801e86e9df5480a94e9c614c30dabfb5793b2c",
+        "selected": {
+          "half_life_days": 7.0,
+          "aggregation": "last",
+          "steps": 3,
+          "restart": 0.15
+        },
+        "test_out": "/family/test/sx-askubuntu/ppr"
+      },
+      "sx-askubuntu/base3": {
+        "receipt": "/family/dev/sx-askubuntu/base3/receipt.json",
+        "receipt_sha256": "f4f96fe57d996e3b94a8dbb0c8ffed3accc04d284c462be3fcd5dc32b5c2ab55",
+        "selected": {
+          "K": 1000,
+          "method": "multi_conf",
+          "decay": 0.95,
+          "time_window": 1000000,
+          "co_weight": 1.0,
+          "mem_span": 0.1
+        },
+        "test_out": "/family/test/sx-askubuntu/base3"
+      },
+      "sx-askubuntu/dygformer": {
+        "receipt": "/family/dev/sx-askubuntu/dygformer/receipt.json",
+        "receipt_sha256": "e9054f0eb18a1a74b6c03a84de2a481aa026a40185bf67f3973fa8a9ab25951f",
+        "selected": {
+          "seq_len": 64,
+          "patch_size": 4,
+          "time_dim": 100,
+          "channel_dim": 50,
+          "layers": 2,
+          "heads": 2,
+          "dropout": 0.1
+        },
+        "test_out": "/family/test/sx-askubuntu/dygformer"
+      },
+      "sx-superuser/ppr": {
+        "receipt": "/family/dev/sx-superuser/ppr/receipt.json",
+        "receipt_sha256": "05e8f8c2c43f409fa83dbd70747106239f91d027b40963485d9e1add49c8b2e2",
+        "selected": {
+          "half_life_days": 7.0,
+          "aggregation": "last",
+          "steps": 3,
+          "restart": 0.15
+        },
+        "test_out": "/family/test/sx-superuser/ppr"
+      },
+      "sx-superuser/base3": {
+        "receipt": "/family/dev/sx-superuser/base3/receipt.json",
+        "receipt_sha256": "c372b5b2463ccc25cc8639076e1212f013bd6d9e30bfbe7334c749dd62e1f3ed",
+        "selected": {
+          "K": 100,
+          "method": "multi_conf",
+          "decay": 0.95,
+          "time_window": 1000000,
+          "co_weight": 1.0,
+          "mem_span": 0.1
+        },
+        "test_out": "/family/test/sx-superuser/base3"
+      },
+      "sx-superuser/dygformer": {
+        "receipt": "/family/dev/sx-superuser/dygformer/receipt.json",
+        "receipt_sha256": "6e426a52ce4b02c56c7367ee3e3a788df137478fe238c199c9e31d0d867dcb2f",
+        "selected": {
+          "seq_len": 32,
+          "patch_size": 2,
+          "time_dim": 100,
+          "channel_dim": 50,
+          "layers": 2,
+          "heads": 2,
+          "dropout": 0.1
+        },
+        "test_out": "/family/test/sx-superuser/dygformer"
+      }
+    },
+    "test_root": "/family/test"
+  },
+  "validation": {
+    "dataset": "sx-superuser",
+    "config_index": 0,
+    "seed": 1,
+    "checkpoint_sha256": "c87debeef2712848177b797d192441f39df8a7f0b6504de5174bb2bfd38256bd",
+    "input_hashes": {
+      "dev/events.npz": "624a7f02730055768de92d2d9b9a4d01fca21acc4870f4525862515bcab6412a",
+      "dev/candidates.npz": "b7ede3d75522b779417edd621ae3204b607c191d71513cf53f8ed04d4e4f6c04"
+    },
+    "train_log_sha256": "85dcc8c0feefeb00f99e2f17456ee0088cd3e1fafe200c84be1246b04e60b168",
+    "claim_sha256": "5bdef3d24998ce84de0b9679dc955ffeedb67aac1d1c09aa9699c1068ae8e771",
+    "script_sha256": "bee8cc9cb97138cb11bd34e833dae7aa7e3f9bb4eea55153d37767f56397ee0e",
+    "original_worker_sha256": "2f972de688a1cd139bd7c389a1eb4e5ab73916825d5f3ac3bcd2316120612ab5",
+    "original_fit_sha256": "7a36029b97e0d75c51a95d8dfcb295443c1ae67de3d2e7cee6a9d28eebf4b134",
+    "epochs": 23,
+    "best_epoch": 17,
+    "last_epoch": 22,
+    "zero_risk_positives": 4,
+    "nominal_slots": 6208936,
+    "valid_slots": 6208904,
+    "early_queries": 39672,
+    "full_queries": 79345,
+    "training_performed": false,
+    "test_arrays_opened": false,
+    "strict_load": true,
+    "state_entries": 44,
+    "torch_version": "2.6.0+cu124",
+    "device": "cuda:0",
+    "started": 1798339229.6800952,
+    "status": "FULL_VALIDATION_RECOVERED",
+    "validation_sha256": "ee24ca5f5e2bd79516dfa8b006045502f1982509f374e36472ef6f27c63b72b5",
+    "gpu_index": 0,
+    "claim": "42b83b8c875b22cd716428899fe52acd79dcf77a84286bc0d77b3afde555d268",
+    "seconds_scoring": 5045.554259971017,
+    "epoch_seconds_original": 780374.2398939934,
+    "original_container_exit": 255,
+    "original_job_receipt_missing": true,
+    "interruption_audit_sha256": "c2b1ce4f62c63419e4e899e5ea5ee827491aca0e734c6568c08b89445dc7d160",
+    "early_mrr_delta": [
+      0.0,
+      0.0
+    ],
+    "cost_note": "Shard seconds include downtime between original start and validation recovery. Interrupted partial evaluation cost is unknown. Use separate measured components for compute.",
+    "ended": 1798344280.7500634,
+    "seconds": 5051.069968223572
+  },
+  "fit_seconds": {
+    "r13p-sx-superuser-0-1": {
+      "seconds": 1133718.8833482265,
+      "started": 1797210561.8667152,
+      "ended": 1798344280.7500634
+    },
+    "r13p-sx-askubuntu-0-1": {
+      "seconds": 173126.42863798141,
+      "started": 1797210577.6570892,
+      "ended": 1797383704.08573
+    },
+    "r13p-sx-superuser-1-1": {
+      "seconds": 259074.24516749382,
+      "started": 1797210578.385356,
+      "ended": 1797469652.6305265
+    },
+    "r13p-sx-superuser-1-0": {
+      "seconds": 258305.89086294174,
+      "started": 1797210594.395926,
+      "ended": 1797468900.286792
+    },
+    "r13p-sx-askubuntu-1-0": {
+      "seconds": 270438.1279041767,
+      "started": 1797210594.9891834,
+      "ended": 1797481033.1170902
+    },
+    "r13p-sx-superuser-1-2": {
+      "seconds": 424627.5639901161,
+      "started": 1797210842.7829816,
+      "ended": 1797635470.3469753
+    },
+    "r13p-sx-superuser-0-2": {
+      "seconds": 574591.414898634,
+      "started": 1797210889.0863101,
+      "ended": 1797785480.501213
+    },
+    "r13p-sx-askubuntu-1-1": {
+      "seconds": 311446.94835066795,
+      "started": 1797332149.493279,
+      "ended": 1797643596.441632
+    },
+    "r13p-sx-askubuntu-1-2": {
+      "seconds": 543977.1795880795,
+      "started": 1797383860.2255075,
+      "ended": 1797927837.4050984
+    },
+    "r13p-sx-askubuntu-0-2": {
+      "seconds": 216061.2338836193,
+      "started": 1797464669.2917085,
+      "ended": 1797680730.5255966
+    }
+  },
+  "runtime": {
+    "bin/git": "f1a828bf3b5f9c837de546beb50266dde013432183ae51ffe3e88b78ff7e99b4",
+    "collect_parallel01.py": "af48b5a805db50bb50a38163ed5aa7e0005f750ad498cb6cee2172eb76da9201",
+    "dispatch.py": "ba727c17ebf654d45ad0c8818581a6f4cae4549c8cbc2dc3be1dadbd5e77e81a",
+    "finish_dev01.py": "301b227974cecb745674fe8952cfb69707d663ec5ecbde84a8a8fe8884174e7b",
+    "queue01.py": "d24a96f15c494e31dc53669476d34a69ea47af78c6e827dcb194e447836bfa95",
+    "split_fit.py": "2f972de688a1cd139bd7c389a1eb4e5ab73916825d5f3ac3bcd2316120612ab5"
+  },
+  "kit": {
+    "R13_EXECUTION_SHA256SUMS.txt": "2593d6186d62920a09d843b683d8e70d4b0360d3d967a0e82b39aad66f42a952",
+    "R13_Status_CN.md": "b917fb197246994d61f62dbb2c551a78cbd39298ab6ce71d8a6e4a27f58a7a67",
+    "README.md": "281bbc136263f07b062caea4aae3c6633affe98542854bea65a975be0bcbbfba",
+    "SHA256SUMS.txt": "3f25dbf3ced40a5810cee36d811a63cb837a6225418143662608b82f834ce45c",
+    "audit_old.py": "0361cd4fb4857e6f9d63ef5b92cc49cc0eb459c56935ce3e70aa6393fdcdd7ee",
+    "compare_locked.py": "b032228609bf9db6fe9fa1a949390287f11e5cfe90e9e1501988f277656c486b",
+    "d_private_manifest_example.json": "b3fc5568ec750cc35e6fa7e0baffc6a87a1fe0455494b816a2f50586b4745498",
+    "dygformer.py": "a0738df18c764fdf2f8ca4ecf5afb4928d3c3e3ec2215404508f532c65978a21",
+    "local_missing_input_audit/LastFM.json": "a5abbee7e84e88937cc9f9ba61f29523b90a871d6bbd6bcdc29382f1e1168e1e",
+    "local_missing_input_audit/Wikipedia.json": "c5643819e432b394365d2ced6cb6122e31b4877bd81f0c91a3efaca430310dc8",
+    "local_missing_input_audit/joint.json": "1520070ee12cafdb780eb4af80c263b9fc74cff166c783aaf0e56ce46d3e0985",
+    "local_selftest.json": "82aeefa6087556b906595a1b3c306a5c4c5f0bc8d1745541cfd86cc9149359af",
+    "r10_published_mrr.csv": "b80d5a180ddb31aa9ffdf9342f3b6f23eeb1c869fd051edfe62a0fc41fd2571e",
+    "r13_common.py": "50eeaf22a67d09a4bab0df77ff7682f22b4a3102ee0d28c355fea41e5a6dcb09",
+    "run_baselines.py": "216bb7370321326d37ddd946aeac6312de72ecedc6e37e960a5b8ef0d5fb1c84",
+    "selftest.py": "031211fc56724f14b4d962af1453f431bfb58012cc2de3cfbaf654570850196a",
+    "structural.py": "c109e88c4569f3ec7209c3976697bc66595dca4f413cb980cbf4cdb2674b113e"
+  }
+}

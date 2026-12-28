@@ -1,0 +1,94 @@
+{
+  "status": "R13_BASELINE_TEST_RELEASED",
+  "reference_commit": "ebeb93672f29a6f3c3577961a82da9cf8c267d04",
+  "source_hashes": {
+    "audit_old.py": "0361cd4fb4857e6f9d63ef5b92cc49cc0eb459c56935ce3e70aa6393fdcdd7ee",
+    "compare_locked.py": "b032228609bf9db6fe9fa1a949390287f11e5cfe90e9e1501988f277656c486b",
+    "dygformer.py": "a0738df18c764fdf2f8ca4ecf5afb4928d3c3e3ec2215404508f532c65978a21",
+    "r13_common.py": "50eeaf22a67d09a4bab0df77ff7682f22b4a3102ee0d28c355fea41e5a6dcb09",
+    "run_baselines.py": "216bb7370321326d37ddd946aeac6312de72ecedc6e37e960a5b8ef0d5fb1c84",
+    "selftest.py": "031211fc56724f14b4d962af1453f431bfb58012cc2de3cfbaf654570850196a",
+    "structural.py": "c109e88c4569f3ec7209c3976697bc66595dca4f413cb980cbf4cdb2674b113e"
+  },
+  "selection_uses_test": false,
+  "test_design_after_r10_results": true,
+  "entries": {
+    "sx-askubuntu/ppr": {
+      "receipt": "/family/dev/sx-askubuntu/ppr/receipt.json",
+      "receipt_sha256": "c1d7d25916331657f05c5562c5801e86e9df5480a94e9c614c30dabfb5793b2c",
+      "selected": {
+        "half_life_days": 7.0,
+        "aggregation": "last",
+        "steps": 3,
+        "restart": 0.15
+      },
+      "test_out": "/family/test/sx-askubuntu/ppr"
+    },
+    "sx-askubuntu/base3": {
+      "receipt": "/family/dev/sx-askubuntu/base3/receipt.json",
+      "receipt_sha256": "f4f96fe57d996e3b94a8dbb0c8ffed3accc04d284c462be3fcd5dc32b5c2ab55",
+      "selected": {
+        "K": 1000,
+        "method": "multi_conf",
+        "decay": 0.95,
+        "time_window": 1000000,
+        "co_weight": 1.0,
+        "mem_span": 0.1
+      },
+      "test_out": "/family/test/sx-askubuntu/base3"
+    },
+    "sx-askubuntu/dygformer": {
+      "receipt": "/family/dev/sx-askubuntu/dygformer/receipt.json",
+      "receipt_sha256": "e9054f0eb18a1a74b6c03a84de2a481aa026a40185bf67f3973fa8a9ab25951f",
+      "selected": {
+        "seq_len": 64,
+        "patch_size": 4,
+        "time_dim": 100,
+        "channel_dim": 50,
+        "layers": 2,
+        "heads": 2,
+        "dropout": 0.1
+      },
+      "test_out": "/family/test/sx-askubuntu/dygformer"
+    },
+    "sx-superuser/ppr": {
+      "receipt": "/family/dev/sx-superuser/ppr/receipt.json",
+      "receipt_sha256": "05e8f8c2c43f409fa83dbd70747106239f91d027b40963485d9e1add49c8b2e2",
+      "selected": {
+        "half_life_days": 7.0,
+        "aggregation": "last",
+        "steps": 3,
+        "restart": 0.15
+      },
+      "test_out": "/family/test/sx-superuser/ppr"
+    },
+    "sx-superuser/base3": {
+      "receipt": "/family/dev/sx-superuser/base3/receipt.json",
+      "receipt_sha256": "c372b5b2463ccc25cc8639076e1212f013bd6d9e30bfbe7334c749dd62e1f3ed",
+      "selected": {
+        "K": 100,
+        "method": "multi_conf",
+        "decay": 0.95,
+        "time_window": 1000000,
+        "co_weight": 1.0,
+        "mem_span": 0.1
+      },
+      "test_out": "/family/test/sx-superuser/base3"
+    },
+    "sx-superuser/dygformer": {
+      "receipt": "/family/dev/sx-superuser/dygformer/receipt.json",
+      "receipt_sha256": "6e426a52ce4b02c56c7367ee3e3a788df137478fe238c199c9e31d0d867dcb2f",
+      "selected": {
+        "seq_len": 32,
+        "patch_size": 2,
+        "time_dim": 100,
+        "channel_dim": 50,
+        "layers": 2,
+        "heads": 2,
+        "dropout": 0.1
+      },
+      "test_out": "/family/test/sx-superuser/dygformer"
+    }
+  },
+  "test_root": "/family/test"
+}

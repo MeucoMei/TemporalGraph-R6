@@ -1,0 +1,10 @@
+#!/bin/sh
+export LD_LIBRARY_PATH=/hostlib${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}
+if [ "$1" = "-C" ]; then
+  shift
+  repo=$1
+  shift
+  cd "$repo" || exit 128
+  exec /hostgit "$@"
+fi
+exec /hostgit "$@"
