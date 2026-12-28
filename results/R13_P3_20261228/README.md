@@ -54,7 +54,7 @@ G₀ = DR − H_DR。下表报告新增共同 V 前后的变化。站内同时�
 
 - [双站锁](public/lock-old.json) SHA-256 为 `4e1181c957e5c6cfbb5d2115262c1e0ca485edc05ef48a9fa0983c0002a9b974`。[外部锁](public/lock-new.json) 为 `b4dee79661d251ee78e2ce9c18326b6e7f72c007e3a602ed9660431515840ac9`。
 - [无数据探针](log/interop_probe.log)发现 PyTorch 不允许同一进程多次设置互操作线程。外部读出开始前使用[独占标记](log/dev-new.host)阻止待命旧调度器派发，follow-new.return 的 1 如实保留。新入口仅在需要时初始化一次，保留[修复自检](log/interop_fix.log)和 [修正后的清单](log/extdev2.corrected)。统计脚本在执行前更正了自报文件名，旧副本在 fail。外部采用 follow_ext、read_ext、paired_ext，双站采用 follow、read3、paired3。全部实际任务退出码为 0。没有重跑测试或按结果调整参数。
-- 服务器全目录封存清单 260 项，SHA-256 为 `6752e00bb214d0fd02d7d790efb49cadb6f4e5d2f4af09aac21eb6c1e5536eb8`。含私有挂载的原件留在受控环境。[公开交接清单](shareable.sha256)共 137 项，交接压缩包 SHA-256 为 `ad9b35167cebf26b31fa5a82983c45f22ad7f2934f65b5e5b28aae1e01aae546`。P2 封存清单前后核验一致。时间以服务器原始 UTC 日志为准。
+- 服务器全目录封存清单 260 项，SHA-256 为 `6752e00bb214d0fd02d7d790efb49cadb6f4e5d2f4af09aac21eb6c1e5536eb8`。含私有挂载的原件留在受控环境。[公开交接清单](shareable.sha256)共 137 项，交接压缩包 SHA-256 为 `ad9b35167cebf26b31fa5a82983c45f22ad7f2934f65b5e5b28aae1e01aae546`。P2 封存清单前后核验一致。实验主机 UTC 读数比本机慢约 570.6 秒，原始日志未改。跨主机对照见[事后时钟核验](timing/README.md)。
 - 在此目录使用 Python 3.10 以上运行 `python verify_public.py` 可独立核对回执、锁、汇总、分层、删一及全部判定。用 `sha256sum -c SHA256SUMS.txt` 校验发布包。运行源程序需要原始只读挂载与私有中间量，见 src/base.sh 和 [P2 记录](../R13_P2_20261228/)。公开聚合值不足以重做逐查询抽样。未发布原始行、候选、逐查询分数、排名、系数、权重或稿件。
 
 历史结论不变。R10 20/20，原 R13 逐种子配对仍为 BLOCKED，事后 R13-C 12/12，P2 23/24。LastFM NOT_CONFIRMED、R7 与 R8 各 0/12、R9-D2 NOT_SUPPORTED 及早期准入和修复记录保留。各族不合并重新判定。
