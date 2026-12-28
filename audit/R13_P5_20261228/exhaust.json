@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "cases": 611820,
+  "budget_extrema": 3969640,
+  "source": "10ea3222008fa51096d1c27569c262b70c4758ad9b51774102e26f8062152433",
+  "target": 0,
+  "n": "1..7",
+  "scores_and_weight": "-2..2 integer including ties",
+  "marks": "every binary vector"
+}

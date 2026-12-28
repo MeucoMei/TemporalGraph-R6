@@ -1,0 +1,26 @@
+id,terms,db,utc,status,hits
+1,link prediction social vector clocks first communication directed reciprocity,OA,2026-12-28T15:54:42.736853+00:00,ok,20
+1,link prediction social vector clocks first communication directed reciprocity,CR,2026-12-28T15:54:47.509957+00:00,ok,20
+2,temporal link prediction negative sampling evaluation candidate list shortcut,OA,2026-12-28T15:54:58.147526+00:00,URLError ,0
+2,temporal link prediction negative sampling evaluation candidate list shortcut,CR,2026-12-28T15:54:59.573535+00:00,ok,20
+3,candidate set sampling evaluating top N recommendation rank bias,OA,2026-12-28T15:55:07.802554+00:00,ok,20
+3,candidate set sampling evaluating top N recommendation rank bias,CR,2026-12-28T15:55:12.908246+00:00,URLError ,0
+4,Simpson paradox offline evaluation recommendation propensity stratification,OA,2026-12-28T15:55:18.511599+00:00,ok,20
+4,Simpson paradox offline evaluation recommendation propensity stratification,CR,2026-12-28T15:55:20.931282+00:00,ok,20
+5,ranking stability changes linear scoring functions weights ranking regions,OA,2026-12-28T15:55:30.596481+00:00,URLError ,0
+5,ranking stability changes linear scoring functions weights ranking regions,CR,2026-12-28T15:55:36.199161+00:00,ok,20
+6,feature attribution explanations learning to rank Shapley,OA,2026-12-28T15:55:45.513343+00:00,URLError ,0
+6,feature attribution explanations learning to rank Shapley,CR,2026-12-28T15:55:46.317458+00:00,ok,20
+7,Kitagawa decomposition differences rates standardization composition,OA,2026-12-28T15:55:52.193178+00:00,ok,20
+7,Kitagawa decomposition differences rates standardization composition,CR,2026-12-28T15:55:55.324435+00:00,ok,20
+8,context aware listwise reranking recommendation SetRank,OA,2026-12-28T15:56:01.794208+00:00,ok,20
+8,context aware listwise reranking recommendation SetRank,CR,2026-12-28T15:56:04.218245+00:00,HTTPError 500,0
+9,reciprocal rank evaluation sampling hypergeometric recommendation,OA,2026-12-28T15:56:10.243328+00:00,ok,20
+9,reciprocal rank evaluation sampling hypergeometric recommendation,CR,2026-12-28T15:56:12.942902+00:00,ok,20
+10,distributionally robust ranking evaluation group shifts robustness recommender systems,OA,2026-12-28T15:56:19.318821+00:00,ok,20
+10,distributionally robust ranking evaluation group shifts robustness recommender systems,CR,2026-12-28T15:56:22.612773+00:00,ok,20
+2,temporal link prediction negative sampling evaluation candidate list shortcut,OA,2026-12-28T15:56:53.706227+00:00,ok,20
+3,candidate set sampling evaluating top N recommendation rank bias,CR,2026-12-28T15:56:59.023156+00:00,ok,20
+5,ranking stability changes linear scoring functions weights ranking regions,OA,2026-12-28T15:57:05.827440+00:00,ok,20
+6,feature attribution explanations learning to rank Shapley,OA,2026-12-28T15:57:07.960701+00:00,ok,20
+8,context aware listwise reranking recommendation SetRank,CR,2026-12-28T15:57:10.031141+00:00,ok,20

@@ -1,0 +1,8 @@
+{
+  "scope": "synthetic only, after registration",
+  "seed": 13005,
+  "cases": 6500,
+  "assignments": 204600,
+  "strictly_tighter": 3306,
+  "status": "PASS"
+}

@@ -1,0 +1,89 @@
+{
+  "site": "email-dnc",
+  "lock": "fde001098cf1b45cfc3e5a40171bc86418d965e32c98ef5942f9a917ab389040",
+  "protocol": "7716b02520c0d729569896bf21e6c381ef98ff9faba7153af0d1fef51f856c6c",
+  "input": "b3de25dfbe1a1a2ee838f85bd5befdf2194e739e5057765397adea7295543773",
+  "queries": 353,
+  "parity_values": 11296,
+  "rounding_and_sign": [
+    [
+      "early",
+      "DR",
+      0,
+      0,
+      0.0,
+      1
+    ],
+    [
+      "early",
+      "DR",
+      1,
+      0,
+      0.0,
+      1
+    ],
+    [
+      "early",
+      "DR",
+      2,
+      0,
+      0.0,
+      1
+    ],
+    [
+      "early",
+      "H_DR",
+      -1,
+      0,
+      0.0,
+      1
+    ],
+    [
+      "late",
+      "DR",
+      0,
+      0,
+      0.0,
+      1
+    ],
+    [
+      "late",
+      "DR",
+      1,
+      0,
+      0.0,
+      1
+    ],
+    [
+      "late",
+      "DR",
+      2,
+      0,
+      0.0,
+      1
+    ],
+    [
+      "late",
+      "H_DR",
+      -1,
+      0,
+      0.0,
+      1
+    ]
+  ],
+  "checks": 82,
+  "output": "adc60075a6525411e146da7782072b6e01264098d3bd7ce98c4c08e2fff57e1c",
+  "runtime": {
+    "utc": "2026-12-28T15:46:54.252505+00:00",
+    "wall_s": 0.5851870639598928,
+    "peak_kib": 84980,
+    "user_s": 1.255971,
+    "system_s": 0.37528999999999996,
+    "python": "3.11.11",
+    "numpy": "1.26.4",
+    "scipy": "1.17.1",
+    "cuda_visible": "",
+    "gpu_devices": 0,
+    "torch_imported": false
+  }
+}

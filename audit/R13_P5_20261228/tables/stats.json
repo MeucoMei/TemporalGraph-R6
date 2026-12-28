@@ -1,0 +1,26 @@
+{
+  "utc": "2026-12-28T15:50:22.697371+00:00",
+  "inputs": {
+    "sx-askubuntu": "c00148d083bbf3004d05f9c22785b2269863bba7adf559a055ced582d2fcd589",
+    "sx-superuser": "a988f80206f115f4e41ca29bb5983a09b172f1ae6b62e7f021e1927e47ee2400",
+    "bitcoin-alpha": "ed1d8dded67499c02ac20b4d67f39017c1c3564cbc37d7dda898e0c7c470d28d",
+    "email-dnc": "adc60075a6525411e146da7782072b6e01264098d3bd7ce98c4c08e2fff57e1c"
+  },
+  "seconds": 10.241586012009066,
+  "peak_kib": 538476,
+  "active": 16,
+  "pairs": 1168,
+  "passed_transfer": 7,
+  "draws": 2000,
+  "outputs": {
+    "balance.csv": "53ed998d62de0c6634a0ac19621ec70f703c656982bcec3f3c36a3f86807d33b",
+    "decomposition.csv": "22bb3e0c634aabd1a8b41362c4e2e91ab7407ec76fe6758e9cc9f8e941fc83cd",
+    "mechanism.csv": "b3ca34b9023d263a1f8cddba72db7b41a7740976a4abe51b27903adda1852af5",
+    "metrics.csv": "8b6c5728f560125927742c8e89cd79d3038b2023a84531b4b7045504a055c0b6",
+    "pairs.csv": "65b342024730af5c29110dc281741297d3bfa8618def74f99d611f4356ff1fdd",
+    "same.csv": "4b3f13c88cafdfe47c2ed1a3867266851008326ab53a6f33ffd11e0832500575",
+    "simultaneous.csv": "aba3d893970bf602b93016c5ff03d21c87e6394681cc533be5bc640618d628c4",
+    "transitions.csv": "d6c80ea7c8983fee5baceb679df23be9a46a4310c8bb7e186902d9b618adca4f",
+    "transport.csv": "4bafd72f9184e43635b6868a1e83db7af2b05152650eab1a922de41526d4f4e3"
+  }
+}

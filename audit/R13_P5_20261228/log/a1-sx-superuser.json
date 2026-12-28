@@ -1,0 +1,89 @@
+{
+  "site": "sx-superuser",
+  "lock": "4e1181c957e5c6cfbb5d2115262c1e0ca485edc05ef48a9fa0983c0002a9b974",
+  "protocol": "7716b02520c0d729569896bf21e6c381ef98ff9faba7153af0d1fef51f856c6c",
+  "input": "4574f939afe71656318c3d9cee7991cd8cde655bbbfa4283b2ffb8891cd78684",
+  "queries": 77512,
+  "parity_values": 2480384,
+  "rounding_and_sign": [
+    [
+      "early",
+      "DR",
+      0,
+      0,
+      0.0,
+      1
+    ],
+    [
+      "early",
+      "DR",
+      1,
+      0,
+      0.0,
+      1
+    ],
+    [
+      "early",
+      "DR",
+      2,
+      0,
+      0.0,
+      1
+    ],
+    [
+      "early",
+      "H_DR",
+      -1,
+      0,
+      0.0,
+      1
+    ],
+    [
+      "late",
+      "DR",
+      0,
+      0,
+      0.0,
+      1
+    ],
+    [
+      "late",
+      "DR",
+      1,
+      0,
+      0.0,
+      1
+    ],
+    [
+      "late",
+      "DR",
+      2,
+      0,
+      0.0,
+      1
+    ],
+    [
+      "late",
+      "H_DR",
+      -1,
+      0,
+      0.0,
+      1
+    ]
+  ],
+  "checks": 155,
+  "output": "a988f80206f115f4e41ca29bb5983a09b172f1ae6b62e7f021e1927e47ee2400",
+  "runtime": {
+    "utc": "2026-12-28T15:50:08.895162+00:00",
+    "wall_s": 122.74853595800232,
+    "peak_kib": 3613308,
+    "user_s": 118.810746,
+    "system_s": 11.219765,
+    "python": "3.11.11",
+    "numpy": "1.26.4",
+    "scipy": "1.17.1",
+    "cuda_visible": "",
+    "gpu_devices": 0,
+    "torch_imported": false
+  }
+}

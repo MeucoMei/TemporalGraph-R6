@@ -1,0 +1,401 @@
+query,source,position,work,doi,year,title,triage
+1,OA,1,1,10.1145/2487575.2487615,2013,Link prediction with social vector clocks,1
+1,OA,2,1,10.48550/arxiv.1304.4058,2013,Link Prediction with Social Vector Clocks,1
+1,OA,3,3,10.48550/arxiv.2605.08323,2026,The Reciprocity Gradient,1
+1,OA,4,4,10.48550/arxiv.2612.04371,2026,Recency-Aware and Efficient Subgraph-Based Link Prediction on Continuous-Time Dynamic Graphs,1
+1,OA,5,5,10.1080/23746149.2018.1527723,2018,Social physics: uncovering human behaviour from communication,0
+1,OA,6,6,10.1109/comst.2026.3694353,2026,Quantum Clock Synchronization Networks: A Survey,0
+1,OA,7,7,10.3837/tiis.2026.07.022,2026,LLM-PSO Channel Prediction for IRS-Aided MU-MIMO Communication Systems,0
+1,OA,8,8,10.1287/isre.1120.0461,2013,Predicting Adoption Probabilities in Social Networks,0
+1,OA,9,9,10.1371/journal.pone.0046273,2012,Phenotypic and Evolutionary Consequences of Social Behaviours: Interactions among Individuals Affect Direct Genetic Effects,0
+1,OA,10,10,10.1016/j.plrev.2020.01.004,2020,The sense of should: A biologically-based framework for modeling social pressure,0
+1,OA,11,11,10.1109/ojcoms.2021.3054066,2021,"Wireless Communication, Sensing, and REM: A Security Perspective",0
+1,OA,12,12,,2013,Toward a Better Understanding of Evolving Social Networks,0
+1,OA,13,13,10.1016/j.neuron.2016.03.018,2016,Marmosets: A Neuroscientific Model of Human Social Behavior,0
+1,OA,14,14,10.1109/iv51971.2022.9827190,2022,"Mobility, Communication and Computation Aware Federated Learning for Internet of Vehicles",0
+1,OA,15,15,10.1002/hrm.22133,2022,Employee experience –the missing link for engaging employees: Insights from an MNE's AI‐based HR ecosystem,0
+1,OA,16,16,10.12794/metadc30533,2010,Socioscope: Human Relationship and Behavior Analysis in Mobile Social Networks,0
+1,OA,17,17,10.53846/goediss-10539,2024,Action understanding and prediction during inter-agent interaction,0
+1,OA,18,18,10.15083/00007973,2015,Evolution of Coordination and Communication in Groups of Embodied Agents,0
+1,OA,19,19,10.48550/arxiv.2606.01176,2026,Temporal Motif Signatures for Temporal Graph Neural Networks,0
+1,OA,20,20,10.1515/opth-2025-0040,2025,Seek First the Kingdom of Cooperation: Testing the Applicability of Morality-as-Cooperation Theory to the Sermon on the Mount,0
+1,CR,1,1,10.1145/2487575.2487615,2013,Link prediction with social vector clocks,1
+1,CR,2,22,10.1109/iccsc62074.2024.10617131,2024,Advancing Link Prediction in directed social networks: A Machine Learning Approach,1
+1,CR,3,23,10.1007/978-3-319-22735-1_2,2015,Link Prediction for Directed Graphs,1
+1,CR,4,24,10.1109/asonam.2010.42,2010,Using Vector Clocks to Visualize Communication Flow,0
+1,CR,5,25,10.1016/j.mathsocsci.2008.06.007,2009,Endogenous link strength in directed communication networks,0
+1,CR,6,26,10.1007/s13278-014-0157-9,2014,Link prediction in directed social networks,1
+1,CR,7,27,10.1109/waina.2014.29,2014,Modeling User Interactions in Social Communication Networks with Variable Social Vector Clocks,0
+1,CR,8,28,10.1103/physrevlett.93.268701,2004,Patterns of Link Reciprocity in Directed Networks,1
+1,CR,9,29,10.5821/dissertation-2117-95691,,Link prediction in large directed graphs,1
+1,CR,10,30,10.1145/3481646.3481662,2021,Link reciprocity in directed multiplex networks,1
+1,CR,11,31,10.1504/ijssc.2015.067997,2015,Variable social vector clocks for exploring user interactions in social communication networks,0
+1,CR,12,32,10.1007/s13278-015-0288-7,2015,Link sign prediction and ranking in signed directed social networks,1
+1,CR,13,33,10.2139/ssrn.930321,2006,A Note on Endogenous Link Strength in Directed Communication Networks,0
+1,CR,14,34,10.2139/ssrn.5137127,2025,A Link Prediction Algorithm Based on Support Vector Machine,1
+1,CR,15,35,10.1109/tcss.2026.3763139/mm1,,Directed Subgraph Encoding for Future Link Prediction in a Longitudinal MSM Geosocial Network_supp1-3763139.pdf,1
+1,CR,16,36,10.1109/wece67593.2025.11381570,2025,A Distributed Link Precoding Method Based on Reciprocity,1
+1,CR,17,37,10.1103/physreve.111.024312,2025,"Patterns of link reciprocity in directed, signed networks",1
+1,CR,18,38,10.1016/j.ins.2018.06.051,2018,"Extension of neighbor-based link prediction methods for directed, weighted and temporal social networks",1
+1,CR,19,39,10.1109/icces57224.2023.10192645,2023,Link Prediction in Social Network using Gradient Boosting,1
+1,CR,20,40,10.1177/00936502251395835,2025,The Reciprocity of Discrete Emotions and Health Information Seeking and Avoidance: An Experience Sampling Study,1
+2,CR,1,41,10.1109/access.2026.3755715,2026,Temporal Activity-Normalized Sampling: Removing Activity Weighting From Historical Negative Pools for Temporal Link Prediction,1
+2,CR,2,42,10.24963/ijcai.2026/302,2026,"History Doesn’t Repeat, but Its Patterns Echo: A Parallel Pairwise Negative-Sampling Framework for Temporal Link Prediction",1
+2,CR,3,43,10.5220/0011142000003277,2022,A Faster Converging Negative Sampling for the Graph Embedding Process in Community Detection and Link Prediction Tasks,1
+2,CR,4,44,10.1109/bigdata55660.2022.10020910,2022,Trip Destination Prediction with Candidate Retrieval and Negative Sampling : IEEE BigData Cup 2022: Trip Destination Prediction,1
+2,CR,5,45,10.1145/3589334.3645650,2024,Diffusion-based Negative Sampling on Graphs for Link Prediction,1
+2,CR,6,46,10.2139/ssrn.6963778,2026,Sampling Rate and Evaluation Methodology Modulate Temporal Model Superiority in Soil Moisture Prediction: A Phase Transition Analysis,1
+2,CR,7,47,10.5244/c.40.283,2026,Anti-Shortcut Distillation via Temporal Negative Knowledge Transfer,0
+2,CR,8,48,10.1016/j.knosys.2026.116025,2026,Diffusion-enhanced graph contrastive learning with hierarchical negative sampling for link prediction,1
+2,CR,9,49,10.1016/j.knosys.2022.109083,2022,Negative sampling and rule mining for explainable link prediction in knowledge graphs,1
+2,CR,10,50,10.1007/s13042-026-03430-9,2026,Heuristic-guided negative sampling for subgraph-based link prediction,1
+2,CR,11,51,10.1093/jof/64.9.603,1966,Shortcut Sampling Methods for Eastern White Pine,1
+2,CR,12,52,10.1016/j.ins.2016.09.029,2016,Sampling-based algorithm for link prediction in temporal networks,1
+2,CR,13,53,10.1145/3766671.3766853,2025,Temporal Link Prediction Using Multi-metric Fusion Temporal Non-negative Latent Factorization of Tensors,1
+2,CR,14,54,10.22541/au.170064964.46705856/v1,2023,Weighted Sampling based Large-scale Enclosing Subgraphs Embedding for Link Prediction,1
+2,CR,15,55,10.1109/iccke68588.2025.11273827,2025,Capsule Routing over Stacked GCN-GAT Embeddings with Negative Sampling for Graph Link Prediction,1
+2,CR,16,56,10.1109/bibm52615.2021.9669664,2021,Temporal Link Prediction for Cancer Networks using Structural Consistency Regularized Non-negative Matrix Factorization,1
+2,CR,17,57,10.2139/ssrn.7592631,2026,Link Sign Prediction via Candidate-Conditioned Signed Hodge Decomposition,0
+2,CR,18,58,10.1142/9781786345097_0016,2018,Link Prediction: Sampling-based Methods,1
+2,CR,19,59,10.1109/icnsc62968.2024.10760012,2024,Autoregressive-incorporated Non-negative Latent Factorization of Tensors for Temporal Link Prediction in Cryptocurrency Transaction Network,1
+2,CR,20,60,10.1109/tkde.2024.3481015/mm1,,Efficient Link Prediction Via GNN Layers Induced by Negative Sampling_supp1-3481015.pdf,1
+3,OA,1,61,10.1109/wi-iat59888.2023.00018,2023,Candidate Set Sampling for Evaluating Top-N Recommendation,1
+3,OA,2,62,10.18122/td.2238.boisestate,2024,Best Practices for Offline Evaluation for Top- N Recommendation: Candidate Set Sampling and Statistical Inference,1
+3,OA,3,63,10.1145/3511808.3557816,2022,Best Practices for Top- N Recommendation Evaluation: Candidate Set Sampling and Statistical Inference Techniques,1
+3,OA,4,64,10.1109/icdm.2019.00047,2019,Collaborative Distillation for Top-N Recommendation,1
+3,OA,5,65,10.1145/3412841.3442010,2021,How to put users in control of their data in federated top-N recommendation with learning to rank,1
+3,OA,6,66,10.1145/3503252.3531292,2022,Top-N Recommendation Algorithms: A Quest for the State-of-the-Art,1
+3,OA,7,67,10.1145/3314578,2019,Deep Item-based Collaborative Filtering for Top-N Recommendation,1
+3,OA,8,68,10.1145/3340531.3412095,2020,Revisiting Alternative Experimental Settings for Evaluating Top-N Item Recommendation Algorithms,1
+3,OA,9,69,10.1145/3298689.3346996,2019,Sampling-bias-corrected neural modeling for large corpus item recommendations,1
+3,OA,10,70,10.1145/3394486.3403226,2020,On Sampled Metrics for Item Recommendation,1
+3,OA,11,71,10.1145/3018661.3018699,2017,Unbiased Learning-to-Rank with Biased Feedback,0
+3,OA,12,72,10.1145/3637528.3671687,2024,On (Normalised) Discounted Cumulative Gain as an Off-Policy Evaluation Metric for Top- n Recommendation,1
+3,OA,13,73,10.1145/3459637.3482305,2021,Top-N Recommendation with Counterfactual User Preference Simulation,1
+3,OA,14,74,10.1145/3584021,2023,Estimating and Evaluating the Uncertainty of Rating Predictions and Top-n Recommendations in Recommender Systems,1
+3,OA,15,75,10.48550/arxiv.2607.11354,2026,User Preference Induction with LLMs for Offline Top-N Recommendation Evaluation,1
+3,OA,16,76,10.1145/2899005,2016,SPrank: Semantic Path-Based Ranking for Top- N Recommendations Using Linked Open Data,1
+3,OA,17,77,10.1145/3366423.3380255,2020,Correcting for Selection Bias in Learning-to-rank Systems,0
+3,OA,18,78,10.1109/ijcnn.2019.8851902,2019,Adversarial Collaborative Auto-encoder for Top-N Recommendation,1
+3,OA,19,79,10.1145/3397271.3401100,2020,Controlling Fairness and Bias in Dynamic Learning-to-Rank,0
+3,OA,20,80,10.1007/978-3-030-55218-3_3,2020,Two-Stage Session-Based Recommendations with Candidate Rank Embeddings,0
+4,OA,1,81,10.1145/3458509,2021,The Simpson’s Paradox in the Offline Evaluation of Recommendation Systems,1
+4,OA,2,82,10.1145/3801942,2026,De-paradox Tree: Breaking Down Simpson’s Paradox via A Kernel-based Partition Algorithm,1
+4,OA,3,83,10.48550/arxiv.2504.03997,2025,Towards Robust Offline Evaluation: A Causal and Information Theoretic Framework for Debiasing Ranking Systems,1
+4,OA,4,84,10.48550/arxiv.2312.07855,2023,Exploring Popularity Bias in Session-based Recommendation,1
+4,OA,5,85,,2016,The obesity paradox in surgical patients,0
+4,OA,6,86,10.3390/math13060960,2025,Session-Based Recommendation Method Using Popularity-Stratified Preference Modeling,1
+4,OA,7,87,10.1145/3714430,2025,"Causal Inference for Recommendation: Foundations, Methods, and Applications",1
+4,OA,8,88,,2021,Asylum Seekers’ and Refugees’ Changing Health:Infectious diseases & The association of long-distance migration and PTSD using propensity score-weighting and multiple imputation,0
+4,OA,9,89,10.1186/1532-429x-13-9,2011,Repaired tetralogy of Fallot: the roles of cardiovascular magnetic resonance in evaluating pathophysiology and for pulmonary valve replacement decision support,0
+4,OA,10,90,10.1145/3444944,2021,A Survey on Causal Inference,0
+4,OA,11,91,10.1161/jaha.118.011168,2019,Contemporary Outcomes in Low‐Gradient Aortic Stenosis Patients Who Underwent Dobutamine Stress Echocardiography,0
+4,OA,12,92,,2010,Symptomatic Atherosclerosis: the tip of the iceberg,0
+4,OA,13,93,10.1136/bmjopen-2020-039961,2021,"Impact of transcatheter aortic valve implantation on left ventricular function recovery, mass regression and outcome in patients with aortic stenosis: protocol of the TAVI-NOR prospective study",0
+4,OA,14,94,10.48550/arxiv.2308.09248,2023,Active and Passive Causal Inference Learning,0
+4,OA,15,95,10.38124/ijsrmt.v3i5.819,2024,Causal Uplift for Rewards Aggregators: Doubly-Robust Heterogeneous Treatment-Effect Modeling with SQL/Python Pipelines and Real-Time Inference,0
+4,OA,16,96,10.1613/jair.1.21001,2026,A Review of Causal Decision Making,0
+4,OA,17,97,10.2139/ssrn.7766918,2026,"From Static Layouts to Behavioral Adaptation: A Methodological Synthesis of Adaptive User Interfaces, Three-Way Experimentation, and Language-Model Analytics in Electronic Commerce",0
+4,OA,18,98,10.1146/annurev-soc-073014-112445,2017,Field Experiments Across the Social Sciences,0
+4,OA,19,99,10.26420/austinjclincardiolog.2021.1084,2021,Total Serum Protein as an Independent Predictor of Heart Failure with Preserved Ejection Fraction in Obese Pediatric Population,0
+4,OA,20,100,,2022,Advanced cardiac imaging of cardiac function and coronary artery disease,0
+4,CR,1,81,10.1145/3458509,2021,The Simpson’s Paradox in the Offline Evaluation of Recommendation Systems,1
+4,CR,2,102,10.3410/f.733218617.793554403,2018,Faculty Opinions recommendation of Implications of the propensity score matching paradox in pharmacoepidemiology.,1
+4,CR,3,62,10.18122/td.2238.boisestate,,Best Practices for Offline Evaluation for Top- N Recommendation,1
+4,CR,4,104,10.4135/9781071802854.n4,2017,Propensity Score Stratification,1
+4,CR,5,105,10.2139/ssrn.3217421,2018,Evaluation of Agricultural Technology Interventions: An Application of Propensity Score-Based Stratification and Weighting Approaches,1
+4,CR,6,106,10.1145/3299815.3314454,2019,Boosting Recommendation Systems through an Offline Machine Learning Evaluation Approach,1
+4,CR,7,107,10.1111/jep.12254,2014,Combining propensity score‐based stratification and weighting to improve causal inference in the evaluation of health care interventions,1
+4,CR,8,108,10.1007/s11192-020-03830-w,2021,"COVID-19, the Yule-Simpson paradox and research evaluation",1
+4,CR,9,109,10.21203/rs.3.rs-11529962/v1,2026,Hybrid recommendation of healthcare interventions for personalised patient engagement: a leakage-free offline evaluation on synthetic electronic health records,1
+4,CR,10,110,10.1111/jep.12714,2017,Improving causal inference with a doubly robust estimator that combines propensity score stratification and weighting,1
+4,CR,11,111,10.1145/3773078.3831937,2026,From Click Modeling to Offline and Off-Policy Evaluation in Carousel Recommendation,1
+4,CR,12,112,10.1111/j.1365-2753.2008.01091.x,2008,Improving participant selection in disease management programmes: insights gained from propensity score stratification,1
+4,CR,13,113,10.3102/0162373711415262,2011,Assessing the Effects of Teachers’ Reading Knowledge on Students’ Achievement Using Multilevel Propensity Score Stratification,1
+4,CR,14,114,10.3410/f.726090919.793513851,2016,Faculty Opinions recommendation of Re-evaluation of G-quadruplex propensity with G4Hunter.,1
+4,CR,15,115,10.1016/s0140-6736(13)61493-2,2013,Offline: The Turkish paradox,0
+4,CR,16,116,10.1016/s0140-6736(23)00616-5,2023,Offline: The XX paradox,0
+4,CR,17,117,10.1016/s0140-6736(12)61030-7,2012,Offline: The American paradox,0
+4,CR,18,118,10.1016/s0140-6736(15)60210-0,2015,Offline: The French paradox,0
+4,CR,19,119,10.1109/csit56902.2022.10000782,2022,Offline evaluation of the serendipity in recommendation systems,1
+4,CR,20,120,10.2139/ssrn.7428218,2026,LLM for Offline Retail Recommendation,1
+5,CR,1,121,10.17760/d20791822,,Ranking explanation with linear scoring functions,1
+5,CR,2,122,10.5220/0001733702130222,2008,Scoring Systems and Large Margin Perceptron Ranking using Positive Weights,1
+5,CR,3,123,10.1007/s10791-024-09444-7,2024,Learning bivariate scoring functions for ranking,1
+5,CR,4,124,10.29007/rvs4,,Ranking Functions for Linear-Constraint Loops,1
+5,CR,5,125,10.7717/peerj-cs.3819/fig-6,,Figure 6: Heatmap of the ranking by the methods using equal weights.,1
+5,CR,6,126,10.2139/ssrn.7138690,2026,Scoring Width under Approval-to-Ranking Completions,1
+5,CR,7,127,10.7717/peerj-cs.3819/table-7,,Table 7: Ranking of the alternatives by the MCDM methods using equal weights.,1
+5,CR,8,128,10.1093/acprof:oso/9780199697502.003.0005,2012,Ranking Functions,1
+5,CR,9,129,10.2139/ssrn.1121623,2008,"Measuring Central Bank Independence: Ordering, Ranking or Scoring?",1
+5,CR,10,130,10.55415/deep-2022-0024.v1,2022,Modifications on Ranking Functions,1
+5,CR,11,131,10.1016/0012-365x(87)90179-8,1987,Ranking functions and axioms for linear orders,1
+5,CR,12,132,10.7717/peerj-cs.3819/fig-7,,Figure 7: Trend comparison plot for the ranking by the methods using equal weights.,1
+5,CR,13,133,10.1007/978-3-642-25631-8_5,2011,Construct Weak Ranking Functions for Learning Linear Ranking Function,1
+5,CR,14,134,10.1007/bf02808296,1998,"Rating, Ranking, Scoring und Fuzzy Sets — Eine Methoden (Stilelement)-Zusammenführung am Beispiel von LV-Produktratings",1
+5,CR,15,135,10.1016/0167-6687(98)90044-0,1998,"232028 (M31) Rating, ranking, scoring und fuzzy sets — Eine methoden (Stilement)-Zusammenführung am beispiel von LP-Produktratings (Rating, ranking, scoring and fuzzy sets)",1
+5,CR,16,136,10.7717/peerj.5823/table-8,,Table 8: Assigned weights to each element for the calculation of the weighted intervention ranking.,1
+5,CR,17,137,10.1021/acs.jcim.9b00334.s001,,"AGL-Score: Algebraic Graph Learning Score for ProteinLigand Binding Scoring Ranking, Docking, and Screening",1
+5,CR,18,138,10.31219/osf.io/ev7fw,2021,Pairwise comparison based ranking and scoring algorithms,1
+5,CR,19,139,10.1007/978-1-4842-8667-8_6,2023,Finance Use Case: Ranking Functions,1
+5,CR,20,140,10.1007/978-1-4842-8667-8_12,2023,Inventory Use Case: Ranking Functions,1
+6,CR,1,141,10.2139/ssrn.6735178,2026,SLATE: Shapley-LIME Attribution for Trajectory Explanations of Generative Models,1
+6,CR,2,142,10.1016/j.xcrp.2024.102110,2024,Machine learning models with distinct Shapley value explanations decouple feature attribution and interpretation for chemical compound predictions,1
+6,CR,3,143,10.5162/iccc2026/p30,2026,P30 - Möbius-Shapley: Native Feature Attribution for Quantum Logic,1
+6,CR,4,144,10.2139/ssrn.6989763,2026,Beyond feature attribution: constraint-anchored explanations for neural combinatorial-optimisation policies,1
+6,CR,5,145,10.5152/electrica.2026.25240,2026,Explaining and Predicting Mobile Network–Driven Churn Using Machine Learning and SHapley Additive exPlanations–Based Attribution,1
+6,CR,6,146,10.7717/peerj-cs.3872/fig-6,,"Figure 6: SHapley Additive exPlanations (SHAP) interaction visualization showing pairwise feature dependencies across tumor classes (No Tumor, Glioma, Meningioma, Pituitary).",1
+6,CR,7,147,10.1016/j.istruc.2024.106206,2024,"Machine learning-based modelling, feature importance and Shapley additive explanations analysis of variable-stiffness composite beam structures",1
+6,CR,8,148,10.1145/3578337.3605138,2023,Rank-LIME: Local Model-Agnostic Feature Attribution for Learning to Rank,1
+6,CR,9,149,10.1021/acs.orglett.6c01662.s001,,Machine Learning of Photocatalytic Reductive Coupling of Aldehydes and Its Interpretation Using SHapley Additive exPlanations,1
+6,CR,10,149,10.1021/acs.orglett.6c01662.s002,,Machine Learning of Photocatalytic Reductive Coupling of Aldehydes and Its Interpretation Using SHapley Additive exPlanations,1
+6,CR,11,151,10.3390/app162110483,2026,SLAFF: Shapley Local Attribution Feature Fusion with Bayesian-Optimized Ensemble Learning for Detecting Intrusions in Renewable Energy Power Systems,1
+6,CR,12,152,10.1021/acs.energyfuels.3c02868.s001,,Precise Prediction of Biochar Yield and Proximate Analysis by Modern Machine Learning and SHapley Additive exPlanations,1
+6,CR,13,153,10.3390/make6010016,2024,SHapley Additive exPlanations (SHAP) for Efficient Feature Selection in Rolling Bearing Fault Diagnosis,1
+6,CR,14,154,10.2139/ssrn.5156692,2025,Alzheimer's Disease Detection from Speech Using Shapley Additive Explanations for Feature Selection and Enhanced Interpretability,1
+6,CR,15,155,10.21203/rs.3.rs-9489204/v1,2026,Does Class Imbalance Undermine SHAP Explanations? A Multi-Domain Empirical Study of Feature Attribution Stability,1
+6,CR,16,156,10.7717/peerj.17841/supp-6,,"Supplemental Information 6: SHAP (Shapley additive explanations) summary statistics plot indicating the Shapley values for the 13-feature set with features in descending order of importance, when predicting if a patient is responding to lithium.",1
+6,CR,17,157,10.1021/acs.analchem.6c04065.s001,,Optimized SHapley Additive exPlanations (SHAP)-Guided Interpretable Machine Learning in Multi-Modal Spectroscopic Analysis of Human Hair,1
+6,CR,18,158,10.2139/ssrn.6766380,2026,Soft Nearest-Neighbor Explanations versus SHAP: A Tutorial on What Feature Attribution Misses in Local Empirical-Measure Models,1
+6,CR,19,159,10.1109/icccmla58983.2023.10346952,2023,Diagnosis of Dementia Using Shapley Additive Explanations Based Feature Selection Method,1
+6,CR,20,160,10.3390/wevj12030094,2021,Improved Prediction of Total Energy Consumption and Feature Analysis in Electric Vehicles Using Machine Learning and Shapley Additive Explanations Method,1
+7,OA,1,161,10.25133/jpssv332025.011,2024,"Rural-Urban Fertility Disparity in The Gambia: Standardized Rate, Decomposition, Parity Progression, and Determinants",0
+7,OA,2,162,10.2307/2060493,1978,A general method of decomposing a difference between two rates into several components,0
+7,OA,3,163,10.3758/bf03207806,2000,Standardization and decomposition of rates: Useful analytic techniques for behavior and health studies,0
+7,OA,4,164,10.1371/journal.pone.0321874,2025,Oaxaca-Blinder meets Kitagawa: What is the link?,1
+7,OA,5,165,10.2147/jpr.s658151,2026,"Recording of Selected Musculoskeletal Conditions on Death Certificates of U.S. Adults Dying from Opioid Overdose, 1999–2024: A Serial Cross-Sectional Decomposition Analysis",0
+7,OA,6,166,10.1016/j.wsif.2026.103441,2026,Declining fertility in Türkiye (2000−2023): A Kitagawa decomposition analysis interpreted through a gender lens,1
+7,OA,7,167,10.1177/004912417500300306,1975,Decomposition of Differences: A Cautionary Note,0
+7,OA,8,168,10.3389/fpubh.2021.713730,2021,"Hypertension Prevalence Rates Among Urban and Rural Older Adults of China, 1991–2015: A Standardization and Decomposition Analysis",0
+7,OA,9,169,10.1177/00491241231224226,2024,Life-Course-Sensitive Analysis of Group Inequalities: Combining Sequence Analysis With the Kitagawa–Oaxaca–Blinder Decomposition,1
+7,OA,10,170,10.1007/s13524-017-0599-6,2017,Decomposing Current Mortality Differences Into Initial Differences and Differences in Trends: The Contour Decomposition Method,0
+7,OA,11,171,10.1111/j.1467-9531.2009.01211.x,2009,7. Multivariate Decomposition for Hazard Rate Models,0
+7,OA,12,172,10.5281/zenodo.21670205,2026,No female excess in peripheral arterial disease after age 60,0
+7,OA,13,173,10.2174/1874918600801010015,2008,Some Issues on Application of Standardization and Decomposition Analysis,0
+7,OA,14,174,10.1177/1536867x1701700213,2017,Rate Decomposition for Aggregate Data Using Das Gupta's Method,0
+7,OA,15,175,10.1371/journal.pone.0238904,2020,Monitoring trends and differences in COVID-19 case-fatality rates using decomposition methods: Contributions of age structure and age-specific fatality,0
+7,OA,16,176,10.4054/demres.2002.7.14,2002,"Algorithm for decomposition of differences between aggregate demographic measures and its application to life expectancies, healthy life expectancies, parity-progression ratios and total fertility rates",0
+7,OA,17,177,10.4054/demres.2003.8.11,2003,"Gini coefficient as a life table function: Computation from discrete data, decomposition of differences and empirical examples",0
+7,OA,18,178,10.4054/demres.2024.50.41,2024,Two-dimensional contour decomposition: Decomposing mortality differences into initial difference and trend components by age and cause of death,0
+7,OA,19,179,,2003,Decomposition Methods in Demography,0
+7,OA,20,180,10.2298/gsgd2301475g,2023,Decomposition of the recent increase in the labour force participation rate in Serbia,0
+7,CR,1,181,10.1787/888933696930,,"Figure 2.2. Decomposition of differences in net personal average tax rates, 2016",0
+7,CR,2,182,10.1016/j.foreco.2022.120141,2022,Mesophication of upland oak forests: Implications of species-specific differences in leaf litter decomposition rates and fuelbed composition,0
+7,CR,3,183,10.1890/03-0570,2005,DECOMPOSITION RATES AND TERMITE ASSEMBLAGE COMPOSITION IN SEMIARID AFRICA,0
+7,CR,4,168,10.3389/fpubh.2021.713730,2021,"Hypertension Prevalence Rates Among Urban and Rural Older Adults of China, 1991–2015: A Standardization and Decomposition Analysis",0
+7,CR,5,185,10.31235/osf.io/6twvj_v1,2025,mKBO: Multigroup Kitagawa-Blinder-Oaxaca Decomposition,1
+7,CR,6,186,10.1111/j.1465-7295.1985.tb01756.x,1985,GEOGRAPHIC DIFFERENCES IN U.S. UNEMPLOYMENT RATES: A VARIANCE DECOMPOSITION APPROACH,0
+7,CR,7,187,10.1016/j.soilbio.2009.05.016,2009,Can differences in soil community composition after peat meadow restoration lead to different decomposition and mineralization rates?,0
+7,CR,8,188,10.1111/j.1540-6520.2004.00056.x,2004,Differences in Regional Firm Formation Rates: A Decomposition Analysis,0
+7,CR,9,189,10.1007/s40797-019-00115-x,2019,Trends in Women’s Employment and Poverty Rates in OECD Countries: A Kitagawa–Blinder–Oaxaca Decomposition,1
+7,CR,10,190,10.1007/978-3-030-59631-6_6,2020,Role of Chemical Constituents in Regulating Decay Rates and Stable Fractions: Effects of Initial and Changing Chemical Composition on Decomposition and Organic Matter Accumulation,0
+7,CR,11,191,10.5005/jp/books/10262_23,2007,Standardization of Rates,0
+7,CR,12,192,10.32614/cran.package.mkbo,2025,mKBO: Multi-Group Kitagawa-Blinder-Oaxaca Decomposition,1
+7,CR,13,193,10.1539/joh1959.9.3_293_2,1967,Regional Differences in Death Rates from Cerebral Apoplexy and Cancer Seen in Relation to Nature of Soil and water,0
+7,CR,14,194,10.1016/j.egypro.2015.03.075,2015,Effect of Heating Rates and Composition on the Thermal Decomposition of Nitrate Based Molten Salts,0
+7,CR,15,195,10.26587/marx.8.1.201102.008,2011,Differences in Surplus-value Rates between Developed and Underdeveloped Countries : An analysis based on differences in productivity and capital composition,0
+7,CR,16,196,10.7717/peerj.7580/fig-3,,Figure 3: Averages of litter decomposition rates.,0
+7,CR,17,197,10.3368/le.86.1.66,2009,Factors Determining Differences in Local Hunting Lease Rates: Insights from Blinder-Oaxaca Decomposition,0
+7,CR,18,198,10.31235/osf.io/egj79,2020,xtoaxaca - Extending the Kitagawa-Oaxaca-Blinder Decomposition Approach to Panel Data,1
+7,CR,19,199,10.2478/s11696-011-0095-1,2012,Influence of chemical composition of nanocrystalline iron’s surface on the rates of two parallel reactions: nitriding and catalytic decomposition of ammonia,0
+7,CR,20,200,10.1016/j.marchem.2013.08.003,2013,Differences in peptide decomposition rates and pathways between hypoxic and oxic coastal environments,0
+8,OA,1,201,10.1145/3589335.3648313,2024,Discrete Conditional Diffusion for Reranking in Recommendation,1
+8,OA,2,202,10.1145/3397271.3401104,2020,SetRank: Learning a Permutation-Invariant Ranking Model for Information Retrieval,1
+8,OA,3,203,10.1145/3637528.3671645,2024,Non-autoregressive Generative Models for Reranking Recommendation,1
+8,OA,4,204,10.1145/3671004,2024,Utility-Oriented Reranking with Counterfactual Context,0
+8,OA,5,205,10.1145/3770855.3818363,2026,DeGRe: Dense-supervised Generative Reranking for Recommendation,1
+8,OA,6,206,10.1145/3589334.3645336,2024,List-aware Reranking-Truncation Joint Model for Search and Retrieval-augmented Generation,0
+8,OA,7,207,,2025,Beyond Redundancy: Embedding-Aware Novelty Reranking in Retrieval-Augmented Generation,0
+8,OA,8,208,10.1145/3701716.3715251,2025,NLGR: Utilizing Neighbor Lists for Generative Rerank in Personalized Recommendation Systems,1
+8,OA,9,209,10.48550/arxiv.2604.07420,2026,Dual-Rerank: Fusing Causality and Utility for Industrial Generative Reranking,0
+8,OA,10,210,10.1145/3477495.3532026,2022,Multi-Level Interaction Reranking with User Behavior History,0
+8,OA,11,211,10.18653/v1/2026.acl-long.94,2026,Contextual Relevance and Adaptive Sampling for LLM-Based Document Reranking,1
+8,OA,12,212,10.1007/978-3-032-37682-4_5,2026,PIANO: Personalized Reranking via Information Aggregation Node for Music Search Optimization,0
+8,OA,13,213,10.1145/3539597.3570399,2023,A Bird's-eye View of Reranking: From List Level to Page Level,0
+8,OA,14,214,10.48550/arxiv.2602.02444,2026,RANKVIDEO: Reasoning Reranking for Text-to-Video Retrieval,0
+8,OA,15,215,10.48550/arxiv.2607.26427,2026,PSG: Pair-Space Generation for Efficient Generative Reranking,0
+8,OA,16,216,10.1145/3539597.3570380,2023,Slate-Aware Ranking for Recommendation,1
+8,OA,17,217,10.1145/3746252.3761539,2025,You Only Evaluate Once: A Tree-based Rerank Method at Meituan,0
+8,OA,18,218,10.1007/978-981-95-4788-3_6,2026,The Evolution of Reranking Models in Information Retrieval: From Heuristic Methods to Large Language Models,0
+8,OA,19,219,10.1145/3580305.3599892,2023,RankFormer: Listwise Learning-to-Rank Using Listwide Labels,0
+8,OA,20,220,10.1007/978-981-92-0363-5_5,2026,Efficient Personalized Reranking with Semi-autoregressive Generation and Online Knowledge Distillation,0
+9,OA,1,221,10.1109/ijcnn64981.2025.11228603,2025,A Theoretical Analysis of Recommendation Loss Functions under Negative Sampling,1
+9,OA,2,222,10.1007/s10115-014-0789-0,2014,Evaluating link prediction methods,1
+9,OA,3,223,10.1038/s41467-024-47427-w,2024,Reciprocal antagonism of PIN1-APC/CCDH1 governs mitotic protein stability and cell cycle entry,0
+9,OA,4,224,10.1038/s41467-023-37420-0,2023,Aiolos represses CD4+ T cell cytotoxic programming via reciprocal regulation of TFH transcription factors and IL-2 sensitivity,0
+9,OA,5,225,10.70675/fb8112f0zf2c0z4ba0za079zf44c406d3469,2020,Machine Learning for Financial Products Recommendation,1
+9,OA,6,226,10.1016/j.drudis.2021.08.002,2021,Evaluating the performance of drug-repurposing technologies,0
+9,OA,7,227,10.3410/f.735350884.793573171,2020,Faculty Opinions recommendation of Megaphylogeny resolves global patterns of mushroom evolution.,1
+9,OA,8,228,10.3410/f.1022622.259625,2004,Faculty Opinions recommendation of Conservation and evolution of cis-regulatory systems in ascomycete fungi.,1
+9,OA,9,229,10.3410/f.735403474.793566076,2019,Faculty Opinions recommendation of Mitochondrial permeability uncouples elevated autophagy and lifespan extension.,1
+9,OA,10,230,10.3410/f.735403474.793565712,2019,Faculty Opinions recommendation of Mitochondrial permeability uncouples elevated autophagy and lifespan extension.,1
+9,OA,11,231,10.3410/f.1104007.561168,2008,Faculty Opinions recommendation of Transcription factor substitution during the evolution of fungal ribosome regulation.,1
+9,OA,12,232,10.3389/fcell.2014.00059,2014,Multi-omic landscape of rheumatoid arthritis: re-evaluation of drug adverse effects,0
+9,OA,13,233,10.1109/icde65448.2025.00127,2025,"Are We Wasting Time? A Fast, Accurate Performance Evaluation Framework for Knowledge Graph Link Predictors",0
+9,OA,14,234,10.1038/s41598-023-30095-z,2023,Molecular-evaluated and explainable drug repurposing for COVID-19 using ensemble knowledge graph embedding,0
+9,OA,15,235,10.1038/srep41711,2017,Therapeutic properties of Scutellaria baicalensis in db/db mice evaluated using Connectivity Map and network pharmacology,0
+9,OA,16,236,10.3410/f.738176528.793575818,2020,Faculty Opinions recommendation of A pan-cancer blueprint of the heterogeneous tumor microenvironment revealed by single-cell profiling.,1
+9,OA,17,237,10.1101/810291,2019,"Integrative analysis of 10,000 epigenomic maps across 800 samples for regulatory genomics and disease dissection",0
+9,OA,18,238,10.7907/vj28-vh82,2026,Efficient Evaluation of Coulomb Interactions for Large-Scale Quantum Chemistry,0
+9,OA,19,239,10.7275/18739662,2006,Evaluating the consistency and accuracy of proficiency classifications using item response theory.,0
+9,OA,20,240,10.21428/cb6ab371.0715ebe6,2026,Targeting Drug Trafficking Networks: A Comparative Evaluation of SNA-Informed Disruption Strategies,0
+9,CR,1,241,10.3390/math13152354,2025,Hybrid Algorithm via Reciprocal-Argument Transformation for Efficient Gauss Hypergeometric Evaluation in Wireless Networks,0
+9,CR,2,242,10.22541/au.177430061.18235541/v1,2026,MRR-Top0: A Topology-Aware Extension of Mean Reciprocal Rank for Semantic-Sensitive Retrieval Evaluation,0
+9,CR,3,243,10.1007/springerreference_63599,,Mean Reciprocal Rank,0
+9,CR,4,244,10.7717/peerj.12159/fig-3,,Figure 3: ACE2 centric reciprocal rank (CRR) network.,0
+9,CR,5,245,10.7717/peerj.12159/fig-4,,Figure 4: ACE2 unidirectional reciprocal rank (URR) network.,0
+9,CR,6,246,10.1007/springerreference_65278,,Mean Reciprocal Rank of the First Relevant Document,0
+9,CR,7,247,10.21236/ad0426243,1963,BIASED SAMPLING; THE NONCENTRAL HYPERGEOMETRIC PROBABILITY DISTRIBUTION,1
+9,CR,8,248,10.1145/3240323.3240408,2018,Efficient online recommendation via low-rank ensemble sampling,1
+9,CR,9,249,10.1145/3539618.3592033,2023,Optimizing Reciprocal Rank with Bayesian Average for improved Next Item Recommendation,1
+9,CR,10,250,10.1007/978-1-4899-7993-3_488-2,2016,Mean Reciprocal Rank,0
+9,CR,11,62,10.18122/td.2238.boisestate,,Best Practices for Offline Evaluation for Top- N Recommendation,1
+9,CR,12,250,10.1007/978-1-4614-8265-9_488,2018,Mean Reciprocal Rank,0
+9,CR,13,253,10.1017/cbo9781107707320.007,2014,Rising Rank in Life,0
+9,CR,14,250,10.1007/978-0-387-39940-9_488,2009,Mean Reciprocal Rank,0
+9,CR,15,255,10.1007/978-1-4614-8265-9_80617,2018,Expected Reciprocal Rank,0
+9,CR,16,255,10.1007/978-1-4899-7993-3_80617-1,2017,Expected Reciprocal Rank,0
+9,CR,17,257,10.1101/2022.08.31.505818,2022,RedRibbon: A new rank-rank hypergeometric overlap pipeline to compare gene and transcript expression signatures,0
+9,CR,18,258,10.20944/preprints202612.1441.v1,2026,"Privacy-Aware, Reciprocal and Exposure-Fair Recommendation for Social Discovery: Design and Simulation-Based Evaluation of a Mobile Prototype",1
+9,CR,19,259,10.1112/s0010437x10004811,2010,The rank of a hypergeometric system,0
+9,CR,20,260,10.2307/1266888,1969,"Modified Sampling, Binomial and Hypergeometric Cases",1
+10,OA,1,261,10.1145/3488560.3502192,2022,RGRecSys: A Toolkit for Robustness Evaluation of Recommender Systems,1
+10,OA,2,262,10.1109/tkde.2019.2893638,2019,Adversarial Training Towards Robust Multimedia Recommender System,1
+10,OA,3,263,10.48550/arxiv.2305.05759,2023,Ranking & Reweighting Improves Group Distributional Robustness,1
+10,OA,4,264,10.1145/3589334.3645598,2024,Distributionally Robust Graph-based Recommendation System,1
+10,OA,5,265,10.1145/3534928,2022,Are Neural Ranking Models Robust?,1
+10,OA,6,266,10.1145/3569086,2022,Evaluating the Robustness of Click Models to Policy Distributional Shift,0
+10,OA,7,267,10.1145/3757057,2025,Robust Recommender System: A Survey and Future Directions,1
+10,OA,8,268,10.1145/3627159,2024,Robust Collaborative Filtering to Popularity Distribution Shift,0
+10,OA,9,269,10.1162/qss_a_00031,2020,Comparison of bibliographic data sources: Implications for the robustness of university rankings,1
+10,OA,10,270,10.1561/2400000026,2020,Distributionally Robust Learning,0
+10,OA,11,271,10.1145/3770855.3818470,2026,Representation Curriculum Learning for Robust Ranking and Allocation,1
+10,OA,12,272,10.1109/tkde.2025.3581553,2025,Towards Robust Recommendation: A Review and an Adversarial Robustness Evaluation Library,1
+10,OA,13,273,10.48550/arxiv.2509.06147,2025,Sequential Additivity in Distributionally Robust Ranking and Selection,1
+10,OA,14,274,10.1145/3616855.3635848,2024,Debiasing Sequential Recommenders through Distributionally Robust Optimization over System Exposure,0
+10,OA,15,275,10.1145/3556536,2022,Evaluating Recommender Systems: Survey and Framework,1
+10,OA,16,276,10.1109/tnse.2016.2523761,2016,"Sync-Rank: Robust Ranking, Constrained Ranking and Rank Aggregation via Eigenvector and SDP Synchronization",1
+10,OA,17,277,10.48550/arxiv.2104.09425,2022,Robust Learning Meets Generative Models: Can Proxy Distributions Improve Adversarial Robustness?,0
+10,OA,18,278,10.1145/3613455,2024,Distributionally-Informed Recommender System Evaluation,1
+10,OA,19,279,,2014,Robust Statistical Ranking: Theory and Algorithms,1
+10,OA,20,280,10.1145/3485447.3512255,2022,Distributionally-robust Recommendations for Improving Worst-case User Experience,0
+10,CR,1,278,10.1145/3613455,2024,Distributionally-Informed Recommender System Evaluation,1
+10,CR,2,282,10.1145/3383313.3412262,2020,Doubly Robust Estimator for Ranking Metrics with Post-Click Conversions,1
+10,CR,3,283,10.2139/ssrn.6725958,2026,ROBUSTNESS MEASURES IN DISTRIBUTIONALLY ROBUST OPTIMIZATION,0
+10,CR,4,284,10.1145/3640457.3687106,2024,"RobustRecSys @ RecSys2024: Design, Evaluation and Deployment of Robust Recommender Systems",1
+10,CR,5,285,10.52202/079017-0726,2024,Communication-Efficient Federated Group Distributionally Robust Optimization,0
+10,CR,6,286,10.1145/2507157.2507160,2013,Evaluation of recommendations,0
+10,CR,7,287,10.1145/3860532,2026,Robustness Analysis of Pareto-based Joint Evaluation of Fairness and Relevance in Recommender Systems,1
+10,CR,8,288,10.1145/2043932.2043937,2011,Robustness of recommender systems,1
+10,CR,9,289,10.1109/tpami.2026.3703554/mm1,,Stochastic Approximation Approaches to Group Distributionally Robust Optimization and Beyond_supp1-3703554.pdf,0
+10,CR,10,290,10.1145/3523227.3547371,2022,Tutorial on Offline Evaluation for Group Recommender Systems,1
+10,CR,11,291,10.1145/3640457.3688059,2024,Ranking Across Different Content Types: The Robust Beauty of Multinomial Blending,1
+10,CR,12,292,10.1145/3488560.3498521,2022,Towards Unbiased and Robust Causal Ranking for Recommender Systems,1
+10,CR,13,293,10.1016/j.ejor.2025.05.052,2025,Alternative ranking in trust network group decision-making: A distributionally robust optimization method,1
+10,CR,14,294,10.5220/0005753301860196,2016,Distributionally Robust Games with Risk-averse Players,0
+10,CR,15,295,10.1021/acs.iecr.6c00714.s001,,Sustainable ElectricityHydrogenCoal-Chemical Coupled Systems Scheduling: A Structured Distributionally Robust Optimization Approach,0
+10,CR,16,296,10.1109/tsmc.2025.3614831/mm1,,Role Assignment for Agent Evaluation Under Uncertainty: A Distributionally Robust Approach_supp1-3614831.pdf,0
+10,CR,17,297,10.1145/3604915.3610651,2023,"On the Consistency, Discriminative Power and Robustness of Sampled Metrics in Offline Top-N Recommender System Evaluation",1
+10,CR,18,298,10.1007/978-1-4899-7637-6_22,2015,"Group Recommender Systems: Aggregation, Satisfaction and Group Attributes",1
+10,CR,19,299,10.1145/3812836.3814758,2026,Distributionally Robust Federated Optimization Against Distribution Shifts and Adversarial Data Corruption,0
+10,CR,20,300,10.1145/3640457.3691718,2024,Recommender Systems Algorithm Selection for Ranking Prediction on Implicit Feedback Datasets,1
+2,OA,1,301,10.48550/arxiv.2612.40226,2026,Shortcut Learning From Sampled Candidate Lists in Temporal Link Prediction,1
+2,OA,2,302,10.34726/hss.2026.146473,2026,Linked List Prediction for Phrase Spotting in Historical Map Data,0
+2,OA,3,303,10.1038/s41746-025-02290-x,2026,Knowledge-graph embeddings for osteoarthritis candidate prediction,0
+2,OA,4,304,10.48550/arxiv.2106.08261,2021,Physion: Evaluating Physical Prediction from Vision in Humans and Machines,0
+2,OA,5,305,10.48550/arxiv.2611.33240,2026,"Learning the Platform, Not the Learner: Sequencing Shortcuts in the Offline Evaluation of Educational Recommender Systems and LLM Rankers",1
+2,OA,6,306,10.14236/ewic/hci2016.26,2016,A Comparison of Shortcut and Step-by-Step Adaptive Menus for Smartphones,0
+2,OA,7,307,10.1177/0265813515614678,2015,Shortening the trip to school: Examining how children’s active school travel is influenced by shortcuts,0
+2,OA,8,308,10.3389/fbinf.2026.1966469,2026,BioGraphBench-PPI enables audit-first evaluation of negative-sampling contracts and structural baselines in protein interaction networks,1
+2,OA,9,309,10.18653/2026.emnlp-main.467,2026,MedQA-MM: Shortcuts Behind Medical Visual Reasoning,0
+2,OA,10,310,10.48550/arxiv.2209.01824,2022,A Survey on Measuring and Mitigating Reasoning Shortcuts in Machine Reading Comprehension,0
+2,OA,11,311,10.20378/irb-115564,2026,Explainable and Interactive Link Prediction in Knowledge Graphs,1
+2,OA,12,312,10.48550/arxiv.2603.12458,2026,Shattering the Shortcut: A Topology-Regularized Benchmark for Multi-hop Medical Reasoning in LLMs,0
+2,OA,13,313,10.48550/arxiv.2611.12865,2026,Shortcuts and Boundaries: Verifiable RL Misalignment and Contextual Safety Learning,0
+2,OA,14,314,10.1145/3539618.3591700,2023,Incorporating Structured Sentences with Time-enhanced BERT for Fully-inductive Temporal Relation Prediction,0
+2,OA,15,315,10.23849/npafcb6/455-468,2016,Applying the Krogh Principle to Find Shortcuts to Understanding Pacific Salmon Production,0
+2,OA,16,316,10.48550/arxiv.2612.28327,2026,The Gap Between Link Prediction and Network Reconstruction in Financial Market,1
+2,OA,17,317,10.1038/s41598-026-70003-9,2026,Evaluating directed and multiplex network representations for prediction of emerging contamination pathways in food safety surveillance,0
+2,OA,18,318,10.1093/bioinformatics/btag608,2026,Benchmarking the impact of data leakage on the performance of knowledge graph embedding models for biomedical link prediction,1
+2,OA,19,319,10.64898/2026.12.06.771465,2026,Proteome-Scale Protein Interaction Prediction by Vector Retrieval and Confounder-Aware Evaluation,0
+2,OA,20,320,10.48550/arxiv.2608.23058,2026,"LLM-based Agents for Forecasting and Prediction: Methods, Training, Evaluation, and Applications",0
+3,CR,1,61,10.1109/wi-iat59888.2023.00018,2023,Candidate Set Sampling for Evaluating Top-N Recommendation,1
+3,CR,2,62,10.18122/td.2238.boisestate,,Best Practices for Offline Evaluation for Top- N Recommendation,1
+3,CR,3,63,10.1145/3511808.3557816,2022,Best Practices for Top- N Recommendation Evaluation,1
+3,CR,4,324,10.1002/9781118445112.stat02801,2014,Signed Rank Test with Ranked‐Set Sampling,1
+3,CR,5,325,10.20944/preprints202611.1194.v1,2026,Candidate-Set Sampling in Temporal Job Recommendation: Cross-Dataset Evidence on Model-Selection Agreement,1
+3,CR,6,324,10.1002/0471667196.ess5048.pub2,2005,Signed Rank Test with Ranked‐Set Sampling,1
+3,CR,7,327,10.1002/0471667196.ess5048,2004,Signed Rank Test with Ranked‐Set Sampling,1
+3,CR,8,328,10.32614/cran.package.sampbias,2024,sampbias: Evaluating Geographic Sampling Bias in Biological Collections,1
+3,CR,9,329,10.21275/sr24824152543,2024,Evaluating New Estimators in Ranked Set Sampling Using Auxiliary Variable,1
+3,CR,10,330,10.2139/ssrn.4439402,2023,Popularity is Not All Bias: Enhancing Learning-to-Rank Recommendation with Popularity Regularization,1
+3,CR,11,331,10.1002/bimj.4710380713,1996,Pair Rank Set Sampling,1
+3,CR,12,332,10.1101/005983,2014,Avoiding test set bias with rank-based prediction,0
+3,CR,13,333,10.62500/icrtsda.1.1.25,2024,Stratified Dual-Rank Ranked Set Sampling for Estimating Population Mean,1
+3,CR,14,334,10.37099/mtu.dc.etds/459,,SAMPLING BIAS IN EVALUATING THE PROBABILITY OF SEISMICALLY INDUCED SOIL LIQUEFACTION WITH SPT &amp; CPT CASE HISTORIES,1
+3,CR,15,335,10.21203/rs.3.rs-11121183/v1,2026,"When the P Set Exceeds the Q Sample: Rank Deficiency, Eigenvalue Inflation and Purposive Sampling in Q Methodology",1
+3,CR,16,336,10.1137/1.9781611974348.15,2016,Top-N Recommendation with Novel Rank Approximation,1
+3,CR,17,337,10.24072/pci.archaeo.100335,2024,Evaluating Methods for Reducing Sampling Bias in Network Analysis,1
+3,CR,18,338,10.1371/journal.pone.0316641,2025,New adjusted missing value imputation in multiple regression with simple random sampling and rank set sampling methods,1
+3,CR,19,339,10.1145/3109859.3109912,2017,Controlling Popularity Bias in Learning-to-Rank Recommendation,1
+3,CR,20,340,10.1002/bimj.4710380616,1996,Estimation of Ratio Using Rank Set Sampling,1
+5,OA,1,341,10.48550/arxiv.2607.01546,2026,The General Stability of Ranking,1
+5,OA,2,342,10.1145/3183713.3193568,2018,A Nutritional Label for Rankings,1
+5,OA,3,343,10.1145/3802081,2026,Local Stability of Rankings,1
+5,OA,4,344,10.14778/3291264.3291269,2018,On obtaining stable rankings,1
+5,OA,5,345,10.1109/icde65448.2025.00287,2025,Synthesizing Scoring Functions for Rankings Using Symbolic Gradient Descent,1
+5,OA,6,346,10.1016/j.physrep.2017.05.001,2017,Ranking in evolving complex networks,1
+5,OA,7,347,10.1093/bioinformatics/btr300,2011,Classification with correlated features: unreliability of feature ranking and solutions,1
+5,OA,8,348,10.1007/s43545-022-00443-3,2022,An anatomy of the academic ranking of world universities (Shanghai ranking),1
+5,OA,9,349,10.1145/1148170.1148239,2006,On ranking the effectiveness of searches,1
+5,OA,10,350,10.1080/00343404.2017.1347612,2017,Stochastic multi-attribute acceptability analysis (SMAA): an application to the ranking of Italian regions,1
+5,OA,11,351,10.1038/s41551-023-01079-1,2023,Computational optimization of antibody humanness and stability by systematic energy-based ranking,1
+5,OA,12,352,10.1109/access.2022.3159245,2022,Local Explanations of Global Rankings: Insights for Competitive Rankings,1
+5,OA,13,353,10.1145/3331184.3331377,2019,LIRME: Locally Interpretable Ranking Model Explanation,1
+5,OA,14,354,10.1145/3299869.3320244,2019,MithraRanking: A System for Responsible Ranking Design,1
+5,OA,15,355,10.1145/3097983.3098011,2017,Cascade Ranking for Operational E-commerce Search,1
+5,OA,16,356,10.1186/s12874-015-0060-8,2015,Ranking treatments in frequentist network meta-analysis works without resampling methods,1
+5,OA,17,357,10.1155/2013/492421,2013,A Review of Ranking Models in Data Envelopment Analysis,1
+5,OA,18,358,10.1080/00036840601019364,2008,Noncompensatory/nonlinear composite indicators for ranking countries: a defensible setting,1
+5,OA,19,359,10.1007/s10669-020-09784-x,2020,MCDA Index Tool: an interactive software to develop indices and rankings,1
+5,OA,20,360,10.5281/zenodo.25646746,2026,Sensitivity of Lightweight Visual Object Ranking to Feature Weights and Scaling,1
+6,OA,1,361,10.48550/arxiv.2405.01848,2025,RankSHAP: Shapley Value Based Feature Attributions for Learning to Rank,1
+6,OA,2,362,10.1145/3726302.3729971,2025,RankingSHAP - Faithful Listwise Feature Attribution Explanations for Ranking Models,1
+6,OA,3,363,10.15157/jtse.2026.4.3.745-771,2026,Q-Trace: A Noise-Aware Quantum Feature Attribution and Explanation Stability Framework for Hybrid Learning Models,1
+6,OA,4,364,10.3390/fi15030088,2023,Machine Learning for Data Center Optimizations: Feature Selection Using Shapley Additive exPlanation (SHAP),1
+6,OA,5,365,10.52202/068431-2490,2022,WeightedSHAP: Analyzing and Improving Shapley Based Feature Attributions,1
+6,OA,6,366,10.24963/ijcai.2022/778,2022,The Shapley Value in Machine Learning,1
+6,OA,7,367,10.1109/icerect65215.2025.11378102,2025,Stability and Consistency Analysis of SHAP and LIME Explanations Across Machine Learning Models,0
+6,OA,8,368,10.1109/caibda70336.2026.11621378,2026,Enhancing RankingSHAP with Efficient Granger-Causal LOO Attribution,1
+6,OA,9,369,10.1007/s11156-023-01192-x,2023,Bankruptcy prediction using machine learning and Shapley additive explanations,1
+6,OA,10,370,10.22037/ijmtfm.v16.54034,2026,"Explainable Early Disease Risk Prediction and Clinical Decision Support: Correlation-Grouped Shapley Attribution, Conflict-Aware Triage and Two-Dataset Validation",1
+6,OA,11,371,10.1109/access.2021.3119110,2021,"Shapley Values for Feature Selection: The Good, the Bad, and the Axioms",1
+6,OA,12,372,10.48550/arxiv.2602.22882,2026,Fair feature attribution for multi-output prediction: a Shapley-based perspective,1
+6,OA,13,373,10.48550/arxiv.2206.05282,2023,Learning to Estimate Shapley Values with Vision Transformers,1
+6,OA,14,374,10.1007/s41060-026-01221-7,2026,iAdditive: fast and fair Shapley-inspired feature attribution for correlated features,1
+6,OA,15,375,10.1007/978-3-032-41086-3_5,2026,The Explanandum Matters: On the Sensitivity of Shapley Feature Attribution to the Value Function in Classification,1
+6,OA,16,376,10.1145/3461702.3462597,2021,Towards Unifying Feature Attribution and Counterfactual Explanations: Different Means to the Same End,1
+6,OA,17,377,,2005,Feature selection based on the Shapley value,1
+6,OA,18,378,10.1145/3627673.3679846,2024,Correcting Biases of Shapley Value Attributions for Informative Machine Learning Model Explanations,1
+6,OA,19,379,10.1109/access.2021.3124270,2021,Predicting and Interpreting Student Performance Using Ensemble Models and Shapley Additive Explanations,1
+6,OA,20,380,10.1016/j.eswa.2021.115736,2021,Explaining anomalies detected by autoencoders using Shapley Additive Explanations,1
+8,CR,1,381,10.52202/085713-0890,2025,AcuRank: Uncertainty-Aware Adaptive Computation for Listwise Reranking,0
+8,CR,2,382,10.1145/3805712.3809952,2026,"One Pass, Any Order: Position-Invariant Listwise Reranking for LLM-Based Recommendation",1
+8,CR,3,383,10.18653/2026.emnlp-main.1336,2026,Efficient Listwise Reranking with Compressed Document Representations,0
+8,CR,4,384,10.1145/1869652.1869665,2010,Putting things in context,0
+8,CR,5,385,10.1145/3774904.3792243,2026,ONE-PASS: Single Forward Pass Decoding for Listwise Reranking,0
+8,CR,6,386,10.1111/exsy.70521,2026,TRuLLM : Reliability‐Gated and Personality‐Aware LLM Reranking for Evidence‐Aware Trustworthy Recommendation,1
+8,CR,7,387,10.58837/chula.the.2014.984,,LATENT PROBABILISTIC MODEL FOR CONTEXT-AWARE RECOMMENDATION,1
+8,CR,8,388,10.14711/thesis-b1165770,,Ranking oriented approach to context aware recommendation,1
+8,CR,9,389,10.1145/1869652.1869662,2010,Three complementary approaches to context aware movie recommendation,1
+8,CR,10,390,10.1145/1869652.1869664,2010,The context of a recommendation,1
+8,CR,11,391,10.1145/3609334,2023,Discrete Listwise Content-aware Recommendation,1
+8,CR,12,392,10.1609/aaai.v40i41.40811,2026,Compress-then-Rank: Faster and Better Listwise Reranking with Large Language Models via Ranking-Aware Passage Compression,1
+8,CR,13,393,10.1145/3805712.3809723,2026,When Vision Meets Texts in Listwise Reranking,0
+8,CR,14,394,10.1016/j.jocs.2017.09.014,2018,Next point-of-interest recommendation via a category-aware Listwise Bayesian Personalized Ranking,1
+8,CR,15,395,10.1145/3773078.3831801,2026,Position Bias Undermines Preference Consistency in Listwise LLM-Based Reranking,0
+8,CR,16,396,10.1109/smc63593.2026.11789179,2026,VLM-Based Listwise Reranking for UAV-to-Satellite Geo-Localization,0
+8,CR,17,397,10.24963/ijcai.2017/255,2017,Category-aware Next Point-of-Interest Recommendation via Listwise Bayesian Personalized Ranking,1
+8,CR,18,398,10.1145/1869652.1869658,2010,Mining mood-specific movie similarity with matrix factorization for context-aware recommendation,1
+8,CR,19,399,10.1145/1869652.1869653,2010,Adapting neighborhood and matrix factorization models for context aware recommendation,1
+8,CR,20,400,10.18653/2026.emnlp-main.1451,2026,SumRank: Aligning Summarization Models for Long-Document Listwise Reranking,0

@@ -1,0 +1,89 @@
+{
+  "site": "bitcoin-alpha",
+  "lock": "b4dee79661d251ee78e2ce9c18326b6e7f72c007e3a602ed9660431515840ac9",
+  "protocol": "7716b02520c0d729569896bf21e6c381ef98ff9faba7153af0d1fef51f856c6c",
+  "input": "bd782db9d0635a3d9dc1746523ce392bc9710b61703e8510ce5e43508d2d835d",
+  "queries": 2801,
+  "parity_values": 89632,
+  "rounding_and_sign": [
+    [
+      "early",
+      "DR",
+      0,
+      0,
+      0.0,
+      1
+    ],
+    [
+      "early",
+      "DR",
+      1,
+      0,
+      0.0,
+      1
+    ],
+    [
+      "early",
+      "DR",
+      2,
+      0,
+      0.0,
+      1
+    ],
+    [
+      "early",
+      "H_DR",
+      -1,
+      0,
+      0.0,
+      1
+    ],
+    [
+      "late",
+      "DR",
+      0,
+      0,
+      0.0,
+      1
+    ],
+    [
+      "late",
+      "DR",
+      1,
+      0,
+      0.0,
+      1
+    ],
+    [
+      "late",
+      "DR",
+      2,
+      0,
+      0.0,
+      1
+    ],
+    [
+      "late",
+      "H_DR",
+      -1,
+      0,
+      0.0,
+      1
+    ]
+  ],
+  "checks": 82,
+  "output": "ed1d8dded67499c02ac20b4d67f39017c1c3564cbc37d7dda898e0c7c470d28d",
+  "runtime": {
+    "utc": "2026-12-28T15:46:58.678803+00:00",
+    "wall_s": 3.2962509199860506,
+    "peak_kib": 214588,
+    "user_s": 4.050727,
+    "system_s": 1.252225,
+    "python": "3.11.11",
+    "numpy": "1.26.4",
+    "scipy": "1.17.1",
+    "cuda_visible": "",
+    "gpu_devices": 0,
+    "torch_imported": false
+  }
+}

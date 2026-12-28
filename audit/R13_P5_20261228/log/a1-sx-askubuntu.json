@@ -1,0 +1,89 @@
+{
+  "site": "sx-askubuntu",
+  "lock": "4e1181c957e5c6cfbb5d2115262c1e0ca485edc05ef48a9fa0983c0002a9b974",
+  "protocol": "7716b02520c0d729569896bf21e6c381ef98ff9faba7153af0d1fef51f856c6c",
+  "input": "15e2ca244c98647dc09d99724835a4e784a3fa36963e6c777983d3ab4bad5737",
+  "queries": 45284,
+  "parity_values": 1449088,
+  "rounding_and_sign": [
+    [
+      "early",
+      "DR",
+      0,
+      0,
+      0.0,
+      1
+    ],
+    [
+      "early",
+      "DR",
+      1,
+      0,
+      0.0,
+      1
+    ],
+    [
+      "early",
+      "DR",
+      2,
+      0,
+      0.0,
+      1
+    ],
+    [
+      "early",
+      "H_DR",
+      -1,
+      0,
+      0.0,
+      1
+    ],
+    [
+      "late",
+      "DR",
+      0,
+      0,
+      0.0,
+      1
+    ],
+    [
+      "late",
+      "DR",
+      1,
+      0,
+      0.0,
+      1
+    ],
+    [
+      "late",
+      "DR",
+      2,
+      0,
+      0.0,
+      1
+    ],
+    [
+      "late",
+      "H_DR",
+      -1,
+      0,
+      0.0,
+      1
+    ]
+  ],
+  "checks": 155,
+  "output": "c00148d083bbf3004d05f9c22785b2269863bba7adf559a055ced582d2fcd589",
+  "runtime": {
+    "utc": "2026-12-28T15:48:05.154239+00:00",
+    "wall_s": 65.36900170799345,
+    "peak_kib": 2192676,
+    "user_s": 63.930026,
+    "system_s": 8.259806,
+    "python": "3.11.11",
+    "numpy": "1.26.4",
+    "scipy": "1.17.1",
+    "cuda_visible": "",
+    "gpu_devices": 0,
+    "torch_imported": false
+  }
+}
