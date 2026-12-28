@@ -1,0 +1,21 @@
+{
+  "registration": "7c1321060cf587c612f77e3959c6f33370b66445",
+  "github_utc": "2026-12-28T15:16:38Z",
+  "blob": "b1ea0d46386ad7d1d453eb90723c6962fe7b9775",
+  "client_before_server_client_after_unix_ms": [
+    [
+      1798471088522,
+      1798470518081,
+      1798471088865
+    ],
+    [
+      1798471441183,
+      1798470870873,
+      1798471441658
+    ]
+  ],
+  "server_manifest_entries": 178,
+  "server_manifest_sha256": "9cdeb6a8be82a1019fd5bed4cffac798d525ae53ca62e47e06a741e0274740ac",
+  "preflight_before_formal_testing": "log/preconfirm.time",
+  "registration_verified_before_server_launch": true
+}

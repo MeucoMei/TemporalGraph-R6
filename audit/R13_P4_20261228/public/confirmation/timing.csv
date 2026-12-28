@@ -1,0 +1,9 @@
+dataset,stage,pool,batches,median_seconds,max_seconds,prior_receipt_in_batch,n,total,GV
+email-dnc,early,ordinary,28,11619.0,61876.0,0,190,353,0.009968639630534732
+email-dnc,early,ordinary,28,11619.0,61876.0,1,163,353,0.07206873869255079
+email-dnc,early,difficult,28,11619.0,61876.0,0,190,353,0.008636474128792296
+email-dnc,early,difficult,28,11619.0,61876.0,1,163,353,0.04640773282832457
+email-dnc,late,ordinary,28,11619.0,61876.0,0,190,353,-0.010753711106312056
+email-dnc,late,ordinary,28,11619.0,61876.0,1,163,353,0.07422280080351384
+email-dnc,late,difficult,28,11619.0,61876.0,0,190,353,-0.011025678712216429
+email-dnc,late,difficult,28,11619.0,61876.0,1,163,353,0.0536135504619879

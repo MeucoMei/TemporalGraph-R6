@@ -1,0 +1,214 @@
+{
+  "status": "FIT_AND_VALIDATION_COMPLETE",
+  "identity": {
+    "dataset": "email-dnc",
+    "seed": 0,
+    "config": {
+      "batch": 200,
+      "neighbors": 10,
+      "layers": 1,
+      "heads": 2,
+      "dropout": 0.1,
+      "epochs": 50,
+      "patience": 5,
+      "lr": 0.0001,
+      "training_negatives": 8,
+      "loss": "mean_positive_BCE_plus_mean_negative_BCE"
+    },
+    "protocol": "31e169dd424f90a7e38c81a1a16da54694518760a7d7b59324cb4b280785f744",
+    "device": "cpu",
+    "torch": "2.6.0+cu124",
+    "input": "5c7b97138214ffde738fce62311c8c9ccbd61eedca2dcf9937ef05e303e68d11",
+    "engine": "0d253ded4a4c2646b177535c33b4371b1768c1428313f720424c77dc09910665",
+    "pilot": false,
+    "method": "fixed_50pct"
+  },
+  "epochs": [
+    {
+      "epoch": 0,
+      "train_s": 28.893401094013825,
+      "sampler_s": 5.41560992813902,
+      "validation_s": 2.8672614879906178,
+      "positive_count": 26198,
+      "selection_mrr": [
+        0.358131468296051,
+        0.236404150724411
+      ],
+      "peak_bytes": null,
+      "loss_negative_slots": 209576,
+      "zero_risk_positives": 1,
+      "positions_repeated_in_small_pool": 32,
+      "history_selected": 0,
+      "same_timestamp_exclusions": 0,
+      "history_fallback": 0,
+      "destination_proposals": 3328759
+    },
+    {
+      "epoch": 1,
+      "train_s": 29.131615484016947,
+      "sampler_s": 5.368283594958484,
+      "validation_s": 2.6321469040121883,
+      "positive_count": 26198,
+      "selection_mrr": [
+        0.3783518671989441,
+        0.2526589035987854
+      ],
+      "peak_bytes": null,
+      "loss_negative_slots": 209576,
+      "zero_risk_positives": 1,
+      "positions_repeated_in_small_pool": 32,
+      "history_selected": 0,
+      "same_timestamp_exclusions": 0,
+      "history_fallback": 0,
+      "destination_proposals": 3328759
+    },
+    {
+      "epoch": 2,
+      "train_s": 28.576234415988438,
+      "sampler_s": 5.337998004688416,
+      "validation_s": 2.615182241948787,
+      "positive_count": 26198,
+      "selection_mrr": [
+        0.38014307618141174,
+        0.2612486481666565
+      ],
+      "peak_bytes": null,
+      "loss_negative_slots": 209576,
+      "zero_risk_positives": 1,
+      "positions_repeated_in_small_pool": 32,
+      "history_selected": 0,
+      "same_timestamp_exclusions": 0,
+      "history_fallback": 0,
+      "destination_proposals": 3328759
+    },
+    {
+      "epoch": 3,
+      "train_s": 28.11306970001897,
+      "sampler_s": 5.356964597536717,
+      "validation_s": 2.5200189010356553,
+      "positive_count": 26198,
+      "selection_mrr": [
+        0.38386818766593933,
+        0.27177008986473083
+      ],
+      "peak_bytes": null,
+      "loss_negative_slots": 209576,
+      "zero_risk_positives": 1,
+      "positions_repeated_in_small_pool": 32,
+      "history_selected": 0,
+      "same_timestamp_exclusions": 0,
+      "history_fallback": 0,
+      "destination_proposals": 3328759
+    },
+    {
+      "epoch": 4,
+      "train_s": 28.300931207020767,
+      "sampler_s": 5.2564619717304595,
+      "validation_s": 2.5824876629631035,
+      "positive_count": 26198,
+      "selection_mrr": [
+        0.3588905930519104,
+        0.2532591223716736
+      ],
+      "peak_bytes": null,
+      "loss_negative_slots": 209576,
+      "zero_risk_positives": 1,
+      "positions_repeated_in_small_pool": 32,
+      "history_selected": 0,
+      "same_timestamp_exclusions": 0,
+      "history_fallback": 0,
+      "destination_proposals": 3328759
+    },
+    {
+      "epoch": 5,
+      "train_s": 28.59292051999364,
+      "sampler_s": 5.285455608100165,
+      "validation_s": 2.5584723629872315,
+      "positive_count": 26198,
+      "selection_mrr": [
+        0.3746163249015808,
+        0.2435799539089203
+      ],
+      "peak_bytes": null,
+      "loss_negative_slots": 209576,
+      "zero_risk_positives": 1,
+      "positions_repeated_in_small_pool": 32,
+      "history_selected": 0,
+      "same_timestamp_exclusions": 0,
+      "history_fallback": 0,
+      "destination_proposals": 3328759
+    },
+    {
+      "epoch": 6,
+      "train_s": 26.477074066991918,
+      "sampler_s": 5.203335366328247,
+      "validation_s": 2.394581261964049,
+      "positive_count": 26198,
+      "selection_mrr": [
+        0.3886381983757019,
+        0.24706773459911346
+      ],
+      "peak_bytes": null,
+      "loss_negative_slots": 209576,
+      "zero_risk_positives": 1,
+      "positions_repeated_in_small_pool": 32,
+      "history_selected": 0,
+      "same_timestamp_exclusions": 0,
+      "history_fallback": 0,
+      "destination_proposals": 3328759
+    },
+    {
+      "epoch": 7,
+      "train_s": 26.42124448501272,
+      "sampler_s": 5.243755691160914,
+      "validation_s": 2.6544327400042675,
+      "positive_count": 26198,
+      "selection_mrr": [
+        0.36608991026878357,
+        0.2391442358493805
+      ],
+      "peak_bytes": null,
+      "loss_negative_slots": 209576,
+      "zero_risk_positives": 1,
+      "positions_repeated_in_small_pool": 32,
+      "history_selected": 0,
+      "same_timestamp_exclusions": 0,
+      "history_fallback": 0,
+      "destination_proposals": 3328759
+    },
+    {
+      "epoch": 8,
+      "train_s": 27.274677699024323,
+      "sampler_s": 5.442249253217597,
+      "validation_s": 2.4473445369512774,
+      "positive_count": 26198,
+      "selection_mrr": [
+        0.3837001621723175,
+        0.2588460147380829
+      ],
+      "peak_bytes": null,
+      "loss_negative_slots": 209576,
+      "zero_risk_positives": 1,
+      "positions_repeated_in_small_pool": 32,
+      "history_selected": 0,
+      "same_timestamp_exclusions": 0,
+      "history_fallback": 0,
+      "destination_proposals": 3328759
+    }
+  ],
+  "best_epoch": 3,
+  "selection_mrr": [
+    0.38386818766593933,
+    0.27177008986473083
+  ],
+  "diagnosis_mrr": [
+    0.4312099814414978,
+    0.3146597743034363
+  ],
+  "diagnosis_auc": [
+    0.8841072916984558,
+    0.8172022700309753
+  ],
+  "checkpoint_sha256": "8b8a0c9406bf95f83e25b4ac182e9d3c2daefacbbbf3ce8e31fd72c2085b610f",
+  "validation_rank_sha256": "2a1bbc8594abc350b84c95f254a5e1e5a45b645b0570f0b3afe1dcd5a75b94ae"
+}

@@ -1,0 +1,49 @@
+{
+  "status": "PASS",
+  "info": {
+    "dataset": "email-dnc",
+    "seed": 0,
+    "config": {
+      "batch": 200,
+      "neighbors": 10,
+      "layers": 1,
+      "heads": 2,
+      "dropout": 0.1,
+      "epochs": 50,
+      "patience": 5,
+      "lr": 0.0001,
+      "training_negatives": 8,
+      "loss": "mean_positive_BCE_plus_mean_negative_BCE"
+    },
+    "protocol": "31e169dd424f90a7e38c81a1a16da54694518760a7d7b59324cb4b280785f744",
+    "device": "cpu",
+    "torch": "2.6.0+cu124",
+    "input": "5c7b97138214ffde738fce62311c8c9ccbd61eedca2dcf9937ef05e303e68d11",
+    "engine": "0d253ded4a4c2646b177535c33b4371b1768c1428313f720424c77dc09910665",
+    "pilot": false,
+    "method": "fixed_50pct"
+  },
+  "epochs": 9,
+  "calibrated_epochs": 9,
+  "best_epoch": 3,
+  "fit": "3f756c81fcc5f2b4cf4ef3b347e32495bbb1def93ab44d8c96de9628e8542bb9",
+  "checkpoint": "8b8a0c9406bf95f83e25b4ac182e9d3c2daefacbbbf3ce8e31fd72c2085b610f",
+  "ranks": "2a1bbc8594abc350b84c95f254a5e1e5a45b645b0570f0b3afe1dcd5a75b94ae",
+  "logits": "791eda6a664b7c99575820d36757a5381e2a8a3e5795a92e6ea03e383bdbe382",
+  "validation_exact": true,
+  "validation_seconds": 2.4844691670150496,
+  "runtime": {
+    "utc": "2026-12-28T15:12:56.448290+00:00",
+    "wall_s": 282.6639063580078,
+    "peak_kib": 1578712,
+    "user_s": 903.90664,
+    "system_s": 10.193684,
+    "python": "3.11.11",
+    "numpy": "1.26.4",
+    "scipy": "1.17.1",
+    "cuda_visible": "",
+    "gpu_devices": 0,
+    "torch_imported": true
+  },
+  "test_mounted": false
+}

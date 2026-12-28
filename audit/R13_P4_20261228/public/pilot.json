@@ -1,0 +1,56 @@
+{
+  "status": "PASS",
+  "info": {
+    "dataset": "email-dnc",
+    "seed": 0,
+    "config": {
+      "batch": 200,
+      "neighbors": 10,
+      "layers": 1,
+      "heads": 2,
+      "dropout": 0.1,
+      "epochs": 50,
+      "patience": 5,
+      "lr": 0.0001,
+      "training_negatives": 8,
+      "loss": "mean_positive_BCE_plus_mean_negative_BCE"
+    },
+    "protocol": "31e169dd424f90a7e38c81a1a16da54694518760a7d7b59324cb4b280785f744",
+    "device": "cpu",
+    "torch": "2.6.0+cu124",
+    "input": "5c7b97138214ffde738fce62311c8c9ccbd61eedca2dcf9937ef05e303e68d11",
+    "engine": "0d253ded4a4c2646b177535c33b4371b1768c1428313f720424c77dc09910665",
+    "pilot": true,
+    "method": "fixed_50pct"
+  },
+  "pilot": {
+    "status": "PILOT_ONLY",
+    "batches": 20,
+    "positives": 4031,
+    "seconds": 4.728132294956595,
+    "sampler_seconds": 0.7943479120731354,
+    "peak_bytes": null,
+    "loss_negative_slots": 32240,
+    "zero_risk_positives": 1,
+    "positions_repeated_in_small_pool": 32,
+    "history_selected": 0,
+    "same_timestamp_exclusions": 0,
+    "history_fallback": 0,
+    "destination_proposals": 491383
+  },
+  "calibrated_epochs": 1,
+  "runtime": {
+    "utc": "2026-12-28T15:08:12.013510+00:00",
+    "wall_s": 7.182565323018935,
+    "peak_kib": 906380,
+    "user_s": 18.492052,
+    "system_s": 1.047458,
+    "python": "3.11.11",
+    "numpy": "1.26.4",
+    "scipy": "1.17.1",
+    "cuda_visible": "",
+    "gpu_devices": 0,
+    "torch_imported": true
+  },
+  "test_mounted": false
+}

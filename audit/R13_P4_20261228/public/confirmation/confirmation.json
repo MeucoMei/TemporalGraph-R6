@@ -1,0 +1,93 @@
+{
+  "status": "COMPLETE",
+  "protocol": "31e169dd424f90a7e38c81a1a16da54694518760a7d7b59324cb4b280785f744",
+  "validation_lock": "fde001098cf1b45cfc3e5a40171bc86418d965e32c98ef5942f9a917ab389040",
+  "original_audit": "531804045a6c0746d51d3f2e9b1bee023403fc1d8d3aa11200c174ee693ccbce",
+  "paired": "b3de25dfbe1a1a2ee838f85bd5befdf2194e739e5057765397adea7295543773",
+  "parity_values": 11296,
+  "all_original_intervals_checked": 12,
+  "reverse_hits_exact": true,
+  "decision": {
+    "early_ordinary": {
+      "role": "sensitivity",
+      "counts": {
+        "all": 353,
+        "b0": 228,
+        "b1": 125,
+        "00": 142,
+        "01": 86,
+        "10": 83,
+        "11": 42
+      },
+      "critical": 3.0699263276504207,
+      "supported": 3,
+      "status": "NOT_CONFIRMED"
+    },
+    "early_difficult": {
+      "role": "primary",
+      "counts": {
+        "all": 353,
+        "b0": 228,
+        "b1": 125,
+        "00": 117,
+        "01": 111,
+        "10": 56,
+        "11": 69
+      },
+      "critical": 2.9498250909176735,
+      "supported": 3,
+      "status": "NOT_CONFIRMED"
+    },
+    "late_ordinary": {
+      "role": "sensitivity",
+      "counts": {
+        "all": 353,
+        "b0": 228,
+        "b1": 125,
+        "00": 142,
+        "01": 86,
+        "10": 83,
+        "11": 42
+      },
+      "critical": 3.029098219168816,
+      "supported": 3,
+      "status": "NOT_CONFIRMED"
+    },
+    "late_difficult": {
+      "role": "sensitivity",
+      "counts": {
+        "all": 353,
+        "b0": 228,
+        "b1": 125,
+        "00": 117,
+        "01": 111,
+        "10": 56,
+        "11": 69
+      },
+      "critical": 2.8532308980011183,
+      "supported": 3,
+      "status": "NOT_CONFIRMED"
+    }
+  },
+  "runtime": {
+    "utc": "2026-12-28T15:14:00.821476+00:00",
+    "wall_s": 0.5064875729731284,
+    "peak_kib": 84332,
+    "user_s": 1.262797,
+    "system_s": 0.300189,
+    "python": "3.11.11",
+    "numpy": "1.26.4",
+    "scipy": "1.17.1",
+    "cuda_visible": "",
+    "gpu_devices": 0,
+    "torch_imported": false
+  },
+  "outputs": {
+    "ties.csv": "2814fb84c3abdaac158b127f112c6d5593832e732a501d05ba4b5c60c1bd9aca",
+    "cells.csv": "fd2d9807202b538f293740045df8408ee4677afbe9e36f38c21fcae8091a02f2",
+    "timing.csv": "cd8b03e839a73716433afe0c8ceb4c0b183c3e46af922309a4861e09fed2b024",
+    "conditional.csv": "63098675415eab109b65d79f898d5cf38fa4fa924b02f5a7b0c4120339b70208",
+    "directions.csv": "62d90c4a2709b500470ce07caa53fc4e3a9682a5fe94ee023cfbc897e1a8c781",
+    "omissions.csv": "857ba07f21556da259e8264947b4b6735200cc13f1bc4632e0d18ec12e46b60e"
+  }
+}
