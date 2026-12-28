@@ -1,0 +1,74 @@
+[
+  {
+    "dataset": "sx-askubuntu",
+    "seed": 0,
+    "epochs": 7,
+    "best_epoch": 1,
+    "train_seconds": 10964.353491017595,
+    "sampler_seconds": 2580.819812200032,
+    "epoch_validation_seconds": 4535.988727902062,
+    "validation_export_seconds": 636.4943720474839,
+    "test_replay_seconds": 801.7238703258336,
+    "peak_training_allocated_bytes": 5242061312
+  },
+  {
+    "dataset": "sx-askubuntu",
+    "seed": 1,
+    "epochs": 12,
+    "best_epoch": 6,
+    "train_seconds": 19408.132990160957,
+    "sampler_seconds": 4514.229299416766,
+    "epoch_validation_seconds": 7959.512162031606,
+    "validation_export_seconds": 643.9992291023955,
+    "test_replay_seconds": 843.6573176821694,
+    "peak_training_allocated_bytes": 5242061312
+  },
+  {
+    "dataset": "sx-askubuntu",
+    "seed": 2,
+    "epochs": 11,
+    "best_epoch": 5,
+    "train_seconds": 17551.53595619835,
+    "sampler_seconds": 4143.450089058839,
+    "epoch_validation_seconds": 7218.943832114339,
+    "validation_export_seconds": 647.1297787744552,
+    "test_replay_seconds": 785.9752318095416,
+    "peak_training_allocated_bytes": 5242061312
+  },
+  {
+    "dataset": "sx-superuser",
+    "seed": 0,
+    "epochs": 9,
+    "best_epoch": 3,
+    "train_seconds": 22520.136941033415,
+    "sampler_seconds": 5527.120746837929,
+    "epoch_validation_seconds": 10141.512974492274,
+    "validation_export_seconds": 1109.70026975777,
+    "test_replay_seconds": 1470.824020396918,
+    "peak_training_allocated_bytes": 6996136960
+  },
+  {
+    "dataset": "sx-superuser",
+    "seed": 1,
+    "epochs": 14,
+    "best_epoch": 8,
+    "train_seconds": 37506.10791625269,
+    "sampler_seconds": 8872.589055524208,
+    "epoch_validation_seconds": 16869.225230447948,
+    "validation_export_seconds": 1197.0642681028694,
+    "test_replay_seconds": 1581.706817543134,
+    "peak_training_allocated_bytes": 6996136960
+  },
+  {
+    "dataset": "sx-superuser",
+    "seed": 2,
+    "epochs": 24,
+    "best_epoch": 18,
+    "train_seconds": 62046.25220955722,
+    "sampler_seconds": 14913.739932049066,
+    "epoch_validation_seconds": 28208.252158213407,
+    "validation_export_seconds": 1286.2785177081823,
+    "test_replay_seconds": 1470.2708967309445,
+    "peak_training_allocated_bytes": 6996136960
+  }
+]

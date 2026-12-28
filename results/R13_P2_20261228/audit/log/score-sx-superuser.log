@@ -1,0 +1,5 @@
+2026-12-28T11:13:07.907897+00:00 TEST_INPUTS_PASS sx-superuser 77512 0
+2026-12-28T11:13:40.329024+00:00 FEATURES sx-superuser 35.990994281019084
+2026-12-28T11:13:50.670609+00:00 DIAGNOSTIC sx-superuser 46.33259809605079
+2026-12-28T11:14:03.245841+00:00 OLD_RECIPROCALS_EXACT sx-superuser
+2026-12-28T11:14:26.689012+00:00 SCORE_PASS sx-superuser {'utc': '2026-12-28T11:14:26.688933+00:00', 'wall_s': 82.35093885904644, 'peak_kib': 3188108, 'user_s': 76.021676, 'system_s': 14.434896, 'python': '3.11.11', 'numpy': '1.26.4', 'scipy': '1.17.1', 'cuda_visible': '', 'gpu_devices': 0, 'torch_imported': False}

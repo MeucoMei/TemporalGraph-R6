@@ -1,0 +1,45 @@
+{
+  "protocol": "8f661802dc0d8ed0c657978951d78fa406319478e6942f87ce9c36bc6de77413",
+  "lock": "4b7c8e9906f2f1f0432ec864d501bd38baa28e6bce6a375118a514ec59d6bd08",
+  "legacy": {
+    "rows": 32,
+    "max_error": 0.0,
+    "cluster_files_sha256": {
+      "R10": "bd6ac972b59214124e255d24343b9b3856f09633e38cb33a6a7cfb86bd80900f",
+      "R13C": "88a5569f6a1a4ce415c462a3f57fa0a2a985f12bc5ca4ab8781da7a647c24ff9"
+    }
+  },
+  "p2": {
+    "registered": 24,
+    "met": 23,
+    "strata": 244,
+    "sensitivity": 132,
+    "leave_block": 144,
+    "cluster_sha256": "3c069eae8a2b4463fee8c8db0d93f227d6312c60943957953168f1f02f47d64c"
+  },
+  "runtime": {
+    "utc": "2026-12-28T11:16:06.878090+00:00",
+    "wall_s": 77.87129974603886,
+    "peak_kib": 355140,
+    "user_s": 82.782959,
+    "system_s": 8.572475,
+    "python": "3.11.11",
+    "numpy": "1.26.4",
+    "scipy": "1.17.1",
+    "cuda_visible": "",
+    "gpu_devices": 0,
+    "torch_imported": false
+  },
+  "independent_confirmation": false,
+  "original_R13": "BLOCKED",
+  "original_R9D2": "NOT_SUPPORTED",
+  "files": {
+    "legacy.json": "36a5bc9f74e1076641fc652d82229f2a5233e0b1f038d1cfe607853f72199df2",
+    "legacy.csv": "800c8b19d8349775a77d8cbec424bd620ecf509d747b5a938889c5518056adf5",
+    "screen.csv": "5fe84e0273edd9172fd56e799e491b1197b164b6bd6171e6c5aa7b9b15af9e3c",
+    "sensitivity.csv": "333c47b6be6167150e2f133c000aa4c73da0fe1087a9f3d86ade350ecc662058",
+    "strata.csv": "d9daee841d4bf38ba8c16384900f6776c86e78ffb2744c4a3796ea998de7e0a7",
+    "leave_block.csv": "2bf5833908a89bb4b2f6607a42d01e598fd5cca8951420fb3931c085cd313d62",
+    "screen.json": "a2dda44501f2fc59799f3bde0128326fdeb7a6285a7a1ae19b00ffcb8e209ddf"
+  }
+}

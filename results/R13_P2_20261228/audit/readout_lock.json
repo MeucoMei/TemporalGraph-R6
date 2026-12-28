@@ -1,0 +1,17 @@
+{
+  "status": "P2_READOUT_LOCKED",
+  "registered_protocol": "8f661802dc0d8ed0c657978951d78fa406319478e6942f87ce9c36bc6de77413",
+  "preflight": "eefb3e6b34fc66e4d4a60acdf2dff508846e2e48cb60f7dad0aa49647a4dac7b",
+  "original_release": "84072c9c32b677761c0b2fb19ee7e26845ca03b4296555cfabe1640b1e551d25",
+  "fits": 48,
+  "entries": {
+    "sx-askubuntu": "dd2e2fcf40837362d7cff3482e68e424f1244459573859441308ed5d967f3ec6",
+    "sx-superuser": "07265ff119320b94ba54c85da1700abe675b9ba075e095afb46300a79be8359b"
+  },
+  "selection_uses_test": false,
+  "post_hoc": true,
+  "test_mounted": false,
+  "utc": "2026-12-28T11:12:15.792335+00:00",
+  "core": "c4a9d8b1dfd00d34802252e52708e9e10304eb128fe1264e8ec0740c17dffd41",
+  "fit": "adf640574cb52f4cabf2f7c3b966d1ddcfed0178d18883e000d12cea00d4061f"
+}

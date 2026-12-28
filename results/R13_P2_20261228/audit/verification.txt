@@ -1,0 +1,3 @@
+All 48 fits, two hashes of fit receipts, lock, restored ranks, batch sums and release linkage passed.
+New family arithmetic and Holm verified 23 / 24
+Checked 132 sensitivity rows, 244 strata including empty groups, 144 block omissions and 108 mean rows.

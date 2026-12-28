@@ -1,0 +1,8 @@
+R10 20 resampling comparisons match. Original record linkage still requires query-level checks.
+2026-12-28T11:15:01.885878+00:00 ORIGINAL_AND_CLUSTER_REPLAY_VERIFIED R10 0.0
+R13C 12 resampling comparisons match. Original record linkage still requires query-level checks.
+2026-12-28T11:15:25.843347+00:00 ORIGINAL_AND_CLUSTER_REPLAY_VERIFIED R13C 0.0
+2026-12-28T11:15:25.858738+00:00 LEGACY_REPLAY_OK
+2026-12-28T11:15:25.858781+00:00 SENSITIVITY sx-askubuntu
+2026-12-28T11:15:41.035217+00:00 SENSITIVITY sx-superuser
+2026-12-28T11:16:06.879142+00:00 COMPLETE 23 {'utc': '2026-12-28T11:16:06.879051+00:00', 'wall_s': 77.87224103399785, 'peak_kib': 355140, 'user_s': 82.782959, 'system_s': 8.573452, 'python': '3.11.11', 'numpy': '1.26.4', 'scipy': '1.17.1', 'cuda_visible': '', 'gpu_devices': 0, 'torch_imported': False}

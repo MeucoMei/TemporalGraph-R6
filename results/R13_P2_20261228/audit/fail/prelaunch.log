@@ -1,0 +1,15 @@
+sha256sum: ref/bindings.json: No such file or directory
+ref/bindings.json: FAILED open or read
+sha256sum: ref/contrasts.csv: No such file or directory
+ref/contrasts.csv: FAILED open or read
+sha256sum: ref/costs.json: No such file or directory
+ref/costs.json: FAILED open or read
+sha256sum: ref/fit_costs.csv: No such file or directory
+ref/fit_costs.csv: FAILED open or read
+sha256sum: ref/paired.csv: No such file or directory
+ref/paired.csv: FAILED open or read
+sha256sum: ref/r10.csv: No such file or directory
+ref/r10.csv: FAILED open or read
+sha256sum: ref/r13.csv: No such file or directory
+ref/r13.csv: FAILED open or read
+sha256sum: WARNING: 7 listed files could not be read

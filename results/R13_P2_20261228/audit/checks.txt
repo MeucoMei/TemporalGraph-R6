@@ -1,0 +1,14 @@
+Execution records ordered, internal registration and script digests checked.
+Independent second implementation. All 56 comparisons x 2000 draws verified, max error 1.7430501486614958e-14
+sx-askubuntu early queries 23445 fits 8 summed seconds 47.02771420602221
+sx-superuser early queries 39672 fits 8 summed seconds 81.0271118489909
+sx-askubuntu late queries 23445 fits 16 summed seconds 76.42110795609187
+sx-superuser late queries 39673 fits 16 summed seconds 134.0018256190233
+dev 256.0 elapsed seconds to log precision
+score 83.0 elapsed seconds to log precision
+stats 79.0 elapsed seconds to log precision
+tails 17.0 elapsed seconds to log precision
+dev start to tails done (including overhead, partial failure and gaps) 505.0
+Server transfer, 77/77 non-private files matched.
+Leave-one-seed checks and both candidate pools across 5 count bins passed.
+PASS

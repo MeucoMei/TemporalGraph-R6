@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/work/stats.py", line 153, in <module>
+    legacy=replay(data)
+           ^^^^^^^^^^^^
+  File "/work/stats.py", line 28, in replay
+    f13,=loadfn(fn,['bootstrap'])
+         ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/core.py", line 37, in loadfn
+    tree=ast.parse(f.read_text())
+                   ^^^^^^^^^^^
+AttributeError: 'str' object has no attribute 'read_text'

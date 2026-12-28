@@ -1,0 +1,108 @@
+{
+  "dataset": "sx-askubuntu",
+  "protocol": "8f661802dc0d8ed0c657978951d78fa406319478e6942f87ce9c36bc6de77413",
+  "lock": "4b7c8e9906f2f1f0432ec864d501bd38baa28e6bce6a375118a514ec59d6bd08",
+  "tgn_inference": false,
+  "old_max_errors": {
+    "A": 0,
+    "Recency": 0,
+    "H_B": 0,
+    "H_D": 0,
+    "B": 0,
+    "D": 0
+  },
+  "published_max_error": 0,
+  "verified_files": 104,
+  "scores_hash": "2fd213f0273dbf34dda317c9b660c92ac74e37894d1bccd99d60f572f08057cc",
+  "metrics": "be59c4e55b2d7d935783b620dccb50631249a087951af60a9fb22b71c83be918",
+  "matching": "dc18e21a3d3a43d5c0dba659cbc1869a3210d6bf7f7b82d35204b07ba4741140",
+  "batches": "99525b3869c4e4c057d78913a0fccf111e7b96429ca5ac303336778084a22296",
+  "diagnostics": {
+    "queries": 45284,
+    "test_events": 108999,
+    "test_start_s": 206152835,
+    "test_duration_inclusive_s": 19681608,
+    "source_clusters": 8717,
+    "recipient_clusters": 18162,
+    "batches": 545,
+    "quantiles": [
+      0,
+      0.25,
+      0.5,
+      0.75,
+      0.9,
+      0.95,
+      0.99,
+      1.0
+    ],
+    "batch_sizes": [
+      196.0,
+      200.0,
+      200.0,
+      200.0,
+      200.0,
+      200.0,
+      200.0,
+      201.0
+    ],
+    "batch_seconds": [
+      16650.0,
+      27796.0,
+      34006.0,
+      44167.0,
+      50072.8,
+      52954.0,
+      59309.52,
+      64700.0
+    ],
+    "query_lag_seconds": [
+      0.0,
+      7912.0,
+      16360.5,
+      26112.25,
+      36588.40000000001,
+      42069.7,
+      50001.17,
+      64700.0
+    ],
+    "prior_reverse_queries": 4522,
+    "simultaneous_multiqueries": 0,
+    "positive_added": 15716,
+    "negative_added": [
+      2396,
+      3207
+    ],
+    "negative_slots_per_pool": 4528400,
+    "negative_reverse": [
+      1406,
+      1678
+    ],
+    "below_512": 0,
+    "available_quantiles": [
+      101626.0,
+      109587.75,
+      114304.5,
+      118817.25,
+      121538.40000000001,
+      122659.85,
+      123798.0,
+      124181.0
+    ],
+    "n_all_warm_first": 45284,
+    "query_legality": "verified"
+  },
+  "runtime": {
+    "utc": "2026-12-28T11:13:48.474359+00:00",
+    "wall_s": 44.113419940986205,
+    "peak_kib": 1896612,
+    "user_s": 40.99407,
+    "system_s": 9.95056,
+    "python": "3.11.11",
+    "numpy": "1.26.4",
+    "scipy": "1.17.1",
+    "cuda_visible": "",
+    "gpu_devices": 0,
+    "torch_imported": false
+  },
+  "status": "PASS"
+}

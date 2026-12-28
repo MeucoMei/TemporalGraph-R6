@@ -1,0 +1,12 @@
+public/readout_lock.json: OK
+cluster_replay.py: OK
+core.py: OK
+fit.py: OK
+common.sh: OK
+dev.sh: OK
+protocol.md: OK
+ref.sha256: OK
+score.py: OK
+score.sh: OK
+stats.py: OK
+stats.sh: OK

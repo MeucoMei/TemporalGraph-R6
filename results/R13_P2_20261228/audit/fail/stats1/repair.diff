@@ -1,0 +1,19 @@
+--- ../fail/stats1/stats.py	2026-12-28 19:10:47.121177150 +0800
++++ stats.py	2026-12-28 19:14:46.928422115 +0800
+@@ -25,7 +25,7 @@
+     req(sha(W/'cluster_replay.py')=='e82a45ca5b062699b8cb9345b0b6fdd14eed19bd5ee3391ff4dc2a2ed4b990b9','P01 independent checker')
+     verify=[]
+     fn=pin('/compare.py','b032228609bf9db6fe9fa1a949390287f11e5cfe90e9e1501988f277656c486b')
+-    f13,=loadfn(fn,['bootstrap'])
++    f13,=loadfn(P(fn),['bootstrap'])
+     f10,=loadfn(S/'source/analyze.py',['bootstrap'])
+     for family,filename,num in [('R10','contrasts.csv',20),('R13C','paired.csv',12)]:
+         rr=rows(W/'ref'/filename);summ={};result=[]
+@@ -42,6 +42,7 @@
+             else:
+                 t=f13(e,src)
+                 sc,cc,pv,G=[t[k] for k in ('source_ci','cross_ci','p_source','clusters')]
++                sc,cc=np.asarray(sc),np.asarray(cc)
+             z=dict(family=family,dataset=ds,pair=a+'-'+b,pool=r['pool'],theta=float(e.mean()),raw_mrr_diff=float((x-y).mean()),seed_effects=e.mean(1).tolist(),source_ci=sc.tolist(),cross_ci=cc.tolist(),p_source=float(pv),n_clusters=G)
+             result.append(z)
+         holm(result)

@@ -1,0 +1,5 @@
+2026-12-28T11:13:06.645914+00:00 TEST_INPUTS_PASS sx-askubuntu 45284 0
+2026-12-28T11:13:21.987695+00:00 FEATURES sx-askubuntu 17.626706818002276
+2026-12-28T11:13:27.092528+00:00 DIAGNOSTIC sx-askubuntu 22.731551425997168
+2026-12-28T11:13:34.549263+00:00 OLD_RECIPROCALS_EXACT sx-askubuntu
+2026-12-28T11:13:48.475078+00:00 SCORE_PASS sx-askubuntu {'utc': '2026-12-28T11:13:48.475000+00:00', 'wall_s': 44.11404600396054, 'peak_kib': 1896612, 'user_s': 40.994717, 'system_s': 9.95056, 'python': '3.11.11', 'numpy': '1.26.4', 'scipy': '1.17.1', 'cuda_visible': '', 'gpu_devices': 0, 'torch_imported': False}
