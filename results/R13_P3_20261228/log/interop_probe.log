@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+RuntimeError: Error: cannot set number of interop threads after parallel work has started or set_num_interop_threads called
+32
+1

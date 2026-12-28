@@ -1,0 +1,7 @@
+Server public files: 137/137 SHA-256 verified at hand-off.
+old lock, 32 fits, metrics, strata, omissions, decisions and Holm verified 15 / 16
+new lock, 32 fits, metrics, strata, omissions, decisions and Holm verified 5 / 8
+external seed 0 epochs 13 best zero-based 7 full validation exact
+external seed 1 epochs 23 best zero-based 17 full validation exact
+external seed 2 epochs 15 best zero-based 9 full validation exact
+PASS. Aggregate checks only. Private resampling inputs, ranks, weights and per-account data are not part of this release.

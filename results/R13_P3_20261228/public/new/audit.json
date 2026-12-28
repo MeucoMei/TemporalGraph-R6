@@ -1,0 +1,48 @@
+{
+  "family": "new",
+  "protocol": "05f5c81b0af3ad8f7be5545a74c3e98ae926b67b920a48599d71485fcba3e564",
+  "validation_lock": "b4dee79661d251ee78e2ce9c18326b6e7f72c007e3a602ed9660431515840ac9",
+  "script": "1166100e11b894ed213093919eeaeb24aaadf6c78ffd5664dc44c2459ecc810f",
+  "frozen_bootstrap": "b032228609bf9db6fe9fa1a949390287f11e5cfe90e9e1501988f277656c486b",
+  "vectorboot": "500d3f8d0b023d651ff73527860101e6712df5503889f24c4eaf61e025f63135",
+  "independent_max_error": 5.551115123125783e-17,
+  "results": {
+    "screen.csv": "89d263e4ef82b643cddfa666c7c8435ef34598f6e374c513c96271514297d88f",
+    "summary.csv": "724c3a2ed79e0dc2a50ddc6b38ed0203e82af359f9f793f0a2afbf6cafa12a00",
+    "strata.csv": "f6f2816877739b66c38e4419756a2e318c329b46b85957db618a4fe0ef9db570",
+    "sensitivity.csv": "1bda5d63812b9bacb84efd6417d7898209ce4bc16c36751fb4c19b90ce83ac72",
+    "blocks.csv": "e6d09032163a100609a66769316c57ac05386a43780ae63d12ac71cc0de6ce4f",
+    "screen.json": "c93647a37b388e31cd049dea47041616dbc13d609f1193d6cbb2f41de286ba16"
+  },
+  "sites": {
+    "bitcoin-alpha": {
+      "sources": 373,
+      "recipients": 606,
+      "nonempty_blocks": 12,
+      "q95": 3.407818380894018,
+      "minimum_denominator": 603.5007417029555,
+      "draws": 2000,
+      "seed": 13003,
+      "scores": "1424e99f324bc07bc136293b0410b44ea31d8346bdb324fc4523fb0b7004b0e9",
+      "queries": 2801,
+      "reverse": 514
+    }
+  },
+  "endpoints": 8,
+  "passed": 5,
+  "family_met": false,
+  "runtime": {
+    "utc": "2026-12-28T13:19:26.243151+00:00",
+    "wall_s": 0.7413180909934454,
+    "peak_kib": 82468,
+    "user_s": 1.4641739999999999,
+    "system_s": 0.39058,
+    "python": "3.11.11",
+    "numpy": "1.26.4",
+    "scipy": "1.17.1",
+    "cuda_visible": "",
+    "gpu_devices": 0,
+    "torch_imported": false
+  },
+  "status": "ANALYSIS_COMPLETE"
+}

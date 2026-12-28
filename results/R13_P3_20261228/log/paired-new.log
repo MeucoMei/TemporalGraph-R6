@@ -1,0 +1,3 @@
+2026-12-28T13:19:26.024650+00:00 SCREEN_REPLAY_PASS bitcoin-alpha 5.551115123125783e-17
+2026-12-28T13:19:26.230102+00:00 JOINT_COMPLETE bitcoin-alpha {'sources': 373, 'recipients': 606, 'nonempty_blocks': 12, 'q95': 3.407818380894018, 'minimum_denominator': 603.5007417029555, 'draws': 2000, 'seed': 13003}
+2026-12-28T13:19:26.243456+00:00 COMPLETE new

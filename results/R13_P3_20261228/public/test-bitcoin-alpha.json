@@ -1,0 +1,55 @@
+{
+  "status": "PASS",
+  "protocol": "05f5c81b0af3ad8f7be5545a74c3e98ae926b67b920a48599d71485fcba3e564",
+  "lock": "b4dee79661d251ee78e2ce9c18326b6e7f72c007e3a602ed9660431515840ac9",
+  "dataset": "bitcoin-alpha",
+  "test_queries": 2801,
+  "query_hash": "5600b61af4fb465ceba1c23b77a8fc84208a16332e56ec56441f13e765c008c5",
+  "candidates": "c73fd96e56db7b0fe1eca2001c19feb7e76aa609d537b06e17ea560a3df9c465",
+  "reverse_mask": "5f204d8280c85d6a93684e21798a1be3bd3aa4320243a98a5cf21779d656561d",
+  "reverse_exact": true,
+  "reverse_positive": 514,
+  "reverse_negative": [
+    495,
+    1063
+  ],
+  "exports": [
+    {
+      "seed": 0,
+      "validation_seconds": 13.175995912984945,
+      "validation_exact": true,
+      "test_seconds": 15.759093910979573,
+      "archive": "7233a057ea598e72e1037df40699900b019c7850912edd97c4d59655425d5001"
+    },
+    {
+      "seed": 1,
+      "validation_seconds": 12.577043559984304,
+      "validation_exact": true,
+      "test_seconds": 15.697034595999867,
+      "archive": "02a7393386a0b6a57b4e4bc3137851769eea1ac0c4e90c76fafb64a6f49cd1ec"
+    },
+    {
+      "seed": 2,
+      "validation_seconds": 12.81048449903028,
+      "validation_exact": true,
+      "test_seconds": 16.08091290196171,
+      "archive": "91160b2e246dd37f476a2a78eacfb68e2fcf12e60afea9fc09a524caa6ae1525"
+    }
+  ],
+  "parent_max_rr_error": {},
+  "paired": "bd782db9d0635a3d9dc1746523ce392bc9710b61703e8510ce5e43508d2d835d",
+  "metrics": "bb672fb935954fd02039fb37860c1b89247d732877bfea57f5f0f415c2831456",
+  "runtime": {
+    "utc": "2026-12-28T13:19:23.957723+00:00",
+    "wall_s": 94.70921280496987,
+    "peak_kib": 3007104,
+    "user_s": 245.709442,
+    "system_s": 42.059615,
+    "python": "3.11.11",
+    "numpy": "1.26.4",
+    "scipy": "1.17.1",
+    "cuda_visible": "",
+    "gpu_devices": 0,
+    "torch_imported": true
+  }
+}

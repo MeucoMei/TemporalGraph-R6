@@ -1,0 +1,49 @@
+{
+  "status": "PASS",
+  "info": {
+    "dataset": "bitcoin-alpha",
+    "seed": 2,
+    "config": {
+      "batch": 200,
+      "neighbors": 10,
+      "layers": 1,
+      "heads": 2,
+      "dropout": 0.1,
+      "epochs": 50,
+      "patience": 5,
+      "lr": 0.0001,
+      "training_negatives": 8,
+      "loss": "mean_positive_BCE_plus_mean_negative_BCE"
+    },
+    "protocol": "05f5c81b0af3ad8f7be5545a74c3e98ae926b67b920a48599d71485fcba3e564",
+    "device": "cpu",
+    "torch": "2.6.0+cu124",
+    "input": "098f51c5b03da0a97321bd4c496882644afe1d409468888dbeb9c393e9f31512",
+    "engine": "f51b6f2f748f630881924cbb93b4bcc5e2c3567a11227d525295fe514a2f504e",
+    "pilot": false,
+    "method": "fixed_50pct"
+  },
+  "epochs": 15,
+  "calibrated_epochs": 15,
+  "best_epoch": 9,
+  "fit": "7276524956177b01017a653617b2deb324de3550da80035296a76df509fa9534",
+  "checkpoint": "bc9919a900bacb2f3aef0e73ce27b461565ab4b702ed9221c6bdccf86e5241d0",
+  "ranks": "42219d847afbfc705ce8913c28054041c0b47930bc0bd6dece474129d4decfcc",
+  "logits": "eda8bf23205e0375cc162ab17458954a110562d0c533fca4123592c73eedb111",
+  "validation_exact": true,
+  "validation_seconds": 13.583329218032304,
+  "runtime": {
+    "utc": "2026-12-28T13:13:22.270796+00:00",
+    "wall_s": 511.77990676200716,
+    "peak_kib": 2879740,
+    "user_s": 1497.275797,
+    "system_s": 135.516195,
+    "python": "3.11.11",
+    "numpy": "1.26.4",
+    "scipy": "1.17.1",
+    "cuda_visible": "",
+    "gpu_devices": 0,
+    "torch_imported": true
+  },
+  "test_mounted": false
+}

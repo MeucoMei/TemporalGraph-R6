@@ -1,0 +1,17 @@
+{
+  "status": "P3_LOCKED",
+  "protocol": "05f5c81b0af3ad8f7be5545a74c3e98ae926b67b920a48599d71485fcba3e564",
+  "code": {
+    "read_ext.py": "05ae9eecf6f0a7056c126eb469787de72c98400e5e825b26beb0fb6d729fcab4",
+    "ext.py": "f51b6f2f748f630881924cbb93b4bcc5e2c3567a11227d525295fe514a2f504e",
+    "protocol.md": "05f5c81b0af3ad8f7be5545a74c3e98ae926b67b920a48599d71485fcba3e564",
+    "base.sh": "a71d93a5cac15d2bb8bf8439eab3da13c8c000b21c5988a1dcc29f9508128c0e",
+    "read_ext.sh": "bd7524eecddbe5d9128d330e18463e0acef947b95499df62a506bdb1f8353be4"
+  },
+  "family": "new",
+  "entries": {
+    "bitcoin-alpha": "a646a5693b766e2bd075196ba646535ca0b6300f8bb388a13cb44a164f736a96"
+  },
+  "fits": 32,
+  "selection_uses_test": false
+}

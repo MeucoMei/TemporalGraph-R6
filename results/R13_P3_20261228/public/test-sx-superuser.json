@@ -1,0 +1,45 @@
+{
+  "status": "PASS",
+  "protocol": "05f5c81b0af3ad8f7be5545a74c3e98ae926b67b920a48599d71485fcba3e564",
+  "lock": "4e1181c957e5c6cfbb5d2115262c1e0ca485edc05ef48a9fa0983c0002a9b974",
+  "dataset": "sx-superuser",
+  "test_queries": 77512,
+  "query_hash": "86186d0c9c4ab151f1157908f6eb0d647ef4dc44e11a581e162b5599fb56564c",
+  "candidates": "9dec7e8e29943bf6f8137cf826fa9a6811ffd1031ad55e26e84df6dc6c5586c5",
+  "reverse_mask": "1051520978194140fda7a4d1eb2ee4521ed5c1fb305573cc8667f39c8c6924e8",
+  "reverse_exact": true,
+  "reverse_positive": 7479,
+  "reverse_negative": [
+    2605,
+    3419
+  ],
+  "exports": [],
+  "parent_max_rr_error": {
+    "A": 0,
+    "Recency": 0,
+    "Reverse": 0,
+    "early_H_BR": 0,
+    "early_H_DR": 0,
+    "early_BR": 0,
+    "early_DR": 0,
+    "late_H_BR": 0,
+    "late_H_DR": 0,
+    "late_BR": 0,
+    "late_DR": 0
+  },
+  "paired": "4574f939afe71656318c3d9cee7991cd8cde655bbbfa4283b2ffb8891cd78684",
+  "metrics": "087957d63849ffa06fdae9882ff8cd292dd8eddb357e31d83dbbf0ba53a41ae0",
+  "runtime": {
+    "utc": "2026-12-28T13:12:59.619336+00:00",
+    "wall_s": 98.68174163700314,
+    "peak_kib": 3917220,
+    "user_s": 91.113771,
+    "system_s": 15.832314,
+    "python": "3.11.11",
+    "numpy": "1.26.4",
+    "scipy": "1.17.1",
+    "cuda_visible": "",
+    "gpu_devices": 0,
+    "torch_imported": false
+  }
+}

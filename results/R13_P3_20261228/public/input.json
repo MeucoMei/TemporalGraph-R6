@@ -1,0 +1,85 @@
+{
+  "status": "PASS",
+  "dataset": "bitcoin-alpha",
+  "index": 4,
+  "protocol": "05f5c81b0af3ad8f7be5545a74c3e98ae926b67b920a48599d71485fcba3e564",
+  "raw": "3a178611b9c2f39c9a0dc75936f28557317f1733319b49da4838232b3757cd76",
+  "nodes": 3783,
+  "rows": 24186,
+  "unique_times": 1647,
+  "removed_loops": 0,
+  "negative_ratings": 1536,
+  "ignored_rating": true,
+  "split_counts": [
+    16940,
+    3628,
+    3618
+  ],
+  "early_val": 1323,
+  "late_val": 1332,
+  "coverage": {
+    "1": {
+      "first_warm": 2655,
+      "insufficient_risk": 0,
+      "eligible": 2655,
+      "sources": 559
+    },
+    "2": {
+      "first_warm": 2801,
+      "insufficient_risk": 0,
+      "eligible": 2801,
+      "sources": 373
+    }
+  },
+  "calibration": {
+    "t_cal_seconds": 604800.0,
+    "strict_past_events": 20,
+    "strict_past_targets": 11,
+    "first_week_targets": 11,
+    "day_events": 3,
+    "month_events": 20,
+    "raw_std": [
+      0.35618524902601006,
+      0.08063844459293078,
+      1.1944960219287655
+    ],
+    "scale": [
+      0.35618524902601006,
+      0.1,
+      1.1944960219287655
+    ],
+    "floor_applied": [
+      false,
+      true,
+      false
+    ],
+    "prior_timestamp_seconds": 518400.0,
+    "targets_before_prior_timestamp": 11,
+    "calibration_group_size": 3,
+    "warmup_train_events": 20,
+    "warmup_fraction": 0.0011806375442739079,
+    "postcal_train_events": 16920
+  },
+  "independent_scale_exact": true,
+  "test_scores": false,
+  "program": "f51b6f2f748f630881924cbb93b4bcc5e2c3567a11227d525295fe514a2f504e",
+  "runtime": {
+    "utc": "2026-12-28T13:04:41.548874+00:00",
+    "wall_s": 3.6502910460112616,
+    "peak_kib": 156792,
+    "user_s": 4.236096,
+    "system_s": 0.18900399999999998,
+    "python": "3.11.11",
+    "numpy": "1.26.4",
+    "scipy": "1.17.1",
+    "cuda_visible": "",
+    "gpu_devices": 0,
+    "torch_imported": false
+  },
+  "files": {
+    "dev/events.npz": "d2b9dba068eba46ee1025f844e321fa4c038c0befb136154b8382f24107334bb",
+    "dev/candidates.npz": "92dcb4b64727f0425da03944c4a6754b7fde54c54ae26b35fefa62f0690722c6",
+    "sealed_test/events.npz": "041335ca194a8429e9c0d1b7d38b9638251bb21d63f086507a670220e1259e5b",
+    "sealed_test/candidates.npz": "7f5b2b9e025baefca6c122c1f40ccd23c290af38c5f2b6b92fe5fa9e71745623"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "family": "old",
+  "protocol": "05f5c81b0af3ad8f7be5545a74c3e98ae926b67b920a48599d71485fcba3e564",
+  "validation_lock": "4e1181c957e5c6cfbb5d2115262c1e0ca485edc05ef48a9fa0983c0002a9b974",
+  "script": "cf206d0b5611df788126e7ce61327e41cb20f369148425384e3d2739a9b3c9ac",
+  "frozen_bootstrap": "b032228609bf9db6fe9fa1a949390287f11e5cfe90e9e1501988f277656c486b",
+  "vectorboot": "500d3f8d0b023d651ff73527860101e6712df5503889f24c4eaf61e025f63135",
+  "independent_max_error": 1.3808398868775384e-15,
+  "results": {
+    "screen.csv": "56a911c53c87b8fff7b7facf50e3d16adbf902b9229cfa818e6c99d8ceb94e7e",
+    "summary.csv": "0ff9c7dd875a8a72219776763b2ea026c3f9bb82d80ecab14e7f664a1ff0343a",
+    "strata.csv": "a931b740ee92220e1bf63001bf456eb788c5c2708c575528f69bdc4f7f5321fc",
+    "sensitivity.csv": "4f5b5c9f214ea4c08979a574bfb424f66295adcaa71f3ca54f7026c35c66a4ea",
+    "blocks.csv": "fd0e44e895fe9e51a950bcd81f5c86fad72cac2580ea8ef2087e5425b4ff272d",
+    "screen.json": "5f68301a14fff0939260f52c9c5e3953197f1cd3575c7622e8cf4be3d1e2bec2"
+  },
+  "sites": {
+    "sx-askubuntu": {
+      "sources": 8717,
+      "recipients": 18162,
+      "nonempty_blocks": 12,
+      "q95": 2.9689010922098915,
+      "minimum_denominator": 13715.309846985569,
+      "draws": 2000,
+      "seed": 13003,
+      "scores": "5770b11063d004ff52b1741a2c644889b76043312fc9beb665b5438365c27e72",
+      "queries": 45284,
+      "reverse": 4522
+    },
+    "sx-superuser": {
+      "sources": 14565,
+      "recipients": 29266,
+      "nonempty_blocks": 12,
+      "q95": 2.9319545273699164,
+      "minimum_denominator": 20195.686953014567,
+      "draws": 2000,
+      "seed": 13003,
+      "scores": "4ed295c2e2c8ba81524365c3233efc1a8f943bcb664a4459c7e876283afc12d5",
+      "queries": 77512,
+      "reverse": 7479
+    }
+  },
+  "endpoints": 16,
+  "passed": 15,
+  "family_met": false,
+  "runtime": {
+    "utc": "2026-12-28T13:13:27.982577+00:00",
+    "wall_s": 27.156722691026516,
+    "peak_kib": 594704,
+    "user_s": 31.419648,
+    "system_s": 6.471456,
+    "python": "3.11.11",
+    "numpy": "1.26.4",
+    "scipy": "1.17.1",
+    "cuda_visible": "",
+    "gpu_devices": 0,
+    "torch_imported": false
+  },
+  "status": "ANALYSIS_COMPLETE"
+}

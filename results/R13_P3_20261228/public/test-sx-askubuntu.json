@@ -1,0 +1,45 @@
+{
+  "status": "PASS",
+  "protocol": "05f5c81b0af3ad8f7be5545a74c3e98ae926b67b920a48599d71485fcba3e564",
+  "lock": "4e1181c957e5c6cfbb5d2115262c1e0ca485edc05ef48a9fa0983c0002a9b974",
+  "dataset": "sx-askubuntu",
+  "test_queries": 45284,
+  "query_hash": "3bcfae50a897e458a1581485801fe7434a943eb820682ba82dc67ce374839362",
+  "candidates": "d971d863b0c02e0d55f509df4757ec08417643f30bcbc3559300edb0b4065397",
+  "reverse_mask": "38549e25386769d1feeef60b00ade443dc2b6142f7fc5a5681420ea815860911",
+  "reverse_exact": true,
+  "reverse_positive": 4522,
+  "reverse_negative": [
+    1406,
+    1678
+  ],
+  "exports": [],
+  "parent_max_rr_error": {
+    "A": 0,
+    "Recency": 0,
+    "Reverse": 0,
+    "early_H_BR": 0,
+    "early_H_DR": 0,
+    "early_BR": 0,
+    "early_DR": 0,
+    "late_H_BR": 0,
+    "late_H_DR": 0,
+    "late_BR": 0,
+    "late_DR": 0
+  },
+  "paired": "15e2ca244c98647dc09d99724835a4e784a3fa36963e6c777983d3ab4bad5737",
+  "metrics": "c1bdb66a76e4c5019eefe15a1be8496f806f77e2867ac15bb8c5474a2c3c38b5",
+  "runtime": {
+    "utc": "2026-12-28T13:12:11.844476+00:00",
+    "wall_s": 51.08460339799058,
+    "peak_kib": 2318676,
+    "user_s": 47.595152,
+    "system_s": 10.214667,
+    "python": "3.11.11",
+    "numpy": "1.26.4",
+    "scipy": "1.17.1",
+    "cuda_visible": "",
+    "gpu_devices": 0,
+    "torch_imported": false
+  }
+}
