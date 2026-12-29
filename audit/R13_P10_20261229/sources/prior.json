@@ -1,0 +1,135 @@
+{
+  "roots": 18,
+  "files": 1940,
+  "read_errors": 0,
+  "extension": [
+    ".py",
+    ".md",
+    ".ps1",
+    ".sh",
+    ".rst",
+    ".tex",
+    ".yml",
+    ".yaml",
+    ".bib",
+    ".toml"
+  ],
+  "excluded": [
+    "(?i)^(\\.git|raw|envs?|venv|\\.venv|\\.tox|__pycache__|checkpoints|data|node_modules|vendor|temp|tmp|transfer|official|site-packages|private|results|public|.cache|logs?|build|dist)$",
+    "(?i)(^|[_-])(rank[s]?|test|metrics|weights|coeff|performance|output|evaluat|result|score[s]?)([._-]|$)|PRIVATE"
+  ],
+  "patterns": "(?i)(?:enron|w3c[-_. ]?email|pvc-email|w3c corpus|truth[-_. ]?social|youtube.interact|stevgong|prosper.loans|radoslaw|flickr-growth|apache\\.org|gnome|freebsd|python[-_. ]?dev|deb[i]an|osforum|bluesky|d[ie]scourse|ubuntu[._ ]?irc|lobste\\.rs|mastodon|semEval|avocado.email)",
+  "hits": 22,
+  "reviewed": [
+    {
+      "group": "DyGLib upstream",
+      "file": "README.md",
+      "term": "Enron"
+    },
+    {
+      "group": "DyGLib upstream",
+      "file": "data_statistics.py",
+      "term": "enron"
+    },
+    {
+      "group": "DyGLib upstream",
+      "file": "preprocess_all_data.py",
+      "term": "enron"
+    },
+    {
+      "group": "DyGLib upstream",
+      "file": "preprocess_data.py",
+      "term": "enron"
+    },
+    {
+      "group": "DyGLib upstream",
+      "file": "load_configs.py",
+      "term": "enron"
+    },
+    {
+      "group": "P9 screening",
+      "file": "prior.py",
+      "term": "Ubuntu.IRC"
+    },
+    {
+      "group": "P9 screening",
+      "file": "prior.py",
+      "term": "bluesky"
+    },
+    {
+      "group": "P9 screening",
+      "file": "prior.py",
+      "term": "mastodon"
+    },
+    {
+      "group": "P9 screening",
+      "file": "prior.py",
+      "term": "truth.social"
+    },
+    {
+      "group": "P9 screening",
+      "file": "prior.py",
+      "term": "w3c.email"
+    },
+    {
+      "group": "P9 screening",
+      "file": "bluesky_failla",
+      "term": "bluesky (filename)"
+    },
+    {
+      "group": "P9 screening",
+      "file": "truth_social",
+      "term": "truth_social (filename)"
+    },
+    {
+      "group": "P9 screening",
+      "file": "w3c_email",
+      "term": "w3c_email (filename)"
+    },
+    {
+      "group": "package",
+      "file": "frame.py",
+      "term": "apache.org"
+    },
+    {
+      "group": "package",
+      "file": "array.py",
+      "term": "apache.org"
+    },
+    {
+      "group": "package",
+      "file": "dtypes.py",
+      "term": "apache.org"
+    },
+    {
+      "group": "package",
+      "file": "utils.py",
+      "term": "apache.org"
+    },
+    {
+      "group": "package",
+      "file": "extensions.py",
+      "term": "discourse"
+    },
+    {
+      "group": "package",
+      "file": "orc.py",
+      "term": "apache.org"
+    },
+    {
+      "group": "package",
+      "file": "__init__.py",
+      "term": "Debian"
+    },
+    {
+      "group": "package",
+      "file": "readers.py",
+      "term": "apache.org"
+    },
+    {
+      "group": "package",
+      "file": "__init__.py",
+      "term": "apache.org"
+    }
+  ]
+}

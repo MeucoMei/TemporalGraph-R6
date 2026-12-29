@@ -1,0 +1,2 @@
+GATE PASS
+NOT_CONFIRMED {'critical': 3.420121574959173, 'passed': 0, 'total': 12} {'critical': 4.718598502093223, 'passed': 1, 'total': 60}

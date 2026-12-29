@@ -1,0 +1,12 @@
+{
+  "end": "2026-12-29T04:02:48.743472+00:00",
+  "correction": "72ca975c7f4f0cbf8c28c49a3c9ce642cfe9fee8351a5f6cc181b640983e1d3d",
+  "original_primary_preserved": 12,
+  "site_bindings_preserved": true,
+  "unchanged": [
+    "metrics.csv",
+    "coverage.csv",
+    "changes.csv"
+  ],
+  "corrected_stats": "f98fed8f219b9acb0a46aa368cf3317d83dd60999fbb90a76db54122d5c7fc79"
+}

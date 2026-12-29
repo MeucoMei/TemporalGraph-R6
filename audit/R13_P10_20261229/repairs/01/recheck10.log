@@ -1,0 +1,14 @@
+FAIL aggregate reproduction
+Traceback (most recent call last):
+  File "<local>\rel\recheck10.py", line 239, in <module>
+    main()
+  File "<local>\rel\recheck10.py", line 224, in main
+    verify(out)
+  File "<local>\rel\recheck10.py", line 207, in verify
+    out["contrasts"] = compare(content["contrasts.csv"].decode("utf-8-sig"),
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<local>\rel\recheck10.py", line 176, in compare
+    demand(len(keys) == len(calculated) and set(keys) == set(calculated), "CSV identities")
+  File "<local>\rel\recheck10.py", line 35, in demand
+    raise ValueError(label)
+ValueError: CSV identities

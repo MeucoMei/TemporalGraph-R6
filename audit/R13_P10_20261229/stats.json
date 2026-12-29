@@ -1,0 +1,86 @@
+{
+  "start": "2026-12-29T04:02:46.326742+00:00",
+  "gate": "ec4d0f44973e86645889727e868475729efefeabecbc555540b341921443601d",
+  "code": "c317b7032b8f016a2489830002ea15deeb060dc8ea2e1e7864ddb9edafc2e75f",
+  "draws": 5000,
+  "batch": 32,
+  "seeds": [
+    29101,
+    29102
+  ],
+  "sites": {
+    "w3c": {
+      "input": "b63aa4579040d11531e80b57335a5bf091b03cb6e31b1359c92480cb9c114695",
+      "counts": {
+        "all": [
+          3366,
+          1088,
+          577,
+          20
+        ],
+        "U": [
+          2983,
+          1032,
+          543,
+          20
+        ],
+        "V": [
+          383,
+          216,
+          127,
+          20
+        ]
+      }
+    },
+    "enron": {
+      "input": "037f029fba0211daff82ce29a1da021f9fc5208dbf2846fcb963160d637b56df",
+      "counts": {
+        "all": [
+          10342,
+          1129,
+          4244,
+          20
+        ],
+        "U": [
+          9259,
+          1002,
+          4102,
+          20
+        ],
+        "V": [
+          1083,
+          518,
+          594,
+          20
+        ]
+      }
+    }
+  },
+  "primary": {
+    "critical": 3.420121574959173,
+    "passed": 0,
+    "total": 12
+  },
+  "secondary": {
+    "critical": 4.718598502093223,
+    "passed": 1,
+    "total": 60
+  },
+  "decision": "NOT_CONFIRMED",
+  "size_thresholds": false,
+  "vs_rich": 0,
+  "ablation_supported": {
+    "raw": false,
+    "unguarded": false,
+    "narrow": false,
+    "proxy": false
+  },
+  "end": "2026-12-29T04:02:48.419926+00:00",
+  "seconds": 2.093638500009547,
+  "files": {
+    "metrics.csv": "a7ebeacddcddd60daef7b70cc9eb2e47ff43e4152ed280d66eb7b3f6c3e038fe",
+    "contrasts.csv": "d1a4f71f30368026f456282cb4d7b2f5d9883f5edbc2f52bd66d81f51f0a7fef",
+    "changes.csv": "05b6997352c3cc1fb6a24a614c98ded87182bf0aeb38883401daaef5d60497a2",
+    "coverage.csv": "e3e6d52dd9196f50b34e5897fa776d4084ae0d01bac67a7ab77d595fa263082d"
+  }
+}

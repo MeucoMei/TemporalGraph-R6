@@ -1,0 +1,50 @@
+utc,doi,url,attempt,status,work,title,year,response_sha256
+2026-12-29T03:46:31.168669+00:00,10.1145/3608474,https://api.crossref.org/works/10.1145/3608474,1,URLError ,,,,
+2026-12-29T03:46:32.457506+00:00,10.1145/3608474,https://api.crossref.org/works/10.1145/3608474,2,web_addition,,Selective Query Processing: A Risk-Sensitive Selection of Search Configurations,2023,fa658e0776ed22ee570af70db41507c76be7738cb64c30c1f7201728227bc9fd
+2026-12-29T03:46:31.169673+00:00,10.1145/2911451.2911511,https://api.crossref.org/works/10.1145/2911451.2911511,1,web_addition,,Risk-Sensitive Evaluation and Learning to Rank using Multiple Baselines,2016,2ae70669634c481b32cf0fc0429d854543394950fa123d3188b4911f3ae391b1
+2026-12-29T03:46:33.796949+00:00,10.1145/2348283.2348354,https://api.crossref.org/works/10.1145/2348283.2348354,1,URLError ,,,,
+2026-12-29T03:46:35.329589+00:00,10.1145/2348283.2348354,https://api.crossref.org/works/10.1145/2348283.2348354,2,URLError ,,,,
+2026-12-29T03:46:37.581928+00:00,10.1145/2348283.2348354,https://api.crossref.org/works/10.1145/2348283.2348354,3,URLError ,,,,
+2026-12-29T03:46:38.823076+00:00,10.1145/2348283.2348354,https://api.crossref.org/works/10.1145/2348283.2348354,4,title_match,54,Automatic term mismatch diagnosis for selective query expansion,2012,35b8b6e8c33f4d57db5e1054d58295bd20a302f4452508539c462903391269e6
+2026-12-29T03:46:34.685797+00:00,10.1145/3705328.3748057,https://api.crossref.org/works/10.1145/3705328.3748057,1,URLError ,,,,
+2026-12-29T03:46:35.956153+00:00,10.1145/3705328.3748057,https://api.crossref.org/works/10.1145/3705328.3748057,2,URLError ,,,,
+2026-12-29T03:46:37.493604+00:00,10.1145/3705328.3748057,https://api.crossref.org/works/10.1145/3705328.3748057,3,title_match,492,Off-Policy Evaluation of Candidate Generators in Two-Stage Recommender Systems,2025,e20b9df1105ec74fd29a5ba09a4fd0c55c7cfb028f7b5d15d922d5d352096830
+2026-12-29T03:46:39.568633+00:00,10.1145/3773078.3831829,https://api.crossref.org/works/10.1145/3773078.3831829,1,URLError ,,,,
+2026-12-29T03:46:40.808174+00:00,10.1145/3773078.3831829,https://api.crossref.org/works/10.1145/3773078.3831829,2,URLError ,,,,
+2026-12-29T03:46:41.993943+00:00,10.1145/3773078.3831829,https://api.crossref.org/works/10.1145/3773078.3831829,3,URLError ,,,,
+2026-12-29T03:46:43.217634+00:00,10.1145/3773078.3831829,https://api.crossref.org/works/10.1145/3773078.3831829,4,title_match,493,When Fixed-Candidate Offline Evaluation Changes Model Selection in Two-Stage Recommenders,2026,ecf1f9b05f3d1a5994590f573add1a58b3128fddb21b38b36ca160fb00bca8e6
+2026-12-29T03:46:40.474394+00:00,10.1145/2484028.2484132,https://api.crossref.org/works/10.1145/2484028.2484132,1,URLError ,,,,
+2026-12-29T03:46:41.698771+00:00,10.1145/2484028.2484132,https://api.crossref.org/works/10.1145/2484028.2484132,2,URLError ,,,,
+2026-12-29T03:46:43.139758+00:00,10.1145/2484028.2484132,https://api.crossref.org/works/10.1145/2484028.2484132,3,URLError ,,,,
+2026-12-29T03:46:44.331916+00:00,10.1145/2484028.2484132,https://api.crossref.org/works/10.1145/2484028.2484132,4,title_match,494,Effectiveness/efficiency tradeoffs for candidate generation in multi-stage retrieval architectures,2013,ea2b5445053a01976c72bc9f22ba7dc351370370813e6df281790c1e84080969
+2026-12-29T03:46:45.029641+00:00,10.1145/3447548.3467349,https://api.crossref.org/works/10.1145/3447548.3467349,1,URLError ,,,,
+2026-12-29T03:46:46.231247+00:00,10.1145/3447548.3467349,https://api.crossref.org/works/10.1145/3447548.3467349,2,URLError ,,,,
+2026-12-29T03:46:47.423937+00:00,10.1145/3447548.3467349,https://api.crossref.org/works/10.1145/3447548.3467349,3,URLError ,,,,
+2026-12-29T03:46:52.326865+00:00,10.1145/3447548.3467349,https://api.crossref.org/works/10.1145/3447548.3467349,4,URLError ,,,,
+2026-12-29T03:46:53.531755+00:00,10.1145/3447548.3467349,https://api.crossref.org/works/10.1145/3447548.3467349,5,URLError ,,,,
+2026-12-29T03:46:54.743334+00:00,10.1145/3447548.3467349,https://api.crossref.org/works/10.1145/3447548.3467349,6,URLError ,,,,
+2026-12-29T03:46:55.959053+00:00,10.1145/3447548.3467349,https://api.crossref.org/works/10.1145/3447548.3467349,7,title_match,563,Maxmin-Fair Ranking,2021,f7126c8e4a6c2ff9c4e9f276eeda661f4875325d9dde5e3215fa4ee2d9520035
+2026-12-29T03:46:45.842254+00:00,10.1145/3366424.3383295,https://api.crossref.org/works/10.1145/3366424.3383295,1,URLError ,,,,
+2026-12-29T03:46:47.034642+00:00,10.1145/3366424.3383295,https://api.crossref.org/works/10.1145/3366424.3383295,2,URLError ,,,,
+2026-12-29T03:46:52.326865+00:00,10.1145/3366424.3383295,https://api.crossref.org/works/10.1145/3366424.3383295,3,URLError ,,,,
+2026-12-29T03:46:53.537017+00:00,10.1145/3366424.3383295,https://api.crossref.org/works/10.1145/3366424.3383295,4,URLError ,,,,
+2026-12-29T03:46:54.754222+00:00,10.1145/3366424.3383295,https://api.crossref.org/works/10.1145/3366424.3383295,5,title_match,611,Hybrid Reciprocal Recommender Systems: Integrating Item-to-User Principles in Reciprocal Recommendation,2020,8e5aaa13a43a4b50805f75e5bac6f23d0e231565c5934c024dbd434d83a798b4
+2026-12-29T03:46:56.515047+00:00,10.1007/s00354-019-00065-z,https://api.crossref.org/works/10.1007/s00354-019-00065-z,1,URLError ,,,,
+2026-12-29T03:46:57.709848+00:00,10.1007/s00354-019-00065-z,https://api.crossref.org/works/10.1007/s00354-019-00065-z,2,URLError ,,,,
+2026-12-29T03:46:58.919643+00:00,10.1007/s00354-019-00065-z,https://api.crossref.org/works/10.1007/s00354-019-00065-z,3,title_match,631,Temporal Link Prediction: A Survey,2019,456a9709e6aaf90aeee07183b288c052ef5189a6ce17816e81390441632c9cfc
+2026-12-29T03:46:57.494094+00:00,10.3233/ida-205524,https://api.crossref.org/works/10.3233/ida-205524,1,URLError ,,,,
+2026-12-29T03:46:58.692162+00:00,10.3233/ida-205524,https://api.crossref.org/works/10.3233/ida-205524,2,URLError ,,,,
+2026-12-29T03:46:59.905264+00:00,10.3233/ida-205524,https://api.crossref.org/works/10.3233/ida-205524,3,URLError ,,,,
+2026-12-29T03:47:01.150353+00:00,10.3233/ida-205524,https://api.crossref.org/works/10.3233/ida-205524,4,URLError ,,,,
+2026-12-29T03:47:02.401321+00:00,10.3233/ida-205524,https://api.crossref.org/works/10.3233/ida-205524,5,title_match,649,Temporal link prediction in directed networks based on self-attention mechanism,2022,ce942b75216956b7795849616050c39e09903eb4cd7a9333843bbf40d967a59f
+2026-12-29T03:47:00.762821+00:00,10.1145/3219819.3220088,https://api.crossref.org/works/10.1145/3219819.3220088,1,URLError ,,,,
+2026-12-29T03:47:02.345138+00:00,10.1145/3219819.3220088,https://api.crossref.org/works/10.1145/3219819.3220088,2,web_addition,,Fairness of Exposure in Rankings,2018,55e556c39fdc6811d95c0368104f5408d2491ec37f75aea30e6716830e5bbf36
+2026-12-29T03:47:04.104036+00:00,10.1145/3539597.3570469,https://api.crossref.org/works/10.1145/3539597.3570469,1,web_addition,,Uncertainty Quantification for Fairness in Two-Stage Recommender Systems,2023,f3c298da7cd27f288afbf831899b632dea93d3c6b79d513b36dba25c272d396f
+2026-12-29T03:47:04.286881+00:00,10.1145/3600211.3604671,https://api.crossref.org/works/10.1145/3600211.3604671,1,URLError ,,,,
+2026-12-29T03:47:05.540171+00:00,10.1145/3600211.3604671,https://api.crossref.org/works/10.1145/3600211.3604671,2,URLError ,,,,
+2026-12-29T03:47:06.785439+00:00,10.1145/3600211.3604671,https://api.crossref.org/works/10.1145/3600211.3604671,3,web_addition,,Sampling Individually-Fair Rankings that are Always Group Fair,2023,b064a7e0fa44339bdeb8b7cbc2ab8c8a6b2599c87dc2e9a4dae5736d044effc7
+2026-12-29T03:47:06.086769+00:00,10.1016/j.ipm.2021.102707,https://api.crossref.org/works/10.1016/j.ipm.2021.102707,1,URLError ,,,,
+2026-12-29T03:47:08.348835+00:00,10.1016/j.ipm.2021.102707,https://api.crossref.org/works/10.1016/j.ipm.2021.102707,2,URLError ,,,,
+2026-12-29T03:47:09.577902+00:00,10.1016/j.ipm.2021.102707,https://api.crossref.org/works/10.1016/j.ipm.2021.102707,3,URLError ,,,,
+2026-12-29T03:47:10.762576+00:00,10.1016/j.ipm.2021.102707,https://api.crossref.org/works/10.1016/j.ipm.2021.102707,4,URLError ,,,,
+2026-12-29T03:47:11.970799+00:00,10.1016/j.ipm.2021.102707,https://api.crossref.org/works/10.1016/j.ipm.2021.102707,5,web_addition,,Fair Top-k Ranking with multiple protected groups,2022,195fef7a3e2ac3326d8e408ca896c95ed1f8037331fecdb24e925de9a21b3cb8

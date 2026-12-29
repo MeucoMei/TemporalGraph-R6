@@ -1,0 +1,38 @@
+{
+  "start": "2026-12-29T03:42:05.044452+00:00",
+  "code": {
+    "history.py": "4b846c84d84fa7db62d1219edb802383c573c2eb1cce5cb7b050aabe020c26d1",
+    "decision.py": "ef91ddbd98e44c124e24689211a4b3b7b4c5599849dc31a9f26f3824a0d2714e",
+    "develop.py": "fc0c0078b6fe72d5efb9db7a021054b2f663240d1cd9867f0a462c12aa83cb9e",
+    "protocol.md": "05ba68bd6a03f2a836ef60840f6f8425252bef7878233e6ad99459582bbf6985",
+    "w3c_fit.json": "e28c0b52e1e4b610894daf28f17e575701c581bf4b32c6701783533c5a28b96a"
+  },
+  "site": "w3c",
+  "phase": "learn",
+  "events": 24789,
+  "queries": 1894,
+  "senders": 691,
+  "candidate_sizes": [
+    1560.0,
+    2080.0,
+    2371.5,
+    2638.0,
+    2864.0
+  ],
+  "query_sha256": "3d34b6bae7df59aeae55d14595ecf1bd2a9ed721dfd9c88951015e975e29a4d3",
+  "list_sha256": "3661731e10250fcd73dbca19ceb39566e229e676e05c1007d9443af25d736253",
+  "previous_cut": 981123749,
+  "warm_first_role_unique": 1894,
+  "warm_senders": 691,
+  "lists": 1778,
+  "no_reverse_queries": 1643,
+  "no_reverse_senders": 651,
+  "candidate_min": 1560,
+  "candidate_max": 2864,
+  "slots": 4477509,
+  "list_slots": 4203542,
+  "seconds": 24.16859510001086,
+  "end": "2026-12-29T03:42:29.211671+00:00",
+  "out": "w3c_learn.npz",
+  "sha256": "1f0ec1798b29b8dd9ab9013dfe9055ff6a2e96a313e9732e174b21b0ca9de48f"
+}

@@ -1,0 +1,126 @@
+work,doi,year,title,first_author,openalex,key_type
+1,10.6028/nist.sp.1329.ikat-infosenselab,2024,Passage Query Methods for Retrieval and Reranking in Conversational Agents,,,doi
+2,10.21203/rs.3.rs-7506627/v1,2025,Optimizing Information Retrieval in RAG through Intelligent Reranking and Follow-Up Query Predictions,Ong,,doi
+3,10.21203/rs.3.rs-11160774/v1,2026,SupersedeRank: Query-Time-Aware Reranking of Superseded CVSS Evidence in Retrieval-Augmented Generation,Demirol,,doi
+4,10.1007/978-3-031-02272-2_3,2010,Query Performance Prediction Methods,Carmel,,doi
+5,10.66245/jyi.v1.i1.002,2026,The Impact of Query Decomposition and Cross-Encoder Reranking in Multi-Hop Retrieval-Augmented Generation,Lim,,doi
+6,10.21275/v5i5.nov163826,2016,Improving Performance of Hindi-English based Cross Language Information Retrieval using Selective Documents Technique and Query Expansion,,,doi
+7,10.1007/978-3-031-02272-2_5,2010,Post-Retrieval Prediction Methods,Carmel,,doi
+8,10.1007/978-3-031-02272-2_4,2010,Pre-Retrieval Prediction Methods,Carmel,,doi
+9,10.1088/1748-9326/aec619/data2,,ND-GAIN Reranking Dataset,,,doi
+10,10.5220/0014803000004018,2026,When to Rerank? Adaptive Reranking Decisions for Efficient Information Retrieval,Gonzalez-Gamella,,doi
+11,10.1007/978-3-031-56066-8_19,2024,Query Generation Using Large Language Models,Rau,,doi
+12,10.1007/978-3-642-00958-7_34,2009,Selective Application of Query-Independent Features in Web Information Retrieval,Peng,,doi
+13,10.1145/3805622.3810811,2026,Reranking-based Analysis on Visual and Textual Query Contribution to Composed Image Retrieval,Zhang,,doi
+14,10.1007/springerreference_63965,,Query Expansion for Information Retrieval,,,doi
+15,10.21203/rs.3.rs-8425174/v1,2026,LegalMALR:Multi-Agent Query Understanding and LLM-Based Reranking for Chinese Statute Retrieval,Li,,doi
+16,10.1016/j.neucom.2013.05.033,2013,Large-scale image retrieval based on boosting iterative quantization hashing with query-adaptive reranking,Fu,,doi
+17,10.5220/0015189400004091,2026,Query Adaptive Rank Fusion: A Training Free per Query Weighting Scheme for Sparse–Dense Hybrid Retrieval,Rafeeq,,doi
+18,10.1145/3209978.3210070,2018,Query Performance Prediction using Passage Information,Roitman,,doi
+19,10.1007/s10791-018-9347-9,2018,A selective approach to index term weighting for robust information retrieval based on the frequency distributions of query terms,Arslan,,doi
+20,10.2139/ssrn.6210923,2026,SQUARE: Semantic Query‑Augmented Fusion and Efficient Batch Reranking for Training-free Zero-shot Composed Image Retrieval,Wu,,doi
+21,10.1109/icme.2006.262892,2006,Semantic Multimedia Retrieval using Lexical Query Expansion and Model-Based Reranking,Haubold,,doi
+22,10.1007/s10791-011-9179-3,2011,Reranking web search results for diversity,Krestel,,doi
+23,10.1007/978-3-540-78646-7_8,,Effective Pre-retrieval Query Performance Prediction Using Similarity and Variability Evidence,Zhao,,doi
+24,10.1145/3539618.3592046,2023,Query-specific Variable Depth Pooling via Query Performance Prediction,Ganguly,,doi
+25,10.1145/3404835.3463039,2021,Is Query Performance Prediction With Multiple Query Variations Harder Than Topic Performance Prediction?,Zendel,,doi
+26,10.21314/jrmv.2010.062,2010,Validation of credit default probabilities using multiple-testing procedures,Döhler,,doi
+27,10.21314/jrmv.2025.015,2025,Interpretable machine learning for default risk prediction in stress testing,Zhao,,doi
+28,10.18653/v1/2024.findings-acl.767,2024,Selective “Selective Prediction”: Reducing Unnecessary Abstention in Vision-Language Reasoning,Srinivasan,,doi
+29,10.1109/access.2026.3707193,2026,TrustDTI: Trustworthy Drug–Target Interaction Prediction via Evidential Deep Learning and Selective Abstention,Jeon,,doi
+30,10.21203/rs.3.rs-11212470/v1,2026,Selective Prediction Under Distribution Shift: The Failure of Threshold Transfer,Ahmad,,doi
+31,10.37766/inplasy2026.9.0121,2026,"Antenatal risk stratification in placenta accreta spectrum: incremental value, external validation, prespecified-threshold diagnostic accuracy, and maternal outcome prediction — a protocol for a systematic review and meta-analysis",Li,,doi
+32,10.1093/ehjci/ehaa946.1139,2020,Reduced NT-proBNP threshold for risk prediction in high-risk elderly with subclinical heart failure: support from cardiopulmonary exercise testing,Potter,,doi
+33,10.1117/12.3136297,2026,Risk-controlled selective abstention for black-box large language models,Cao,,doi
+34,10.5089/9781451856996.001.a001,,Identifying Threshold Effects in Credit Risk Stress Testing,Méndez Morales,,doi
+35,10.7717/peerj.11923/fig-6,,Figure 6: Internal validation of risk prediction models.,,,doi
+36,10.2139/ssrn.3214119,2018,Strategic Abstention in Proportional Representation Systems (Evidence from Multiple Countries),Riambau,,doi
+37,10.18653/2026.nlp4pi-1.37,2026,Temporal Epistemic Graph of Thought: Uncertainty over Latent Reasoning Structure for Selective Abstention in Clinical Prediction,Arun,,doi
+38,10.21314/jrmv.2018.193,2018,Optimal allocation of model risk appetite and validation threshold in the Solvency II framework,Lin,,doi
+39,10.2139/ssrn.5019368,2024,"Abstention, Multiple Issues, and the Banzhaf Power Index",Kong,,doi
+40,10.3103/s0278641920040044,2020,Strong Consistency of the Risk Estimator in Multiple Hypothesis Testing with the FDR Threshold,Palionnaia,,doi
+41,10.2139/ssrn.5492353,2025,"Abstention, multiple issues, and the Banzhaf power index",Kong,,doi
+42,10.2139/ssrn.7391678,2026,Evaluating Evidence Verification and Selective Abstention for Reliable Retrieval-Augmented Biomedical Question Answering,Dadi,,doi
+43,10.21314/jrmv.2007.011,2007,Multiple hypotheses testing of transition matrices,de la Pena,,doi
+44,10.1016/j.hlc.2020.09.167,2020,160 Reduced NT-proBNP Threshold for Risk Prediction in High-Risk Elderly With Subclinical Heart Failure: Support From Cardiopulmonary Exercise Testing,Potter,,doi
+45,10.1109/eiect71327.2026.11772053,2026,Risk-Controlled Selective Fault Attribution from Multisensor Flight Data via Adaptive Abstention and Routing,Zheng,,doi
+46,10.2139/ssrn.7741000,2026,Evidence-paired Open-vocabulary Relation Prediction with Auditable Abstention for Safety Review,Ali,,doi
+47,10.21236/ada068359,1979,A Short Catalog for Interpreting Operating Characteristic Curves and an Application to Multiple Threshold Testing.,Lindgren,,doi
+48,10.7717/peerj.21053/fig-3,,Figure 3: Validation of the high-risk colorectal diseases prediction model.,,,doi
+49,10.5220/0014397100004861,2025,Cancer Risk Prediction Based on Integrated Machine Learning with Optimal Threshold Selection,Liu,,doi
+50,10.1111/j.1541-0420.2010.01544.x,2011,Kernel Machine Approach to Testing the Significance of Multiple Genetic Markers for Risk Prediction,Cai,,doi
+51,10.2139/ssrn.5702843,2025,Quantile Predictions for Equity Premium using Penalized Quantile Regression with Consistent Variable Selection across Multiple Quantiles,Li,,doi
+52,10.1016/j.ecoinf.2025.103459,2025,"Importance ranking of data and model uncertainties in quantile regression forest-based spatial predictions when data are sparse, imprecise and clustered",Rohmer,,doi
+53,10.2139/ssrn.5095837,2025,"Importance Ranking of Modelling Choices in Quantile Regression Forest-Based Spatial Predictions When Data are Sparse, Imprecise and Clustered",Rohmer,,doi
+54,10.14711/thesis-991013222955303412,,Binary Quantile Selection Model,Huang,,doi
+55,10.7717/peerj.11199/fig-1,,Figure 1: Quantile regression forest (QRF) and Linear regression (LR) model predictions.,,,doi
+56,10.1002/9780470041086.app4,2005,Appendix D: Selected Statistical Tables,,,doi
+57,10.17816/rmj635877-4224480,,Fig. 1. Calibration curve for model predictions.,,,doi
+58,10.31274/td-20240617-166,,Debiased calibration estimation using generalized entropy under selection bias,Kwon,,doi
+59,10.1002/wrcr.20422,2013,Quantile hydrologic model selection and model structure deficiency assessment: 2. Applications,Pande,,doi
+60,10.1002/wrcr.20411,2013,Quantile hydrologic model selection and model structure deficiency assessment: 1. Theory,Pande,,doi
+61,10.1016/j.mbs.2026.109685,2026,How mathematical forms of chemotherapy and radiotherapy bias model-optimized predictions: Implications for model selection,Oh,,doi
+62,10.1051/978-2-7598-3719-9.c021,2024,8.1 Composite Quantile and Model Selection,,,doi
+63,10.31219/osf.io/7dq2j,2021,Statistical Bias Correction for Predictions of Indian Ocean Dipole Index with Quantile Mapping Approach,Nurdiati,,doi
+64,10.1021/acssensors.2c02756.s001,,Accurate Post-Calibration Predictions for Noninvasive Glucose Measurements in People Using Confocal Raman Spectroscopy,,,doi
+65,10.1016/j.aca.2014.12.056,2015,Sum of ranking differences (SRD) to ensemble multivariate calibration model merits for tuning parameter selection and comparing calibration methods,Kalivas,,doi
+66,10.21437/interspeech.2025-646,2025,Ranking and Selection of Bias Words for Contextual Bias Speech Recognition,Hou,,doi
+67,10.14711/thesis-991013222955203412,,A Quantile Sample Selection Model with an Alternative Copula Estimator,Zhang,,doi
+68,10.1007/s10287-021-00396-7,2021,Quantile– based portfolios: post– model– selection estimation with alternative specifications,Bonaccolto,,doi
+69,10.7717/peerj.12245/supp-6,,Supplemental Information 6: Selection of model structure by qAIC ranking.,,,doi
+70,10.1920/wp.cem.2010.3310,2010,Additive models for quantile regression: model selection and confidence bandaids,Koenker,,doi
+71,10.1002/9780470041086.ch8,2005,"Evaluating Model Predictions, Data Needs, and Prediction Uncertainty",,,doi
+72,10.20944/preprints202610.2572.v1,2026,Monthly Empirical Quantile Mapping for Bias Correction of GEOGloWS Streamflow Simulations: Calibration and Temporal Validation Across 18 GRDC Stations in Romania,Bîlbîe,,doi
+73,10.1016/j.mbs.2026.109700,2026,"Erratum to “How Mathematical Forms of Chemotherapy and Radiotherapy Bias Model-Optimized Predictions: Implications for Model Selection” [Mathematical Biosciences, volume 396 (2026) 109685]",Oh,,doi
+74,10.48035/tesis/2454/52293,,Demographic bias in machine learning: measuring transference from dataset bias to model predictions,,,doi
+75,10.7717/peerj.16411/fig-2,,Figure 2: Statistical significance in different degrees of selection bias from NHIS selected sample.,,,doi
+76,10.2139/ssrn.4420261,2023,A Ranking Principle for Fairness in Information Retrieval,Melucci,,doi
+77,10.2139/ssrn.6729418,2026,Two-Stage CLIP Re-Ranking with VLM-Augmented Hybrid Search for Scalable Personal Image Retrieval,Marthak,,doi
+78,10.21203/rs.3.rs-11009751/v1,2026,Candidate Evidence Reranking and Risk-Aware Answer Selection in Multi-Hop Retrieval-Augmented Generation,Lin,,doi
+79,10.70917/ijcisim-2026-1014,2026,Dynamic User Modeling and Lightweight Knowledge Signals for Candidate Reranking: A Reproducible Two-Stage Study,Xu,,doi
+80,10.18653/v1/2023.starsem-1.6,2023,"Improving Toponym Resolution with Better Candidate Generation, Transformer-based Reranking, and Two-Stage Resolution",Zhang,,doi
+81,10.1145/3773078.3831819,2026,Candidate Retrieval for Provider Fairness under Severe Recommendation Imbalance,Dokoupil,,doi
+82,10.1117/12.3121852,2026,Reliability-based reranking and uncertainty calibration of elliptic-ring candidate observations under degraded imaging conditions,Tang,,doi
+83,10.1145/3689904.3694703,2024,Fairness in Ranking under Disparate Uncertainty,Rastogi,,doi
+84,10.1109/medai62885.2024.00051,2024,PIRTRE-C: A Two-Stage Retrieval and Reranking Enhanced Framework for Improving Chinese Psychological Counseling,Wang,,doi
+85,10.1021/acs.iecr.9b05365.s001,,Two-Stage Robust Optimization of Water Treatment Network Design and Operations under Uncertainty,,,doi
+86,10.1201/b15938-200,2013,Two sided criteria ranking under uncertainty,Rajabalinejad,,doi
+87,10.21203/rs.3.rs-11009751/v2,2026,Candidate Utilization Gap in Multi-Hop Retrieval-Augmented Generation: Trajectory-Aware Evidence Reranking and Risk-Aware Answer Adoption,Lin,,doi
+88,10.1287/opre.2022.2298,2023,Information Retrieval Under Network Uncertainty: Robust Internet Ranking,Timonina-Farkas,,doi
+89,10.1145/3626772.3657794,2024,Fairness-Aware Exposure Allocation via Adaptive Reranking,Jaenich,,doi
+90,10.1201/b15938-201,2013,Two sided criteria ranking under uncertainty,Rajabalinejad,,doi
+91,10.1093/bioinformatics/btag908,2026,TRKG: two-stage LLM retrieval and reinforcement reranking for biomedical knowledge graph completion,Li,,doi
+92,10.1145/3848747.3848752,2026,Two-Stage Cross-Encoder Reranking for Legal Case Retrieval: An Empirical Study of Effectiveness and Domain-Specific Negative Transfer,Shang,,doi
+93,10.18653/v1/2024.findings-emnlp.428,2024,Evidence Retrieval for Fact Verification using Multi-stage Reranking,Malviya,,doi
+94,10.21203/rs.3.rs-10415604/v1,2026,Cross-Granularity Ranking Disagreement for Uncertainty-Aware Image-Text Retrieval,Chen,,doi
+95,10.1109/ispds67367.2025.11390978,2025,Two-Stage Multimodal Retrieval and Multi-Task Ranking for E-Commerce Recommendation,Tang,,doi
+96,10.1109/tgrs.2017.2714676,2017,Two-Stage Reranking for Remote Sensing Image Retrieval,Tang,,doi
+97,10.2139/ssrn.4035744,2022,Fairness Perceptions Under Uncertainty: A Theoretical Explanation,Paschall,,doi
+98,10.1016/j.patcog.2025.111705,2025,Incremental Multiview Point Cloud Registration with Two-stage Candidate Retrieval,Li,,doi
+99,10.18653/v1/2026.findings-acl.435,2026,Candidate-Aware Retrieval and Reranking for Multiple-Choice Question Answering: Arabic as a Case Study,Bouziane,,doi
+100,10.2139/ssrn.2443255,2014,Price Discrimination under Uncertainty of Consumers’ Fairness Concerns: Revisiting the Long-Term Effects of Fairness,Okada,,doi
+101,10.1109/lcomm.2026.3740235/mm1,,Rank-Limited Gains of Reciprocal Beyond-Diagonal RIS for Passive-Target ISAC_supp1-3740235.pdf,Babu,,doi
+102,10.1007/978-3-642-14267-3_6,2011,Relational Ranking,Liu,,doi
+103,10.1007/978-3-642-14267-3_9,2011,Transfer Ranking,Liu,,doi
+104,10.22541/au.177430061.18235541/v1,2026,MRR-Top0: A Topology-Aware Extension of Mean Reciprocal Rank for Semantic-Sensitive Retrieval Evaluation,Moriondo,,doi
+105,10.1007/s10791-005-5661-0,2005,Rank-Stability and Rank-Similarity of Link-Based Web Ranking Algorithms in Authority-Connected Graphs,Lempel,,doi
+106,10.1007/978-3-642-14267-3_16,2011,Statistical Ranking Framework,Liu,,doi
+107,10.1007/978-3-642-14267-3_8,2011,Semi-supervised Ranking,Liu,,doi
+108,10.1007/978-3-642-14267-3_7,2011,Query-Dependent Ranking,Liu,,doi
+109,10.1007/978-3-642-14267-3_18,2011,Statistical Consistency for Ranking,Liu,,doi
+110,10.1007/978-3-642-14267-3_17,2011,Generalization Analysis for Ranking,Liu,,doi
+111,10.1007/978-3-642-14267-3_15,2011,Statistical Learning Theory for Ranking,Liu,,doi
+112,10.2139/ssrn.7327506,2026,PictoSense: A Personalized Multimodal Ranking Model for AAC Pictogram Prediction,Borghi,,doi
+113,10.1007/s10791-017-9295-9,2017,Neural Semantic Personalized Ranking for item cold-start recommendation,Ebesu,,doi
+114,10.2139/ssrn.6348380,2026,Personalized Dynamic Product Ranking on Digital Platforms: A Low-Rank Cascading Bandit Approach,Wang,,doi
+115,10.1007/978-3-642-25631-8_9,2011,Learning to Rank by Optimizing Expected Reciprocal Rank,Zhang,,doi
+116,10.1007/s10791-011-9182-8,2012,Credibility-inspired ranking for blog post retrieval,Weerkamp,,doi
+117,10.21236/ada625017,2015,"Sync-rank: Robust Ranking, Constrained Ranking and Rank Aggregation via Eigenvector and SDP Synchronization",Cucuringu,,doi
+118,10.29201/peipn.v4i7.266,2008,Can Free Trade Guarantee Reaping the Gains from Trade?,Cruz,,doi
+119,10.1007/springerreference_63599,,Mean Reciprocal Rank,,,doi
+120,10.4028/www.scientific.net/amm.697.456,2014,Research on Personalized Document Retrieval and Ranking Strategy,Tang,,doi
+121,10.2139/ssrn.6865740,2026,Personalized Dynamic Product Ranking on Digital Platforms: A Low-Rank Cascading Bandit Approach,Wang,,doi
+122,10.1145/1571941.1572114,2009,Reciprocal rank fusion outperforms condorcet and individual rank learning methods,Cormack,,doi
+123,10.1109/cvpr.2008.4587352,2008,Multiple-instance ranking: Learning to rank images for image retrieval,Yang Hu,,doi
+124,10.1109/itaic.2019.8785772,2019,Research on Personalized Document Retrieval and Ranking Strategy,Tang,,doi
+125,10.1109/lcomm.2026.3740235,2026,Rank-Limited Gains of Reciprocal Beyond-Diagonal RIS for Passive-Target ISAC,Babu,,doi

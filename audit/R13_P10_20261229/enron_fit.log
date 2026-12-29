@@ -1,0 +1,8 @@
+PREP enron {'start': '2026-12-29T03:40:48.105752+00:00', 'env': {'python': '3.12.10', 'numpy': '2.5.3', 'scipy': '1.18.1', 'lightgbm': '4.6.0'}, 'features': ['in', 'unique_in', 'out', 'since_last', 'since_first', 'exp_1d', 'common_out', 'directed_two', 'reverse', 'reverse_count', 'reverse_delay', 'src_mutual', 'dst_mutual', 'common_in', 'reverse_two', 'since_send', 'exp_1h', 'sent_1d', 'path_time', 'joint', 'last_joint', 'dec_joint', 's_unique', 's_total'], 'code': {'fit.py': 'd4342637067407cf790fb2b448ae11b8c28fec99c679a94710586c5c1cfb1a49', 'history.py': '4b846c84d84fa7db62d1219edb802383c573c2eb1cce5cb7b050aabe020c26d1', 'protocol.md': '05ba68bd6a03f2a836ef60840f6f8425252bef7878233e6ad99459582bbf6985'}}
+FIT enron 11774 19.836902299997746
+LOCKED_MODEL enron tree 3.308348399994429
+LOCKED_MODEL enron plain 2.7204225000023143
+LOCKED_MODEL enron rich 4.494560200007982
+LOCKED_MODEL enron plus 4.781625799994799
+LOCKED_MODEL enron specialist 4.495987599992077
+SEALED enron 2026-12-29T03:41:31.631088+00:00 43.52502519999689

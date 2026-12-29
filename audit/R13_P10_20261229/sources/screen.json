@@ -1,0 +1,356 @@
+{
+  "w3c": {
+    "url": "https://networks.skewed.de/net/w3c_email/files/w3c_email.csv.zip",
+    "sha": "fcc8a1862ada9b1fffc08aa73334b2272aecee6fc2690e800ab82889b4c7b422",
+    "member": "edges.csv",
+    "member_sha": "5396bac23a9e7127adc76a189785b4179fac1ca792fc3b6d4faf281d1f50aef5",
+    "rows": 124303,
+    "loops": 328,
+    "invalid_timestamp": 0,
+    "window_events": 100000,
+    "window_last": 1052250297,
+    "first": "1988-09-07T09:18:10+00:00",
+    "last": "2003-05-06T19:44:57+00:00",
+    "times": 92222,
+    "cut_seconds": [
+      952627685,
+      999611757,
+      1018551920,
+      1033147520
+    ],
+    "warm_senders": [
+      634,
+      608,
+      557,
+      864,
+      681
+    ],
+    "no_reverse_senders": [
+      585,
+      553,
+      532,
+      833,
+      646
+    ],
+    "reverse_senders": [
+      154,
+      165,
+      84,
+      67,
+      91
+    ],
+    "at_least_one_reverse_candidate": [
+      1122,
+      982,
+      480,
+      343,
+      557
+    ],
+    "candidate_max": [
+      1313,
+      2334,
+      2941,
+      3681,
+      4366
+    ],
+    "candidate_min": [
+      11,
+      1095,
+      1954,
+      2491,
+      3117
+    ],
+    "list_slots": [
+      1180109,
+      2873278,
+      3208703,
+      5645857,
+      6030405
+    ],
+    "lists": [
+      1827,
+      1597,
+      1213,
+      1694,
+      1521
+    ],
+    "n_events": [
+      30001,
+      25000,
+      15000,
+      15000,
+      14999
+    ],
+    "no_reverse_queries": [
+      1667,
+      1421,
+      1148,
+      1706,
+      1493
+    ],
+    "no_reverse_slots": [
+      1254785,
+      3053110,
+      3386058,
+      5952179,
+      6448274
+    ],
+    "reverse_queries": [
+      270,
+      277,
+      134,
+      80,
+      131
+    ],
+    "slots": [
+      1258273,
+      3058104,
+      3389121,
+      5954577,
+      6452322
+    ],
+    "warm_first_role_unique": [
+      1937,
+      1698,
+      1282,
+      1786,
+      1624
+    ]
+  },
+  "mentions": {
+    "url": "https://networks.skewed.de/net/truth_social/files/mentions.csv.zip",
+    "sha": "971e3cb222ad4e8897aaee420d178ab6a7deba2746bab2e9e1b8997e0192914b",
+    "member": "edges.csv",
+    "member_sha": "3ed03d5f21bb0908dbb0d6c74a644934e558acef24bc59a968cec9c2365766fa",
+    "rows": 121553,
+    "loops": 19998,
+    "invalid_timestamp": 0,
+    "window_events": 100000,
+    "window_last": 1664657340,
+    "first": "2022-02-09T19:14:00+00:00",
+    "last": "2022-10-01T20:49:00+00:00",
+    "times": 19845,
+    "cut_seconds": [
+      1650373440,
+      1654575780,
+      1657065600,
+      1660564440
+    ],
+    "warm_senders": [
+      437,
+      482,
+      388,
+      430,
+      353
+    ],
+    "no_reverse_senders": [
+      436,
+      482,
+      387,
+      430,
+      347
+    ],
+    "reverse_senders": [
+      31,
+      26,
+      22,
+      35,
+      32
+    ],
+    "at_least_one_reverse_candidate": [
+      1313,
+      1464,
+      955,
+      1274,
+      1248
+    ],
+    "candidate_max": [
+      6977,
+      12744,
+      14424,
+      15737,
+      16961
+    ],
+    "candidate_min": [
+      14,
+      6797,
+      10632,
+      12425,
+      14158
+    ],
+    "list_slots": [
+      7653948,
+      19110725,
+      15192205,
+      20595378,
+      20556617
+    ],
+    "lists": [
+      2342,
+      1966,
+      1116,
+      1373,
+      1264
+    ],
+    "n_events": [
+      30002,
+      25007,
+      15012,
+      14980,
+      14999
+    ],
+    "no_reverse_queries": [
+      4092,
+      3693,
+      2448,
+      2967,
+      2354
+    ],
+    "no_reverse_slots": [
+      13718282,
+      36365244,
+      33488061,
+      45106521,
+      39019461
+    ],
+    "reverse_queries": [
+      37,
+      34,
+      31,
+      51,
+      52
+    ],
+    "slots": [
+      13721914,
+      36371624,
+      33492934,
+      45119428,
+      39034463
+    ],
+    "warm_first_role_unique": [
+      4129,
+      3727,
+      2479,
+      3018,
+      2406
+    ]
+  },
+  "enron": {
+    "url": "https://konect.unamur.be/files/download.tsv.enron-rm.tar.bz2",
+    "sha": "d9e9b90c1c7ab95ec3e917fbdff21681f052ef49e9f72e22c61be38f2dffda7b",
+    "member": "enron-rm/out.enron-rm",
+    "member_sha": "a3cb3e31b3c770cd3f3235de5399d094b0489bd725d0f3b80f5f85b3dc0d0434",
+    "rows": 1147126,
+    "loops": 13080,
+    "invalid_timestamp": 0,
+    "window_events": 100051,
+    "window_last": 963227520,
+    "first": "1998-11-02T19:32:00+00:00",
+    "last": "2000-07-10T11:12:00+00:00",
+    "times": 22437,
+    "cut_seconds": [
+      951299040,
+      956940660,
+      959276880,
+      961566300
+    ],
+    "warm_senders": [
+      360,
+      389,
+      250,
+      311,
+      290
+    ],
+    "no_reverse_senders": [
+      338,
+      355,
+      212,
+      271,
+      258
+    ],
+    "reverse_senders": [
+      143,
+      173,
+      116,
+      126,
+      103
+    ],
+    "at_least_one_reverse_candidate": [
+      2938,
+      3484,
+      1960,
+      2004,
+      2141
+    ],
+    "candidate_max": [
+      5785,
+      8551,
+      10158,
+      11592,
+      12589
+    ],
+    "candidate_min": [
+      1,
+      5448,
+      8246,
+      9845,
+      11342
+    ],
+    "list_slots": [
+      5012365,
+      8444977,
+      5512689,
+      7504863,
+      6974044
+    ],
+    "lists": [
+      1632,
+      1157,
+      593,
+      693,
+      574
+    ],
+    "n_events": [
+      30016,
+      25028,
+      14993,
+      15012,
+      15002
+    ],
+    "no_reverse_queries": [
+      3090,
+      3492,
+      2082,
+      2291,
+      2109
+    ],
+    "no_reverse_slots": [
+      11863512,
+      28343717,
+      21375182,
+      27275492,
+      27532003
+    ],
+    "reverse_queries": [
+      362,
+      353,
+      214,
+      228,
+      156
+    ],
+    "slots": [
+      11881991,
+      28371463,
+      21395781,
+      27296324,
+      27554783
+    ],
+    "warm_first_role_unique": [
+      3452,
+      3845,
+      2296,
+      2519,
+      2265
+    ]
+  }
+}

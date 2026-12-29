@@ -1,0 +1,77 @@
+{
+  "start": "2026-12-29T04:01:38.090895+00:00",
+  "script_sha256": "7251f1e427639bd23600939b5e36203bea73405c60e57a49f1da570a16b190d4",
+  "numpy": "2.5.3",
+  "python": "3.12.10",
+  "draws_per_site": 5000,
+  "rng": "PCG64",
+  "batch": 32,
+  "ddof": 1,
+  "absolute_tolerance": 1e-12,
+  "exact_fields": [
+    "n",
+    "pass",
+    "p",
+    "p_holm"
+  ],
+  "scope": "Aggregate arithmetic and statistical criteria only. Technical admission is separate.",
+  "approach": "Full-site product factors, within-subset normalization, explicit interpolation and threshold Holm.",
+  "inputs_sha256": {
+    "w3c.npz": "b63aa4579040d11531e80b57335a5bf091b03cb6e31b1359c92480cb9c114695",
+    "enron.npz": "037f029fba0211daff82ce29a1da021f9fc5208dbf2846fcb963160d637b56df",
+    "metrics.csv": "a7ebeacddcddd60daef7b70cc9eb2e47ff43e4152ed280d66eb7b3f6c3e038fe",
+    "contrasts.csv": "2cd29a0073550ca268f3d3286bdac4062a445c7e4aea8033eba0f246bcbb1746"
+  },
+  "sites": {
+    "w3c": {
+      "seed": 29101,
+      "n": 3366,
+      "U": 2983,
+      "V": 383,
+      "occupied_blocks": 20,
+      "U_occupied_blocks": 20,
+      "V_occupied_blocks": 20,
+      "constant_contrasts": 0
+    },
+    "enron": {
+      "seed": 29102,
+      "n": 10342,
+      "U": 9259,
+      "V": 1083,
+      "occupied_blocks": 20,
+      "U_occupied_blocks": 20,
+      "V_occupied_blocks": 20,
+      "constant_contrasts": 0
+    }
+  },
+  "recomputed": {
+    "primary": {
+      "total": 12,
+      "passed": 0,
+      "critical": 3.4201215749591727
+    },
+    "secondary": {
+      "total": 60,
+      "passed": 1,
+      "critical": 4.7185985020932435
+    },
+    "all_primary_pass": false
+  },
+  "metrics": {
+    "rows": 126,
+    "comparisons": 630,
+    "max_abs_error": {
+      "n": 0.0,
+      "mrr": 1.4432899320127035e-15,
+      "hits1": 6.106226635438361e-16,
+      "hits3": 5.551115123125783e-17,
+      "hits10": 3.885780586188048e-16
+    },
+    "mismatches_by_column": {},
+    "mismatches": 0
+  },
+  "status": "FAIL",
+  "reason": "CSV identities",
+  "end": "2026-12-29T04:01:45.541973+00:00",
+  "elapsed_seconds": 7.449837799998932
+}

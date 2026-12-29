@@ -1,0 +1,238 @@
+{
+  "w3c": {
+    "url": "https://networks.skewed.de/net/w3c_email/files/w3c_email.csv.zip",
+    "sha": "fcc8a1862ada9b1fffc08aa73334b2272aecee6fc2690e800ab82889b4c7b422",
+    "member": "edges.csv",
+    "member_sha": "5396bac23a9e7127adc76a189785b4179fac1ca792fc3b6d4faf281d1f50aef5",
+    "rows": 124303,
+    "loops": 328,
+    "invalid_timestamp": 0,
+    "window_events": 123975,
+    "window_last": 1239281902,
+    "first": "1988-09-07T09:18:10+00:00",
+    "last": "2009-04-09T12:58:22+00:00",
+    "times": 114307,
+    "cut_seconds": [
+      942668651,
+      991324008,
+      1016793063,
+      1035225813
+    ],
+    "warm_senders": [
+      547,
+      620,
+      576,
+      1029,
+      1090
+    ],
+    "no_reverse_senders": [
+      506,
+      560,
+      542,
+      996,
+      1034
+    ],
+    "reverse_senders": [
+      131,
+      163,
+      110,
+      91,
+      216
+    ],
+    "at_least_one_reverse_candidate": [
+      918,
+      1006,
+      599,
+      464,
+      1621
+    ],
+    "candidate_max": [
+      1118,
+      2111,
+      2864,
+      3764,
+      5069
+    ],
+    "candidate_min": [
+      11,
+      947,
+      1807,
+      2389,
+      3321
+    ],
+    "list_slots": [
+      840455,
+      2595757,
+      3258009,
+      7102131,
+      13776554
+    ],
+    "lists": [
+      1541,
+      1601,
+      1298,
+      2132,
+      3131
+    ],
+    "n_events": [
+      24796,
+      24795,
+      18596,
+      18596,
+      37192
+    ],
+    "no_reverse_queries": [
+      1422,
+      1419,
+      1212,
+      2119,
+      2985
+    ],
+    "no_reverse_slots": [
+      898077,
+      2747204,
+      3466811,
+      7447993,
+      14817719
+    ],
+    "reverse_queries": [
+      214,
+      277,
+      171,
+      117,
+      383
+    ],
+    "slots": [
+      900622,
+      2752178,
+      3470439,
+      7451267,
+      14831019
+    ],
+    "warm_first_role_unique": [
+      1636,
+      1696,
+      1383,
+      2236,
+      3368
+    ]
+  },
+  "enron": {
+    "url": "https://konect.unamur.be/files/download.tsv.enron-rm.tar.bz2",
+    "sha": "d9e9b90c1c7ab95ec3e917fbdff21681f052ef49e9f72e22c61be38f2dffda7b",
+    "member": "enron-rm/out.enron-rm",
+    "member_sha": "a3cb3e31b3c770cd3f3235de5399d094b0489bd725d0f3b80f5f85b3dc0d0434",
+    "rows": 1147126,
+    "loops": 13080,
+    "invalid_timestamp": 0,
+    "window_events": 300011,
+    "window_last": 976549200,
+    "first": "1998-11-02T19:32:00+00:00",
+    "last": "2000-12-11T15:40:00+00:00",
+    "times": 53576,
+    "cut_seconds": [
+      957875520,
+      965373420,
+      969289260,
+      972575820
+    ],
+    "warm_senders": [
+      607,
+      704,
+      606,
+      669,
+      1129
+    ],
+    "no_reverse_senders": [
+      567,
+      637,
+      543,
+      578,
+      1002
+    ],
+    "reverse_senders": [
+      279,
+      341,
+      273,
+      315,
+      518
+    ],
+    "at_least_one_reverse_candidate": [
+      7103,
+      8374,
+      6403,
+      5709,
+      9467
+    ],
+    "candidate_max": [
+      9145,
+      13832,
+      16722,
+      20086,
+      26001
+    ],
+    "candidate_min": [
+      1,
+      8789,
+      13376,
+      16212,
+      19378
+    ],
+    "list_slots": [
+      15088157,
+      29540716,
+      26533709,
+      32249757,
+      72530686
+    ],
+    "lists": [
+      2977,
+      2526,
+      1749,
+      1774,
+      3125
+    ],
+    "n_events": [
+      60005,
+      60000,
+      45127,
+      44889,
+      89990
+    ],
+    "no_reverse_queries": [
+      7301,
+      8836,
+      6145,
+      5277,
+      9259
+    ],
+    "no_reverse_slots": [
+      47168729,
+      113449382,
+      102719170,
+      108154512,
+      237812469
+    ],
+    "reverse_queries": [
+      794,
+      819,
+      625,
+      605,
+      1083
+    ],
+    "slots": [
+      47222088,
+      113543207,
+      102816866,
+      108241098,
+      237951660
+    ],
+    "warm_first_role_unique": [
+      8095,
+      9655,
+      6770,
+      5882,
+      10342
+    ]
+  }
+}

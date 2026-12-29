@@ -1,0 +1,38 @@
+{
+  "start": "2026-12-29T03:43:08.470926+00:00",
+  "code": {
+    "history.py": "4b846c84d84fa7db62d1219edb802383c573c2eb1cce5cb7b050aabe020c26d1",
+    "decision.py": "ef91ddbd98e44c124e24689211a4b3b7b4c5599849dc31a9f26f3824a0d2714e",
+    "develop.py": "fc0c0078b6fe72d5efb9db7a021054b2f663240d1cd9867f0a462c12aa83cb9e",
+    "protocol.md": "05ba68bd6a03f2a836ef60840f6f8425252bef7878233e6ad99459582bbf6985",
+    "enron_fit.json": "9206c1109b36e52c511e6b53be5af069af493b6a3891307036243b06393d916d"
+  },
+  "site": "enron",
+  "phase": "learn",
+  "events": 60123,
+  "queries": 9296,
+  "senders": 731,
+  "candidate_sizes": [
+    12373.0,
+    13667.0,
+    14809.0,
+    15547.25,
+    16722.0
+  ],
+  "query_sha256": "64d8f013eecf129023d80cd9e5f496694e3f766a4886f1a4d5fdb5247c8842b0",
+  "list_sha256": "56a6d61c800b57bfbe4477012688716a59e82b8150380fa307112e6001b916ad",
+  "previous_cut": 963568380,
+  "warm_first_role_unique": 9296,
+  "warm_senders": 731,
+  "lists": 2414,
+  "no_reverse_queries": 8448,
+  "no_reverse_senders": 657,
+  "candidate_min": 12373,
+  "candidate_max": 16722,
+  "slots": 136445978,
+  "list_slots": 35334397,
+  "seconds": 212.8985873000056,
+  "end": "2026-12-29T03:46:41.370086+00:00",
+  "out": "enron_learn.npz",
+  "sha256": "687e8c4e9077286fe4de557ea90ad89b996fff8d0a54d97288608403213093b9"
+}

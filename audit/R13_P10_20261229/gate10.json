@@ -1,0 +1,33 @@
+{
+  "status": "PASS",
+  "start": "2026-12-29T04:01:19.321501+00:00",
+  "end": "2026-12-29T04:01:35.782705+00:00",
+  "seconds": 16.461907599994447,
+  "sites": {
+    "w3c": {
+      "name": "w3c",
+      "queries": 3366,
+      "slots": 14820881,
+      "blocks": 26,
+      "max_violation": 1.4901161193847656e-08,
+      "query_sha256": "61585712a6d3aeda6add2ec3e1ed085c795defd0ffde01f5efca619b90680b4a",
+      "list_sha256": "e9e097acfec7e6fd30dc801f4443b364678faec339668aaa932e277861f1fa81",
+      "receipt_sha256": "687ef876a09cfc796113e6b76da5c982ea13ea57d392e86c93a301c0db1df3ea"
+    },
+    "enron": {
+      "name": "enron",
+      "queries": 10342,
+      "slots": 237951660,
+      "blocks": 25,
+      "max_violation": 2.4781357743641763e-08,
+      "query_sha256": "9e96d5931d3de5ce2884644d2bca17a6bebe6209e87b67e30c9c353ce70aac05",
+      "list_sha256": "165672cadec8281e7f0017dd7af1d9e476b0cfddc206f85cc84cc853c8c59102",
+      "receipt_sha256": "1862365c926a1716482d3957c8cb8c3f8240650f1ebc10e4e29aa4f942caa08f"
+    }
+  },
+  "lock_sha256": "0f0ce75901560bda47224f55e58123351bce27ebf3e665051339204facd843e2",
+  "results": {
+    "w3c": "b63aa4579040d11531e80b57335a5bf091b03cb6e31b1359c92480cb9c114695",
+    "enron": "037f029fba0211daff82ce29a1da021f9fc5208dbf2846fcb963160d637b56df"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "start": "2026-12-29T03:50:15.804203+00:00",
+  "dual_ridge_max_abs": 5.273559366969494e-16,
+  "calibration_examples": 4000,
+  "promotion_examples": 268,
+  "synthetic": {
+    "w3c": {
+      "inputs": 21,
+      "maximum_error": 4.4716345867184783e-10,
+      "dev_calculation": "PASS"
+    },
+    "enron": {
+      "inputs": 21,
+      "maximum_error": 6.644108639288361e-10,
+      "dev_calculation": "PASS"
+    }
+  },
+  "status": "PASS",
+  "end": "2026-12-29T03:50:18.368724+00:00",
+  "seconds": 2.5642018000071403,
+  "code": {
+    "preflight.py": "e535c914bfd45953e526b66288940f82e6d17c4a67032dc75d5385b208ac4880",
+    "history.py": "4b846c84d84fa7db62d1219edb802383c573c2eb1cce5cb7b050aabe020c26d1",
+    "develop.py": "fc0c0078b6fe72d5efb9db7a021054b2f663240d1cd9867f0a462c12aa83cb9e",
+    "decision.py": "ef91ddbd98e44c124e24689211a4b3b7b4c5599849dc31a9f26f3824a0d2714e",
+    "test10.py": "c78f3bb96fc11d663417f12f0f783be5ab3a209835524c806da1647bae8228f3",
+    "fit.py": "d4342637067407cf790fb2b448ae11b8c28fec99c679a94710586c5c1cfb1a49",
+    "allocate.py": "da1b4ad60233473a2b97d04cc6b78f8c054a0d9fa37cded9de2f2fe1cf91061b",
+    "net.py": "19d934e4c67781133b25e7831692b42ac3257949d64c2a8e8dfc7cd86ba22b68",
+    "bidir.py": "1499b13e8ff21ad8591a6e6bc051af66cf3d7fc28d2989843752edbcce6d42a3",
+    "merge.py": "9fd4d4874ff5d2f574c926f75d00de2abc07cffcf0fbe028ea2b8c3818b8b35b"
+  }
+}
