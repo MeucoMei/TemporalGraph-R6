@@ -1,0 +1,31 @@
+{
+ "start": "2026-12-29T06:50:15.351803+00:00",
+ "end": "2026-12-29T06:50:27.653911+00:00",
+ "seconds": 12.3028714999964,
+ "site": "ce",
+ "counts": {
+  "total": 93438,
+  "valid": 15523,
+  "actors": 1004,
+  "unresolved": 297,
+  "parent": 12967,
+  "edge": 12467,
+  "late": 460,
+  "duplicate": 77875,
+  "clock_drop": 40,
+  "warm": 3051,
+  "vocab": 2722,
+  "empty": 387
+ },
+ "code": {
+  "archive_ce.py": "7da01374f6c810c1218327371a81ab945f63ce6d32f9cac270e15b39b9dc8362",
+  "centos.json": "1d0cf7d98ae585185c40aa950264da0532cefb3c30a6698d4fa804a86cb27cf5",
+  "protocol.md": "659d20cc65445cb04facfe07738eaeecb0053c1e7a2e38e3fd6f7d1a9d3cab9a",
+  "supplement.md": "3f493606570840d60fd22b5043e132d92f7bfd1120f74e8200ba5405868f2e9d"
+ },
+ "basis": "b34c5371b09f27b87f0ee2572bcffd2b457b6a2a9490dd0739276758b2443178",
+ "data": "98262a060544311fa3c1ff3323cf95c830c2fde0ca8e8fc047341d9f8a85356b",
+ "python": "3.12.10",
+ "numpy": "2.5.3",
+ "scipy": "1.18.1"
+}

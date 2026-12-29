@@ -1,0 +1,546 @@
+work,doi,year,title,first_author,openalex,key_type
+1,10.1109/spis.2015.7422311,2015,Predicting best answer using sentiment analysis in community question answering systems,Eskandari,,doi
+2,10.3390/electronics13163260,2024,Predicting Question Popularity for Community Question Answering,Wu,,doi
+3,10.1007/978-3-642-14246-8_15,2010,Predicting Best Answerers for New Questions in Community Question Answering,Liu,,doi
+4,10.5220/0007396907010706,2019,Question and Answer Classification in Czech Question Answering Benchmark Dataset,Kušniráková,,doi
+5,10.1108/prog-01-2015-0008,2017,Answer selection and expert finding in community question answering services,Wang,,doi
+6,10.1109/punecon.2018.8745429,2018,Answer Selection In Community Question Answering Portals,Gosavi,,doi
+7,10.21203/rs.3.rs-1489202/v1,2022,A Graph Model with Integrated Pattern and Query Based Technique for Extracting Answer to Questions in Community Question Answering System,Ojokoh,,doi
+8,10.1145/2396761.2398669,2012,Question-answer topic model for question retrieval in community question answering,Ji,,doi
+9,10.5220/0012454800003636,2024,FAQ-Based Question Answering Systems with Query-Question and Query-Answer Similarity,Kumari,,doi
+10,10.2139/ssrn.5842625,2026,Visual Question Answering System with Improved Question Understanding and Appropriate Answer Selection Using FLR-CRF,Sivasankaran,,doi
+11,10.14293/s2199-1006.1.sor-.ppbhuyd.v1,2020,Question Annotation for Community Question-Answer Forums,Borikar,,doi
+12,10.32920/24191931.v1,2023,Feature-Based Question Routing in Community Question Answering Platforms,Sorkhani,,doi
+13,10.14257/ijdta.2016.9.1.04,2016,Question Recommendation and Answer Extraction in Question Answering Community,Xianfeng,,doi
+14,10.32920/24191931,2023,Feature-Based Question Routing in Community Question Answering Platforms,Sorkhani,,doi
+15,10.2139/ssrn.6073927,2026,Fuld V. Plo: A Partial Answer To A Long-Unanswered Question,Borchers,,doi
+16,10.2139/ssrn.5334149,2025,Visual Question Answering System with Improved Question Understanding and Appropriate Answer Selection Using Flr-Crf,S,,doi
+17,10.1109/hicss.2014.180,2014,Questioning the Question -- Addressing the Answerability of Questions in Community Question-Answering,Shah,,doi
+18,10.31838/jcr.07.14.253,2020,KNOWLEDGE-ENHANCED ATTENTIVE LEARNING FOR ANSWER SELECTION IN COMMUNITY QUESTION ANSWERING SYSTEMS,,,doi
+19,10.15368/theses.2018.86,,Using Gaze Tracking to Tackle Duplicate Questions on Community Based Question Answering Websites: A Case Study of Ifixit,Gandhi,,doi
+20,10.34190/ejel.20.2.2240,2022,Why Answer this Question? Experts’ Behaviors on Educational Community Question-Answering Platforms,Stokhof,,doi
+21,10.2172/5448408,1977,ANSWER: a general purpose question answering system. [In FORTRAN],Schultz,,doi
+22,10.21203/rs.3.rs-11895587/v1,2026,Hard Question or Wrong Answer? What Single-Response Uncertainty Signals Measure on Medical Questions,D'Urso,,doi
+23,10.1007/s44354-026-00055-w,2026,Content associations with answer selection and engagement in supply chain community question answering,Naganawa,,doi
+24,10.18653/v1/2021.mrqa-1.15,2021,Semantic Answer Similarity for Evaluating Question Answering Models,Risch,,doi
+25,10.18653/v1/p18-1162,2018,Question Condensing Networks for Answer Selection in Community Question Answering,Wu,,doi
+26,10.1093/oso/9780190882747.003.0004,2018,First in Popularity,Norpoth,,doi
+27,10.1145/3209542.3209575,2018,To Post or Not to Post,Abbar,,doi
+28,10.1145/3375462.3375533,2020,Intergroup and interpersonal forum positioning in shared-thread and post-reply networks,Poquet,,doi
+29,10.1007/bf00204472,1982,Reply to A. M. Evans' discussion: Mineralization in Ireland ? Some unanswered questions,Russell,,doi
+30,10.3102/ip.24.2101371,2024,Chronological Order of Thread Initiation and Interactivity in Online Discussion,Yen,,doi
+31,10.1007/978-981-4585-18-7_47,2013,Leveraging Post Level Quality Indicators in Online Forum Thread Retrieval,Albaham,,doi
+32,10.1016/s0262-4079(08)63028-6,2008,New tools to predict online popularity,Robson,,doi
+33,10.5210/fm.v14i7.2563,2009,The club no one wants to join: Online behaviour on a breast cancer discussion forum,Jaloba,,doi
+34,10.1080/00405001208631738,1912,REPLIES TO DISCUSSION,Reply,,doi
+35,10.33774/coe-2022-dp4kz,2022,"Open data policy, e-commerce connectivity and catalog size predict a global brand’s online popularity rank",Hoogeveen,,doi
+36,10.1108/intr-01-2014-0005,2015,Solving strategy for unintended criticism in online space,Chung,,doi
+37,10.20944/preprints202209.0470.v1,2022,"Open Data Policy, E-Commerce Connectivity and Portfolio Size Predict a Global Brand’s Online Popularity",Hoogeveen,,doi
+38,10.31227/osf.io/5rxak,2018,Klasifikasi Teks untuk Ekstraksi Pasangan Pertanyaan-Jawaban dari Mega-Thread di Forum Online,Wibisono,,doi
+39,10.5949/liverpool/9780853239765.003.0008,2001,"Weber's First Reply to Felix Rachfahl, 1910",,,doi
+40,10.5949/liverpool/9780853239765.003.0004,2001,"Weber's First Reply to Karl Fischer, 1907",,,doi
+41,10.4018/978-1-6684-5356-8.ch014,2022,One Post and Two Responses,Alcorn,,doi
+42,10.3102/2101371,2024,Chronological Order of Thread Initiation and Interactivity in Online Discussion,Yen,,doi
+43,10.2307/j.ctt5vjc0p.11,2001,"Weber’s First Reply to Felix Rachfahl, 1910",,,doi
+44,10.1207/s15327906mbr3104_15,1996,Response to Dr. Maraun's First Reply to Discussion of his Paper,Bartholomew,,doi
+45,10.2307/j.ctt5vjc0p.7,2001,"Weber’s First Reply to Karl Fischer, 1907",,,doi
+46,10.1109/democon63027.2024.10748222,2024,Comments &amp; Replies: Discussion Forum Interaction Networks Stimulated by Peer-Review Assignments,Braconnier,,doi
+47,10.4018/978-1-5225-5109-6.ch003,,One Post and Two Responses,Alcorn,,doi
+48,10.23883/ijrter.2017.3225.j2tv1,2017,Online Discussion Forum Based on Users Rating Mechanism,,,doi
+49,10.5220/0003104303140319,2010,CLUSTERING OF THREAD POSTS IN ONLINE DISCUSSION FORUMS,,,doi
+50,10.2139/ssrn.4231360,2022,"Open data policy, e-commerce connectivity and catalog size predict a global brand’s online popularity rank",Hoogeveen,,doi
+51,10.4324/9781003363613-11,2023,The Power Factor in Sociological Discussions: Who Narrates Whom?,Zima,,doi
+52,10.4018/978-1-59140-801-7.ch005,,The Turf Conversation- Who Does What to Whom,Andriole,,doi
+53,10.18653/v1/w16-6209,2016,Learning Latent Local Conversation Modes for Predicting Comment Endorsement in Online Discussions,Fang,,doi
+54,10.1001/archopht.123.5.707-b,2005,Appropriate Timing for Informed-Consent Discussions—Reply,Radner,,doi
+55,10.31235/osf.io/wvjpd,2019,It is about timing: Network prestige in asynchronous online discussions,Chen,,doi
+56,10.1093/oxfordhb/9780199764921.013.024,2014,Who Is Searching for Whom? Integrating Recruitment and Job Search Research,da Motta Veiga,,doi
+57,10.24059/olj.v22i4.1512,2019,Navigating assigned roles for asynchronous online discussions: Examining participants’ orientation using conversation analysis,Warren,,doi
+58,10.18653/v1/2024.sighan-1.7,2024,Who Responded to Whom: The Joint Effects of Latent Topics and Discourse in Conversation Structure,Ji,,doi
+59,10.24059/olj.v8i2.1832,2004,PREDICTING LEARNING FROM ASYNCHRONOUS ONLINE DISCUSSIONS,Wu,,doi
+60,10.1145/2567948.2577364,2014,Who will trade with whom?,Trattner,,doi
+61,10.3386/w20466,2014,Conservation Policies: Who Responds to Price and Who Responds to Prescription?,Wichman,,doi
+62,10.1093/oxfordhb/9780199938735.013.19,2016,“Who is Tossing Whom into the Current”?: A Social Justice Perspective on Gender and Well-Being,Stewart,,doi
+63,10.2139/ssrn.4392749,2023,Who Divorces Whom: Unilateral Divorce Legislation and the Educational Structure of Marriage,Afunts,,doi
+64,10.21125/inted.2026.1715,2026,WHO RESPONDS AND WHEN? TIMING AND PERFORMANCE PATTERNS IN STUDENT ENGAGEMENT WITH LLM-GENERATED FEEDBACK MESSAGES,Ozturk,,doi
+65,10.1037//0003-066x.48.9.989.b,1993,Who is misleading whom? A reply to Nickerson and Hammond.,Ekman,,doi
+66,10.4324/9781315042534-26,2013,Who is Leading Whom?,,,doi
+67,10.5296/jse.v12i4.20342,2022,Transforming Asynchronous Online Discussions with a Structured Conversation System,Coker,,doi
+68,10.1215/9780822380078-006,2001,Who Is Qualified to Write Greek History?,,,doi
+69,10.1001/archneur.68.12.1615-a,2011,Reversible Cerebral Vasoconstriction Syndrome and Hemorrhagic Events: Who Precedes Whom?—Reply,Singhal,,doi
+70,10.2139/ssrn.2789765,2016,Conservation Policies: Who Responds to Price and Who Responds to Prescription?,Wichman,,doi
+71,10.3410/f.723396185.793506272,2015,Faculty Opinions recommendation of Who is the high-risk recipient? Predicting mortality after heart transplant using pretransplant donor and recipient risk factors.,Taylor,,doi
+72,10.13092/lo.1.1083,1998,E-mail discussions as conversation: moves and acts in a sample from a listserv discussion,Harrison,,doi
+73,10.1111/rego.12438,2021,Who captures whom? Regulatory misperceptions and the timing of cognitive capture,Rilinger,,doi
+74,10.1037/0003-066x.48.9.989.b,1993,Who is misleading whom? A reply to Nickerson and Hammond.,Ekman,,doi
+75,10.3102/1580360,2020,Predicting Student Performance by Modeling Participation in Online Discussions in Introductory Online Mathematics Courses,Lee,,doi
+76,10.1007/978-1-4615-5403-5_76,1997,Fractal Branching: A Model for Branching Root Systems,Spek,,doi
+77,10.18174/681336,,Root branching: Traditional Pathways and Beyond,Yang,,doi
+78,10.7717/peerj.10547/table-7,,Table 7: Relationship between soil preferential flow and plant root.,,,doi
+79,10.31274/rtd-180816-3186,,Root-preferential mRNA accumulation in Zea mays,Held,,doi
+80,10.5817/cz.muni.eurocomb23-047,2023,The root cluster after percolation on preferential attachment trees,Desmarais,,doi
+81,10.1007/978-94-009-6833-2_18,1983,Root architecture and tree stability,Coutts,,doi
+82,10.1139/b70-225,1970,Evidence for injury as a cause of tree root branching,Wilson,,doi
+83,10.24166/im.05.2018,2018,A Multi-type Preferential Attachment Tree,Rosengren,,doi
+84,10.31274/rtd-180813-10876,,"Protein-binding sequences that may regulate organ-preferential transcription of zrp2, a Zea mays root-preferential gene",Tirimanne,,doi
+85,10.32388/hjr8k8,2020,Tree Root,,,doi
+86,10.1007/978-94-009-6833-2_3,1983,"The growth, activity and distribution of the fruit tree root system",Atkinson,,doi
+87,10.53347/rid-94890,2021,Anterior root attachment tear - medial meniscus,Knipe,,doi
+88,10.7717/peerj-cs.3028/fig-2,,Figure 2: RRT-Connect algorithm: extend from tree Tb with root as goal position q-goal to tree Ta with root as start position q-start.,,,doi
+89,10.1007/978-3-540-79405-9_5,2008,Architecture of Infection Thread Networks in Nitrogen-Fixing Root Nodules,Gage,,doi
+90,10.7717/peerj.6513/table-2,,"Table 2: Mean values of biomass variables, root branching variables and root morphological variables of P. euphratica seedlings at 110 days under drought treatments.",,,doi
+91,10.1016/j.devcel.2013.07.003,2013,Traffic Control in the Root: Keeping Root Branching in Check,Vanstraelen,,doi
+92,10.17816/ecogen640891-4324683,,"Fig. 4. Schematic representation of signal exchange between symbionts in legume-rhizobial symbiosis (a–b), including stages of nodule formation (1–6). 1, penetration of rhizobia through the root hair; 2, initiation of infection, with rhizobia moving into the root hair; 3, curling of the root hair, formation of the infection thread; 4, growth of the infection thread through epidermal cells; 5, infection thread reaches the root cortex cells; 6, formation of the symbiotic nodule. The drawing was created using the online tool bioRender (https://biorender.com/).",,,doi
+93,10.3117/plantroot.1.34,2007,Considerations in the study of tree fine-root turnover with minirhizotrons,Satomura,,doi
+94,10.15252/rc.2023526439,2023,Peer Review #1 of NBR1 -mediated selective autophagy of ARF7 modulates root branching,,,doi
+95,10.15252/rc.2023458129,2023,Peer Review #2 of NBR1 -mediated selective autophagy of ARF7 modulates root branching,,,doi
+96,10.1093/aob/mcv185,2016,"Relationships between root diameter, root length and root branching along lateral roots in adult, field-grown maize",Wu,,doi
+97,10.3389/978-2-88963-291-6,2020,Root Branching: from Lateral Root Primordium Initiation and Morphogenesis to Function,,,doi
+98,10.1111/1365-2745.70282/v2/review2,2025,"Review for ""Root causes of belowground processes: Tree mycorrhizal associations outweigh tree richness""",,,doi
+99,10.1111/1365-2745.70282/v2/review1,2025,"Review for ""Root causes of belowground processes: Tree mycorrhizal associations outweigh tree richness""",,,doi
+100,10.1111/1365-2745.70282/v3/review2,2025,"Review for ""Root causes of belowground processes: Tree mycorrhizal associations outweigh tree richness""",,,doi
+101,10.1109/aswec.2015.28,2015,Who Will Answer My Question on Stack Overflow?,Choetkiertikul,,doi
+102,10.1145/3127404.3127426,2017,Recommending Answerers for Stack Overflow with LDA Model,Shao,,doi
+103,10.2991/wartia-16.2016.383,2016,Discovering Authoritative users in Question Answer Communities: A Case Study of Stack Overflow,Qi,,doi
+104,10.14711/thesis-991012615767003412,,Transfer learning for detecting question similarity between stack overflow posts,Kwan,,doi
+105,10.1109/wiecon-ece.2018.8783021,2018,Matching Question and Answer Using Similarity: An Experiment with Stack Overflow,Suta,,doi
+106,10.1109/iicai70155.2026.11621026,2026,Analyzing Stack Overflow Question Types and Answer Characteristics: Implications for Designing and Benchmarking Coding Assistant LLMs,Kia,,doi
+107,10.21203/rs.3.rs-2067571/v1,2022,Finding The Potential Accepted Answer On Stack Overflow: a Text Mining Approach,Tehrani,,doi
+108,10.2139/ssrn.4068677,2022,A Study of Update Request Comments in Stack Overflow Answer Posts,Sheikhaei,,doi
+109,10.1016/j.jss.2020.110567,2020,Bug severity prediction using question-and-answer pairs from Stack Overflow,Tan,,doi
+110,10.1016/j.jss.2024.112089,2024,What is discussed about Flutter on Stack Overflow (SO) question-and-answer (Q&amp;A) website: An empirical study,Alanazi,,doi
+111,10.1145/1871437.1871678,2010,Routing questions to appropriate answerers in community question answering services,Li,,doi
+112,10.5220/0010783100003116,2022,An Algorithm for Estimating Answerers’ Performance and Improving Answer Quality Predictions in QA Forums,Woldemariam,,doi
+113,10.70675/4cc30d33z4a62z4702zaf1cz54bc6900cb64,,Belief detection and temporal analysis of experts in question answering communities : case strudy on stack overflow,Attiaoui,,doi
+114,10.1007/s11432-019-3018-6,2021,State and tendency: an empirical study of deep learning question&amp;answer topics on Stack Overflow,Zhao,,doi
+115,10.1109/clei56649.2022.9959915,2022,Question Similarity Detection on Stack Overflow Sites,Botto-Tobar,,doi
+116,10.1109/tse.2022.3220236,2023,Perceptions on the Utility of Community Question and Answer Websites Like Stack Overflow to Software Developers,Ndukwe,,doi
+117,10.47176/tmi.2021.238,2021,Finding the Potential Accepted Answer on Stack Overflow: a Text Mining Approach,Jamshidiyan Tehrani,,doi
+118,10.3726/978-1-4539-1385-7/18,,"Chapter 6. If 5 Is the Answer, What Might the Question Be?",,,doi
+119,10.14711/thesis-991013418043003412,,Incorporate user representation for personalized multiple-choice question answer selection,Qi,,doi
+120,10.6028/nist.sp.500-274.qa-umass.allan,2007,UMass Complex Interactive Question Answering (ciQA) 2007: Human Performance as Question Answerers,Smucker,,doi
+121,10.5220/0007971306310639,2019,Towards an Accurate Prediction of the Question Quality on Stack Overflow using a Deep-Learning-Based NLP Approach,Tóth,,doi
+122,10.7287/peerj.preprints.26555v1,2018,Duplicate Question Detection in Stack Overflow: A Reproducibility Study,Silva,,doi
+123,10.1016/j.array.2026.100793,2026,Scalable conversion of Stack Exchange network-based question answering sites’ data dump to SQL Server database – A case of Stack Overflow data dump,Fatima,,doi
+124,10.1049/sfw2.12013,2021,Hot question prediction in Stack Overflow,Zhao,,doi
+125,10.1109/access.2020.2968391,2020,Duplicate Question Detection With Deep Learning in Stack Overflow,Wang,,doi
+126,10.2139/ssrn.5974782,2025,Predicting User Vulnerability to Long-Term Social Engineering Attacks via Temporal Behavioral Drift Analysis in Online Social Networks,Souri,,doi
+127,10.1109/tcss.2025.3588804,2026,Predicting User Tipping in Online Social Networks With Temporal Graph Neural Networks,Kashuv,,doi
+128,10.70675/dc616dd7zc772z45ecz82d2z8b3f1315e7a0,,Analysis of user popularity pattern and engagement prediction in online social networks,Mohammadi,,doi
+129,10.1016/j.osnem.2025.100336,2025,"Predicting, evaluating, and explaining top misinformation spreaders via archetypal user behavior",Verdolotti,,doi
+130,10.31224/osf.io/9r3gx,2021,Structural Response Prediction of a Flat Beam with Geometric Nonlinearities with Temporal Convolutional Networks,Najera,,doi
+131,10.1016/j.osnem.2018.10.003,2018,User modeling and usage profiling based on temporal posting behavior in OSNs,Ying,,doi
+132,10.2139/ssrn.6313327,2026,Modelling Temporal Primacy-Recency Dynamics for Social Media Networks: A Graph Attention Approach for Long-term User Behavior Prediction,Yang,,doi
+133,10.1109/inventive.2016.7823266,2016,User behavior based link prediction in online social networks,Srilatha,,doi
+134,10.36227/techrxiv.171470775.50205594/v1,2024,Temporal Graph Networks For User-Item Interaction Prediction In E-Commerce Platforms,K,,doi
+135,10.1016/j.procs.2015.05.275,2015,Modeling Temporal Dynamics of User Interests in Online Social Networks,Jiang,,doi
+136,10.1016/j.osnem.2025.100343,2026,Dynamic user trust assessment in online social networks using liquid neural networks,Gamha,,doi
+137,10.1137/1.9781611972832.19,2013,What's Your Next Move: User Activity Prediction in Location-based Social Networks,Ye,,doi
+138,10.1007/978-3-319-51049-1_8,2017,Discovery of Structural and Temporal Patterns in MOOC Discussion Forums,Hecking,,doi
+139,10.1021/acs.macromol.6b01626.s001,,Tuning Dynamic Mechanical Response in Metallopolymer Networks through Simultaneous Control of Structural and Temporal Properties of the Networks,,,doi
+140,10.1109/snams.2019.8931837,2019,Segment-wise Users' Response Prediction based on Activity Traces in Online Social Networks,Severiukhina,,doi
+141,10.70675/fd8c653dz69e5z4c32zbebfz76cc23a2d1e9,,Matching user accounts across online social networks : methods and applications,Goga,,doi
+142,10.5353/th_b5317018,,Temporal modeling of information diffusion in online social networks,Niu,,doi
+143,10.1016/j.osnem.2025.100335,2025,IMMENSE: Inductive Multi-perspective User Classification in Social Networks,Benedetti,,doi
+144,10.1145/2065023.2065035,2011,Predicting age and gender in online social networks,Peersman,,doi
+145,10.70675/d1c68219z19c0z4727z96bcze7ab60445b00,,"Mining user similarity in online social networks : analysis,modeling and applications",Han,,doi
+146,10.1109/smap.2017.8022665,2017,Predicting the evolution of communities in social networks using structural and temporal features,Pavlopoulou,,doi
+147,10.1007/s10994-025-06905-y,2025,User migration in blockchain-based online social networks through the lens of temporal node representation shift,Dileo,,doi
+148,10.1021/acssynbio.6c00600.s001,,Predicting Anticancer Peptides by Weighted Integration of Enhanced Structural Descriptors and ESM3-based Semantic Representations with Multi-Scale Temporal Convolutional Networks,,,doi
+149,10.32657/10356/14249,,Discovery and analysis of social networks based on online user activities,Lauw,,doi
+150,10.1109/ijcnn64981.2025.11229134,2025,Social Interaction-Aware Dynamic Expert Networks for Predicting User Opinion Dynamics,Li,,doi
+151,10.1109/compsac.2016.44,2016,Academic Performance Prediction Using Chance Discovery from Online Discussion Forums,Wong,,doi
+152,10.5353/th_b4660327,,Detection of sockpuppets in online discussion forums,Zheng,,doi
+153,10.26686/wgtn.24629574,,Reflexive Metadiscourse in Online Academic Discussion Forums,,,doi
+154,10.5220/0005452002530259,2015,Modeling Programming Learning in Online Discussion Forums,Hsiao,,doi
+155,10.2514/6.1988-4272,1988,A theoretical prediction of the attitude dynamics due to aerodynamiceffects on the reusable reentry satellite,WERCINSKI,,doi
+156,10.26634/jet.3.2.732,2006,Teachers' Online Discussion Forums In Saudi Arabia,,,doi
+157,10.2196/preprints.12561,2018,Medication Adherence Prediction Through Online Social Forums: A Case Study of Fibromyalgia (Preprint),Haas,,doi
+158,10.1109/icme51207.2021.9428382,2021,On Forecasting Dynamics In Online Discussion Forums,Ling,,doi
+159,10.2514/6.1967-1126,1967,A PREDICTION TECHNIQUE FOR ABLATIVE MATERIAL PERFORMANCE UNDER HIGH SHEAR REENTRY CONDITIONS,BISHOP,,doi
+160,10.3844/jcssp.2012.1219.1224,2012,Online Forums Hotspot Prediction Based on Sentiment Analysis,Sanaz,,doi
+161,10.1057/9780230235823_3,2009,Debate or Conversation? French and British Public Internet Discussion,Hanna,,doi
+162,10.2139/ssrn.2733666,2016,Communicative Inequalities in Online Political Discussion: A Study of Discussion Forums from 54 Societies,Liang,,doi
+163,10.4018/978-1-59140-956-4.ch004,,Discussion Forums,Dawley,,doi
+164,10.1007/978-3-319-77664-4_7,2018,Participant Interaction: From Online Forums to Virtual Communities of Practice,Curtis,,doi
+165,10.5220/0009017000900095,2018,Student Performance Prediction using Online Behavior Discussion Forum with Data Mining Techniques,Widyahastuti,,doi
+166,10.1201/9781003398547-18,2025,Online Discussion Forums in Discrete Mathematics Courses,Postelnicu,,doi
+167,10.1145/3372923.3404796,2020,NesTPP,Ling,,doi
+168,10.2139/ssrn.1762895,2011,Taking Political Engagement Online: An Experimental Analysis of Asynchronous Discussion Forums,John,,doi
+169,10.2514/6.1965-319,1965,Reentry filtering prediction and smoothing,WAGNER,,doi
+170,10.22215/etd/2018-12865,,The Role of Online Discussion Forums in Newcomers' Labour Market Integration in Canada,Gulanowski,,doi
+171,10.5353/th_b4784995,,Automatic identification of hot topics and user clusters from online discussion forums,Lai,,doi
+172,10.5353/th_b4218202,,Self-expression and discourse on female sexuality : online sex discussion forums in contemporary China,Yang,,doi
+173,10.3102/ip.25.2188253,2025,How Alternative Online Discussion Forums Could Benefit Collaborative Writing (Poster 23),Smith,,doi
+174,10.3102/ip.24.2097781,2024,Exploring the Impact of Online Discussion Forums in an Ed.D. Program,Torres,,doi
+175,10.3233/ip-2009-0177,2009,Cross Cutting Discussion: A form of online discussion discovered within local political online forums,Dunne,,doi
+176,10.1145/3565066.3608747,2023,Predicting Users’ Attention Breakpoints During Mobile Text Entry,Simou,,doi
+177,10.2139/ssrn.6815878,2026,Beyond Discovery: Personalized Recommender Systems and Re-Entry Decision Support in Serialized Digital Content,Song,,doi
+178,10.1016/j.ejvsvf.2021.04.002,2021,Distal Re-Entry to Treat Lower Limb Chronic Total Occlusions Using a Novel Electrically Guided Re-Entry Catheter,Lui,,doi
+179,10.1021/acs.jcim.2c01112.s001,,Multisource Attention-Mechanism-Based EncoderDecoder Model for Predicting DrugDrug Interaction Events,,,doi
+180,10.1145/3722449.3722468,2024,Green Recommender Systems: A Call for Attention,Beel,,doi
+181,10.2514/6.2014-1836,2014,Improved Re-Entry Prediction Method Using the Last-Minute Motion of Re-Entering Objects,Ikeda,,doi
+182,10.1111/cgf.15030,2024,Computational Smocking through Fabric‐Thread Interaction,Zhou,,doi
+183,10.2514/6.2023-1169,2023,Multidisciplinary Modeling for Missionisation of Re-entry Vehicles,Guadagnini,,doi
+184,10.2514/6.2022-1576,2022,Kentucky Re-Entry Universal Payload System (KRUPS): Design and Testing for Hypersonic Re-Entry Flight,Schmidt,,doi
+185,10.2514/6.2022-1500,2022,Stagnation-Point Ablation Analysis of Orbital Re-Entry Experiment,Lee,,doi
+186,10.2514/6.2023-1638,2023,Control System Design for a Hypersonic Re-entry Vehicle,Stokes,,doi
+187,10.35294/phdt201804,2018,Assessment of gas-surface interaction modelling for lifting body re-entry flight design,Viladegut,,doi
+188,10.2139/ssrn.1884354,2011,Re-Thinking Illegal Entry and Re-Entry,Keller,,doi
+189,10.5749/9780816662999-004,2010,The Wild Duck And Rosmersholm,Holtan,,doi
+190,10.1093/gmo/9781561592630.article.j753000,2003,Re-entry,,,doi
+191,10.1021/acs.jcim.6c02080.s001,,Predicting Adsorbate-Solvent Interaction Energies in Zeolite Pores Using Convolutional Neural Networks with Attention Mechanisms,,,doi
+192,10.2514/6.2025-3204,2025,DSMC Analysis of the Italian Re-Entry Nacelle for Mars Entry Missions,Portis,,doi
+193,10.2514/6.2026-1495,2026,Generalized Formulation of State and Parameter Estimation for Atmospheric Re-entry,Padun,,doi
+194,10.2514/6.2012-863,2012,Numerical Simulation of Interaction of a Supersonic Flow over a Re-entry Vehicle with a Counterflowing Jet,Kumar,,doi
+195,10.2514/6.2025-3204.c1,2025,Correction: DSMC Analysis of the Italian Re-Entry Nacelle for Mars Entry Missions,Portis,,doi
+196,10.2514/5.9781600862342.0081.0142,1988,Re-Entry Heating,,,doi
+197,10.1016/b978-0-12-817945-1.00037-x,2019,The last commons: (re)constructing an ocean future,Seto,,doi
+198,10.2514/6.2023-0206,2023,Kentucky Re-entry Universal Payload System (KRUPS): Overview of hypersonic re-entry flight,Schmidt,,doi
+199,10.2514/6.2023-4202,2023,Data-Driven Modelling of Aerothermodynamic Loads during Atmospheric Re-entry,Graham,,doi
+200,10.2514/6.2022-0762,2022,Skip re-entry trajectory detection in aero-assisted orbit transfer,Sun,,doi
+201,10.2139/ssrn.7630079,2026,Can Email Reveal Who Outranks Whom? Re-examining the Enron Hierarchy Benchmark,Farneth,,doi
+202,10.4324/9781315806389-24,2014,Email Overload: Exploring Personal Information Management of Email,,,doi
+203,10.1016/j.chb.2014.03.075,2014,When email use gets out of control: Understanding the relationship between personality and email overload and their impact on burnout and work engagement,Reinke,,doi
+204,10.2139/ssrn.3764238,2021,Who Influences Whom? Behavior Contagion among Investors,Fallahgoul,,doi
+205,10.1002/ab.21760,2018,"Who victimizes whom and who defends whom? A multivariate social network analysis of victimization, aggression, and defending in early childhood",Huitsing,,doi
+206,10.7763/ijcte.2014.v6.857,2014,"Email Overload: Causes, Consequences and the Future",Vacek,,doi
+207,10.1016/s0005-7894(73)80169-8,1973,Who Did What to Whom,Franks,,doi
+208,10.70013/x8bp7vw4,,"Exploring the relationships of Email Overload, Stress and Burnout",,,doi
+209,10.1016/j.chb.2010.04.024,2010,Coping with information overload in email communication: Evaluation of a training intervention,Soucek,,doi
+210,10.1177/13621688261490442,2026,The Impact of Teacher Complaint Response Strategies on Turkish EFL Students’ Email Replies: Perceptions and Linguistic Analysis,Deveci,,doi
+211,10.2224/sbp.1983.11.2.11,1983,VISUAL ATTENTION AS A FUNCTION OF SEX AND APPAREL OF STIMULUS OBJECT: WHO LOOKS AT WHOM?,Rosenwasser,,doi
+212,10.2139/ssrn.2071675,2012,Who Owes Whom? Citizens’ Audit as a Response to the Sovereign Debt Crisis,Scott Cato,,doi
+213,10.1037/e673512012-104,2010,Who Pays More Attention to Whom? Gender Differences in the Effects of Third-Party's Eye Contact,Shim,,doi
+214,10.1109/hicss.2005.231,,Email Chronemics: Unobtrusive Profiling of Response Times,Kalman,,doi
+215,10.1017/9781009695923,2026,Who Follows Whom?,Quintana-Mathé,,doi
+216,10.1200/acon.17.00143,2024,“E-m(n)ailed”: How Do You Manage Email Overload?,,,doi
+217,10.21203/rs.3.rs-11230329/v1,2026,Hidden to Whom? Invisible Text in Ordinary HTML Email and the Rules Against It,Otoi,,doi
+218,10.1093/actrade/9780198835325.003.0040,2022,‘Honor to Whom Honor.’,Douglass,,doi
+219,10.1007/978-94-007-1065-8_6,2003,Who Marries whom in Italy?,Bernardi,,doi
+220,10.4324/9780429468339-5,2018,Email Overload,Rennecker,,doi
+221,10.2307/966594,1991,Henry Zajaczkowski Replies,,,doi
+222,10.2139/ssrn.5140287,2025,Reducing Email Overload to Enhance Communication Strategies in the Middle-Level Corporate Environment,Goodwin,,doi
+223,10.1109/dsaa.2014.7058114,2014,Link prediction and threads in email networks,Wang,,doi
+224,10.5040/9781350038318.0008,,The Nature of First-Post Tellings,,,doi
+225,10.5040/9781350038318.0006,,The Organization of FB Comment Threads,,,doi
+226,10.5040/9781350038318.0007,,The Basic Sequence of FB Comment Threads: Tellings,,,doi
+227,10.5040/9781350038318,2018,Facebook and Conversation Analysis : The Structure and Organization of Comment Threads,,,doi
+228,10.5040/9781350038318.0012,,Conclusion,,,doi
+229,10.5040/9781350038318.0004,,Introduction,,,doi
+230,10.5040/9781350038318.0014,,Notes,,,doi
+231,10.5040/9781350038318.0011,,Later Comments,,,doi
+232,10.2139/ssrn.4401758,2023,Emma: An Email Multimodal Architecture with Social Influence Factors for Email Reply Prediction,Shah,,doi
+233,10.5040/9781350038318.0009,,Non-initial Tellings,,,doi
+234,10.1109/asonam.2012.195,2012,An Evolutionary-Based Method for Reconstructing Conversation Threads in Email Corpora,Dehghani,,doi
+235,10.5040/9781350038318.0010,,Responses to Tellings,,,doi
+236,10.21236/ada440462,2005,Beyond Threads: Identifying Discussions in Email Archives,Perer,,doi
+237,10.1007/978-3-642-16318-0_49,2010,Conversation Threads Hidden within Email Server Logs,Palus,,doi
+238,10.5040/9781350038318.0005,,"Research Design, Data Collection, and the Corpus",,,doi
+239,10.1109/icdim.2008.4746844,2008,Email reply prediction: Unsupervised leaning approach,Taiwo Ayodele,,doi
+240,10.1109/i-society18435.2011.5978483,2011,Email urgency reply prediction,Ayodele,,doi
+241,10.1140/epjds/s13688-026-00708-4,2026,"Missing links in public email and covert networks: a comparative evaluation of link prediction, hyperlink prediction, and ERGM estimation",Boudourides,,doi
+242,10.1109/icsmc.2006.384552,2006,A Link Prediction Approach to Anomalous Email Detection,Huang,,doi
+243,10.1558/cj.37368,2019,Facebook and Conversation Analysis: The Structure and Organization of Comment Threads by Matteo Farina,Lantz-Andersson,,doi
+244,10.18653/v1/2022.dialdoc-1.6,2022,Conversation- and Tree-Structure Losses for Dialogue Disentanglement,Li,,doi
+245,10.1075/ip.00053.sch,2020,Matteo Farina. Facebook and conversation analysis: The structure and organization of comment threads,Schmitt,,doi
+246,10.1109/dexa.2007.24,2007,Improving Email Conversation Efficiency through Semantically Enhanced Email,Scerri,,doi
+247,10.1109/dexa.2007.4312942,2007,Improving Email Conversation Efficiency through Semantically Enhanced Email,Scerri,,doi
+248,10.1080/10417948709372683,1987,Mutual interaction of discourse structures and relational pragmatics in conversational influence attempts,Owen,,doi
+249,10.2139/ssrn.1233611,2008,Does Email Communication Increase Participation in Organizational Decision Making?,Biggiero,,doi
+250,10.21437/eurospeech.1999-342x,1999,Optimization of dynamic regimes in a statistical hidden dynamic model for conversational speech recognition,Ma,,doi
+251,10.17645/si.v5i3.966,2017,Advocating for a More Relational and Dynamic Model of Participation for Child Researchers,Ergler,,doi
+252,10.55277/researchhub.yr6kee4z.1,2026,MY CONVERSATIONAL HYPNOSIS EMAIL GENERATOR PLR Review,Johnson,,doi
+253,10.1037/e527342012-718,2007,Directed Imitation in Conversational Interaction,Pardo,,doi
+254,10.2139/ssrn.7225059,2026,Unmet Demand: A Measurement Model for Relational Capture in Conversational AI,Szczesny,,doi
+255,10.29358/sceco.v0i18.195,2013,"THE DETERMINANTS OF E-GOVERNMENT RELATIONAL MODELS CONSTRUCTION: INTERACTION, COMMUNICATION, PARTICIPATION AND COLLABORATION",Neamtu,,doi
+256,10.1080/10417949109372822,1991,Applying a social meaning model to relational message interpretations of conversational involvement: Comparing observer and participant perspectives,Burgoon,,doi
+257,10.4324/9781410609656-14,2014,Relational Communication Patterns in Marital Interaction,,,doi
+258,10.55277/researchhub.5u0neguq.1,2026,MY CONVERSATIONAL HYPNOSIS EMAIL GENERATOR PLR Review (Michel Sirois),Johnson,,doi
+259,10.1145/3847401.3857150,2026,Model Transitions as Relational Events: A Computational Digital Autoethnography of Re-Teaching in Sustained Human–AI Interaction,Pang,,doi
+260,10.4324/9780203779804-9,2013,The Many Meanings of New Relational Experience,,,doi
+261,10.17487/rfc5231,2008,Sieve Email Filtering: Relational Extension,Segmuller,,doi
+262,10.1145/3640794.3665542,2024,Generative AI-Enabled Conversational Interaction to Support Self-Directed Learning Experiences in Transversal Computational Thinking,Ouaazki,,doi
+263,10.2139/ssrn.2402746,2014,Digital Prefigurative Participation: The Entwinement of Online Communication and Offline Participation in Protest Events,Mercea,,doi
+264,10.1080/03637758309390154,1983,A cyclical model of developing relationships: A study of relational control interaction,Fisher,,doi
+265,10.3389/fcomm.2026.1921101,2026,The fake friend dilemma: relational trust and the political economy of conversational AI,Erickson,,doi
+266,10.4135/9781483346427.n454,2014,Relational Health Communication Competence Model,,,doi
+267,10.1111/jcom.12072,2014,Relational Communication and Understanding in Conversations About Hurtful Events Between Parents and Adolescents,McLaren,,doi
+268,10.4324/9781410607133-21,2003,MANAGING INTERPERSONAL CONFLICT: A MODEL OF EVENTS RELATED TO STRATEGIC CHOICES,,,doi
+269,10.1177/009365091018002003,1991,A Nonlinear Dynamic Model of Social Interaction,BUDER,,doi
+270,10.25144/20911,2024,BYPASSING COMMUNICATION DIFFICULTIES TO ALLOW SATISFYING CONVERSATIONAL PARTICIPATION BY A NONSPEAKING PERSON,ALM,,doi
+271,10.31219/osf.io/savxj,2017,Digital prefigurative participation: the entwinement of online communication and offline participation in protest events,Mercea,,doi
+272,10.4324/9781410609656-18,2014,Relational Control in Physician–Patient Interaction,,,doi
+273,10.4135/9781529685435,2024,Entrepreneurial Opportunity Development in Online Communities,,,doi
+274,10.1163/2210-7975_hrd-4007-20180132,,Strengthening co-operation between government and civil society to increase security of Jewish communities focus of OSCE/ODIHR event in Sofia,,,doi
+275,10.5465/ambpp.2014.12549abstract,2014,The Power of Words Online: Explaining Tie Formation of New Members in Open-Source Online Communities,Safadi,,doi
+276,10.1021/acs.jpclett.1c03576.s001,,Contact Ion Pair Formation Is Not Necessarily Stronger than Solvent Shared Ion Pairing,,,doi
+277,10.1163/2210-7975_hrd-0141-2016025,,A focus on Indigenous Communities,,,doi
+278,10.2139/ssrn.2505822,2014,Estimating Tie Strength in Multi-Relation Online Social Networks,Chen,,doi
+279,10.31234/osf.io/ykh5t,2020,Shared Partisanship Dramatically Increases Social Tie Formation in a Twitter Field Experiment,Mosleh,,doi
+280,10.18653/v1/w16-3005,2016,VERSE: Event and Relation Extraction in the BioNLP 2016 Shared Task,Lever,,doi
+281,10.9783/9780812292404-010,2016,Chapter 9. Labor-Demand-Side Economic Development Incentives and Urban Opportunity,Bartik,,doi
+282,10.2139/ssrn.6617741,2026,Blue Carbon as Development – Opportunity or Risk for Coastal Communities?,Midlen,,doi
+283,10.1093/oso/9780198778264.003.0012,2017,Verb stem formation and event composition in Oji-Cree,Slavin,,doi
+284,10.1016/j.fop.2023.09.011,2023,Brazil sets limit to colorant migration for food-contact paper &amp; board packaging &amp; equipment,,,doi
+285,10.3727/152599516x14682561070836,2016,Engaging Volunteers From Regional Communities: Non-Host City Resident Perceptions Towards a Mega-Event and the Opportunity to Volunteer,Fairley,,doi
+286,10.2139/ssrn.7635450,2026,Shared competition redistributes quasi-extinction risk in stochastic Lotka-Volterra communities,Ou,,doi
+287,10.1093/gmo/9781561592630.article.27937,2001,Tie,Rastall,,doi
+288,10.1002/9781118790021.ch13,2013,Event Tree and Bow‐Tie Diagram Analysis,Flaus,,doi
+289,10.2139/ssrn.2603042,2015,The Consensus Effect on Shared Treatment Experience in Online Healthcare Communities,Yan,,doi
+290,10.3389/fpubh.2022.809144,2022,Communication Mechanisms and Implications of the COVID-19 Risk Event in Chinese Online Communities,Pengpeng,,doi
+291,10.1016/j.rbmo.2026.106080,2026,"Shared exposure, shared risk: bisphenol exposures as couple-level determinants of ART outcomes",Zhao,,doi
+292,10.1145/3170427.3173032,2018,Social Norms in Online Communities,Allison,,doi
+293,10.1016/j.clae.2013.08.054,2013,Maximising the opportunity online and in your practice,Ward,,doi
+294,10.1093/gao/9781884446054.article.t084943,2003,Tie-bar,Courtenay,,doi
+295,10.1093/gao/9781884446054.article.t2073632,2014,Reed-and-tie,Campbell,,doi
+296,10.1021/acs.cgd.0c00693.s001,,Plasmonic Manipulation of Sodium Chlorate Chiral Crystallization: Directed Chirality Transfer via Contact-Induced Polymorphic Transformation and Formation of Liquid Precursor,,,doi
+297,10.1021/acs.cgd.0c00693.s005,,Plasmonic Manipulation of Sodium Chlorate Chiral Crystallization: Directed Chirality Transfer via Contact-Induced Polymorphic Transformation and Formation of Liquid Precursor,,,doi
+298,10.1037/10187-019,,Decision competition and response competition: Two main factors in the flanker compatibility effect.,Botella,,doi
+299,10.1101/2025.07.10.664103,2025,Dynamic competition between selective attention and spatial prediction during visual search,Bouwkamp,,doi
+300,10.1016/0165-1781(94)90104-x,1994,Selective attention and response competition in schizophrenic patients,Kopp,,doi
+301,10.1016/0001-6918(88)90014-5,1988,Response competition and condition competition invisual selective attention,van der Heijden,,doi
+302,10.1006/brcg.2000.1214,2000,Selective Attention and Interhemispheric Response Competition in the Split-Brain,Lambert,,doi
+303,10.1093/oxfordhb/9780199793471.013.009,2014,Selective Exposure Theories,Stroud,,doi
+304,10.1093/oxfordhb/9780199675111.013.016,2014,Dynamic Attention,Cavanagh,,doi
+305,10.1177/2158244014527988,2014,Learning Styles and Online Discussion Posts,Rau,,doi
+306,10.2139/ssrn.7532374,2026,Dynamic Competition for Attention: The Effects of Data Sharing,LI,,doi
+307,10.1093/oxfordhb/9780199675111.013.022,2014,A Multi-level Account of Selective Attention,Serences,,doi
+308,10.1201/b18717-9,2015,Modeling dynamic exposure–response relationships,,,doi
+309,10.54014/17x9-z5k1,,Building Engaged Audiences: The Influence of Multimedia-Inclusive Posts on Online Engagement Breadth and Depth for Arts and Culture Nonprofit Organizations,Jeffcoat,,doi
+310,10.31234/osf.io/ykr8n_v2,2026,Presaccadic Attention in Dynamic Scenes: Evidence from Hazard Localization in Road Videos,Zivli,,doi
+311,10.1037/e665402011-298,1991,Tactile attention and response competition,Evans,,doi
+312,10.1037/xhp0001431.supp,2026,Supplemental Material for Dynamic Competition Between Selective Attention and Spatial Prediction During Visual Search,,,doi
+313,10.1016/j.eswa.2007.01.007,2008,Dynamic stereoscopic selective visual attention (DSSVA): Integrating motion and shape with depth in video segmentation,FERNANDEZCABALLERO,,doi
+314,10.24059/olj.v13i2.1665,2009,FROM POSTS TO PATTERNS: A METRIC TO CHARACTERIZE DISCUSSION BOARD ACTIVITY IN ONLINE COURSES,Bliss,,doi
+315,10.3102/1683179,2021,Student Emotional Characteristics of Online Discussion Posts and Their Self-Regulated Learning Skills,Yen,,doi
+316,10.1101/2022.07.05.498906,2022,Internal selective attention is delayed by competition between endogenous and exogenous factors,Ester,,doi
+317,10.1016/0301-0511(86)90006-2,1986,Discussion of neural-specificity model of selective attention: A response to Hillyard and Mangun and to Näätänen,Russell Harter,,doi
+318,10.1186/s13007-026-01581-y,2026,DRSA: Depth-Routed Selective Attention for chili pepper organ segmentation with selective use of estimated monocular depth,Zhou,,doi
+319,10.1093/med/9780190228163.003.0037,2017,Exposure and Response Prevention in OCD,Abramowitz,,doi
+320,10.1201/9781003457008-6,2025,Modeling dynamic dose-exposure-response relationship,Wang,,doi
+321,10.1201/9781003220749-4,2021,Multi-Hazard Modelling,Peña,,doi
+322,10.1016/b978-0-08-031322-1.50034-3,1984,UNANSWERED QUESTIONS FIRST SESSION DEBATE,,,doi
+323,10.1016/j.psychres.2022.115043,2023,Negative symptoms of schizophrenia: Trying to answer unanswered research questions,Galderisi,,doi
+324,10.1037/10099-002,1991,A source of bias in longitudinal investigations of change.,Cohen,,doi
+325,10.1097/brs.0000000000005909,2026,Immortal Time Bias and Molecular Heterogeneity: Reassessing Lung Cancer Spinal Metastases Survival,Bai,,doi
+326,10.1037/e512802006-038,2006,Candidates answer first two questions,,,doi
+327,10.4324/9781003521099-14,2024,Unanswered Questions,Simunic,,doi
+328,10.1016/s0005-7894(77)80095-6,1977,Time series analysis and research in behavior modification: Some unanswered questions,Bernstein,,doi
+329,10.1037/e408882005-045,2005,APA Presidential Election: Candidates Answer First Two Questions,,,doi
+330,10.1180/claymin.2008.043.4.01,2008,Do bentonites have contradictory characteristics? An attempt to answer unanswered questions,Christidis,,doi
+331,10.5194/nhess-2019-135-rc1,2019,Important questions unanswered,,,doi
+332,10.1007/978-1-4684-0781-5_19,1977,Tunneling Junction Phenomena: an Answer to Unanswered Questions,MacVicar,,doi
+333,10.1007/978-0-387-68560-1_6,2008,Unobserved heterogeneity: The odd effects of frailty,,,doi
+334,10.2196/preprints.104677,2026,Selection-bias-aware multimodal survival learning for molecular pathological epidemiology: A stabilized IPW–Cox method with a differentiable etiologic-heterogeneity head (Preprint),Suh,,doi
+335,10.1037/10099-018,1991,How long did it take? Using survival analysis in educational and psychological research.,Willett,,doi
+336,10.22455/978-5-9208-0845-5,2026,"Andrey Platonov’s “Country of Philosophers”: Unanswered Questions, vol. 10",,,doi
+337,10.71393/fg5ada85,2026,Association of Unobserved Heterogeneity &amp;amp; Observed Factors with Survival Time of Pediatric Cardiac Patients: A Frailty Model Analysis,Tayu Nigusie Abebe,,doi
+338,10.64628/aa.g5ythaqjt,2022,"The first biography of Lachlan Murdoch provides some insights, but leaves important questions unanswered",Ricketson,,doi
+339,10.1037/009908,1970,Unanswered First QuestionsUnanswered First Questions,WEISS,,doi
+340,10.2139/ssrn.2276100,2013,Before You Press Record: Unanswered Questions Surrounding the First Amendment Right to Film Public Police Activity,Alderman,,doi
+341,10.7717/peerjcs.903/table-15,,Table 15: Time spent to answer security questions compared to previous study.,,,doi
+342,10.1037/10099-005,1991,The application of time series methods to moderate span longitudinal data.,Jones,,doi
+343,10.1016/j.ajog.2025.12.013,2026,"Deepening the analysis of pelvic examination barriers: unanswered questions on patient bias, setting variability, and gender equity",Wang,,doi
+344,10.1080/00039896.1970.10667240,1970,Influenza 1970:Unquestioned Answer and Unanswered Questions,Kilbourne,,doi
+345,10.59962/9780774856058-015,2009,Concluding Thoughts and Unanswered Questions,Napoleon,,doi
+346,10.1201/b10510-10,2011,Analysis of Survival Data in Shared Frailty Models,,,doi
+347,10.1080/17439760.2019.1685582,2019,Joy: A reply to the replies,Johnson,,doi
+348,10.2307/3654746,2004,Incentive Incompatibility and Starting-Point Bias in Iterative Valuation Questions: Reply,Whitehead,,doi
+349,10.1111/j.1467-8454.1977.tb00594.x,1977,"COMPETITION, MONOPOLY AND THE INCENTIVE TO INVENT: A REPLY",NG,,doi
+350,10.5194/tc-2020-205-rc2,2020,Reviewer's replies to Author's answers to reviewrs Remarks &amp; Questions,,,doi
+351,10.18356/9789211576009c037,2004,Reply by Nauru to questions put by a member of the court,,,doi
+352,10.1093/oso/9780198777892.003.0012,2017,Replies to Critics of Core Logic,Tennant,,doi
+353,10.5194/egusphere-2026-3004-ac2,2026,The references in the previous reply(Reply on AC1),xiao,,doi
+354,10.1093/oso/9780198806486.003.0005,2018,Incentive Systems,Krzywdzinski,,doi
+355,10.2307/j.ctvpbnp6n.16,2019,Questions and Replies,,,doi
+356,10.5194/egusphere-2026-1812-ac4,2026,Reply on RC2-update of previous author reply-2026.08.13,Keyimu,,doi
+357,10.5194/wes-2018-58-ac3,2018,Wrong subject of previous reply (AC2),,,doi
+358,10.1001/jamapediatrics.2013.2212,2013,Questions Concerning Nasal Intermittent Positive-Pressure Ventilation vs Nasal Continuous Positive Airway Pressure—Reply,Meneses,,doi
+359,10.18356/9789211576009c029,2004,Reply of Mr. Griffith (Australia),,,doi
+360,10.18356/9789211576009c025,2004,Reply of Mr. Griffith (Australia),,,doi
+361,10.18356/9789211576009c027,2004,Reply of Mr. Bowett (Australia),,,doi
+362,10.4159/9780674278134-029,2008,27 Replies to Professor Riska’s Eight Questions,,,doi
+363,10.2139/ssrn.4712127,2024,The Optimal Incentive Power for Team Competition,Matsuzawa,,doi
+364,10.2307/j.ctv322v4xz.31,2008,Replies to Professor Riska’s Eight Questions,,,doi
+365,10.5194/tc-2021-181-ac4,2021,Ammendment to Previous Reply on RC1,Taubenberger,,doi
+366,10.5194/tc-2021-181-ac5,2021,Amendment to Previous Reply on RC2,Taubenberger,,doi
+367,10.2139/ssrn.263114,2001,Competition of Politicians for Incentive Contracts and Elections,Gersbach,,doi
+368,10.1007/3-540-26698-4_3,,Short-Termism and Competition for Incentive Contracts,,,doi
+369,10.1093/oso/9780198824091.003.0006,2018,Dopamine and inverse incentive learning,Beninger,,doi
+370,10.31826/9781463234119-016,2011,Reply to replies,Kulikov,,doi
+371,10.1093/oso/9780198824091.003.0010,2018,Drug abuse and incentive learning,Beninger,,doi
+372,10.1016/j.tele.2022.101926,2023,Factors influencing users’ post replying behavior in a senior online community: An empirical investigation,Qian,,doi
+373,10.1016/j.im.2018.04.003,2018,Not all posts are treated equal: An empirical investigation of post replying behavior in an online travel community,Fang,,doi
+374,10.1016/j.chb.2018.08.034,2018,Automated dialog analysis to predict blogger community response to newcomer inquiries,Nistor,,doi
+375,10.1016/j.chb.2011.07.016,2011,Mediating roles of self-presentation desire in online game community commitment and trust behavior of Massive Multiplayer Online Role-Playing Games,Park,,doi
+376,10.5771/9781538132661-25,2019,4 The Hate Message Online,Levine,,doi
+377,10.1163/2468-1733_shafr_sim080110077,,The American Business Community and Cleveland's Venezuela Message,,,doi
+378,10.1016/j.jvb.2013.07.008,2013,"Psychological contract breach, affective commitment to organization and supervisor, and newcomer adjustment: A three-wave moderated mediation model",Lapointe,,doi
+379,10.1080/07370024.2013.828565,2014,"Agent-Based Modeling to Inform Online Community Design: Impact of Topical Breadth, Message Volume, and Discussion Moderation on Member Commitment and Contribution",Ren,,doi
+380,10.5210/fm.v18i6.4642,2013,Effect of external events on newcomer participation in open source online communities,Mitra,,doi
+381,10.1525/sfs.25.1.0153,1998,Freedman Replying to Westfahl Replying to Freedman Replying to Westfahl,,,doi
+382,10.1016/j.chb.2023.107682,2023,Exploring the factors influencing online civic engagement in a smart city: The mediating roles of ICT self-efficacy and commitment to community,Deng,,doi
+383,10.1093/oxfordhb/9780199763672.013.0004,2012,Newcomer Proactive Behavior: Can There Be Too Much of a Good Thing?,Cooper-Thomas,,doi
+384,10.1163/2468-1733_shafr_sim200070132,,America's Commitment to South Korea: The First Decade of the Nixon Doctrine,,,doi
+385,10.1002/job.2096,2016,Which factors make the difference for explaining growth in newcomer organizational commitment? A latent growth modeling approach,Maia,,doi
+386,10.1108/oir-11-2016-0328,2017,Effects of the characteristics of online multimedia synergy on consumers’ message acceptance and message response,Dong,,doi
+387,10.1609/icwsm.v8i1.14516,2014,Predicting User Replying Behavior on a Large Online Dating Site,Xia,,doi
+388,10.1163/2468-1733_shafr_sim170100020,,The First American Commitment in Indochina: The Acceptance of the Bao Dai Solution,,,doi
+389,10.1108/oir-02-2014-0038,2014,(In)Appropriate Online Behavior: A Pragmatic Analysis of Message Board Relations,,,doi
+390,10.5194/dwes-2020-33-rc3,2020,Replying to the authors,,,doi
+391,10.2139/ssrn.4934203,2024,Participant Behavior and Community Response in Online Mental Health Communities: Insights from Reddit,Morini,,doi
+392,10.1177/25152459261417257/v2/response1,2025,"Author response for ""Beyond Statistical Myopia: Replying to a Misguided Critique of Mind-Body Research""",Peter J. Aungle,,doi
+393,10.1016/j.chb.2024.108544,2025,Participant behavior and community response in online mental health communities: Insights from Reddit,Morini,,doi
+394,10.32920/ryerson.14664765,2021,Community-School Partnerships: Assisting Newcomer Youth In Montreal,Tremblay,,doi
+395,10.5194/npg-2019-8-ac2,2019,Replying the referee comment 2,Xia,,doi
+396,10.1163/9789004635081_011,1998,Framework for Analysis of Treaty Commitment and Behavior,Johnston,,doi
+397,10.17487/rfc5983,2010,Mailing Lists and Internationalized Email Addresses,Gellens,,doi
+398,10.2139/ssrn.873875,2006,Competition and Price Discrimination in the Market for Mailing Lists,Borzekowski,,doi
+399,10.1023/a:1005640521616,2000,Threaded Email Messages in Self-Organization and Science &amp; Technology Studies Oriented Mailing Lists,Zelman,,doi
+400,10.17487/rfc168,1971,ARPA Network mailing lists,North,,doi
+401,10.17487/rfc300,1972,ARPA Network mailing lists,North,,doi
+402,10.17487/rfc402,1972,ARPA Network Mailing Lists,North,,doi
+403,10.17487/rfc155,1971,ARPA Network mailing lists,North,,doi
+404,10.17487/rfc211,1971,ARPA Network Mailing Lists,North,,doi
+405,10.4135/9781412994170.n204,2011,Mailing Lists,,,doi
+406,10.17016/feds.2005.56,2005,Competition and Price Discrimination in the Market for Mailing Lists,Borzekowski,,doi
+407,10.17487/rfc6377,2011,DomainKeys Identified Mail (DKIM) and Mailing Lists,Kucherawy,,doi
+408,10.1007/3-540-45675-9_15,2002,Organisational Information Management and Knowledge Discovery in Email within Mailing Lists,Moreale,,doi
+409,10.1163/2210-7975_hrd-0144-20190010,,Email spy campaign targeted recipients on CTA mailing list,,,doi
+410,10.17487/rfc303,1972,ARPA Network mailing lists,,,doi
+411,10.17487/rfc329,1972,ARPA Network Mailing Lists,,,doi
+412,10.7551/mitpress/2861.003.0007,1994,Mailing Lists and Bitnet,,,doi
+413,10.17487/rfc6783,2012,Mailing Lists and Non-ASCII Addresses,Levine,,doi
+414,10.17487/rfc363,1972,ARPA Network mailing lists,,,doi
+415,10.63485/j87nv-rjy69,2009,"On blogs, mailing lists, etc. in science",Baker,,doi
+416,10.4135/9781473960367.n96,2018,Electronic Mailing Lists,,,doi
+417,10.1037/e438152008-164,1967,Mailing Lists and Pornography,Day,,doi
+418,10.63485/xx3jn-4g14,2009,"On blogs, mailing lists, etc. in science",Baker,,doi
+419,10.1007/s11129-009-9050-7,2009,Competition and price discrimination in the market for mailing lists,Borzekowski,,doi
+420,10.1016/b978-0-12-817756-3.00010-8,2020,Thread networks: Mapping message boards and email lists,Hansen,,doi
+421,10.17487/rfc1211,1991,Problems with the maintenance of large mailing lists,Westine,,doi
+422,10.1002/0471667196.ess1111,2004,Nested Case‐Control Sampling (Sampling from the Risk Sets),Borgan,,doi
+423,10.1017/nws.2019.57,2019,Reliability of relational event model estimates under sampling: How to fit a relational event model to 360 million dyadic events,Lerner,,doi
+424,10.1016/s1098-3015(10)66896-9,2008,PMC58 THE POTENTIAL PENALTY FOR NOT SAMPLING FROM THE RISK SET IN NESTED CASE-CONTROL DESIGNS: EVIDENCE FROM SIMULATED DATA,Kiri,,doi
+425,10.1093/aje/163.suppl_11.s235-b,2006,Beryllium and Lung Cancer-Some Methodological Issues Involving Risk-Set Sampling and Exposure Lagging in a Nested Case-Control Study,Levy,,doi
+426,10.1016/j.automatica.2024.111798,2024,Sampled-data event-triggered control with sampling-independent positive guarantees on inter-event times,Yu,,doi
+427,10.1002/9781118445112.stat00287,2014,Nested Case‐Control Sampling,Borgan,,doi
+428,10.1002/0471667196.ess1111.pub2,2005,Nested Case‐Control Sampling,Borgan,,doi
+429,10.1109/acc.2013.6580869,2013,Decentralized event-triggered control for sampled-data systems with asynchronous sampling,Yanpeng Guan,,doi
+430,10.1109/nsw.2011.6004657,2011,A nested set approach for building recursive XML tree structures from relational databases,Brundick,,doi
+431,10.1093/biostatistics/5.2.193,2004,Maximum likelihood estimation for Cox's regression model under nested case-control sampling,Scheike,,doi
+432,10.1111/biom.12573,2016,Efficient Estimation for Accelerated Failure Time Model under Case-Cohort and Nested Case-Control Sampling,Kang,,doi
+433,10.23860/thesis-humphreys-ryan-2023,,RECOVERING THE FULL NETWORK USING A SAMPLING BIAS ADJUSTMENT IN SAMPLED NETWORK,,,doi
+434,10.23919/ccc52363.2021.9549778,2021,Event-triggered Control for Sampled-Data Set Stabilization of Switched Delayed Logical Control Networks,Yan,,doi
+435,10.1016/j.sysconle.2024.105990,2025,Aperiodic sampled-data-based control for switched linear systems: An improved sampling-dependent event-triggered mechanism,Gao,,doi
+436,10.1109/acc.2013.6580085,2013,Output-based event-triggered &amp;#x210B;&lt;inf&gt;&amp;#x221E;&lt;/inf&gt; control for sampled-data control systems with nonuniform sampling,Chen Peng,,doi
+437,10.1214/aos/1176348895,1992,Asymptotic Theory for Nested Case-Control Sampling in the Cox Regression Model,Goldstein,,doi
+438,10.1109/cdc.1993.325135,,Worst-case sampling for sampled-data H/sub ∞/ design,Toivonen,,doi
+439,10.31274/rtd-180814-2361,,Sampled-data adaptive control utilizing variable sampling rates,Willett,,doi
+440,10.1109/ijcnn.2016.7727850,2016,Event-sampled adaptive neural network control of robot manipulators,Narayanan,,doi
+441,10.1179/1757092112z.0000000004,2012,Programming challenges of sampling controls to cases from the dynamic risk sets in nested case–control studies,Kiri,,doi
+442,10.2307/2337628,1995,Counter-Matching: A Stratified Nested Case-Control Sampling Method,Langholz,,doi
+443,10.7717/peerj.16986/fig-1,,Figure 1: Sampling area in different perspectives and images of the trap set in the two sampled habitat types.,,,doi
+444,10.1007/s10985-013-9270-8,2013,Adopting nested case–control quota sampling designs for the evaluation of risk markers,Zheng,,doi
+445,10.1007/978-94-007-0858-7_3,1996,Theory of the Nested Relational Model,Cacace,,doi
+446,10.23919/ecc51009.2020.9143824,2020,Model-Based Nonlinear Periodic Event-Triggered Control for Continuous-Time Systems with Sampled-Data Prediction,Hertneck,,doi
+447,10.1109/access.2026.3755715,2026,Temporal Activity-Normalized Sampling: Removing Activity Weighting From Historical Negative Pools for Temporal Link Prediction,Lee,,doi
+448,10.14428/esann/2024.es2024-141,2024,Link prediction heuristics for temporal graph benchmark,Dileo,,doi
+449,10.2139/ssrn.6695189,2026,DyG-STEF: A Structural–Temporal Enhanced Transformer for Dynamic Graph Link Prediction,Wei,,doi
+450,10.5220/0011142000003277,2022,A Faster Converging Negative Sampling for the Graph Embedding Process in Community Detection and Link Prediction Tasks,Loumponias,,doi
+451,10.2139/ssrn.4877232,2024,Temporal Multi-Modal Knowledge Graph Generation for Link Prediction,Li,,doi
+452,10.1109/bigmm59094.2023.00014,2023,Temporal Link Prediction Using Graph Embedding Dynamics,Fard,,doi
+453,10.1109/bigdata66926.2025.11401817,2025,RLTR-LLM: A Temporal Knowledge Graph Few-Shot Out-Of-Graph Link Prediction Method Integrating RL-Based Temporal Retrieval and LLM Generation,Han,,doi
+454,10.1016/j.asoc.2023.110059,2023,A double attention graph network for link prediction on temporal graph,Mi,,doi
+455,10.24963/ijcai.2026/302,2026,"History Doesn’t Repeat, but Its Patterns Echo: A Parallel Pairwise Negative-Sampling Framework for Temporal Link Prediction",Jiang,,doi
+456,10.52202/085713-3923,2025,TAMI: Taming Heterogeneity in Temporal Interactions for Temporal Graph Link Prediction,Yu,,doi
+457,10.1109/icct56141.2022.10072410,2022,Continuous-Graph Attentional Neural Networks for Temporal Link Prediction,Shi,,doi
+458,10.1016/j.ins.2026.124341,2027,STGRL: Spatio-Temporal graph link prediction based on group reinforcement learning,You,,doi
+459,10.7566/jpsj.88.074002,2019,Graph Regularized Non-negative Matrix Factorization for Temporal Link Prediction Based on Communicability,Zhang,,doi
+460,10.3390/electronics15030662,2026,Link Prediction Using Temporal Graph Neural Network Model,Dudziak-Gajowiak,,doi
+461,10.2139/ssrn.6963778,2026,Sampling Rate and Evaluation Methodology Modulate Temporal Model Superiority in Soil Moisture Prediction: A Phase Transition Analysis,Singh,,doi
+462,10.1016/j.ins.2023.120085,2024,Deep graph tensor learning for temporal link prediction,Liu,,doi
+463,10.14722/ndss.2022.24107,2022,Euler: Detecting Network Lateral Movement via Scalable Temporal Graph Link Prediction,King,,doi
+464,10.1145/3701716.3715474,2025,Heterogeneous Temporal Graph Neural Networks for Link Prediction,Yue,,doi
+465,10.7566/jpsj.91.034004,2022,Joint Non-Negative Matrix Factorization for Link Prediction in Temporal Networks Using Graph Regularization and Eigenvector Centrality,Wang,,doi
+466,10.20944/preprints202611.1194.v1,2026,Candidate-Set Sampling in Temporal Job Recommendation: Cross-Dataset Evidence on Model-Selection Agreement,Yarima,,doi
+467,10.1145/3766671.3766853,2025,Temporal Link Prediction Using Multi-metric Fusion Temporal Non-negative Latent Factorization of Tensors,Qiu,,doi
+468,10.1145/3366423.3380073,2020,Continuous-Time Link Prediction via Temporal Dependent Graph Neural Network,Qu,,doi
+469,10.1016/j.knosys.2026.116025,2026,Diffusion-enhanced graph contrastive learning with hierarchical negative sampling for link prediction,Dong,,doi
+470,10.1016/j.neucom.2026.133720,2026,TriAdapt-DGNN: Triple adaptive dynamic graph neural network for temporal link prediction,Peng,,doi
+471,10.1109/ijcnn69854.2026.11728875,2026,An Enhanced Temporal Graph Network with Retrieval-Augmented Graph for Dynamic Link Prediction in Cryptocurrency Transactions,Obiri,,doi
+472,10.1017/pan.2019.10,2019,Predicting Network Events to Assess Goodness of Fit of Relational Event Models,Brandenberger,,doi
+473,10.21203/rs.3.rs-11844883/v1,2026,Predicting Failure Risk of Cellular Network Power and Cooling Assets under Climate Exposure Using Competing Risks Survival Analysis,Aji,,doi
+474,10.32388/3zztnv,2020,Generalized Competing Event Model for Cancer Risk,,,doi
+475,10.4135/9781071938904.n4,2023,MODELING RELATIONAL EVENT DATA,,,doi
+476,10.31234/osf.io/6zhju,2024,Increasing Choice Boosts Relational Pursuit in Online Dating: Testing Three Competing Mechanisms of Interpersonal Evaluation,Hu,,doi
+477,10.1016/j.ejor.2018.03.036,2018,Predicting online invitation responses with a competing risk model using privacy-friendly social event data,Li,,doi
+478,10.4135/9781446268360.n10,2011,Competing Risk and Multi-State Models,,,doi
+479,10.1109/itsc.2013.6728361,2013,On road network utility based on risk-aware link choice,Fitzgerald,,doi
+480,10.7717/peerj.10826/fig-4,,Figure 4: Receiver-operating characteristics curve analysis of multivariate logistic model predicting risk factors of RR-TB.,,,doi
+481,10.7717/peerj.10826/fig-2,,Figure 2: Receiver-operating characteristics curve analysis of multivariate logistic model predicting risk factors of MDR-TB.,,,doi
+482,10.7717/peerj.10826/fig-3,,Figure 3: Receiver-operating characteristics curve analysis of multivariate logistic model predicting risk factors of XDR-TB.,,,doi
+483,10.1201/9781003675112-19,2026,Relational Event Models (REMs),Shafie,,doi
+484,10.1111/odi.13609/v1/review2,2020,"Review for ""A competing risk nomogram for predicting cancer‐specific death of patients with buccal mucosa cancer""",,,doi
+485,10.22215/etd/2016-11390,,Exploring the Competing Risk Rationalities Surrounding Surgical Birthing Interventions: The Risk Positions of Expectant Mothers and Issues Surrounding Informed Choice,Spofford,,doi
+486,10.1111/odi.13609/v2/review2,2020,"Review for ""A competing risk nomogram for predicting cancer‐specific death of patients with buccal mucosa cancer""",,,doi
+487,10.3727/152599524x17113237364163,2024,A Relational Approach to Event Sustainability: Applying Actor‐Network Theory and Foucauldian Discourse Analysis to a Music Event,Bertella,,doi
+488,10.4135/9781529614695.n35,2024,Relational Event Models,Schecter,,doi
+489,10.1109/iccsmt54525.2021.00018,2021,Multi-Relational Graph Convolutional Network Based on Relational Correlation for Link Prediction,Ding,,doi
+490,10.1111/odi.13609/v1/review1,2020,"Review for ""A competing risk nomogram for predicting cancer‐specific death of patients with buccal mucosa cancer""",,,doi
+491,10.1016/j.socnet.2026.10.001,2027,Receiver inference in relational event history data: Reconstructing communication networks with large language models,Prins,,doi
+492,10.3030/758791,,,,,doi
+493,10.1093/sf/soaa025,2020,Earmarking Risk: Relational Investing and Portfolio Choice,Hayes,,doi
+494,10.1111/odi.13609/v2/review1,2020,"Review for ""A competing risk nomogram for predicting cancer‐specific death of patients with buccal mucosa cancer""",,,doi
+495,10.1111/odi.13609/v1/decision1,2020,"Decision letter for ""A competing risk nomogram for predicting cancer‐specific death of patients with buccal mucosa cancer""",,,doi
+496,10.1214/25-ba1530,2026,Pigeonhole Stochastic Gradient Langevin Dynamics for Large Crossed Mixed Effects Models,Zhang,,doi
+497,10.21203/rs.3.rs-2088346/v1,2022,Using crossed random-effects models to test the effects of None of the above and personality traits in multiple-choice items,Sanz,,doi
+498,10.1214/07-aoas122,2007,The pigeonhole bootstrap,Owen,,doi
+499,10.1007/0-387-27158-9_10,,Clustering in Time and Space,,,doi
+500,10.1109/icpes53652.2021.9683860,2021,Load Characteristics Classification of Multiple Users Based on Time Series Clustering,Xiao,,doi
+501,10.1017/sjp.2026.10022,2026,Use of Crossed Random-Effects Models to Assess Multiple-Choice Items: An Experimental Study,Sanz,,doi
+502,10.1002/rsa.20660,2016,The time of graph bootstrap percolation,Gunderson,,doi
+503,10.3102/2114435,2024,Bayesian Mediation Analysis for Crossed Random Effects Designs,Pan,,doi
+504,10.14689/ejer.2014.57.4,2014,Crossed Random-Effect Modeling: Examining the Effects of Teacher Experience and Rubric Use in Performance Assessments,KAN,,doi
+505,10.1007/978-94-007-0753-5_100822,2014,Crossed Random Effects Models,,,doi
+506,10.1007/978-3-031-17299-1_300884,2023,Crossed Random Effects Models,,,doi
+507,10.26226/m.63283144f30377bc3baf7cd2,2022,Application of Cross-Classified Random-Effects Modeling to Account for Unobserved Heterogeneity in Real-Time Clustering Critical versus Non-Critical Crashes,Khoda,,doi
+508,10.1111/j.1467-9892.2010.00677.x,2010,Random effects mixture models for clustering electrical load series,Coke,,doi
+509,10.1093/biomet/asz058,2019,Scalable inference for crossed random effects models,Papaspiliopoulos,,doi
+510,10.1016/s1076-6332(00)80008-2,2000,"Components-of-variance models and multiple-bootstrap experiments: An alternative method for random-effects, receiver operating characteristic analysis",Beiden,,doi
+511,10.1080/07350015.2025.2546454,2025,Wild Bootstrap Inference with Multiway Clustering and Serially Correlated Time Effects,Hounyo,,doi
+512,10.2139/ssrn.3808523,2021,Time Series Clustering with Multiscale Bootstrap Resampling with Application to the Analysis of the COVID-19 Economic Impact,Drago,,doi
+513,10.5964/meth.9597,2022,Recovering crossed random effects in mixed-effects models using model averaging,Martínez-Huertas,,doi
+514,10.1201/9780429109553-4,2019,The Geometry of Random Variables,McElroy,,doi
+515,10.1101/2023.01.18.524560,2023,lmeEEG: Mass linear mixed-effects modeling of EEG data with crossed random effects,Visalli,,doi
+516,10.1111/jtsa.12041,2013,BOOTSTRAP FOR RANDOM COEFFICIENT AUTOREGRESSIVE MODELS,Fink,,doi
+517,10.21437/interspeech.2007-713,2007,Segment deletion in spontaneous speech: a corpus study using mixed effects models with crossed random effects,Bael,,doi
+518,10.7717/peerj.8594/fig-7,,"Figure 7: Bootstrap batch (i.e., domain) classification accuracy using logistic regression and random forest for negative controls over training time steps for different methods.",,,doi
+519,10.3758/s13428-026-03070-5,2026,Estimating multivariate longitudinal trajectories using mixed-effects models with crossed random effects,Martínez-Huertas,,doi
+520,10.1201/b16019-30,2016,Multiple Maxima in the Restricted Likelihood and Posterior,,,doi
+521,10.1016/j.csda.2022.107470,2022,Network inference from temporally dependent grouped observations,Zhao,,doi
+522,10.32469/10355/33072,,Estimation of spatial autoregressive models with dyadic observations and limited dependent variables,Luo,,doi
+523,10.1017/pan.2023.40,2023,Inference in Linear Dyadic Data Models with Network Spillovers,Canen,,doi
+524,10.2139/ssrn.3763257,2021,Network Cluster-Robust Inference,Leung,,doi
+525,10.1016/j.jspi.2006.06.015,2007,Some observations on the KMT dyadic scheme,Mason,,doi
+526,10.2139/ssrn.4473899,2023,A Localized Neural Network with Dependent Data: Estimation and Inference,Gao,,doi
+527,10.1016/j.jspi.2025.106292,2025,Inference on linear quantile regression with dyadic data,Chen,,doi
+528,10.1101/007906,2014,Gene regulatory network inference from perturbed time-series expression data via ordered dynamical expansion of non-steady state actors,Zamanighomi,,doi
+529,10.1007/s10586-025-05895-9,2026,Open CUDA convolution neural network inference implementation,Lopes,,doi
+530,10.1016/j.csda.2012.08.004,2013,Variational Bayesian inference for the Latent Position Cluster Model for network data,Salter-Townshend,,doi
+531,10.1016/j.jeconom.2011.01.007,2011,Inference with dependent data using cluster covariance estimators,Bester,,doi
+532,10.3982/ecta19816,2023,Network Cluster‐Robust Inference,Leung,,doi
+533,10.1109/dsw.2018.8439896,2018,NETWORK INFERENCE FROM COMPLEX SYSTEMS STEADY STATES OBSERVATIONS: THEORY AND METHODS,Wai,,doi
+534,10.1016/b978-0-12-811771-2.00008-0,2020,Dyadic regression,Graham,,doi
+535,10.70675/9338539azcb85z4bbaza6b1z8049e98351ba,,Network inference from incomplete abundance data,Momal,,doi
+536,10.47004/wp.cem.2022.2022,2022,Graphical model inference with external network data,,,doi
+537,10.1007/978-3-319-65304-4_20,2018,Causal Inference in Longitudinal Network-Dependent Data,Sofrygin,,doi
+538,10.1016/j.jspi.2013.11.005,2014,On a clustering criterion for dependent observations,Bharath,,doi
+539,10.1016/b978-0-12-804676-0.00003-1,2017,Heavy Tailed Dependent Data,,,doi
+540,10.1111/rssc.12509,2021,Accounting for Missing Actors in Interaction Network Inference from Abundance Data,Momal,,doi
+541,10.14711/thesis-991013340352403412,,Statistical inference of linear forms in low-rank data with incomplete observations,Ma,,doi
+542,10.2139/ssrn.7349903,2026,Cluster Fragility in Network Connectedness: Diagnostics and Inference with Application to Global Equity Markets,Luo,,doi
+543,10.1080/07350015.2017.1409630,2018,Inference With Dyadic Data: Asymptotic Behavior of the Dyadic-Robust t -Statistic,Tabord-Meehan,,doi
+544,10.1007/978-1-61779-027-0_20,2011,Network Inference from Time-Dependent Omics Data,Lecca,,doi
+545,10.31234/osf.io/29b35,2026,Delusion-like content emerges from common-cause inference over semantically disparate observations,Schafer,,doi

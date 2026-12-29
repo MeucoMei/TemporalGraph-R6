@@ -1,0 +1,323 @@
+[
+ {
+  "url": "https://stat.ethz.ch/pipermail/r-help/",
+  "n": 152831,
+  "sha": "a787cbbadd9c835f8bcd4c7549c9ad346e53d398a5a7fb1a86f4384987b8782c",
+  "found": [
+   "2010-January/thread.html",
+   "2010-January/subject.html",
+   "2010-January/author.html",
+   "2010-January/date.html",
+   "2010-January.txt.gz"
+  ],
+  "errors": [
+   [
+    "URLError",
+    null
+   ],
+   [
+    "URLError",
+    null
+   ],
+   [
+    "URLError",
+    null
+   ],
+   [
+    "URLError",
+    null
+   ],
+   [
+    "URLError",
+    null
+   ],
+   [
+    "URLError",
+    null
+   ],
+   [
+    "URLError",
+    null
+   ],
+   [
+    "URLError",
+    null
+   ]
+  ]
+ },
+ {
+  "url": "https://lists.freebsd.org/pipermail/freebsd-questions/",
+  "n": 96158,
+  "sha": "488c7560463b36819abda1a3f6e7a999cef1639ba510e80deb2589d103dde528",
+  "found": [
+   "2010-January/thread.html",
+   "2010-January/subject.html",
+   "2010-January/author.html",
+   "2010-January/date.html",
+   "2010-January.txt.gz"
+  ],
+  "errors": [
+   [
+    "URLError",
+    null
+   ],
+   [
+    "URLError",
+    null
+   ],
+   [
+    "URLError",
+    null
+   ],
+   [
+    "URLError",
+    null
+   ],
+   [
+    "URLError",
+    null
+   ],
+   [
+    "URLError",
+    null
+   ],
+   [
+    "URLError",
+    null
+   ],
+   [
+    "URLError",
+    null
+   ]
+  ]
+ },
+ {
+  "url": "https://lists.gnu.org/archive/mbox/help-gnu-emacs/",
+  "errors": [
+   [
+    "TimeoutError",
+    null
+   ],
+   [
+    "URLError",
+    null
+   ],
+   [
+    "URLError",
+    null
+   ],
+   [
+    "URLError",
+    null
+   ],
+   [
+    "URLError",
+    null
+   ],
+   [
+    "URLError",
+    null
+   ],
+   [
+    "URLError",
+    null
+   ],
+   [
+    "URLError",
+    null
+   ],
+   [
+    "URLError",
+    null
+   ],
+   [
+    "URLError",
+    null
+   ],
+   [
+    "URLError",
+    null
+   ],
+   [
+    "URLError",
+    null
+   ]
+  ]
+ },
+ {
+  "url": "https://mail.kde.org/pipermail/kde/",
+  "n": 124585,
+  "sha": "fb2a0550ebd3b19ed97ae4d7a367b7d05af7e55e8ae5ff2e11f14d1c012f56c8",
+  "found": [
+   "2010-January/thread.html",
+   "2010-January/subject.html",
+   "2010-January/author.html",
+   "2010-January/date.html",
+   "2010-January.txt.gz"
+  ],
+  "errors": [
+   [
+    "URLError",
+    null
+   ]
+  ]
+ },
+ {
+  "url": "https://www.postgresql.org/list/pgsql-general/2010-01/",
+  "n": 57027,
+  "sha": "5544ecf74c18008d5029028a485e2f4e919d8d150a702753e55809976fa3ca1a",
+  "found": [
+   "/list/pgsql-general/before/201001010000",
+   "/list/pgsql-general/since/201001060000",
+   "/list/pgsql-general/since/201001010000/",
+   "/list/pgsql-general/since/201001020000/",
+   "/list/pgsql-general/since/201001030000/",
+   "/list/pgsql-general/since/201001040000/",
+   "/list/pgsql-general/since/201001050000/",
+   "/list/pgsql-general/since/201001060000/",
+   "/list/pgsql-general/since/201001070000/",
+   "/list/pgsql-general/since/201001080000/"
+  ],
+  "errors": []
+ },
+ {
+  "url": "https://lists.osgeo.org/pipermail/qgis-user/",
+  "errors": [
+   [
+    "URLError",
+    null
+   ],
+   [
+    "URLError",
+    null
+   ],
+   [
+    "URLError",
+    null
+   ],
+   [
+    "URLError",
+    null
+   ],
+   [
+    "URLError",
+    null
+   ],
+   [
+    "URLError",
+    null
+   ],
+   [
+    "URLError",
+    null
+   ],
+   [
+    "URLError",
+    null
+   ],
+   [
+    "URLError",
+    null
+   ],
+   [
+    "URLError",
+    null
+   ],
+   [
+    "URLError",
+    null
+   ],
+   [
+    "URLError",
+    null
+   ]
+  ]
+ },
+ {
+  "url": "https://lists.samba.org/archive/samba/",
+  "errors": [
+   [
+    "URLError",
+    null
+   ],
+   [
+    "URLError",
+    null
+   ],
+   [
+    "URLError",
+    null
+   ],
+   [
+    "URLError",
+    null
+   ],
+   [
+    "URLError",
+    null
+   ],
+   [
+    "URLError",
+    null
+   ],
+   [
+    "URLError",
+    null
+   ],
+   [
+    "URLError",
+    null
+   ],
+   [
+    "URLError",
+    null
+   ],
+   [
+    "URLError",
+    null
+   ],
+   [
+    "URLError",
+    null
+   ],
+   [
+    "URLError",
+    null
+   ]
+  ]
+ },
+ {
+  "url": "https://lists.ubuntu.com/archives/kubuntu-users/",
+  "n": 95236,
+  "sha": "df66400f1b0d401d7a242d0f2b9908aaad9a276d9c0bb17cbc97ac4ed1cdf927",
+  "found": [
+   "2010-January/thread.html",
+   "2010-January/subject.html",
+   "2010-January/author.html",
+   "2010-January/date.html",
+   "2010-January.txt"
+  ],
+  "errors": [
+   [
+    "URLError",
+    null
+   ]
+  ]
+ },
+ {
+  "url": "https://lists.fedoraproject.org/archives/list/users@lists.fedoraproject.org/",
+  "n": 98991,
+  "sha": "3c908f8c9ae8e47791a3edff29c49d9a5fa7465b5d9fa855b35c13f8956efed0",
+  "found": [],
+  "errors": [
+   [
+    "URLError",
+    null
+   ],
+   [
+    "URLError",
+    null
+   ]
+  ]
+ }
+]

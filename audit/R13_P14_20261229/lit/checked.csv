@@ -1,0 +1,62 @@
+utc,doi,url,attempt,status,work,title,year,response_sha256
+2026-12-29T06:38:02.090276+00:00,10.1145/2433396.2433401,https://api.crossref.org/works/10.1145/2433396.2433401,1,URLError ,,,,
+2026-12-29T06:38:07.668198+00:00,10.1145/2433396.2433401,https://api.crossref.org/works/10.1145/2433396.2433401,2,URLError ,,,,
+2026-12-29T06:38:09.200519+00:00,10.1145/2433396.2433401,https://api.crossref.org/works/10.1145/2433396.2433401,3,URLError ,,,,
+2026-12-29T06:38:10.509165+00:00,10.1145/2433396.2433401,https://api.crossref.org/works/10.1145/2433396.2433401,4,URLError ,,,,
+2026-12-29T06:38:11.828301+00:00,10.1145/2433396.2433401,https://api.crossref.org/works/10.1145/2433396.2433401,5,URLError ,,,,
+2026-12-29T06:38:13.149921+00:00,10.1145/2433396.2433401,https://api.crossref.org/works/10.1145/2433396.2433401,6,URLError ,,,,
+2026-12-29T06:38:14.470285+00:00,10.1145/2433396.2433401,https://api.crossref.org/works/10.1145/2433396.2433401,7,web_addition,,Characterizing and curating conversation threads,2013,4d86a06ce83f81c26b1ef8bb827bed859baeb385ff2c073dff4110045e58f1ab
+2026-12-29T06:38:02.090793+00:00,10.1007/s11280-012-0162-8,https://api.crossref.org/works/10.1007/s11280-012-0162-8,1,URLError ,,,,
+2026-12-29T06:38:07.668718+00:00,10.1007/s11280-012-0162-8,https://api.crossref.org/works/10.1007/s11280-012-0162-8,2,web_addition,,A likelihood-based framework for the analysis of discussion threads,2012,7333f2484c7a6638f9d137d792525743fd6dea4aab04fbcc96b9102f17550f10
+2026-12-29T06:38:09.904464+00:00,10.1109/msr.2013.6624015,https://api.crossref.org/works/10.1109/msr.2013.6624015,1,URLError ,,,,
+2026-12-29T06:38:11.225979+00:00,10.1109/msr.2013.6624015,https://api.crossref.org/works/10.1109/msr.2013.6624015,2,web_addition,,Answering questions about unanswered questions of Stack Overflow,2013,87783283209804459aea80d12d072752833d176d2cff5d5061fb425687ec7d00
+2026-12-29T06:38:13.014194+00:00,10.1109/infocom.2018.8485927,https://api.crossref.org/works/10.1109/infocom.2018.8485927,1,URLError ,,,,
+2026-12-29T06:38:14.335676+00:00,10.1109/infocom.2018.8485927,https://api.crossref.org/works/10.1109/infocom.2018.8485927,2,web_addition,,Predicting Learner Interactions in Social Learning Networks,2018,efda6a35b445f6604482aa84df91a82c4c25adaeb29b3aca58667ae85397119b
+2026-12-29T06:38:16.738228+00:00,10.1111/j.1467-9531.2008.00203.x,https://api.crossref.org/works/10.1111/j.1467-9531.2008.00203.x,1,URLError ,,,,
+2026-12-29T06:38:19.056654+00:00,10.1111/j.1467-9531.2008.00203.x,https://api.crossref.org/works/10.1111/j.1467-9531.2008.00203.x,2,URLError ,,,,
+2026-12-29T06:38:20.337283+00:00,10.1111/j.1467-9531.2008.00203.x,https://api.crossref.org/works/10.1111/j.1467-9531.2008.00203.x,3,web_addition,,4. A Relational Event Framework for Social Action,2008,670778dee3d4175d5aa43ff71db7a8113b11142d5503efbf83a52eb508d23212
+2026-12-29T06:38:17.412862+00:00,10.1111/j.1083-6101.2006.00033.x,https://api.crossref.org/works/10.1111/j.1083-6101.2006.00033.x,1,URLError ,,,,
+2026-12-29T06:38:18.723906+00:00,10.1111/j.1083-6101.2006.00033.x,https://api.crossref.org/works/10.1111/j.1083-6101.2006.00033.x,2,URLError ,,,,
+2026-12-29T06:38:20.278844+00:00,10.1111/j.1083-6101.2006.00033.x,https://api.crossref.org/works/10.1111/j.1083-6101.2006.00033.x,3,URLError ,,,,
+2026-12-29T06:38:21.553941+00:00,10.1111/j.1083-6101.2006.00033.x,https://api.crossref.org/works/10.1111/j.1083-6101.2006.00033.x,4,URLError ,,,,
+2026-12-29T06:38:22.817680+00:00,10.1111/j.1083-6101.2006.00033.x,https://api.crossref.org/works/10.1111/j.1083-6101.2006.00033.x,5,URLError ,,,,
+2026-12-29T06:38:24.112741+00:00,10.1111/j.1083-6101.2006.00033.x,https://api.crossref.org/works/10.1111/j.1083-6101.2006.00033.x,6,URLError ,,,,
+2026-12-29T06:38:25.394840+00:00,10.1111/j.1083-6101.2006.00033.x,https://api.crossref.org/works/10.1111/j.1083-6101.2006.00033.x,7,web_addition,,Predicting Continued Participation in Newsgroups,2006,e9361614fb5f2d7f0e4dc9c4916ad3cf415b7d9243e6c7e32d63f702804c8329
+2026-12-29T06:38:22.676125+00:00,10.1007/s41109-021-00357-8,https://api.crossref.org/works/10.1007/s41109-021-00357-8,1,URLError ,,,,
+2026-12-29T06:38:24.241063+00:00,10.1007/s41109-021-00357-8,https://api.crossref.org/works/10.1007/s41109-021-00357-8,2,URLError ,,,,
+2026-12-29T06:38:25.522386+00:00,10.1007/s41109-021-00357-8,https://api.crossref.org/works/10.1007/s41109-021-00357-8,3,URLError ,,,,
+2026-12-29T06:38:26.790974+00:00,10.1007/s41109-021-00357-8,https://api.crossref.org/works/10.1007/s41109-021-00357-8,4,URLError ,,,,
+2026-12-29T06:38:28.098967+00:00,10.1007/s41109-021-00357-8,https://api.crossref.org/works/10.1007/s41109-021-00357-8,5,URLError ,,,,
+2026-12-29T06:38:31.149206+00:00,10.1007/s41109-021-00357-8,https://api.crossref.org/works/10.1007/s41109-021-00357-8,6,URLError ,,,,
+2026-12-29T06:38:34.531038+00:00,10.1007/s41109-021-00357-8,https://api.crossref.org/works/10.1007/s41109-021-00357-8,7,URLError ,,,,
+2026-12-29T06:38:35.878816+00:00,10.1007/s41109-021-00357-8,https://api.crossref.org/works/10.1007/s41109-021-00357-8,8,URLError ,,,,
+2026-12-29T06:38:37.204854+00:00,10.1007/s41109-021-00357-8,https://api.crossref.org/works/10.1007/s41109-021-00357-8,9,URLError ,,,,
+2026-12-29T06:38:39.605014+00:00,10.1007/s41109-021-00357-8,https://api.crossref.org/works/10.1007/s41109-021-00357-8,10,URLError ,,,,
+2026-12-29T06:38:46.359402+00:00,10.1007/s41109-021-00357-8,https://api.crossref.org/works/10.1007/s41109-021-00357-8,11,URLError ,,,,
+2026-12-29T06:38:53.028634+00:00,10.1007/s41109-021-00357-8,https://api.crossref.org/works/10.1007/s41109-021-00357-8,12,URLError ,,,,
+2026-12-29T06:38:58.055042+00:00,10.1007/s41109-021-00357-8,https://api.crossref.org/works/10.1007/s41109-021-00357-8,13,URLError ,,,,
+2026-12-29T06:38:59.560130+00:00,10.1007/s41109-021-00357-8,https://api.crossref.org/works/10.1007/s41109-021-00357-8,14,URLError ,,,,
+2026-12-29T06:38:27.074957+00:00,10.1017/nws.2019.57,https://api.crossref.org/works/10.1017/nws.2019.57,1,title_match,423,Reliability of relational event model estimates under sampling: How to fit a relational event model to 360 million dyadic events,2019,cd9cd2cfe836d1ab0db0a4b53483b9c7454cf3465e246aabc3752c5b52385dd6
+2026-12-29T06:38:28.778008+00:00,10.1214/07-aoas122,https://api.crossref.org/works/10.1214/07-aoas122,1,title_match,498,The pigeonhole bootstrap,2007,59f89205c01c4ac9f556e34b2aaeab1dba7bfb2989bafa4d6ffce74cb9c486c2
+2026-12-29T06:38:30.571934+00:00,10.1016/j.im.2018.04.003,https://api.crossref.org/works/10.1016/j.im.2018.04.003,1,title_match,373,Not all posts are treated equal: An empirical investigation of post replying behavior in an online travel community,2018,c08ba8bc297dcfcfe5d806592acb19b1f0abb0da47b3e0c852bb58cc01ee9f8b
+2026-12-29T06:38:32.607682+00:00,10.1145/3375462.3375533,https://api.crossref.org/works/10.1145/3375462.3375533,1,URLError ,,,,
+2026-12-29T06:38:33.918053+00:00,10.1145/3375462.3375533,https://api.crossref.org/works/10.1145/3375462.3375533,2,URLError ,,,,
+2026-12-29T06:38:35.246371+00:00,10.1145/3375462.3375533,https://api.crossref.org/works/10.1145/3375462.3375533,3,URLError ,,,,
+2026-12-29T06:38:36.872101+00:00,10.1145/3375462.3375533,https://api.crossref.org/works/10.1145/3375462.3375533,4,URLError ,,,,
+2026-12-29T06:38:38.297198+00:00,10.1145/3375462.3375533,https://api.crossref.org/works/10.1145/3375462.3375533,5,title_match,28,Intergroup and interpersonal forum positioning in shared-thread and post-reply networks,2020,ff0ee3f4a990ae12b699e88ee996c0cc17e2cc9132d24b6b45a23506cffdae22
+2026-12-29T06:38:46.640581+00:00,10.1016/j.ipm.2017.04.002,https://api.crossref.org/works/10.1016/j.ipm.2017.04.002,1,URLError ,,,,
+2026-12-29T06:38:53.096191+00:00,10.1016/j.ipm.2017.04.002,https://api.crossref.org/works/10.1016/j.ipm.2017.04.002,2,URLError ,,,,
+2026-12-29T06:38:58.072821+00:00,10.1016/j.ipm.2017.04.002,https://api.crossref.org/works/10.1016/j.ipm.2017.04.002,3,URLError ,,,,
+2026-12-29T06:38:59.306152+00:00,10.1016/j.ipm.2017.04.002,https://api.crossref.org/works/10.1016/j.ipm.2017.04.002,4,URLError ,,,,
+2026-12-29T06:39:00.539053+00:00,10.1016/j.ipm.2017.04.002,https://api.crossref.org/works/10.1016/j.ipm.2017.04.002,5,URLError ,,,,
+2026-12-29T06:39:01.776673+00:00,10.1016/j.ipm.2017.04.002,https://api.crossref.org/works/10.1016/j.ipm.2017.04.002,6,URLError ,,,,
+2026-12-29T06:39:03.036512+00:00,10.1016/j.ipm.2017.04.002,https://api.crossref.org/works/10.1016/j.ipm.2017.04.002,7,web_addition,,On dynamicity of expert finding in community question answering,2017,b96a6c344f79519a59d056a51fc8098f27ba64d290b4a1126cc73693968adb84
+2026-12-29T06:39:00.884287+00:00,10.1017/pan.2019.10,https://api.crossref.org/works/10.1017/pan.2019.10,1,URLError ,,,,
+2026-12-29T06:39:02.123989+00:00,10.1017/pan.2019.10,https://api.crossref.org/works/10.1017/pan.2019.10,2,title_match,472,Predicting Network Events to Assess Goodness of Fit of Relational Event Models,2019,968b7eb931d6e1e4b11909c4ff00370ec51f5525d87c32b85a0a04f1ba2dd0a4
+2026-12-29T06:39:03.851038+00:00,10.1007/s10994-023-06475-x,https://api.crossref.org/works/10.1007/s10994-023-06475-x,1,URLError ,,,,
+2026-12-29T06:39:05.078372+00:00,10.1007/s10994-023-06475-x,https://api.crossref.org/works/10.1007/s10994-023-06475-x,2,web_addition,,Temporal graph learning for dynamic link prediction with text in online social networks,2023,5dd6f045e6af029601cfad799ec38179686b1cbdd3e5a6e8bb1102962ae97004
+2026-12-29T06:39:04.968688+00:00,10.1214/12-aos1005,https://api.crossref.org/works/10.1214/12-aos1005,1,URLError ,,,,
+2026-12-29T06:39:06.227278+00:00,10.1214/12-aos1005,https://api.crossref.org/works/10.1214/12-aos1005,2,URLError ,,,,
+2026-12-29T06:39:07.518716+00:00,10.1214/12-aos1005,https://api.crossref.org/works/10.1214/12-aos1005,3,URLError ,,,,
+2026-12-29T06:39:08.713385+00:00,10.1214/12-aos1005,https://api.crossref.org/works/10.1214/12-aos1005,4,URLError ,,,,
+2026-12-29T06:39:09.953032+00:00,10.1214/12-aos1005,https://api.crossref.org/works/10.1214/12-aos1005,5,web_addition,,Bayesian empirical likelihood for quantile regression,2012,bd205bec37ea778522213825abfd9fffd2e18b596a244216417e249af3f00a7b

@@ -1,0 +1,73 @@
+{
+ "start": "2026-12-29T06:55:23.569831+00:00",
+ "end": "2026-12-29T06:55:24.765012+00:00",
+ "seconds": 1.1948731000011321,
+ "lock": "c0469de9e169319b546014f804dbf954b2e0ac7ca3000174161e00979a19ce68",
+ "draws": 5000,
+ "receipts": {
+  "rh_score.json": "83387d6accd60a67e18e9ab1272a09f3c035e298e8f03be4048d0555860f053f",
+  "ce_score.json": "788a7b320416fa06f55c81a8779106333b7fa2e228e4e6e22219e40244032399"
+ },
+ "tables": {
+  "metrics.csv": "30c2734aaf7563177a1fa4e38629dd4db729ec9f237e460b6b9e5ec04dd8c40a",
+  "support.csv": "90298917162400c49c85e3a89661eb0a7a590efaf877dbebc2f41a57642d5158",
+  "contrasts.csv": "29ccf42af3f21cc1f37aad9572b49e4618f016866172644cfa83e7d06f4a7ff2",
+  "states.csv": "138b5c066da41d4e3f1e37f0b4a0f64b774d4d931137b6def1a3ac849fa3f579",
+  "matched.csv": "bcf5f89b82c59fb2262ac360f84529d606e70bf676a605ce49e5c3d03b34b857"
+ },
+ "summary": {
+  "primary": {
+   "critical": 4.026357898449189,
+   "n": 32,
+   "passed": 0
+  },
+  "secondary": {
+   "critical": 6.113680518506849,
+   "n": 128,
+   "passed": 0
+  }
+ },
+ "original": "BLOCKED_UNQUALIFIED_CLOCK",
+ "supplement": "NOT_ADMITTED",
+ "reasons": [
+  "rh_uniform_B_logp_uncertain",
+  "rh_uniform_B_mrr_uncertain",
+  "rh_uniform_R_logp_uncertain",
+  "rh_uniform_R_logp_size",
+  "rh_uniform_R_mrr_uncertain",
+  "rh_uniform_R_mrr_size",
+  "rh_uniform_S_logp_uncertain",
+  "rh_uniform_S_mrr_uncertain",
+  "rh_uniform_W_logp_uncertain",
+  "rh_uniform_W_mrr_uncertain",
+  "rh_recent_B_logp_uncertain",
+  "rh_recent_B_mrr_uncertain",
+  "rh_recent_R_logp_uncertain",
+  "rh_recent_R_logp_size",
+  "rh_recent_R_mrr_uncertain",
+  "rh_recent_R_mrr_size",
+  "rh_recent_S_logp_uncertain",
+  "rh_recent_S_mrr_uncertain",
+  "rh_recent_W_logp_uncertain",
+  "rh_recent_W_mrr_uncertain",
+  "ce_uniform_B_logp_uncertain",
+  "ce_uniform_B_mrr_uncertain",
+  "ce_uniform_R_logp_uncertain",
+  "ce_uniform_R_logp_size",
+  "ce_uniform_R_mrr_uncertain",
+  "ce_uniform_R_mrr_size",
+  "ce_uniform_S_logp_uncertain",
+  "ce_uniform_S_mrr_uncertain",
+  "ce_uniform_W_logp_uncertain",
+  "ce_uniform_W_mrr_uncertain",
+  "ce_recent_B_logp_uncertain",
+  "ce_recent_B_mrr_uncertain",
+  "ce_recent_R_logp_uncertain",
+  "ce_recent_R_mrr_uncertain",
+  "ce_recent_R_mrr_size",
+  "ce_recent_S_logp_uncertain",
+  "ce_recent_S_mrr_uncertain",
+  "ce_recent_W_logp_uncertain",
+  "ce_recent_W_mrr_uncertain"
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "time": "2026-12-29T06:50:47.348951+00:00",
+ "source": {
+  "protocol.md": "659d20cc65445cb04facfe07738eaeecb0053c1e7a2e38e3fd6f7d1a9d3cab9a",
+  "supplement.md": "3f493606570840d60fd22b5043e132d92f7bfd1120f74e8200ba5405868f2e9d",
+  "inputs.json": "3cf97085dbcc76d1ea6e4a6944670425e77f569809d0961d12804747b36b504e",
+  "centos.json": "1d0cf7d98ae585185c40aa950264da0532cefb3c30a6698d4fa804a86cb27cf5",
+  "archive.py": "0bf5ad818b10f60f4d1e65ce8ba225186774fba5474b846e08a0b4d7ba0db4d4",
+  "archive_ce.py": "7da01374f6c810c1218327371a81ab945f63ce6d32f9cac270e15b39b9dc8362",
+  "features.py": "3203e02b20a3a38e1b7472a288faa657325069f0e60b12f81aa5bc7696912ef6",
+  "state.py": "c155ca5db0cd957d6d30f678f3c1840dd5d4a7a053f23976ffb4a02ded9a592e",
+  "risk.py": "c7637a64b29de57486e37119908a614607f2941a1bd7e268390acebd7c1e6e22",
+  "train.py": "ccf425c7df0c7d23eb4d9475a667acbdf7033d4833034cf10ef058c2edd88833",
+  "selftest.py": "653ff122db7b4b97c134d1505e3dca3078cec5cf2e9c6f3e5270d32df3e64116",
+  "rh_archive.json": "6655b593c6c938c315d89529fda5fa30313b957fb41d334a58408e91ed1a221b",
+  "ce_archive.json": "96c5c805511e314dfd72c795b2be4ef06d8c1410a7318bff9e70dc56a8271e6e",
+  "clock.json": "4d2fc8e1480e3f98b1e2af7f5138501639fc287f5447cd7186f0883534fabac0"
+ },
+ "pass": [
+  "simultaneous",
+  "known_counts",
+  "unknown_reference",
+  "reset",
+  "strict_prefix",
+  "perturb_current_and_future",
+  "two_true_items",
+  "six_designs",
+  "joint_permutation",
+  "count_control"
+ ],
+ "n": {
+  "rh": 40850,
+  "ce": 15523
+ }
+}

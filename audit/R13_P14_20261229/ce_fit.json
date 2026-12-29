@@ -1,0 +1,75 @@
+{
+ "site": "ce",
+ "start": "2026-12-29T06:52:32.450878+00:00",
+ "end": "2026-12-29T06:53:07.138205+00:00",
+ "seconds": 34.68663480000396,
+ "tests": "7b0711cd5a80833c0a3f2a0ff579373013ceb5fedee5c9d5e990f72e18726194",
+ "params": {
+  "objective": "binary",
+  "learning_rate": 0.08,
+  "num_leaves": 15,
+  "min_data_in_leaf": 50,
+  "seed": 1110,
+  "num_threads": 1,
+  "deterministic": true,
+  "force_col_wise": true,
+  "verbosity": -1
+ },
+ "rounds": 50,
+ "models": {
+  "ce_uniform_G.txt": "98b1a5c6c3f967a8783902dd3b14cba484a019c6c587c33d64dcdd806baa5e89",
+  "ce_uniform_B.txt": "19087a32f198a4f857625d6169cc7f606849058f5debed0cb53a4926df0b3e02",
+  "ce_uniform_R.txt": "4b8d2cd50fb2c6594c44534cf798e6a24d8db2cabfbb4aa6453a1edd7de89b10",
+  "ce_uniform_T.txt": "15b80269ed45ee53390b9ff47601a9b91e3e1e593fb1e7d7fb69919c9785e1b3",
+  "ce_uniform_S.txt": "da4a915f250848274909432e8b86c254cf23c3f9429bd875566f400b41507670",
+  "ce_uniform_W.txt": "06c416da0c56840d2850f8d80deda6197a14f22fedbe46bbda24f2cd3f821ef6",
+  "ce_recent_G.txt": "2af1c5c740237bc22fa8da1435cd805b3a3a4962a39616261d58687409a5086a",
+  "ce_recent_B.txt": "ba80712fd93d38af769cd16a961b361f15576e591f690c69d66974c94d385f40",
+  "ce_recent_R.txt": "519d3af7369a18d5e1a72d50174b8ef5f33616ed5690228649ffe41928983668",
+  "ce_recent_T.txt": "ae845f4c9abd5046294e13cb7276d7d4ddf96c8c72a3f6921ed21c9b461023d1",
+  "ce_recent_S.txt": "0d92abb0d9e695b542ab55b717a574c839cd9ec9b0e069f6d6fbea02d207ed45",
+  "ce_recent_W.txt": "78e17f21ddb9ea440b7b3002eea0f7b0820f65c0efc405849f71e022157e9e76"
+ },
+ "fit_seconds": {
+  "ce_uniform_G.txt": 0.7661718000017572,
+  "ce_uniform_B.txt": 0.9803682000056142,
+  "ce_uniform_R.txt": 1.157466899996507,
+  "ce_uniform_T.txt": 1.0584027000004426,
+  "ce_uniform_S.txt": 1.0480284000077518,
+  "ce_uniform_W.txt": 1.0378017999901203,
+  "ce_recent_G.txt": 0.8402650999923935,
+  "ce_recent_B.txt": 1.095884299997124,
+  "ce_recent_R.txt": 1.1685705999989295,
+  "ce_recent_T.txt": 1.2066843000066,
+  "ce_recent_S.txt": 1.2071065999916755,
+  "ce_recent_W.txt": 1.164220499995281
+ },
+ "sample": {
+  "uniform": {
+   "n": 2298,
+   "total": 2298,
+   "eligible": 2298,
+   "coverage": 1.0,
+   "sources": 314,
+   "targets": 496,
+   "variation": 2298,
+   "variable_sources": 314,
+   "prefix": "6a3eee3d87f498ec332d4b8d5dc55b22e18833534df94302522d4a7e4bd9fdfe",
+   "sample": "5f240ca67ffd1194652831cae34663979367f68a625758871d2b43b391c0bafa"
+  },
+  "recent": {
+   "n": 2268,
+   "total": 2298,
+   "eligible": 2268,
+   "coverage": 1.0,
+   "sources": 312,
+   "targets": 491,
+   "variation": 2268,
+   "variable_sources": 312,
+   "prefix": "f77448d2a1b7190642c0c527616727bc3fa1e157b9c95f46aa28a72f5db37812",
+   "sample": "4d3813cb8b582f303a0b92a42ca0d7a71e94d484d8338c0df26623fe9ec9ba08"
+  }
+ },
+ "lightgbm": "4.6.0",
+ "cpu": "AMD64"
+}

@@ -1,0 +1,20 @@
+{
+ "start": "2026-12-29T06:55:25.368676+00:00",
+ "end": "2026-12-29T06:55:31.107090+00:00",
+ "seconds": 5.738094100001035,
+ "stats": "f4f3a633ada97e10fa7b96906f4aef5d7393fc57d248a6efbc4c84352fa7ec11",
+ "code": "349308a9cc9b179d1ab51bf7026ce4fabfcc14ac9b9103e37eae4496de196031",
+ "counts": {
+  "rh": {
+   "rank_rows": 55923,
+   "checked_candidates": 159780,
+   "top50": 3873
+  },
+  "ce": {
+   "rank_rows": 20286,
+   "checked_candidates": 57960,
+   "top50": 1440
+  }
+ },
+ "status": "PASS"
+}

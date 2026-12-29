@@ -1,0 +1,31 @@
+{
+ "start": "2026-12-29T06:44:13.499839+00:00",
+ "end": "2026-12-29T06:44:36.001635+00:00",
+ "seconds": 22.502038599996013,
+ "site": "rh",
+ "counts": {
+  "total": 41130,
+  "valid": 40850,
+  "actors": 5355,
+  "unresolved": 1699,
+  "parent": 26985,
+  "edge": 25672,
+  "clock_drop": 188,
+  "late": 6715,
+  "id_drop": 9,
+  "duplicate": 83,
+  "warm": 6769,
+  "vocab": 4277,
+  "empty": 377
+ },
+ "code": {
+  "archive.py": "0bf5ad818b10f60f4d1e65ce8ba225186774fba5474b846e08a0b4d7ba0db4d4",
+  "inputs.json": "3cf97085dbcc76d1ea6e4a6944670425e77f569809d0961d12804747b36b504e",
+  "protocol.md": "659d20cc65445cb04facfe07738eaeecb0053c1e7a2e38e3fd6f7d1a9d3cab9a"
+ },
+ "basis": "2d269097789a8580db893c20e95241b2f22996298683274b803d53c16308b89e",
+ "data": "c05814dc021fa2d2251adad340ef51a452dc9173a5b99989761d6a0e46fd690a",
+ "python": "3.12.10",
+ "numpy": "2.5.3",
+ "scipy": "1.18.1"
+}

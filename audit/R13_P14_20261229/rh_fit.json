@@ -1,0 +1,75 @@
+{
+ "site": "rh",
+ "start": "2026-12-29T06:50:47.871429+00:00",
+ "end": "2026-12-29T06:52:32.444140+00:00",
+ "seconds": 104.57287600000564,
+ "tests": "7b0711cd5a80833c0a3f2a0ff579373013ceb5fedee5c9d5e990f72e18726194",
+ "params": {
+  "objective": "binary",
+  "learning_rate": 0.08,
+  "num_leaves": 15,
+  "min_data_in_leaf": 50,
+  "seed": 1110,
+  "num_threads": 1,
+  "deterministic": true,
+  "force_col_wise": true,
+  "verbosity": -1
+ },
+ "rounds": 50,
+ "models": {
+  "rh_uniform_G.txt": "0ff0fef28a4f21db271394da3ad15b82e8f6e6f38927879ac61dff123241aa9d",
+  "rh_uniform_B.txt": "83f9a46c80a54f0563a69f677d724e13ce5613edfaaa8c11bd65defa20b034cf",
+  "rh_uniform_R.txt": "02c502d7787e1b42cfee543a203e3e54a33ba8f6c95c426bef1cb7a54d43ce43",
+  "rh_uniform_T.txt": "a7dcdda30678e7b68839719334be2ef4018d26a5e41f5fec9f3f86deb2638c35",
+  "rh_uniform_S.txt": "6c4a47d19f7d201530e90ee1a35ac29f42b7dbaecef75ea8924ce86bdf8f6e56",
+  "rh_uniform_W.txt": "b3be47495ce924229f875e6d6465916871839c0f7036b03e78f79ed6caef75fc",
+  "rh_recent_G.txt": "41fd2e7dba9f0fe85430f499e2b877b8ef0d2a247fd9929c1cecda2b1da10571",
+  "rh_recent_B.txt": "92950e4c469734426dfab10bb6e8a048c60227133701564407d4ce067de749e2",
+  "rh_recent_R.txt": "91e9fcb0347c03521288904945898e534b8becabcd54f94ca754680065f4709e",
+  "rh_recent_T.txt": "c436b8b0861bde1c06a140fca95b0bb72359c54d69c0c06784024af5dda1aae6",
+  "rh_recent_S.txt": "c917b91b87cdd5e6472190df070898198aa4742c414e345aac1ee49dbb77862b",
+  "rh_recent_W.txt": "f527e9ef7e29e467e7b1ccf7ccfc9ed6f8f7223f1665e76fbb059029b8c3098d"
+ },
+ "fit_seconds": {
+  "rh_uniform_G.txt": 2.132881899990025,
+  "rh_uniform_B.txt": 2.774154600003385,
+  "rh_uniform_R.txt": 2.981051099995966,
+  "rh_uniform_T.txt": 2.895682200003648,
+  "rh_uniform_S.txt": 2.8890052999922773,
+  "rh_uniform_W.txt": 2.7978758000099333,
+  "rh_recent_G.txt": 2.576528399993549,
+  "rh_recent_B.txt": 3.5415111999900546,
+  "rh_recent_R.txt": 3.660461799998302,
+  "rh_recent_T.txt": 3.7522491999989143,
+  "rh_recent_S.txt": 3.771783800009871,
+  "rh_recent_W.txt": 3.5086957000021357
+ },
+ "sample": {
+  "uniform": {
+   "n": 6759,
+   "total": 6759,
+   "eligible": 6759,
+   "coverage": 1.0,
+   "sources": 499,
+   "targets": 2276,
+   "variation": 6759,
+   "variable_sources": 499,
+   "prefix": "cd126d5864a7e10a5f3dc0b93b9cb880d46e5687c2a491fb60db0a749e3df1ee",
+   "sample": "ee2865912a6ac43bfa0ea06fabf21214ab7a25e223761dc11a3125e2054461e5"
+  },
+  "recent": {
+   "n": 6311,
+   "total": 6759,
+   "eligible": 6311,
+   "coverage": 1.0,
+   "sources": 464,
+   "targets": 2182,
+   "variation": 6311,
+   "variable_sources": 464,
+   "prefix": "4961d912a11a90414f404dc9127c8a18e3a0f5a8e16eb727eef7cbc1f5d1c32c",
+   "sample": "16fc3394789b3080379ea30cc416b8284dbffb8808c1fa0e9afff2fa47181746"
+  }
+ },
+ "lightgbm": "4.6.0",
+ "cpu": "AMD64"
+}
