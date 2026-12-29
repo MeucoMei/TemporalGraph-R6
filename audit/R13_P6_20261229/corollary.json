@@ -1,0 +1,35 @@
+{
+  "scope": "post hoc identity and sign verification only",
+  "start": "2026-12-29T00:31:16.042933+00:00",
+  "script": "bff54ec1ef659131af40d537984ae4e0394b1d8986df84092a4a9983c52f2f86",
+  "lock": "85172fe9376b0a6542316bdb11e1b33ee02b652128377c6cb0a6310bf4cca854",
+  "sites": {
+    "digg": {
+      "query_metrics_sha256": "5ed13294d9882453098ca28811ea2f5bdeefa321acf0afb6b8fb7d9170f3c2e0",
+      "marked": 15,
+      "unmarked": 8990,
+      "unmarked_max_abs_identity_error": 0.0,
+      "unmarked_violations": 0,
+      "strict_gains": 1,
+      "marked_gains": 1,
+      "marked_RR_contribution": 1.6924517361694663e-07,
+      "unmarked_RR_contribution": -2.5748552110353407e-06,
+      "net": -2.4056100374183942e-06
+    },
+    "slashdot": {
+      "query_metrics_sha256": "99cf0cc2a8406a709e592b7113d325c4f00c5ce414b4074e17b89597549fb9d1",
+      "marked": 1480,
+      "unmarked": 9917,
+      "unmarked_max_abs_identity_error": 2.7755575615628914e-17,
+      "unmarked_violations": 0,
+      "strict_gains": 1148,
+      "marked_gains": 1148,
+      "marked_RR_contribution": 0.014565637027794117,
+      "unmarked_RR_contribution": -0.005318783606900181,
+      "net": 0.009246853420893937
+    }
+  },
+  "end": "2026-12-29T00:31:16.535073+00:00",
+  "status": "PASS",
+  "tolerance": 1e-12
+}
