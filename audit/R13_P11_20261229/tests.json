@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "time": "2026-12-29T04:44:44.375679+00:00",
+  "ties": 300,
+  "max_error": 8.881784197001252e-16,
+  "signal_cases": 2000,
+  "source": {
+    "evaluate.py": "782345ea06bcce94bc32647161d097527468d32420cae60117a56b18d3b445a6",
+    "events.py": "85ebd74c052b1e17b899cb1071e6e723c4eba96790db154a07a8f192951e6f9e",
+    "probe.py": "e8d49bd39b02d7bcb0ed1d5ffc3aa43b1e651a7c5aa039b1e8d8b39b0bfa8456",
+    "inference.py": "6d2cd57187815a615ae576106515aa0605ff73cfb75affe6a45358501042702e",
+    "check.py": "5f9e226b14b5e5405ddba2975efa89dab623353391f7fba5f747b31d237c18b4"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "start": "2026-12-29T04:47:19.840862+00:00",
+  "script": "d8014bac3a08c453e6ad98325e763a9d35618c5adae9d001debd26da5e231884",
+  "locked": "bd39c3e9295f4ce974807e79bc18120c3a290e8cd54fc8bd9dd5a18eed923d3c",
+  "sites": {
+    "facebook": {
+      "site": "facebook",
+      "case_sets": 4641,
+      "term_rows": 92820,
+      "matched": 6,
+      "equal_distance_ties": 

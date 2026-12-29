@@ -1,0 +1,50 @@
+{
+  "time": "2026-12-29T04:55:46.539700+00:00",
+  "script": "c1037e5f99781d300ab5a8be115dd8e8d0100a12e39e91e332a0d8cd573ac905",
+  "table": "80db2449a367729e3cacd1841d5d5b3bb0b20ee10a01fb8b288f89c0fca9bb52",
+  "status": "PASS",
+  "exact": {
+    "facebook": {
+      "positive": "0.0013812791",
+      "other": "2.9701492e-05",
+      "difference": "0.0013515775",
+      "above": "76",
+      "below": "69"
+    },
+    "greek": {
+      "positive": "0.0028796615",
+      "other": "-4.9573086e-05",
+      "difference": "0.0029292349",
+      "above": "243",
+      "below": "262"
+    },
+    "lkml": {
+      "positive": "0.00088919327",
+      "other": "0.000105916464",
+      "difference": "0.0007832763",
+      "above": "1171",
+      "below": "1373"
+    },
+    "hn": {
+      "positive": "0.009176477",
+      "other": "-0.0003129877",
+      "difference": "0.0094894655",
+      "above": "5385",
+      "below": "5597"
+    },
+    "w3c": {
+      "positive": "0.004117057",
+      "other": "-0.00012613127",
+      "difference": "0.0042431885",
+      "above": "108",
+      "below": "105"
+    },
+    "enron": {
+      "positive": "-0.0031679587",
+      "other": "-0.000121344914",
+      "difference": "-0.0030466137",
+      "above": "1376",
+      "below": "1571"
+    }
+  }
+}

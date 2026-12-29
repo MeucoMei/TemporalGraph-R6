@@ -1,0 +1,12 @@
+{
+  "time": "2026-12-29T04:45:48.662338+00:00",
+  "status": "PASS",
+  "stats": "671dfcd14f2751be6323d8bb5918745805be33400eda5a58ed3d80c40f1e5df2",
+  "program": "5f9e226b14b5e5405ddba2975efa89dab623353391f7fba5f747b31d237c18b4",
+  "metrics": 24,
+  "contrasts": 60,
+  "balance": 78,
+  "comparisons": 618,
+  "max_abs_error": 8.659739592076221e-15,
+  "tolerance": 1e-11
+}

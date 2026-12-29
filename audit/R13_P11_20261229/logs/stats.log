@@ -1,0 +1,7 @@
+BOOT facebook 2026-12-29T04:45:38.586864+00:00
+BOOT greek 2026-12-29T04:45:38.880502+00:00
+BOOT lkml 2026-12-29T04:45:39.301306+00:00
+BOOT hn 2026-12-29T04:45:40.804116+00:00
+BOOT w3c 2026-12-29T04:45:41.055112+00:00
+BOOT enron 2026-12-29T04:45:42.037592+00:00
+{'primary': {'critical': 3.8506705625001434, 'total': 24, 'passed': 0}, 'secondary': {'critical': 3.84901898448507, 'total': 36, 'passed': 6}} {'failures': {'facebook': ['four_primary', 'minimum_logp', 'minimum_mrr', 'pairs', 'sources', 'balance'], 'greek': ['four_primary', 'minimum_logp', 'minimum_mrr', 'sources'], 'lkml': ['four_primary', 'minimum_logp', 'minimum_mrr', 'balance'], 'hn': ['four_primary', 'minimum_logp', 'minimum_mrr'], 'w3c': ['four_primary', 'minimum_logp', 'minimum_mrr', 'pairs', 'sources', 'balance'], 'enron': ['four_primary', 'minimum_logp', 'minimum_mrr', 'balance']}, 'supported_categories': [], 'veto': [], 'statistical_gate': False}

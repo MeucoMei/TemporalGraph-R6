@@ -1,0 +1,11 @@
+OSError: [Errno 28] No space left on device
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "<stage>\rel\lit\verify.py", line 29, in <module>
+    write(dest,'checked.csv','utc doi url attempt status work title year response_sha256',result)
+  File "<stage>\rel\lit\retrieve.py", line 41, in write
+    with (dest/name).open('x',encoding='utf8',newline='') as h:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+OSError: [Errno 28] No space left on device

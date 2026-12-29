@@ -1,0 +1,650 @@
+work,doi,year,title,first_author,openalex,key_type
+1,10.1103/physrevresearch.2.042029,2020,Link prediction in multiplex networks via triadic closure,Aleta,,doi
+2,10.1007/978-981-97-4084-0_3,2024,Triadic Closure in Social Networks,Wu,,doi
+3,10.2139/ssrn.2473494,2018,"Homophily, Preferential Attachment or Triadic Closure? How the Topology of Acquaintance Networks is Determined by Processes of Link Creation",Kuhnt,,doi
+4,10.1201/9781315369594-7,2017,Analysis and Prediction of Triadic Closure in Online Social Networks,Huang,,doi
+5,10.53846/goediss-5854,,Triadic Closure and Its Influence in Social Networks,,,doi
+6,10.1016/j.socnet.2011.07.001,2013,Triadic closure in two-mode networks: Redefining the global and local clustering coefficients,Opsahl,,doi
+7,10.1016/j.socnet.2011.09.001,2011,Shared contexts and triadic closure in core discussion networks,Mollenhorst,,doi
+8,10.1109/tcss.2025.3547120/mm1,,Temporal Link Prediction in Social Networks Based on Agent Behavior Synchrony and a Cognitive Mechanism_supp1-3547120.pdf,Guan,,doi
+9,10.1609/icwsm.v8i1.14507,2014,Link and Triadic Closure Delay: Temporal Metrics for Social Network Dynamics,Zignani,,doi
+10,10.1007/s13278-020-0632-4,2020,Test for triadic closure and triadic protection in temporal relational event data,Užupytė,,doi
+11,10.1109/itnec.2017.8284836,2017,The node influence for link prediction based on triadic closure structure,Linyi,,doi
+12,10.1109/access.2020.3010223,2020,Bipartite Link Prediction by Intra-Class Connection Based Triadic Closure,Shin,,doi
+13,10.1016/j.socnet.2026.04.018,2026,Neighborhood shocks and network dynamics: An instrumental variable approach to measuring triadic closure in daily mobility networks,Vachuska,,doi
+14,10.21203/rs.3.rs-9616685/v1,2026,Long-Memory and Cyclical Link Prediction in Temporal Social Networks,Yan,,doi
+15,10.1016/j.socnet.2022.02.013,2022,“Offending with the accomplices of my accomplices”: Evidence and implications regarding triadic closure in co-offending networks,Nieto,,doi
+16,10.1609/aaai.v39i25.34899,2025,Temporal Triadic Closure: Finding Dense Substructures in Social Networks That Evolve over Time,Davot,,doi
+17,10.1007/978-3-642-36461-7_13,2013,Infering and Calibrating Triadic Closure in a Dynamic Network,Mantzaris,,doi
+18,10.1109/tkde.2015.2453956,2015,Triadic Closure Pattern Analysis and Prediction in Social Networks,Huang,,doi
+19,10.1016/j.osnem.2023.100266,2023,Characterizing growth in decentralized socio-economic networks through triadic closure-related network motifs,Ba,,doi
+20,10.32657/10356/141719,,Link prediction and recommendation in signed social networks,,,doi
+21,10.1016/j.ins.2015.10.036,2016,An efficient algorithm for link prediction in temporal uncertain social networks,Ahmed,,doi
+22,10.1088/1367-2630/15/6/063008,2013,Triadic closure dynamics drives scaling laws in social multiplex networks,Klimek,,doi
+23,10.1145/3341161.3342926,2019,Quantifying triadic closure in multi-edge social networks,Brandenberger,,doi
+24,10.1093/comnet/cnae042,2024,A novel recovery controllability method on temporal networks via temporal lost link prediction,Qin,,doi
+25,10.1109/icis.2015.7166591,2015,Multivariate temporal Link Prediction in evolving social networks,Ozcan,,doi
+26,10.3233/faia200308,2020,Link Prediction by Analyzing Common Neighbors Based Subgraphs Using Convolutional Neural Network,Ragunathan Kumaran,,doi
+27,10.3366/edinburgh/9781474409087.003.0003,2016,New dialect formation and time depth,Millar,,doi
+28,10.1016/j.procs.2016.04.102,2016,Link Prediction Based on Common-Neighbors for Dynamic Social Network,Yao,,doi
+29,10.26481/umamet.2010065,2010,Directed generosity and network formation: network dimension matters,B.,,doi
+30,10.3366/edinburgh/9781474409087.003.0002,2016,New dialect formation and near-dialect contact,Millar,,doi
+31,10.52202/085713-5577,2025,OCN: Effectively Utilizing Higher-Order Common Neighbors for Better Link Prediction,Wang,,doi
+32,10.31234/fcagz,2026,Triple-Network Directed Connectivity and Cognitive Flexibility: A Preregistered Test Limited by the Reliability of Deconvolved Lag-Based Estimates,Fateh,,doi
+33,10.31234/fcagz_v1,2026,Triple-Network Directed Connectivity and Cognitive Flexibility: A Preregistered Test Limited by the Reliability of Deconvolved Lag-Based Estimates,Fateh,,doi
+34,10.2139/ssrn.1723994,2010,Directed Generosity and Network Formation: Network Dimension Matters,D’Exelle,,doi
+35,10.5220/0010301403120320,2021,Locating Datacenter Link Faults with a Directed Graph Convolutional Neural Network,Kenning,,doi
+36,10.2139/ssrn.1730092,2010,Directed Generosity and Network Formation: Network Dimension Matters,D’Exelle,,doi
+37,10.3390/futuretransp6050187,2026,An Operationally Interpretable Lag-Aware Directed Spatio-Temporal Graph Neural Network for Real-Time Freeway Traffic Forecasting,Guo,,doi
+38,10.1021/jacs.1c06926.s001,,Formation and Repair of an Interstrand DNA Cross-Link Arising from a Common Endogenous Lesion,,,doi
+39,10.2139/ssrn.4654146,2023,Analysis of Brain Functional Network Based on Common Neighbors for Depression Recognition,Li,,doi
+40,10.2139/ssrn.1734290,2011,Governing a Common-Pool Resource in a Directed Network,Richefort,,doi
+41,10.1109/cac57257.2022.10055086,2022,Robust Tracking Control of UAV Formation with Directed Network Time Delay,Xu,,doi
+42,10.2139/ssrn.4972061,2024,A New Method for Link Prediction: Employing Homophilic and Heterophilic Neighbors,Dubey,,doi
+43,10.1021/acs.energyfuels.4c04789.s001,,Dependence of Gas Hydrate Formation Kinetics on System Size from Lag Time Experiments in a Stirred Pipe,,,doi
+44,10.1007/978-3-319-22735-1_2,2015,Link Prediction for Directed Graphs,Schall,,doi
+45,10.3403/30239776u,,"Photography. Digital still cameras. Measuring shooting time lag, shutter release time lag, shooting rate, and start-up time lag",,,doi
+46,10.3403/30321421,,"Photography. Digital still cameras. Measuring shooting time lag, shutter release time lag, shooting rate, and start-up time lag",,,doi
+47,10.1016/j.oceaneng.2024.119371,2024,Estimation of vessel link-level travel time distribution: A directed network-driven approach,Liang,,doi
+48,10.1016/j.isatra.2026.03.020,2026,Cluster lag synchronization and control for multiplex and directed network systems,Lin,,doi
+49,10.5149/9780807838693_merrell,2010,The Indians' New World,Merrell,,doi
+50,10.4324/9780240819242,2012,First-Time Filmmaker F*ck-ups,Goldberg,,doi
+51,10.5220/0014349100004052,2026,CAPRE: Counterfactual-Augmented Path-Based Reasoning for Extrapolative Link Prediction on Temporal Knowledge Graphs,Huynh,,doi
+52,10.2139/ssrn.4826325,2024,Cone: A Common Neighbor-Aware Link Weight Prediction Method with Simplified Graph Transformer,Liu,,doi
+53,10.1016/j.ins.2018.06.051,2018,"Extension of neighbor-based link prediction methods for directed, weighted and temporal social networks",Bütün,,doi
+54,10.15368/theses.2020.6,,Human Path Prediction using Auto Encoder LSTMs and Single Temporal Encoders,Hudgins,,doi
+55,10.2139/ssrn.4805678,2024,Superposed Random Walk Link Prediction Algorithm Based on Common Neighbor Contribution and Node Popularity,Liu,,doi
+56,10.17760/d20698948,,Enhancing generalizability in static and temporal link prediction with applications in drug discovery,Chatterjee,,doi
+57,10.2139/ssrn.6313327,2026,Modelling Temporal Primacy-Recency Dynamics for Social Media Networks: A Graph Attention Approach for Long-term User Behavior Prediction,Yang,,doi
+58,10.1109/access.2026.3755715,2026,Temporal Activity-Normalized Sampling: Removing Activity Weighting From Historical Negative Pools for Temporal Link Prediction,Lee,,doi
+59,10.5220/0010639900003064,2021,Link Prediction for Wikipedia Articles based on Temporal Article Embedding,Ma,,doi
+60,10.52202/079017-4482,2024,Improving Temporal Link Prediction via Temporal Walk Matrix Projection,Lu,,doi
+61,10.1145/3774904.3792422,2026,TFWaveFormer: Temporal-Frequency Collaborative Multi-level Wavelet Transformer for Dynamic Link Prediction,Feng,,doi
+62,10.1016/j.asoc.2025.113614,2025,Common neighbor-aware link weight prediction with simplified graph transformer,Liu,,doi
+63,10.1007/springerreference_63373,,Nearest Neighbor Query in Spatio-temporal Databases,,,doi
+64,10.1109/iscid.2012.237,2012,Link Prediction on Evolving Data Using Tensor-Based Common Neighbor,Cui,,doi
+65,10.14428/esann/2024.es2024-141,2024,Link prediction heuristics for temporal graph benchmark,Dileo,,doi
+66,10.2139/ssrn.7200818,2026,The Citation Recency Bias: Rethinking Temporal Standards in Literature Review Practices,Bendo,,doi
+67,10.21203/rs.3.rs-1852975/v1,2022,Spatial-Temporal Meta-path Guided Explainable Crime Prediction,Sun,,doi
+68,10.1109/ijcnn.2018.8489644,2018,Temporal Link Prediction Using Cluster and Temporal Information Based Motif Feature,Li,,doi
+69,10.1162/jocn_a_01081,2017,A Tale of Two Temporal Coding Strategies: Common and Dissociable Brain Regions Involved in Recency versus Associative Temporal Order Retrieval Strategies,Lieberman,,doi
+70,10.1109/iciea69691.2026.11760523,2026,DTPNet: Directed Temporal Walk Matrices for Link Prediction on Directed Temporal Graphs,Wang,,doi
+71,10.52202/079017-2324,2024,Pure Message Passing Can Estimate Common Neighbor for Link Prediction,Dong,,doi
+72,10.1109/tnnls.2024.3398253/mm1,,Robust Temporal Link Prediction in Dynamic Complex Networks via Stable Gated Models With Reinforcement Learning_supp1-3398253.pdf,Liu,,doi
+73,10.1155/cplx/4749598,2025,Robust Controllability Network Method on Temporal Network Using Temporal Link Prediction and Network Embedding,Dou,,doi
+74,10.1609/icwsm.v4i1.14015,2010,"The Directed Closure Process in Hybrid Social-Information Networks, with an Analysis of Link Formation on Twitter",Romero,,doi
+75,10.1016/j.socnet.2009.07.003,2009,Opening the black box of link formation: Social factors underlying the structure of the web,Gonzalez-Bailon,,doi
+76,10.1071/9781486315802.bk08059_appendix1_seca_1_7,2025,A.1.7 Acceleration time series,,,doi
+77,10.1007/978-1-4614-7163-9_110153-1,2017,Link Dynamics and Community Formation in Social Networks,Chakraborty,,doi
+78,10.1007/978-1-4939-7131-2_110153,2018,Link Dynamics and Community Formation in Social Networks,Chakraborty,,doi
+79,10.1098/rsos.160863,2017,Link prediction in multiplex online social networks,Jalili,,doi
+80,10.1201/b19566-24,2016,Classification of Social Networks Incorporating Link Types,,,doi
+81,10.1163/9789004229600_013,2012,The Weakest Link: Elite Social Networks in Republican Italy,Lomas,,doi
+82,10.1016/b978-0-08-097086-8.75025-2,2015,"Issue Networks: Iron Triangles, Subgovernments, Policy Communities, Policy Networks",Thatcher,,doi
+83,10.1016/j.socnet.2022.06.002,2022,Timing and networks: Embedding patterns of Peruvian migrants in Switzerland,Seminario,,doi
+84,10.1109/icassp.2013.6638668,2013,Strategic information dissemination and link formation in social networks,Zhang,,doi
+85,10.2139/ssrn.2446428,2014,Formation of Bargaining Networks via Link Sharing,Priazhkina,,doi
+86,10.1136/bmjopen-2018-023305,2018,"Protocol for a multicentre, dual prospective and retrospective cohort study investigating timing of ileostomy closure after anterior resection for rectal cancer: The CLOSurE of Ileostomy Timing (CLOSE-IT) study",Vaughan-Shaw,,doi
+87,10.1109/qpain69676.2026.11546208,2026,Reinforcement Learning Based Timing Closure Acceleration in Large-Scale VLSI Designs,Ramadugu,,doi
+88,10.4324/9781315014265-8,2013,Strategies of Social Closure in Class Formation,,,doi
+89,10.4135/9781529795479.n1,2018,Martin Hilbert Discusses the Importance of Triangles in Social Network Analysis,,,doi
+90,10.1186/s12876-026-05424-x,2026,"Open abdomen closure strategies: a systematic review with stratified meta-analysis of primary fascial closure and narrative synthesis of timing, fistula, and hernia outcomes",Muafa,,doi
+91,10.31219/osf.io/7894p,2019,equation of triangles,as,,doi
+92,10.1177/2050312119833501,2019,Routine open abdomen treatment compared with on-demand open abdomen or direct closure following open repair of ruptured abdominal aortic aneurysms: A propensity score–matched study,Smidfelt,,doi
+93,10.4324/9781351067904-1,2018,Strategies of Social Closure in Class Formation,Parkin,,doi
+94,10.1007/s13278-017-0428-3,2017,Over-time measurement of triadic closure in coauthorship networks,Kim,,doi
+95,10.1109/nana.2017.34,2017,Uncertain Graph Method Based on Triadic Closure Improving Privacy Preserving in Social Network,Yan,,doi
+96,10.1109/bigdata50022.2020.9378434,2020,A theoretical analysis of graph evolution caused by triadic closure and algorithmic implications,Ahmadian,,doi
+97,10.14257/ijmue.2017.12.7.01,2017,Probabilistic Triadic Model: Relation of Triadic Closure and Social Influences,Saha,,doi
+98,10.1017/nws.2020.20,2020,Measuring directed triadic closure with closure coefficients,Yin,,doi
+99,10.1145/3732295,2025,Exploring Time-Ordered Triadic Closure in Online Social Networks,Galdeman,,doi
+100,10.31235/osf.io/ys8zw_v2,2025,Tendencies toward triadic closure: Field-experimental evidence,Mosleh,,doi
+101,10.31235/osf.io/ys8zw_v1,2024,Tendencies toward triadic closure: Field-experimental evidence,Mosleh,,doi
+102,10.31235/osf.io/ys8zw,2024,Tendencies toward triadic closure: Field-experimental evidence,Mosleh,,doi
+103,10.31235/osf.io/ys8zw_v3,2025,Tendencies toward triadic closure: Field-experimental evidence,Mosleh,,doi
+104,10.33423/jsis.v16i3.4442,2021,The Wedge Picking Model: A Theoretical Analysis of Graph Evolution Caused by Triadic Closure and Algorithmic Implications,Ahmadian,,doi
+105,10.1609/aaai.v34i01.5437,2020,Effective Decoding in Graph Auto-Encoder Using Triadic Closure,Shi,,doi
+106,10.4324/9781351252423-2,2018,International social closure,,,doi
+107,10.3390/e28040468,2026,Modeling and Dynamic Analysis of Trust Decay in Social Media Based on Triadic Closure Structure,Qu,,doi
+108,10.2139/ssrn.6072587,2026,"Fractal Universality and Semantic Completion: Triadic Decomposition, Closure Defect, and Global Regularity for 3D Navier-Stokes",Morcillo,,doi
+109,10.1007/springerreference_57677,,"Fully Dynamic Transitive Closure, 1999; King",,,doi
+110,10.21275/mr21613054013,2021,Transitive Closure of a Graph using Graph Powering and Further Optimization by Euler's Fast Powering Algorithm,Tripathy,,doi
+111,10.21236/ada143527,1984,Dynamic Programming and Transitive Closure on Linear Pipelines.,Ramakrishnan,,doi
+112,10.1007/978-1-4939-2864-4_158,2016,Fully Dynamic Transitive Closure,King,,doi
+113,10.1007/978-0-387-30162-4_158,2008,Fully Dynamic Transitive Closure,King,,doi
+114,10.4018/978-1-60566-026-4.ch267,2009,Graph Encoding and Transitive Closure Representation,Chen,,doi
+115,10.1109/focs.2004.25,,Dynamic Transitive Closure via Dynamic Matrix Inverse (Extended Abstract),Sankowski,,doi
+116,10.1007/978-3-540-75520-3_53,,Dynamic Plane Transitive Closure,Diks,,doi
+117,10.7155/jgaa.v30i1.3148,2026,Parameterized Linear Time Transitive Closure,Kritikakis,,doi
+118,10.1016/0020-0255(96)00053-9,1996,Parallel transitive closure computation in relational databases,Zhou,,doi
+119,10.1007/s00453-007-9051-4,2007,Mantaining Dynamic Matrices for Fully Dynamic Transitive Closure,Demetrescu,,doi
+120,10.4064/am-14-3-477-480,1974,Algorithm 36. Transitive closure of a graph,Sysło,,doi
+121,10.1097/fbp.0b013e328345c842,2011,Phencyclidine disturbs relational memory in the transitive inference task,Fijal,,doi
+122,10.1109/sfcs.1995.492668,,Fully dynamic biconnectivity and transitive closure,Henzinger,,doi
+123,10.1145/2817460.2817462,1997,Implementation of a linear transitive closure algorithm in relational database design,Ladner,,doi
+124,10.1007/s00453-008-9166-2,2008,Fast Dynamic Transitive Closure with Lookahead,Sankowski,,doi
+125,10.24330/ieja.266222,2015,AN ALTERNATIVE CONSTRUCTION TO THE TRANSITIVE CLOSURE OF A DIRECTED GRAPH,Price,,doi
+126,10.9734/bpi/rhmcs/v9/6141a,2023,A Graph Adjacency Matrix's Necessary Condition for Representing Transitive Closure,Orlowski,,doi
+127,10.1016/0020-0190(71)90006-8,1971,Efficient determination of the transitive closure of a directed graph,Munro,,doi
+128,10.1016/s0920-9964(03)00152-x,2004,Transitive inference in schizophrenia: impairments in relational memory organization,Titone,,doi
+129,10.1145/308386.308467,1988,A generalized transitive closure for relational queries,Sippu,,doi
+130,10.1016/j.nlm.2014.01.004,2014,Relational memory generalization and integration in a transitive inference task with and without instructed awareness,Munnelly,,doi
+131,10.32614/cran.package.remulate,2025,remulate: Simulate Dynamic Networks from Relational Event Models,Lakdawala,,doi
+132,10.1142/s0129626494000120,1994,A FAST RECONFIGURABLE NETWORK FOR GRAPH CONNECTIVITY AND TRANSITIVE CLOSURE,ALNUWEIRI,,doi
+133,10.1016/s0304-3975(02)00740-5,2003,The dynamic complexity of transitive closure is in DynTC0,Hesse,,doi
+134,10.1007/s11336-024-09952-x,2024,Nodal Heterogeneity can Induce Ghost Triadic Effects in Relational Event Models,Juozaitienė,,doi
+135,10.1016/j.socnet.2021.08.004,2022,Non-parametric estimation of reciprocity and triadic effects in relational event networks,Juozaitienė,,doi
+136,10.1017/nws.2019.57,2019,Reliability of relational event model estimates under sampling: How to fit a relational event model to 360 million dyadic events,Lerner,,doi
+137,10.31235/osf.io/mu7j3_v1,2026,These Four First: A Robust Endogenous Baseline for Relational Event Sequences,Gibson,,doi
+138,10.3727/152599524x17113237364163,2024,A Relational Approach to Event Sustainability: Applying Actor‐Network Theory and Foucauldian Discourse Analysis to a Music Event,Bertella,,doi
+139,10.4135/9781071938904.n4,2023,MODELING RELATIONAL EVENT DATA,,,doi
+140,10.1007/978-3-030-29333-8_4,2019,Interdependencies in Conflict Dynamics: Analyzing Endogenous Patterns in Conflict Event Data Using Relational Event Models,Brandenberger,,doi
+141,10.32614/cran.package.redeem,2026,redeem: Relational Event and Durational Event Models,Fritz,,doi
+142,10.1201/9781003675112-19,2026,Relational Event Models (REMs),Shafie,,doi
+143,10.32614/cran.package.remify,2023,remify: Processing and Transforming Relational Event History Data,Arena,,doi
+144,10.1017/cbo9780511790874.009,2004,Diagnostic Methods for the Event History Model,,,doi
+145,10.4135/9781529614695.n35,2024,Relational Event Models,Schecter,,doi
+146,10.1109/ijcnn.1992.287156,,An integrated neural network-event-related potentials model of temporal and probability context effects on event categorization,Banquet,,doi
+147,10.1163/9789004375291_002,2020,Event Semantics: A Network Model of Language Structure,Gisborne,,doi
+148,10.31234/osf.io/k7d8w,2024,A relational event approach for jointly modeling event rates and event duration,Meijerink-Bosman,,doi
+149,10.3030/758791,,,,,doi
+150,10.32614/cran.package.remstats,2023,remstats: Computes Statistics for Relational Event History Data,Arena,,doi
+151,10.1098/rspb.2024.2981/v1/review3,2024,"Review for ""Fighting isn't sexy in lekking greater sage-grouse: a relational event model approach for mating interactions""",,,doi
+152,10.31235/osf.io/3v5e2_v1,2026,Separable Relational Event Models,Gibson,,doi
+153,10.2172/2005192,2023,Network Calculus and Mu2e event building Network,kao,,doi
+154,10.4018/jdm.2014070101,2014,Novice Designer Performance Comparison Between the Entity Relationship Event Network and the Event-Based Logical Relational Design Techniques,Batra,,doi
+155,10.1098/rspb.2024.2981/v1/review2,2024,"Review for ""Fighting isn't sexy in lekking greater sage-grouse: a relational event model approach for mating interactions""",,,doi
+156,10.1037/e528942014-934,2014,"Primacy and Recency Effects in Children's Memory for Instances of an Active, Repeated Event",Gomes,,doi
+157,10.2139/ssrn.7751218,2026,"Can a Local Event Encode a Global History? Relational Time, Analytic Continuation, and the Limits of Finite Observation",Li,,doi
+158,10.1016/j.socnet.2018.02.001,2018,Trading favors—Examining the temporal dynamics of reciprocity in congressional collaborations using relational event models,Brandenberger,,doi
+159,10.32614/cran.package.remstimate,2023,remstimate: Optimization Frameworks for Tie-Oriented and Actor-Oriented Relational Event Models,Arena,,doi
+160,10.1111/ddi.13752/v1/review1,2022,"Review for ""Analysing ecological dynamics with relational event models: the case of biological invasions""",,,doi
+161,10.1111/ddi.13752/v1/review2,2022,"Review for ""Analysing ecological dynamics with relational event models: the case of biological invasions""",,,doi
+162,10.1111/ddi.13752/v3/review1,2023,"Review for ""Analysing ecological dynamics with relational event models: the case of biological invasions""",,,doi
+163,10.1111/ddi.13752/v2/review2,2023,"Review for ""Analysing ecological dynamics with relational event models: the case of biological invasions""",,,doi
+164,10.1016/j.socnet.2015.02.005,2015,Double-embeddedness: Spatial and relational contexts of tie persistence and re-formation,Habinek,,doi
+165,10.1111/ddi.13752/v2/review1,2023,"Review for ""Analysing ecological dynamics with relational event models: the case of biological invasions""",,,doi
+166,10.1111/ddi.13752/v1/decision1,2022,"Decision letter for ""Analysing ecological dynamics with relational event models: the case of biological invasions""",,,doi
+167,10.1111/ddi.13752/v2/decision1,2023,"Decision letter for ""Analysing ecological dynamics with relational event models: the case of biological invasions""",,,doi
+168,10.1111/ddi.13752/v3/decision1,2023,"Decision letter for ""Analysing ecological dynamics with relational event models: the case of biological invasions""",,,doi
+169,10.1111/ddi.13752/v4/decision1,2023,"Decision letter for ""Analysing ecological dynamics with relational event models: the case of biological invasions""",,,doi
+170,10.1016/j.socnet.2015.05.001,2015,Relational event models for social learning in MOOCs,Vu,,doi
+171,10.1016/j.socnet.2024.05.004,2024,Modeling non-linear effects with neural networks in Relational Event Models,Filippi-Mazzola,,doi
+172,10.1016/j.socnet.2026.10.001,2027,Receiver inference in relational event history data: Reconstructing communication networks with large language models,Prins,,doi
+173,10.1111/j.1365-2818.2010.03406.x,2010,Photon event distribution sampling: an image formation technique for scanning microscopes that permits tracking of sub-diffraction particles with high spatial and temporal resolutions,LARKIN,,doi
+174,10.32614/cran.package.rem,2016,rem: Relational Event Models (REM),,,doi
+175,10.1016/j.socnet.2026.06.006,2026,Not all bonds are created equal: Dyadic latent class models for relational event data,Lakdawala,,doi
+176,10.1016/j.socnet.2023.03.004,2023,What is the Point of Change? Change Point Detection in Relational Event Models,Shafiee Kamalabad,,doi
+177,10.1007/s10626-009-0076-5,2009,Infinitesimal Perturbation Analysis in Networks of Stochastic Flow Models: General Framework and Case Study of Tandem Networks with Flow Control,Wardi,,doi
+178,10.32614/cran.package.llrem,2026,llrem: LLM Relational Event Models,Gibson,,doi
+179,10.1109/access.2019.2961399,2020,Link Prediction by Multiple Motifs in Directed Networks,Liu,,doi
+180,10.1109/asonam.2016.7752355,2016,"A new topological metric for link prediction in directed, weighted and temporal networks",Butun,,doi
+181,10.1007/s13278-014-0157-9,2014,Link prediction in directed social networks,Schall,,doi
+182,10.1109/access.2019.2950539,2019,A Quad Motifs Index for Directed Link Prediction,Hu,,doi
+183,10.1007/s13278-015-0288-7,2015,Link sign prediction and ranking in signed directed social networks,Song,,doi
+184,10.3233/ida-205524,2022,Temporal link prediction in directed networks based on self-attention mechanism,Li,,doi
+185,10.1109/iccsc62074.2024.10617131,2024,Advancing Link Prediction in directed social networks: A Machine Learning Approach,Mohamed,,doi
+186,10.1088/1742-5468/abd310,2021,Tensor decomposition for link prediction in temporal directed networks*,Zhang,,doi
+187,10.1145/2808797.2809323,2015,Time Frame based Link Prediction in Directed Citation Networks,Jawed,,doi
+188,10.1016/j.socnet.2008.10.006,2009,"Closure, connectivity and degree distributions: Exponential random graph (p*) models for directed social networks",Robins,,doi
+189,10.1007/978-3-319-53420-6_8,2017,Unsupervised Link Prediction Based on Time Frames in Weighted–Directed Citation Networks,Kaya,,doi
+190,10.1016/j.osnem.2022.100222,2022,Exploiting optimised communities in directed weighted graphs for link prediction,Abbasi,,doi
+191,10.2139/ssrn.7551598,2026,Temporal Directed F-Hypergraphs for Hyperlink Prediction,Boudourides,,doi
+192,10.1016/j.mathsocsci.2008.06.007,2009,Endogenous link strength in directed communication networks,Deroian,,doi
+193,10.5821/dissertation-2117-95691,,Link prediction in large directed graphs,Garcia Gasulla,,doi
+194,10.1016/j.chaos.2022.112107,2022,Graph regularized nonnegative matrix factorization for link prediction in directed temporal networks using PageRank centrality,Lv,,doi
+195,10.1007/978-3-030-49264-9_26,2020,Link-Sign Prediction in Signed Directed Networks from No Link Perspective,Dang,,doi
+196,10.1109/ijcnn52387.2021.9534271,2021,Link Prediction of Directed Network Based on Node Importance,Du,,doi
+197,10.2139/ssrn.930321,2006,A Note on Endogenous Link Strength in Directed Communication Networks,Deroïan,,doi
+198,10.1109/access.2018.2838259,2018,Link Prediction on Directed Networks Based on AUC Optimization,Chen,,doi
+199,10.1109/cic.2018.00-42,2018,Link-Sign Prediction in Dynamic Signed Directed Networks,Dang,,doi
+200,10.1609/aaai.v32i1.11257,2018,Dynamic Network Embedding by Modeling Triadic Closure Process,Zhou,,doi
+201,10.1109/iucc-cit-dsci-smartcns55181.2021.00057,2021,Dynamic Social Network Embedding Based on Triadic Closure Pattern Analysis,Yang,,doi
+202,10.1007/s10115-022-01792-4,2022,DNETC: dynamic network embedding preserving both triadic closure evolution and community structures,Yang,,doi
+203,10.1109/access.2018.2839770,2018,Deep Dynamic Network Embedding for Link Prediction,Li,,doi
+204,10.1109/iccsn57992.2023.10297347,2023,Dynamic Heterogeneous Network Link Prediction Based on Incremental Node Embedding,Chen,,doi
+205,10.1109/bigdata52589.2021.9672040,2021,Dynamic Embedding-based Methods for Link Prediction in Machine Learning Semantic Network,Lee,,doi
+206,10.2139/ssrn.4881694,2024,Pqkelp: Projected Quantum Kernel Embedding Based Link Prediction in Dynamic Networks,Kumar,,doi
+207,10.3390/e25020257,2023,A Novel Temporal Network-Embedding Algorithm for Link Prediction in Dynamic Networks,Abbas,,doi
+208,10.1016/j.future.2021.09.024,2022,Network embedding based link prediction in dynamic networks,Tripathi,,doi
+209,10.31590/ejosat.937722,2021,Network Embedding For Link Prediction in Bipartite Networks,KART,,doi
+210,10.1007/s10489-023-04804-0,2023,Network alignment and link prediction using event-based embedding in aligned heterogeneous dynamic social networks,Balakrishnan,,doi
+211,10.2139/ssrn.4882464,2024,Ciagelp: Clustering Inspired Augmented Graph Embedding Based Link Prediction in Dynamic Networks,SINGH,,doi
+212,10.7717/peerj.15313/fig-4,,Figure 4: Link prediction performance of graph embedding computed by using different embedding methods.,,,doi
+213,10.1007/s10994-023-06473-z,2024,DynamiSE: dynamic signed network embedding for link prediction,Sun,,doi
+214,10.7287/peerj-cs.172v0.2/reviews/1,2019,"Peer Review #1 of ""Dual network embedding for representing research interests in the link prediction problem on co-authorship networks (v0.2)""",,,doi
+215,10.7287/peerj-cs.172v0.2/reviews/2,2019,"Peer Review #2 of ""Dual network embedding for representing research interests in the link prediction problem on co-authorship networks (v0.2)""",,,doi
+216,10.7287/peerj-cs.172v0.1/reviews/2,2019,"Peer Review #2 of ""Dual network embedding for representing research interests in the link prediction problem on co-authorship networks (v0.1)""",,,doi
+217,10.7287/peerj-cs.172v0.1/reviews/1,2019,"Peer Review #1 of ""Dual network embedding for representing research interests in the link prediction problem on co-authorship networks (v0.1)""",,,doi
+218,10.1007/978-3-031-30675-4_24,2023,A Graph Embedding Approach for Link Prediction via Triadic Closure Based Direct Aggregation and Weighted Concatenation,Chai,,doi
+219,10.1101/2024.06.27.600937,2024,Providing context: Extracting non-linear and dynamic temporal motifs from brain activity,Geenjaar,,doi
+220,10.1101/2022.08.08.503153,2022,Spiking burstiness and working memory in the human medial temporal lobe,Cocina,,doi
+221,10.1038/s41598-025-14843-x,2025,Discovering activity transition patterns in social media check-in behavior via temporal activity motifs,Zhao,,doi
+222,10.3403/30308140,,"Stud link cables (anchor cables) common links, enlarged links, end links and joining shackles.",,,doi
+223,10.23919/jcc.fa.2022-0373.202512,2025,Temporal link predict algorithm based on evolution of motifs features,Yuhang,,doi
+224,10.3390/en13236430,2020,Link Quality Estimation from Burstiness Distribution Metric in Industrial Wireless Sensor Networks,Nguyen,,doi
+225,10.2139/ssrn.6258160,2026,Investigating the Temporal Distribution of Words in Child-Centered Audio using the Burstiness Metric,Marasli,,doi
+226,10.1109/smc.2015.466,2015,Identifying Local Temporal Burstiness Using MACD Histogram,Tamura,,doi
+227,10.1038/s41467-020-20398-4,2021,Dynamics of cascades on burstiness-controlled temporal networks,Unicomb,,doi
+228,10.1093/texcom/tgac039,2022,Spiking burstiness and working memory in the human medial temporal lobe,Cocina,,doi
+229,10.1021/acs.biochem.6b01080.s001,,A New Cross-Link for an Old Cross-Linking Drug: The Nitrogen Mustard Anticancer Agent Mechlorethamine Generates Cross-Links Derived from Abasic Sites in Addition to the Expected Drug-Bridged Cross-Links,,,doi
+230,10.1007/978-3-642-36461-7_3,2013,"Burstiness: Measures, Models, and Dynamic Consequences",Min,,doi
+231,10.1016/j.iheduc.2026.101093,2026,"Emotion dynamics in online learning communities: Temporal networks, motifs, and links to achievement",Su,,doi
+232,10.1103/physrevlett.114.108701,2015,Burstiness and Aging in Social Temporal Networks,Moinet,,doi
+233,10.5244/c.24.117,2010,Probabilistic Latent Sequential Motifs: Discovering Temporal Activity Patterns in Video Scenes.,Varadarajan,,doi
+234,10.1109/scse53661.2021.9568278,2021,Temporal preferential attachment: Predicting new links in temporal social networks,Wickramarachchi,,doi
+235,10.5220/0009575301220127,2020,Temporal Motifs in Smart Grid,Joshi,,doi
+236,10.7767/9783205209591.9,2019,Object Links – Objects Link,Schlie,,doi
+237,10.12794/metadc2356127,,Longitudinal Links between PTSD and Physical Activity in 9/11 World Trade Center First Responders,Shteynberg,,doi
+238,10.1145/1460412.1460416,2008,The β-factor,Srinivasan,,doi
+239,10.1145/1134271.1134274,2005,Graph building as a mining activity,Badia,,doi
+240,10.1055/s-0033-1350988,2014,Link &amp; Learn,Whitmarsh,,doi
+241,10.1371/journal.pone.0324066,2025,Providing context: Extracting non-linear and dynamic temporal motifs from brain activity,Geenjaar,,doi
+242,10.1055/s-0033-1350640,2013,Link &amp; Learn,Wittenburg,,doi
+243,10.59350/97n1z-7z672,2024,Harnessing Temporal Dynamics: Advanced Reasoning using Temporal Knowledge Graphs,Khobragade,,doi
+244,10.59350/waswj-nma51,2024,Harnessing Temporal Dynamics: Advanced Reasoning using Temporal Knowledge Graphs,Khobragade,,doi
+245,10.1039/c2ib00140c,2012,C-GRAAL: Common-neighbors-based global GRAph ALignment of biological networks,Memišević,,doi
+246,10.1016/j.ejc.2022.103602,2023,The distribution of the maximum number of common neighbors in the random graph,Rodionov,,doi
+247,10.22215/etd/2024-16206,,Temporal Dynamics at the Neurobehavioral Interface: In Search of a Common Currency,Chuipka,,doi
+248,10.1109/cvidl62147.2024.10604254,2024,Subgraph Sampling and Common Neighbors Fusion-based Graph Neural Networks for Link Prediction,Zhang,,doi
+249,10.1021/acs.jctc.3c00995.s001,,Graph-Neural-Network-Based Unsupervised Learning of the Temporal Similarity of Structural Features Observed in Molecular Dynamics Simulations,,,doi
+250,10.1109/cdc.2018.8619285,2018,Asynchronous opinion dynamics on the &lt;tex&gt;$k$&lt;/tex&gt;-nearest-neighbors graph,Rossi,,doi
+251,10.2139/ssrn.5031413,2024,Traffic Forecasting Using Spatio-Temporal Dynamics and Multimodal Attention with Graph Attention Pdes,Almousa,,doi
+252,10.21203/rs.3.rs-2097216/v1,2022,Spatial and temporal cooccurrence among Neotropical native coccinellids and the exotic Harmonia axyridis,Rizzo,,doi
+253,10.21203/rs.3.rs-2097216/v2,2022,Spatial and temporal cooccurrence among Neotropical native coccinellids and the exotic Harmonia axyridis,Rizzo,,doi
+254,10.1364/cancer.2016.jw3a.53,2016,Temporal Dynamics of fNIRS-Recorded Signals Revealed Via Visibility Graph,Zhu,,doi
+255,10.1016/j.engappai.2025.110161,2025,Beyond spatial neighbors: Utilizing multivariate transfer entropy for interpretable graph-based spatio–temporal forecasting,Berkani,,doi
+256,10.1016/j.eswa.2024.124217,2024,KNN-GNN: A powerful graph neural network enhanced by aggregating K-nearest neighbors in common subspace,Li,,doi
+257,10.2139/ssrn.4926745,2024,Forecasting Building Operation Dynamics Using a Physics-Informed Spatio-Temporal Graph Neural Network (Pistgnn) Ensemble,Lee,,doi
+258,10.3724/sp.j.1087.2012.02884,2013,Improved Chameleon algorithm using weighted nearest neighbors graph,XUE,,doi
+259,10.1021/jacs.4c06162.s001,,Perovskite-Like Carbodiimides AB(NCN)3: Synthesis and Characterization of MnHf(NCN)3 and FeHf(NCN)3,,,doi
+260,10.1109/bigmm59094.2023.00014,2023,Temporal Link Prediction Using Graph Embedding Dynamics,Fard,,doi
+261,10.3906/zoo-1206-26,2013,Cooccurrence and food niche overlap of two common predators (red fox Vulpes vulpes and common buzzard Buteo buteo) in an agricultural landscape,JANKOWIAK,,doi
+262,10.7717/peerj.21849/fig-3,,Figure 3: Temporal dynamics of the five common respiratory viruses after relaxation of non-pharmaceutical interventions (NPIs) (December 2022–July 2024).,,,doi
+263,10.4324/9780203823811-7,2019,Similarity and Laryngeal Cooccurrence Restrictions,MacEachern,,doi
+264,10.1201/9781351251709-16,2018,A Competing Species Model with Diffusion in Two-Patch Habitat with a Common Supplementary Resource,,,doi
+265,10.1039/c1cp22123j,2012,"Direct measurements of the high temperature rate constants of the reactions NCN + O, NCN + NCN, and NCN + M",Dammeier,,doi
+266,10.2139/ssrn.4941745,2024,Graph Neural Networks for Virtual Sensing in Complex Systems: Addressing Heterogeneous Temporal Dynamics,Zhao,,doi
+267,10.2139/ssrn.7483732,2026,Spatio-Temporal Hop Graph Neural Networks for Modeling Launch Vehicle Liquid Engine Dynamics,C.R.,,doi
+268,10.64898/2026.10.25.761509,2026,Negative sampling shapes benchmark discrimination and experimental retrieval in synthetic-lethality prediction,Huang,,doi
+269,10.21203/rs.3.rs-2535525/v1,2023,Sequential Stacking Link Prediction Algorithms for Temporal Networks,He,,doi
+270,10.7717/peerj-cs.1073/table-3,,Table 3: Statistics about link prediction benchmark datasets.,,,doi
+271,10.24963/ijcai.2026/302,2026,"History Doesn’t Repeat, but Its Patterns Echo: A Parallel Pairwise Negative-Sampling Framework for Temporal Link Prediction",Jiang,,doi
+272,10.5220/0011142000003277,2022,A Faster Converging Negative Sampling for the Graph Embedding Process in Community Detection and Link Prediction Tasks,Loumponias,,doi
+273,10.64898/2026.10.06.757125,2026,"Protein-novelty, sequence-similarity, and negative-sampling controls reveal benchmark-specific discrimination in protein–protein interaction prediction",Adeagbo,,doi
+274,10.1145/3589334.3645650,2024,Diffusion-based Negative Sampling on Graphs for Link Prediction,Nguyen,,doi
+275,10.1016/j.sciaf.2025.e03059,2025,Temporal link and unlink prediction using multiscale network dynamics,Muro,,doi
+276,10.1115/imece2018-88101,2018,On the Temporal Network Analysis With Link Prediction,Wu,,doi
+277,10.1021/acs.est.9b00257.s001,,Automated Subdaily Sampling of Cyanobacterial Toxins on a Buoy Reveals New Temporal Patterns in Toxin Dynamics,,,doi
+278,10.1038/s41467-024-45598-0,2024,Sequential stacking link prediction algorithms for temporal networks,He,,doi
+279,10.1021/acs.jpcb.5c05365.s001,,A Standardized Benchmark for Machine-Learned Molecular Dynamics Using Weighted Ensemble Sampling,,,doi
+280,10.1016/j.knosys.2026.116025,2026,Diffusion-enhanced graph contrastive learning with hierarchical negative sampling for link prediction,Dong,,doi
+281,10.1007/s00354-019-00065-z,2019,Temporal Link Prediction: A Survey,Divakaran,,doi
+282,10.1016/j.knosys.2022.109083,2022,Negative sampling and rule mining for explainable link prediction in knowledge graphs,Islam,,doi
+283,10.1007/s13042-026-03430-9,2026,Heuristic-guided negative sampling for subgraph-based link prediction,Liu,,doi
+284,10.1016/j.ins.2016.09.029,2016,Sampling-based algorithm for link prediction in temporal networks,Ahmed,,doi
+285,10.1145/3766671.3766853,2025,Temporal Link Prediction Using Multi-metric Fusion Temporal Non-negative Latent Factorization of Tensors,Qiu,,doi
+286,10.22541/au.170064964.46705856/v1,2023,Weighted Sampling based Large-scale Enclosing Subgraphs Embedding for Link Prediction,Hu,,doi
+287,10.1109/iccke68588.2025.11273827,2025,Capsule Routing over Stacked GCN-GAT Embeddings with Negative Sampling for Graph Link Prediction,Sarvandi,,doi
+288,10.1109/bibm52615.2021.9669664,2021,Temporal Link Prediction for Cancer Networks using Structural Consistency Regularized Non-negative Matrix Factorization,Zhang,,doi
+289,10.1142/9781786345097_0016,2018,Link Prediction: Sampling-based Methods,,,doi
+290,10.1145/3778534.3778582,2025,TS-RAConv: Two-Stage Subgraph Extraction and Relation-Aware Convolutional Network for Inductive Link Prediction,Shi,,doi
+291,10.7717/peerjcs.2324/table-3,,Table 3: Inductive link prediction performance on FB15K237.,,,doi
+292,10.7717/peerjcs.2324/table-2,,Table 2: Inductive link prediction performance on WN18RR.,,,doi
+293,10.7717/peerjcs.858/table-5,,"Table 5: Inductive edge prediction, AUC-ROC.",,,doi
+294,10.7717/peerjcs.2324/fig-2,,Figure 2: (A–B) Inductive link prediction in knowledge graph.,,,doi
+295,10.31235/osf.io/vba8f_v1,2026,Genre and Temporal Dynamics in Spotify Popularity Prediction,Hausner,,doi
+296,10.7717/peerjcs.858/table-2,,Table 2: Ablation study on Reddit dataset for inductive edge prediction.,,,doi
+297,10.21203/rs.3.rs-4748885/v1,2024,Inductive link prediction boosts data availability and enables cross-community link prediction in ecological networks,Pilosof,,doi
+298,10.1016/j.ins.2024.121202,2024,Inductive link prediction on temporal networks through causal inference,Pan,,doi
+299,10.26226/m.62fa0091165d7b0019592ac6,2022,ESDR108 - Recency bias in weekly POEM recording and its effects on POEM prediction,Duverdier,,doi
+300,10.32942/x2js75,2024,Inductive link prediction boosts data availability and enables cross-community link prediction in ecological networks,Biton,,doi
+301,10.7717/peerjcs.858/fig-4,,Figure 4: Inductive edge prediction on transactions of regional subdivision of major European bank.,,,doi
+302,10.26434/chemrxiv-2025-bdrzc-v2,2026,Mechanism-based features: an inductive bias for knowledge transfer in low-data yield prediction,Mabit,,doi
+303,10.1109/isdfs65363.2025.11011968,2025,Edge-Focused Temporal Graph Autoencoders for Anomalous Link Prediction in OT Networks,Howe,,doi
+304,10.1111/2041-210x.70368/v1/review2,2025,"Review for ""Link prediction in ecological meta-networks under extreme taxonomic bias""",,,doi
+305,10.1111/2041-210x.70368/v1/review1,2025,"Review for ""Link prediction in ecological meta-networks under extreme taxonomic bias""",,,doi
+306,10.1111/2041-210x.70368/v2/review1,2026,"Review for ""Link prediction in ecological meta-networks under extreme taxonomic bias""",,,doi
+307,10.5220/0014689900005061,2025,Intelligent Split Learning-Based Edge Caching Framework with Failure Prediction and Popularity Awareness,Sudhakar,,doi
+308,10.1038/s41598-020-62636-1,2020,A Scalable Similarity-Popularity Link Prediction Method,Kerrache,,doi
+309,10.2139/ssrn.5211847,2025,Not Fair? Temporal Analysis of Popularity Bias in Collaborative Filtering Recommender System Using Amazon Product Data,Adeborna,,doi
+310,10.2139/ssrn.5575990,2025,DyTILP: Dynamic Type-Informed Inductive Link Prediction via Adaptive Semantic Fusion of Pre-trained Language Models,Heidari,,doi
+311,10.1109/tnnls.2023.3328924,2025,Distance-Aware Learning for Inductive Link Prediction on Temporal Networks,Pan,,doi
+312,10.1016/j.physa.2019.122950,2020,CNDP: Link prediction based on common neighbors degree penalization,Rafiee,,doi
+313,10.2139/ssrn.4882254,2024,The Degree Sequence of the Preferential Attachment Model,YU,,doi
+314,10.1038/s41598-018-21133-2,2018,A Preferential Attachment Paradox: How Preferential Attachment Combines with Growth to Produce Networks with Log-normal In-degree Distributions,Sheridan,,doi
+315,10.1016/j.physa.2015.10.016,2016,Link prediction based on local information considering preferential attachment,Zeng,,doi
+316,10.1038/s41598-018-35423-2,2018,Similarity-based future common neighbors model for link prediction in complex networks,Li,,doi
+317,10.1016/j.dam.2024.11.035,2025,The degree sequence of the preferential attachment model,Yu,,doi
+318,10.1109/icsess.2016.7883022,2016,An improved link prediction algorithm based on common neighbors index with community membership information,Zhao Yang,,doi
+319,10.1089/big.2021.0254,2022,Impact of Centrality Measures on the Common Neighbors in Link Prediction for Multiplex Networks,Nasiri,,doi
+320,10.1109/jcdl.2003.1204891,,Link attachment (preferential and otherwise) in contributor-run digital libraries,Efron,,doi
+321,10.1109/wi-iat62293.2024.00086,2024,A Multidimensional Link Prediction Method Based on the Node itself and Common Neighbors Contributions,Ran,,doi
+322,10.1016/j.jeconom.2020.01.015,2020,Inference for the degree distributions of preferential attachment networks with zero-degree nodes,Chan,,doi
+323,10.2139/ssrn.7060498,2026,Target-Edge Leakage Inflates Topological Link Prediction: A Quantification and a Corrected Protocol,Hoppe,,doi
+324,10.1142/s0129183122500334,2021,Link prediction based on heterogeneous degree penalization with extending neighbors and clustering coefficient,Song,,doi
+325,10.1239/aap/1275055230,2010,Degree sequences of geometric preferential attachment graphs,Jordan,,doi
+326,10.1103/physreve.67.056104,2003,"Growing network with local rules: Preferential attachment, clustering hierarchy, and degree correlations",Vázquez,,doi
+327,10.2139/ssrn.5910263,2025,"Attention Dynamics in Online Communities: Power Laws, Preferential Attachment, and Early Success Prediction on Hacker News",Dubach,,doi
+328,10.1214/ejp.v14-647,2009,Random networks with sublinear preferential attachment: Degree evolutions,Dereich,,doi
+329,10.1214/ecp.v12-1299,2007,Degree distribution nearby the origin of a preferential attachment graph,Tamás,,doi
+330,10.1103/physreve.101.022309,2020,Time-invariant degree growth in preferential attachment network models,Sun,,doi
+331,10.1016/0378-8733(78)90019-9,1978,The process of friendship formation,Hallinan,,doi
+332,10.1016/0378-8733(86)90007-9,1986,Structure and process: Agreement models for friendship formation,Johnsen,,doi
+333,10.1016/j.socnet.2021.07.003,2022,Friendship network formation in Chinese middle schools: Patterns of inequality and homophily,An,,doi
+334,10.1093/oso/9780197602317.003.0004,2023,A descriptive overview of social networks and behavior among PROSPER youth,Tinney,,doi
+335,10.1016/j.socnet.2013.05.005,2013,"Impartiality, friendship-networks and voting behavior: Evidence from voting patterns in the Eurovision Song Contest",Charron,,doi
+336,10.1016/j.socnet.2009.02.005,2010,Dynamics of adolescent friendship networks and smoking behavior,Mercken,,doi
+337,10.1109/tcss.2025.3547120,2025,Temporal Link Prediction in Social Networks Based on Agent Behavior Synchrony and a Cognitive Mechanism,Duan,,doi
+338,10.1002/9781118234471.ch10,2012,Women's Social Networks and Female Friendship in the Ancient Greek City,Taylor,,doi
+339,10.21236/ada535893,2010,Smoking Behavior and Friendship Formation: The Importance of Time Heterogeneity in Studying Social Network Dynamics,Lospinoso,,doi
+340,10.70675/38a0a113z9b5ez4f09za99dzd22a623640e4,,"Behavior, opinion formation and cultural identity in social networks",Shabayek,,doi
+341,10.1080/01639625.2016.1196962,2016,The (Anti)Social Network: Egocentric Friendship Networks of Incarcerated Youth,Reid,,doi
+342,10.1016/j.socnet.2023.12.003,2024,Down and out? the role of household income in students’ friendship formation in school-classes,Raabe,,doi
+343,10.1093/oso/9780197602317.003.0015,2023,Social capital and adolescent development,Feinberg,,doi
+344,10.1109/asonam.2016.7752371,2016,A fuzzy model for friendship prediction in healthcare social networks,Dhouioui,,doi
+345,10.1609/icwsm.v12i1.15059,2018,Leveraging Friendship Networks for Dynamic Link Prediction in Social Interaction Networks,Junuthula,,doi
+346,10.1016/j.socnet.2025.10.001,2026,Trends of Friends – Time dynamics of Surface- and Deep- level traits in friendship formation and maintenance,Cowen,,doi
+347,10.4324/9780203059500-11,2013,EVOLUTION OF FRIENDSHIP AND BEST FRIENDSHIP CHOICES,,,doi
+348,10.1145/2914586.2914593,2016,Friendship Maintenance and Prediction in Multiple Social Networks,Lee,,doi
+349,10.1016/s0378-8733(99)00016-7,2000,Popularity structure in friendship networks,Jansson,,doi
+350,10.1093/oso/9780197602317.003.0009,2023,"Dating, sexuality, and adolescent friendship networks",Ramirez,,doi
+351,10.1523/jneurosci.0073-25.2025,2025,Neural Synchrony and Consumer Behavior: Predicting Friends’ Behavior in Real-World Social Networks,Hu,,doi
+352,10.3390/psycholint7010022,2025,"Parent–Child Dyadic Synchrony, Prosocial and Aggressive Behavior with Peers, and Friendship Quality in Early Adolescence",Lindsey,,doi
+353,10.1016/0378-8733(79)90003-0,1979,Longitudinal analysis of friendship networks,Runger,,doi
+354,10.1109/comsnets.2015.7098734,2015,Strategic network formation involving social relations: Enmity and friendship,Pal,,doi
+355,10.1007/978-3-031-30399-9_19,2023,Temporal Link Prediction Methods Based on Behavioral Synchrony,Duan,,doi
+356,10.21437/interspeech.2016-158,2016,Analyzing Temporal Dynamics of Dyadic Synchrony in Affective Interactions,Yang,,doi
+357,10.1098/rsos.251436/v1/review1,2025,"Review for ""Heart rate synchrony in minimal social interactions in relation to mimicry""",,,doi
+358,10.1038/s42003-026-09854-x,2026,Temporal synchrony and spatial similarity of interbrain subnetworks predict dyadic social interaction,Li,,doi
+359,10.1098/rsos.251436/v1/review2,2025,"Review for ""Heart rate synchrony in minimal social interactions in relation to mimicry""",,,doi
+360,10.1098/rsos.251436/v2/review1,2026,"Review for ""Heart rate synchrony in minimal social interactions in relation to mimicry""",,,doi
+361,10.1167/jov.25.9.2751,2025,Continuous theta-burst stimulation of the posterior superior temporal sulcus and intersubject synchrony during naturalistic viewing,Thompson,,doi
+362,10.5220/0008377205550560,2019,A New Temporal Recommendation System based on Users’ Similarity Prediction,Joorabloo,,doi
+363,10.1098/rsos.251436/v2/decision1,2026,"Decision letter for ""Heart rate synchrony in minimal social interactions in relation to mimicry""",,,doi
+364,10.4324/9781315700304-12,2016,The ties that bind: unintentional spontaneous synchrony in social interactions,,,doi
+365,10.1098/rsos.251436/v1/decision1,2025,"Decision letter for ""Heart rate synchrony in minimal social interactions in relation to mimicry""",,,doi
+366,10.1016/j.neuroimage.2026.121906,2026,Inter-brain synchrony during collaborative gaming: an investigation using theta-burst stimulation at the right temporal-parietal junction,Tan,,doi
+367,10.3390/vision9030074,2025,Modulating Multisensory Processing: Interactions Between Semantic Congruence and Temporal Synchrony,Geffen,,doi
+368,10.1093/oso/9780192896254.003.0024,2023,The ‘Synchrony Effect’ in Dance,Woolhouse,,doi
+369,10.21203/rs.3.rs-1989317/v2,2022,Virtual Social Interactions During the COVID-19 Pandemic: The Effect of Interpersonal Motor Synchrony on Social Interactions in The Virtual Space,Probolovski,,doi
+370,10.21203/rs.3.rs-1989317/v1,2022,Virtual Social Interactions During the COVID-19 Pandemic: The Effect of Interpersonal Motor Synchrony on Social Interactions in The Virtual Space,Probolovski,,doi
+371,10.1109/taslpro.2026.3684422,2026,Emotion Similarity and Shift: Modeling Temporal Dynamic Interactions for Emotion Prediction in Conversation,Shi,,doi
+372,10.31234/osf.io/h94y6_v1,2025,Infants use imitation but not comforting or social synchrony to evaluate those in social interactions,Thomas,,doi
+373,10.31234/osf.io/b4n26_v2,2025,Infants use imitation but not comforting or social synchrony to evaluate those in social interactions,Thomas,,doi
+374,10.31234/osf.io/b4n26_v1,2025,Infants use imitation but not comforting or social synchrony to evaluate those in social interactions,Thomas,,doi
+375,10.31234/osf.io/h94y6_v2,2025,Infants use imitation but not comforting or social synchrony to evaluate those in social interactions,Thomas,,doi
+376,10.1037/e634112013-252,2011,Powerful and contagious: Social status drives physiological synchrony during social interactions,Page-Gould,,doi
+377,10.1017/cbo9781316212653.013,2016,Synchrony in positive social relationships,Vacharkulksemsuk,,doi
+378,10.1371/journal.pone.0100915,2014,The Strength of Friendship Ties in Proximity Sensor Data,Sekara,,doi
+379,10.1007/978-3-319-45023-0_16,2017,"The Coevolution of Innovative Ties, Proximity, and Competencies: Toward a Dynamic Approach to Innovation Cooperation",Cantner,,doi
+380,10.2139/ssrn.6905898,2026,Network Proximity and Expert Impartiality An Empirical Analysis of Academic Network Proximity as a Structural Test,Carroll,,doi
+381,10.31235/osf.io/6knw7_v2,2025,Empowering through proximity: How female neighbors serve as network ties and role models for refugee women,Ostermann,,doi
+382,10.31235/osf.io/6knw7_v1,2025,Empowering through proximity: How female neighbors serve as network ties and role models for refugee women,Ostermann,,doi
+383,10.1002/smj.525,2006,The strategic impetus for social network ties: reconstituting broken ceo friendship ties,Westphal,,doi
+384,10.3390/g1030317,2010,"Coevolution of Cooperation, Response to Adverse Social Ties and Network Structure",Van Segbroeck,,doi
+385,10.1057/9781137396341.0014,,GermanâPolish Ties,Feldman,,doi
+386,10.1287/orsc.1100.0582,2012,The Coevolution of Network Ties and Perceptions of Team Psychological Safety,Schulte,,doi
+387,10.1093/sf/sov079,2015,Partnership Ties Shape Friendship Networks: A Dynamic Social Network Study,Stadtfeld,,doi
+388,10.1057/9781137396341_7,2014,"German-Polish Ties: Special Relationship, Friendship, or Reconciliation?",Feldman,,doi
+389,10.1057/9781137472113.0008,,Ties That Bind,George-TvrtkoviÄ,,doi
+390,10.1177/01902725261484087,2026,Impact of Social Network Ties on Subjective Well-Being: Exploring Structural Conditions of Weak Ties,Sudo,,doi
+391,10.5465/ambpp.2017.13956abstract,2017,Assessing Competence in Workplace? The Role of Network Ties and Proximity,Paruchuri,,doi
+392,10.32388/3eyxc6,2021,"Review of: ""Structural characteristics and proximity comparison of China’s urban innovation cooperation network""",Liang,,doi
+393,10.32388/f3e0ts,2021,"Review of: ""Structural characteristics and proximity comparison of China’s urban innovation cooperation network""",Hou,,doi
+394,10.1515/9780228020073-012,2024,"10 Critical Distance, Reparative Proximity: Changing Representations of Queer Friendship",Caserio,,doi
+395,10.4324/9781003642107-8,2025,Bilateral Ties,Chakravarty,,doi
+396,10.1080/0022250x.2016.1147444,2016,Like family: Network coevolution and the emergence of altruism,McMahan,,doi
+397,10.70675/0d74cc37zf472z4b0bza1f4zaea273ce510b,,"Deep dive into social network and economic data : a data driven approach for uncovering temporal ties, human mobility, and socioeconomic correlations",Leo,,doi
+398,10.1007/s11069-022-05406-8,2022,The emergence of multiplex dynamics between information provision ties and rescue collaboration ties: a longitudinal network analytic approach to flooding cases in Myanmar,Myomin,,doi
+399,10.2307/jj.12196966.14,2024,"Critical Distance, Reparative Proximity:",CASERIO,,doi
+400,10.1093/oso/9780197602317.003.0006,2023,Does criminal justice contact alter friendship ties?,Jacobsen,,doi
+401,10.1007/s41109-019-0130-7,2019,Mathematical analysis of the emergence of communities based on coevolution of social contagion and bonding by homophily,Treur,,doi
+402,10.4324/9780203123034-20,2012,"A Model of Positive Relationships in Teams: The Role of Instrumental, Friendship, and Multiplex Social Network Ties",,,doi
+403,10.1126/sciadv.aax7310,2020,Cumulative effects of triadic closure and homophily in social networks,Asikainen,,doi
+404,10.1103/physrevx.12.011004,2022,"Disentangling Homophily, Community Structure, and Triadic Closure in Networks",Peixoto,,doi
+405,10.2139/ssrn.4083033,2022,"Characterizing the Diffusion of Research Leadership Flows in Research Collaborations: The Effect of Reciprocity, Triadic Closure, Preferential Attachment, and Homophily",He,,doi
+406,10.1287/isre.2019.0838,2019,"Triadic Closure, Homophily, and Reciprocation: An Empirical Investigation of Social Ties Between Content Providers",Song,,doi
+407,10.1007/s11280-015-0333-5,2015,A triadic closure and homophily-based recommendation system for online social networks,Carullo,,doi
+408,10.1038/s41598-026-42911-3,2026,"Network inequality through preferential attachment, triadic closure, and homophily",Bachmann,,doi
+409,10.1155/2021/5553566,2021,Correlation between Triadic Closure and Homophily Formed over Location-Based Social Networks,Khan,,doi
+410,10.2139/ssrn.1693750,2010,Marketing Via Friends: Strategic Diffusion of Information in Social Networks with Homophily,Chuhay,,doi
+411,10.1016/j.socnet.2016.07.003,2017,"Avoidance in negative ties: Inhibiting closure, reciprocity, and homophily",Harrigan,,doi
+412,10.1007/s41109-026-00847-7,2026,Selection mechanisms in triadic closure networks: systematic analysis of uniform and preferential rules,Sidorov,,doi
+413,10.3386/w20681,2014,"Homophily, Group Size, and the Diffusion of Political Information in Social Networks: Evidence from Twitter",Halberstam,,doi
+414,10.4324/9781003734871-6,2026,Echo Chambers and Homophily in the Diffusion of GMO Risk Information,Cheng,,doi
+415,10.1037//0022-3514.41.3.458,1981,Confounding of controllability in the triadic design for demonstrating learned helplessness.,Lubow,,doi
+416,10.1037/0022-3514.41.3.458,1981,Confounding of controllability in the triadic design for demonstrating learned helplessness.,Lubow,,doi
+417,10.1016/j.socnet.2023.05.004,2024,Diffusion in small worlds with homophily and social reinforcement: A theoretical model,Tur,,doi
+418,10.1057/9781137305664_8,2013,The Dark Sides of Social Capital: Homophily and Closure of Immigrants’ Social Networks in the Swedish Welfare State,Rostila,,doi
+419,10.7717/peerj.16972/fig-8,,Figure 8: Global FAPAR trend and zoomed-in examples of three locations showing the spatial overlap with land cover change and LST trend.,,,doi
+420,10.1016/0040-1625(75)90034-7,1975,Deterministic trend cross-impact forecasting,Bloom,,doi
+421,10.1016/s0040-1625(99)00024-4,1999,Counter-trend and potential trend conversions in the early twenty-first century,Pelc,,doi
+422,10.1016/s0040-1625(71)80014-8,1971,Application of trend concepts in forecasting typesetting technology,Mohn,,doi
+423,10.1016/j.strueco.2025.12.003,2026,Exploring the forecasting and temporal causality patterns of multilayer trade networks reflecting global economic changes,Kosztyán,,doi
+424,10.1016/0040-1625(71)90003-5,1971,Examples of technological trend forecasting for research and development planning,Martino,,doi
+425,10.1016/s0040-1625(71)80031-8,1971,A mathematical model for trend forecasts,Blackman,,doi
+426,10.1016/0040-1625(79)90035-0,1979,"Structural modeling, including temporal dimensions as an aid to study complex system governabilities and to foresee unforecastable alternative futures",Gérardin,,doi
+427,10.1016/j.techfore.2021.121457,2022,"Links between entropy, complexity, and the technological singularity",Modis,,doi
+428,10.1016/j.techfore.2005.01.003,2005,A possible declining trend for worldwide innovation,Huebner,,doi
+429,10.1016/0040-1625(90)90038-w,1990,A combined growth model for trend forecasts,Tingyan,,doi
+430,10.1016/j.techfore.2021.120651,2021,Forecasting the development trend of low emission vehicle technologies: Based on patent data,Yuan,,doi
+431,10.2139/ssrn.7519201,2026,Lithium price trend forecasting using a Temporal Fusion Transformer model,Kim,,doi
+432,10.1016/0040-1625(72)90036-4,1972,Application of trend concepts in forecasting typesetting technology,Mohn,,doi
+433,10.14711/thesis-991013098358603412,,Spatial-temporal data mining : co-location eetection and flow forecasting,Li,,doi
+434,10.1016/0040-1625(89)90054-1,1989,Robotization in Korea: Trend and implications for industrial development,Torii,,doi
+435,10.1016/0040-1625(86)90018-1,1986,Trend extrapolation in long-term forecasting: An investigation using New Zealand electricity consumption data,Bodger,,doi
+436,10.1016/0040-1625(94)90016-7,1994,A method to select between Gompertz and logistic trend curves,Franses,,doi
+437,10.2139/ssrn.6557424,2026,TADLE: A Temporal Attention-based Dual-Stream LSTM Heterogeneous Ensemble for Electricity Price Trend Forecasting,Zhang,,doi
+438,10.1016/j.techfore.2019.119760,2020,Consumer confidence: Causality links with subjective and objective information sources,Zorio-Grima,,doi
+439,10.1007/978-3-662-02571-0_19,1989,Forecasting in Situations of Structural Change: A General Approach,Diebold,,doi
+440,10.1016/j.techfore.2008.12.004,2009,A neural network based dynamic forecasting model for Trend Impact Analysis,Agami,,doi
+441,10.1016/0040-1625(90)90061-y,1990,Structural change and competitiveness,Tassey,,doi
+442,10.1016/0040-1625(84)90002-7,1984,Toward closer links between science and society in India: A futuristic formula,Ahmad,,doi
+443,10.1016/j.techfore.2023.122575,2023,Signed networks - The role of negative links for the diffusion of innovation,Mueller,,doi
+444,10.2139/ssrn.6450225,2026,IntPatch: Effective Interaction Intensity Decay Encoding for Link Prediction with Position-Aware Patching Continuous-Time Graphs,Zhang,,doi
+445,10.1109/icmlc.2009.5212750,2009,Stock temporal prediction based on time series motifs,Yu-Feng Jiang,,doi
+446,10.1016/j.jocs.2025.102591,2025,Spline tie-decay temporal networks,Thongprayoon,,doi
+447,10.1109/bigdia68682.2025.11383168,2025,Temporal Decay Graph Neural Networks for Dynamic Link Prediction,Fang,,doi
+448,10.1142/s012918311950089x,2019,Link prediction based on the tie connection strength of common neighbor,Yang,,doi
+449,10.1109/tkde.2021.3108513,2021,Temporal Link Prediction with Motifs for Social Networks,Qiu,,doi
+450,10.1109/isncc70543.2026.11693840,2026,Auditing Rank Stability in Temporal Link Prediction: Decay-Calibrated Baselines Outperform Two TGNN Architectures Under Heavy-Tailed Dynamics,Iraheta,,doi
+451,10.1145/3845354.3845393,2026,Citation Link Prediction with a Time-Decay Dynamic Graph Neural Network,Cai,,doi
+452,10.3233/faia231034,2023,Link Prediction Method Combining Node Labels with Common Neighbors,Li,,doi
+453,10.1007/s11192-016-2003-5,2016,Time-aware link prediction to explore network effects on temporal knowledge evolution,Choudhury,,doi
+454,10.1145/3366423.3380073,2020,Continuous-Time Link Prediction via Temporal Dependent Graph Neural Network,Qu,,doi
+455,10.1109/icufn.2017.7993838,2017,Supervised temporal link prediction using time series of similarity measures,Ozcan,,doi
+456,10.1016/j.jocs.2024.102513,2025,CICN: Higher-order link prediction with clustering mutual information of common neighbors,Yao,,doi
+457,10.52202/085713-3923,2025,TAMI: Taming Heterogeneity in Temporal Interactions for Temporal Graph Link Prediction,Yu,,doi
+458,10.2139/ssrn.6695189,2026,DyG-STEF: A Structural–Temporal Enhanced Transformer for Dynamic Graph Link Prediction,Wei,,doi
+459,10.64898/2026.02.21.707210,2026,LinkDTI: Drug-Target Interactions prediction through a Link Prediction framework on Biomedical Knowledge Graph,Mondal,,doi
+460,10.2139/ssrn.4877232,2024,Temporal Multi-Modal Knowledge Graph Generation for Link Prediction,Li,,doi
+461,10.1109/ijcnn60899.2024.10650904,2024,Dynamic Link Prediction for New Nodes in Temporal Graph Networks,Zhu,,doi
+462,10.1007/s42979-025-03818-4,2025,DynEdges-TGN: Dynamic-Edges-Based Temporal Graph Network for Early Sepsis Prediction,Bajpai,,doi
+463,10.2139/ssrn.5916324,2025,IVGAE-TAMA-BO: A novel temporal dynamic variational graph model for link prediction in global food trade networks with momentum structural memory and Bayesian optimization,Wang,,doi
+464,10.1016/j.asoc.2023.110059,2023,A double attention graph network for link prediction on temporal graph,Mi,,doi
+465,10.1007/s10751-026-02803-4,2026,Physics inspired novel and efficient link prediction framework,Sharma,,doi
+466,10.1109/icct56141.2022.10072410,2022,Continuous-Graph Attentional Neural Networks for Temporal Link Prediction,Shi,,doi
+467,10.1109/bigdata66926.2025.11401817,2025,RLTR-LLM: A Temporal Knowledge Graph Few-Shot Out-Of-Graph Link Prediction Method Integrating RL-Based Temporal Retrieval and LLM Generation,Han,,doi
+468,10.1016/j.ins.2026.124341,2027,STGRL: Spatio-Temporal graph link prediction based on group reinforcement learning,You,,doi
+469,10.3390/electronics15030662,2026,Link Prediction Using Temporal Graph Neural Network Model,Dudziak-Gajowiak,,doi
+470,10.1016/j.ins.2023.120085,2024,Deep graph tensor learning for temporal link prediction,Liu,,doi
+471,10.14722/ndss.2022.24107,2022,Euler: Detecting Network Lateral Movement via Scalable Temporal Graph Link Prediction,King,,doi
+472,10.1002/jgt.3190140103,1990,Repeated edges in 2‐factorizations,Colbourn,,doi
+473,10.1145/3701716.3715474,2025,Heterogeneous Temporal Graph Neural Networks for Link Prediction,Yue,,doi
+474,10.31979/etd.dw9r-5f63,,Higher-order Link Prediction Using Graph Embeddings,Chavan,,doi
+475,10.1109/ijcnn69854.2026.11728875,2026,An Enhanced Temporal Graph Network with Retrieval-Augmented Graph for Dynamic Link Prediction in Cryptocurrency Transactions,Obiri,,doi
+476,10.58647/rexpo.23000022.v1,2023,Enhancing drug repurposing through graph neural networks and link prediction,Prieto Santamaría,,doi
+477,10.1016/j.neucom.2026.133720,2026,TriAdapt-DGNN: Triple adaptive dynamic graph neural network for temporal link prediction,Peng,,doi
+478,10.64628/ab.gghjcwqt5,2025,The Quarter Life Glow-up: a new email course from The Conversation,,,doi
+479,10.2139/ssrn.4843700,2024,Scale-Free Network Generation Model with Addition and Deletion of Nodes Based on Triadic Closure Mechanism,Sidorov,,doi
+480,10.1007/978-3-7091-1346-2_10,2012,Engagingness and Responsiveness Behavior Models on the Enron Email Network and Its Application to Email Reply Order Prediction,On,,doi
+481,10.1017/9781009626095.007,2025,Social Cognition and Conversation Memory,,,doi
+482,10.51644/9781554584253-011,2014,Superhighway across the Sky . . . Aboriginal New Media Arts in Australia: A Remix and Email Conversation between Adam Szymanski and Jenny Fraser,Fraser,,doi
+483,10.1007/s13278-014-0217-1,2014,Predictability of evolving contacts and triadic closure in human face-to-face proximity networks,Scholz,,doi
+484,10.1017/9781009626095.012,2025,Conversation Memory Applications,,,doi
+485,10.1145/2808797.2808862,2015,Email Conversation Network Analysis,Zehnalova,,doi
+486,10.5040/9780571383092-div-00000007,1998,Your Friends &amp; Neighbors,LaBute,,doi
+487,10.5194/egusphere-egu23-1702,2023,Rainfall-induced Landslide temporal probability prediction and meteorological early warning modeling based on LSTM_TCN model,Zhao,,doi
+488,10.4324/9780203303191,2003,"Neighbors, Not Friends",Hiro,,doi
+489,10.1007/978-3-642-55903-7_54,2003,"Earthquake Disasters: Prediction, Prevention and Early Warning",Lomnitz,,doi
+490,10.21203/rs.3.rs-5381784/v1,2024,STSNN-DPC: spatio-temporal shared nearest neighbors and density peaks based clustering method,Zhang,,doi
+491,10.7717/peerj-cs.3692/table-8,,Table 8: Early-warning prediction results without G1 and G2.,,,doi
+492,10.4324/9781003484905-2,2024,Multidimensional Temporal Fusion and Risk Prediction in Interactive Learning Process,Xia,,doi
+493,10.3389/fevo.2015.00112,2015,What is the robustness of early warning signals to temporal aggregation?,Frossard,,doi
+494,10.7717/peerj-cs.4034/fig-1,,Figure 1: Framework for agricultural economy cycle fluctuation prediction and early warning.,,,doi
+495,10.4135/9781412994064.n59,2011,Early Warning and Prediction Systems,,,doi
+496,10.1515/9780804765732-010,1990,6 Friends and Neighbors,,,doi
+497,10.2514/6.1995-4018,1995,SHARED EARLY WARNING AND COMPUTER SIMULATION:FICTION MAKES REALITY LESS STRANGE,KUNSBERG,,doi
+498,10.1117/12.3126525,2026,Adaptive temporal feature extraction and prediction model optimization for extreme weather early warning,Du,,doi
+499,10.4324/9781003484905-5,2024,Early Warning Pivot Space Model of Multi-Temporal Interactive Learning Process,Xia,,doi
+500,10.1016/b978-0-12-814011-6.00009-9,2020,"Sources of drought early warning skill, staged prediction systems, and an example for Somalia",Funk,,doi
+501,10.2224/sbp.5868,2017,Cooperation with friends or new encounters: Tie strength and shared leadership behaviors,Chen,,doi
+502,10.1515/9780773571907-011,2004,The Happiness of Your Friends and Neighbors,,,doi
+503,10.1525/california/9780520291911.003.0006,2016,Bad Friends and Good Enemies,Holtzman,,doi
+504,10.1007/s44217-025-00420-x,2025,The tie of data to intervention: a case study of the Montana early warning system,Clausen,,doi
+505,10.3390/w16131763,2024,Evolution of Flood Prediction and Forecasting Models for Flood Early Warning Systems: A Scoping Review,Byaruhanga,,doi
+506,10.3390/su11051339,2019,Temporal and Spatial Characteristics and Early Warning Analysis of Economic Polarization Evolution: A Case Study of Jiangsu Province in China,Zou,,doi
+507,10.3390/books978-3-0365-0931-0,2021,Rainfall Thresholds and Other Approaches for Landslide Prediction and Early Warning,,,doi
+508,10.2307/j.ctv47wbr4.10,,"Neighbors, but Not Friends",,,doi
+509,10.1093/oso/9780195100716.001.0001,1996,Central Europe,Johnson,,doi
+510,10.1109/icima68728.2026.11564340,2026,Transformer-based Spatio-Temporal Deep Learning Framework for Real-Time Urban Flood Early Warning and Risk Prediction,M,,doi
+511,10.1145/3340531.3417464,2020,Exploiting Common Neighbor Graph for Link Prediction,Tian,,doi
+512,10.1016/j.ipm.2024.103860,2024,Rank aggregation with limited information based on link prediction,Li,,doi
+513,10.1016/j.ipm.2023.103292,2023,Temporal group-aware graph diffusion networks for dynamic link prediction,Huang,,doi
+514,10.1016/j.ipm.2016.06.005,2017,Uncovering mechanisms of co-authorship evolution by multirelations-based link prediction,Zhang,,doi
+515,10.1007/s41019-024-00267-6,2025,Common Neighbor Completion with Information Entropy for Link Prediction in Social Networks,Zhou,,doi
+516,10.1016/j.ipm.2023.103500,2023,Time-Enhanced Neighbor-Aware network on irregular time series for sentiment prediction in social networks,Li,,doi
+517,10.1016/j.ipm.2024.103847,2024,Edge contrastive learning for link prediction,Liu,,doi
+518,10.1016/j.ipm.2016.10.001,2017,A balanced modularity maximization link prediction model in social networks,Wu,,doi
+519,10.9790/0661-1232534,2013,An Efficient Modified Common Neighbor Approach for Link Prediction in Social Networks,,,doi
+520,10.1016/j.ipm.2023.103418,2023,Meta-learning adaptation network for few-shot link prediction in heterogeneous social networks,Wang,,doi
+521,10.1038/s41598-019-57304-y,2020,Missing Link Prediction using Common Neighbor and Centrality based Parameterized Algorithm,Ahmad,,doi
+522,10.1016/j.ipm.2025.104355,2026,MUSE-Rec: Explainable multi-behavioral social e-commerce recommendation with integrated link prediction,Amran,,doi
+523,10.1016/j.ipm.2024.103642,2024,Knowledge graph embedding based on dynamic adaptive atrous convolution and attention mechanism for link prediction,Deng,,doi
+524,10.1016/j.ipm.2025.104565,2026,A mechanistic study on the impact of entity degree distribution in open-world link prediction,Lai,,doi
+525,10.1016/j.ipm.2025.104073,2025,Dual stream fusion link prediction for sparse graph based on variational graph autoencoder and pairwise learning,Li,,doi
+526,10.1016/j.ipm.2022.102902,2022,MTGCN: A multi-task approach for node classification and link prediction in graph data,Wu,,doi
+527,10.1016/0020-0190(88)90216-5,1988,Shifting timestamps for concurrency control in an information hierarchy,Hsu,,doi
+528,10.1016/j.ipm.2007.07.002,2008,Erratum to “Nearest neighbor search in metric spaces through Content-Addressable Networks” [Information Processing and Management 43 (2007) 665–683],Falchi,,doi
+529,10.3233/ida-216169,2023,Temporal motif-based attentional graph convolutional network for dynamic link prediction,Wu,,doi
+530,10.2139/ssrn.4965423,2024,Higher-Order Structure-Based Variational Graph Auto-Encoder for Link Prediction,Xu,,doi
+531,10.1016/j.eswa.2024.126284,2025,Simplicial motif predictor method for higher-order link prediction,Yang,,doi
+532,10.1021/acs.jcim.4c01991.s001,,Hither-CMI: Prediction of circRNA-miRNA Interactions Based on a Hybrid Multimodal Network and Higher-Order Neighborhood Information via a Graph Convolutional Network,,,doi
+533,10.1109/caribcon67938.2026.11832396,2026,"Degree-Mass Backbone Dominance in Temporal Network Link Prediction: A Cross-Dataset, Architecture-Agnostic Structural Audit",Iraheta,,doi
+534,10.31979/etd.8uax-sea8,,Higher-order Link Prediction using Node and Subgraph Embeddings,Anjan,,doi
+535,10.21203/rs.3.rs-3998813/v1,2024,Community detection and Higher-order Link Prediction,Losic,,doi
+536,10.2139/ssrn.6513080,2026,Graph Consequences of DNA Serialization: Disruption Order Follows Network Degree,McCarthy,,doi
+537,10.1371/journal.pone.0238915,2020,Graph embedding-based novel protein interaction prediction via higher-order graph convolutional network,Xiao,,doi
+538,10.1117/12.3133886,2026,Deep graph neural network for hidden link prediction on heterogeneous temporal graphs,Wei,,doi
+539,10.1145/3543507.3583455,2023,HGWaveNet: A Hyperbolic Graph Neural Network for Temporal Link Prediction,Bai,,doi
+540,10.1145/3488933.3488974,2021,A Directed Graph Link Prediction Method Combined with Higher Order Structure Information,Yi,,doi
+541,10.1371/journal.pone.0323753,2025,Higher-order temporal network prediction and interpretation,(Bart) Peters,,doi
+542,10.70675/97146c55z0728z4e96zb15ez784cb0776cd0,,Evaluating and improving explanation quality of graph neural network link prediction on knowledge graphs,Halliwell,,doi
+543,10.1002/jgt.3190090313,1985,Graphs with constant link and small degree or order,Hall,,doi
+544,10.1109/icdmw58026.2022.00103,2022,Degree-Related Bias in Link Prediction,Wang,,doi
+545,10.1017/cbo9780511810725.013,2006,Using Multivariate Matched Sampling and Regression Adjustment to Control Bias in Observational Studies,,,doi
+546,10.1017/cbo9780511810725.008,2006,The Use of Matched Sampling and Regression Adjustment to Remove Bias in Observational Studies,,,doi
+547,10.7717/peerj.18863/fig-3,,Figure 3: The workflow of degree and dissimilarity-based negative sampling.,,,doi
+548,10.7717/peerj.18863/table-1,,"Table 1: Comparison of accuracy (%) of different machine learning algorithms on 1:1 positive: negative training dataset considering random sampling, dissimilarity-based sampling, degree distribution and degree and dissimilarity-based of preparing negative.",,,doi
+549,10.1017/cbo9780511810725.014,2006,Bias Reduction Using Mahalanobis-Metric Matching,,,doi
+550,10.1017/cbo9780511810725.007,2006,Matching to Remove Bias in Observational Studies,,,doi
+551,10.1017/cbo9780511810725.020,2006,The Bias Due to Incomplete Matching,Rosenbaum,,doi
+552,10.71161/ivb.144.4.2025.00031,2025,Temporal activity patterns of land snails in the Atlantic Forest reveal substantial daytime activity and potential sampling bias,Esteves,,doi
+553,10.1017/cbo9780511810725.005,2006,Controlling Bias in Observational Studies: A Review,Cochran,,doi
+554,10.1017/cbo9780511810725.012,2006,"Multivariate Matching Methods That Are Equal Percent Bias Reducing, II: Maximums on Bias Reduction for Fixed Sample Sizes",,,doi
+555,10.3390/vehicles8120324,2026,"Pedestrian Crossing Prediction for Driver-Assistance Systems: Temporal Validity, Sampling Bias, and Controlled Evaluation",Shekh,,doi
+556,10.1016/j.osnem.2023.100248,2023,"A nontrivial interplay between triadic closure, preferential, and anti-preferential attachment: New insights from online data",Kozitsin,,doi
+557,10.4135/9781412994170.n294,2011,Preferential Attachment,,,doi
+558,10.1016/0001-6918(76)90018-4,1976,Studying preferential choice without stable probability estimates: temporal transitivity analyses,Petrusic,,doi
+559,10.1093/oxfordhb/9780190251765.013.20,2020,Field Experiments of Preferential Attachment,van de Rijt,,doi
+560,10.1017/cbo9780511815478.007,1994,Structural Balance and Transitivity,,,doi
+561,10.1016/j.joi.2020.101042,2020,Joint estimation of non-parametric transitivity and preferential attachment functions in scientific co-authorship networks,Inoue,,doi
+562,10.1093/bioinformatics/btq495,2010,Preferential use of protein domain pairs as interaction mediators: order and transitivity,Itzhaki,,doi
+563,10.31235/osf.io/p4yca_v1,2026,Disentangling Repetition and Imitation Components of Preferential Attachment in Social Action Networks,Gibson,,doi
+564,10.29172/f6791e7c-5735-454e-9149-7ee3d36e1f69,,Preferential attachment,,,doi
+565,10.1038/s41561-022-00962-x,2022,Preferential phosphorus retention in lakes alters the balance of global nutrient cycles,,,doi
+566,10.29172/f6791e7c5735454e91497ee3d36e1f69,,Preferential attachment,,,doi
+567,10.2139/ssrn.2420764,2014,Supple Networks: Preferential Attachment by Diversity in Nascent Social Graphs,Watts,,doi
+568,10.1515/9783110770483-003,2023,Religious and Social Rituals as Motifs of Closure in Martial’s Epigrams,Neger,,doi
+569,10.1016/j.dam.2022.03.015,2022,γ-variable first-order logic of preferential attachment random graphs,Malyshkin,,doi
+570,10.1002/asi.23916,2017,"Understanding scientific collaboration: Homophily, transitivity, and preferential attachment",Zhang,,doi
+571,10.4324/9781003262015-2,2022,"Place attachment, asset-based development and social disruption",Marais,,doi
+572,10.29172/64545bf5-eb34-4338-9a4b-e369a2733114,,Preferential attachment models,,,doi
+573,10.21136/mb.1997.126183,1997,Transitivity and partial order,Klaška,,doi
+574,10.1016/j.socnet.2024.06.004,2024,Categorical closure: Transitivity and identities in longitudinal networks,Hong,,doi
+575,10.1007/s13278-024-01339-1,2024,Structural balance in real-world social networks: incorporating direction and transitivity in measuring partial balance,Rezapour,,doi
+576,10.1186/s40649-015-0012-9,2015,Efficient network generation under general preferential attachment,Atwood,,doi
+577,10.3390/sym13091567,2021,Temporal Behavior of Local Characteristics in Complex Networks with Preferential Attachment-Based Growth,Sidorov,,doi
+578,10.5194/egusphere-egu2020-1030,2020,Disentangling synchrony from serial dependency in complex climate networks: Comparing Event Synchronization and Event Coincidence Analysis,Odenweller,,doi
+579,10.1016/j.ics.2004.11.063,2005,Local phase synchronization of event-related activity modulated by visual attention,Nikolaev,,doi
+580,10.1016/b978-0-12-407908-3.00010-8,2016,Null Models,,,doi
+581,10.1017/cbo9780511627194.009,2009,PAIRWISE BROADCAST SYNCHRONIZATION (PBS),,,doi
+582,10.1201/9780429112447-6,2020,"Pairwise Comparison, Proximity, Response Time, and Network Models",Sijtsma,,doi
+583,10.53846/goediss-6742,,Convergence Rates in Dynamic Network Models,,,doi
+584,10.7717/peerj.6625/supp-1,,"Supplemental Information 1: Histograms of p -values (α = 0.1) from 1000 likelihood ratio tests comparing symmetric (equal rates, null model) versus asymmetric (different rates) models of extinction rates.",,,doi
+585,10.1109/icassp.2014.6854706,2014,Timestamp-free network synchronization with random pairwise message exchanges,Richard Brown,,doi
+586,10.1109/icise.2009.360,2009,Based on MLE of Pairwise Broadcast Clock Synchronization for Wireless Sensor Network,Yue,,doi
+587,10.1038/s41598-023-36036-0,2023,Heterogeneity of voltage gated sodium current density between neurons decorrelates spiking and suppresses network synchronization in Scn1b null mouse models,Hull,,doi
+588,10.58809/mvni3159,2023,How Mortgage Rates Affect Personal Savings Rates in the U.S.,Jones,,doi
+589,10.1007/bf01439852,1993,Efficient simulation of hierarchical stochastic activity network models,Sanders,,doi
+590,10.1515/9781400848720-014,2013,APPENDIX F. Null Models for Assessing Network Structure,,,doi
+591,10.1007/springerreference_73170,,Game Event Synchronization,,,doi
+592,10.1016/b978-0-323-85280-7.00004-x,2023,Network measures and null models,Schirmer,,doi
+593,10.1002/9781118718124.ch8,2014,Network Synchronization,,,doi
+594,10.1007/978-3-540-46284-2_7,2007,Integrate and Fire Models (IFM),,,doi
+595,10.1109/pdp.2014.114,2014,An Enhanced Secure Pairwise Broadcast Time Synchronization Protocol in Wireless Sensor Networks,Benzaid,,doi
+596,10.1007/978-3-642-49967-8_14,1992,Dynamics of Activity in Biology-Oriented Neural Network Models: Stability at Low Firing Rates,Erb,,doi
+597,10.1101/2024.07.17.603896,2024,Pre-stimulus Activity Mediates Event-Related Theta Synchronization and Alpha Desynchronization During Memory Formation in Healthy Aging,Strzelczyk,,doi
+598,10.1109/nsw.2011.6004662,2011,Modeling network technology deployment rates with different network models,Chung,,doi
+599,10.1007/3-7643-7487-x_4,,Event Management Functions,,,doi
+600,10.7717/peerj.4303/supp-11,,"Table S5: Maximum null and minimum real normalised variation of information values observed when comparing the three data sets, pairwise, at different p -value network thresholds and gamma parameters for community detection",,,doi
+601,10.1016/j.neucom.2018.05.039,2018,Switching event-triggered network-synchronization for chaotic systems with different dimensions,Li,,doi
+602,10.2307/j.ctv1tbhq6s.6,2020,ADHD and Temporal Experiences:,Nielsen,,doi
+603,10.1515/9781789207057-004,2022,Chapter 3. ADHD and Temporal Experiences: Struggling for Synchronization,Nielsen,,doi
+604,10.7554/elife.101531.3.sa0,2025,"eLife Assessment: The triad interaction of ULK1, ATG13, and FIP200 is required for ULK complex formation and autophagy",Yu,,doi
+605,10.7554/elife.101531.3.sa1,2025,"Reviewer #1 (Public review): The triad interaction of ULK1, ATG13, and FIP200 is required for ULK complex formation and autophagy",,,doi
+606,10.7554/elife.101531.2.sa4,2025,"eLife Assessment: The triad interaction of ULK1, ATG13, and FIP200 is required for ULK complex formation and autophagy",Yu,,doi
+607,10.7554/elife.101531.2.sa1,2025,"Reviewer #3 (Public review): The triad interaction of ULK1, ATG13, and FIP200 is required for ULK complex formation and autophagy",,,doi
+608,10.7554/elife.101531.3.sa2,2025,"Reviewer #2 (Public review): The triad interaction of ULK1, ATG13, and FIP200 is required for ULK complex formation and autophagy",,,doi
+609,10.7554/elife.101531.2.sa2,2025,"Reviewer #2 (Public review): The triad interaction of ULK1, ATG13, and FIP200 is required for ULK complex formation and autophagy",,,doi
+610,10.7554/elife.101531.1.sa1,2024,"Reviewer #2 (Public review): The triad interaction of ULK1, ATG13, and FIP200 is required for ULK complex formation and autophagy",,,doi
+611,10.7554/elife.101531.1.sa0,2024,"Reviewer #3 (Public review): The triad interaction of ULK1, ATG13, and FIP200 is required for ULK complex formation and autophagy",,,doi
+612,10.7554/elife.101531.1.sa3,2024,"eLife Assessment: The triad interaction of ULK1, ATG13, and FIP200 is required for ULK complex formation and autophagy",Yu,,doi
+613,10.7554/elife.101531.3.sa3,2025,"Reviewer #3 (Public review): The triad interaction of ULK1, ATG13, and FIP200 is required for ULK complex formation and autophagy",,,doi
+614,10.7554/elife.101531.2.sa3,2025,"Reviewer #1 (Public review): The triad interaction of ULK1, ATG13, and FIP200 is required for ULK complex formation and autophagy",,,doi
+615,10.7554/elife.101531.1.sa2,2024,"Reviewer #1 (Public review): The triad interaction of ULK1, ATG13, and FIP200 is required for ULK complex formation and autophagy",,,doi
+616,10.2139/ssrn.6191658,2026,"The Formation Logic and Solution Path of Institutional Closure: An Analysis Based on the Triad of Human Nature, Power and Interest",Pan,,doi
+617,10.1109/ew.2010.5483467,2010,System issues for time synchronization in Real Time Localization Systems with multi path mitigation,Marx,,doi
+618,10.2139/ssrn.5888042,2025,Autocronon Detection Layer (ADL): A Temporal-Interaction Engine for Measuring Hybrid Synchronization in Human–AI Systems,Souza Silva,,doi
+619,10.5040/9798881811075.ch-005,2020,"Making Time, Configuring Life",Hand,,doi
+620,10.1109/tbme.2023.3244664/mm1,,Simultaneous Spectral Temporal Modelling for a Time-Resolved Fluorescence Emission Spectrum_supp1-3244664.pdf,Seth,,doi
+621,10.1016/b978-0-08-041894-0.50005-8,1992,A Temporal Logic Approach to State Reachability in Real-Time Program Synchronization and Verification,Ionescu,,doi
+622,10.1093/oso/9780192896254.003.0021,2023,Time and Synchronization in Dance Movement,Burger,,doi
+623,10.1109/time.1996.555689,,Combining simultaneous values and temporal data dependencies,Gal,,doi
+624,10.1115/imece2013-65378,2013,Simultaneous Time-Frequency Synchronization of Non-Autonomous Chaotic Systems,Liu,,doi
+625,10.2139/ssrn.7218269,2026,Temporal GraphSync-RAG: LLM-Augmented Dynamic Knowledge Graph Synchronization for Real-Time Recommendation,Virak,,doi
+626,10.7554/elife.101531.2,2025,"The triad interaction of ULK1, ATG13, and FIP200 is required for ULK complex formation and autophagy",Hama,,doi
+627,10.1016/s0378-8733(03)00009-1,2003,Friends and neighbors on the Web,Adamic,,doi
+628,10.1145/3634737.3637646,2024,Publishing Common Neighbors Histograms of Social Networks under Edge Differential Privacy,Lv,,doi
+629,10.1142/s0129183117500334,2017,Link prediction measures considering different neighbors’ effects and application in social networks,Luo,,doi
+630,10.4324/9781003657439-7,2025,The Economics of Bad Neighbors,Hirsch,,doi
+631,10.1016/j.osnem.2026.100354,2026,Modeling link recommendations as a network growth mechanism and their impact on social contagion,Komander,,doi
+632,10.1525/9780520309692-003,1973,II. The Changing Social Structure: Neighbors and Kinsmen,,,doi
+633,10.1017/cbo9781139879262.006,2014,West-Central Italy: Networks and neighbors,,,doi
+634,10.2307/jj.2131184.5,2023,The Changing Social Structure:,,,doi
+635,10.2139/ssrn.1440389,2009,Erotic Emissions in Greek Poetry: A Common Link Between Generalized Integration Networks,Pagán Cánovas,,doi
+636,10.1186/s40649-015-0013-8,2015,A study on the influential neighbors to maximize information diffusion in online social networks,Kim,,doi
+637,10.2466/pms.71.8.1339-1351,1990,RECENCY EFFECTS AND TEMPORAL DISTINCTIVENESS: DISSOCIATION BETWEEN FREE RECALL AND MEMORY FOR POSITION/ORDER,SATO,,doi
+638,10.1007/s10489-026-07476-8,2026,A dual conditional modulation graph attention network for temporal link prediction,Zhong,,doi
+639,10.1109/iccse.2017.8085544,2017,Link prediction algorithm based on local centrality of common neighbor nodes using multi-attribute ranking,Zhou,,doi
+640,10.1109/icaisisas64483.2025.11051575,2025,High-order Graph Neural Networks with Common Neighbor Awareness for Link Prediction,Wang,,doi
+641,10.2466/pms.71.7.1339-1351,1990,RECENCY EFFECTS AND TEMPORAL DISTINCTIVENESS: DISSOCIATION BETWEEN FREE RECALL AND MEMORY FOR POSITION/ORDER,SATO,,doi
+642,10.1016/j.ins.2019.09.017,2020,Return random walks for link prediction,Curado,,doi
+643,10.1145/3711896.3737084,2025,Position-Aware Neighbor Aggregation for Dynamic Link Prediction,Zhou,,doi
+644,10.7717/peerj-cs.172/table-6,,Table 6: Comparing machine learning models based on the Neighbor Weighted- L 2 link embedding for link prediction problem on the Scopus dataset.,,,doi
+645,10.7717/peerj-cs.172/table-5,,Table 5: Comparing machine learning models based on the Neighbor Weighted- L 2 link embedding for link prediction problem on the HSE dataset.,,,doi
+646,10.36227/techrxiv.13213598,2020,Conditional Link Prediction of Category-Implicit Keypoint Detection,Yi-Ge,,doi
+647,10.36227/techrxiv.13213598.v1,2020,Conditional Link Prediction of Category-Implicit Keypoint Detection,Yi-Ge,,doi
+648,10.2139/ssrn.6136237,2026,Scalable Edge-Centric Subgraph Learning via Pool Walks for Link Prediction,Ranjbar,,doi
+649,10.2466/pms.1990.71.3f.1339,1990,Recency Effects and Temporal Distinctiveness: Dissociation between Free Recall and Memory for Position/Order,Sato,,doi

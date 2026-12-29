@@ -1,0 +1,175 @@
+{
+  "start": "2026-12-29T04:45:38.094164+00:00",
+  "end": "2026-12-29T04:45:42.045177+00:00",
+  "seconds": 3.9501344000018435,
+  "draws": 5000,
+  "gate": "73338a0fc6063af652b81ee284a08dfca1010e525ad5157081ecfdf66fc03d7c",
+  "files": {
+    "metrics.csv": "01dbb0308f5082c4baac97a0aa5518ae1b33fee3750cffb3b31113deed2e78b1",
+    "balance.csv": "493df17ef2535aa91dec758ceeedf3ae40484ea0d3a1d19114689a4017eee92a",
+    "windows.csv": "80db2449a367729e3cacd1841d5d5b3bb0b20ee10a01fb8b288f89c0fca9bb52",
+    "contrasts.csv": "78f90f3884df02070acad4e36782dc8533123f5b2e0094e53366079e0e19a986"
+  },
+  "summary": {
+    "primary": {
+      "critical": 3.8506705625001434,
+      "total": 24,
+      "passed": 0
+    },
+    "secondary": {
+      "critical": 3.84901898448507,
+      "total": 36,
+      "passed": 6
+    }
+  },
+  "sites": {
+    "facebook": {
+      "eligible": 4641,
+      "sample_fraction": 1.0,
+      "n": 4641,
+      "sources": 2525,
+      "targets": 2481,
+      "times": 4638,
+      "m_ge2": 735,
+      "movable": 134,
+      "matches": 6,
+      "sources_matched": 6,
+      "targets_matched": 6,
+      "controls": 6,
+      "control_reuse_max": 1,
+      "matched_variable": 3,
+      "max_smd": 0.7071067811865475
+    },
+    "greek": {
+      "eligible": 3316,
+      "sample_fraction": 1.0,
+      "n": 3316,
+      "sources": 271,
+      "targets": 1612,
+      "times": 3316,
+      "m_ge2": 1691,
+      "movable": 468,
+      "matches": 320,
+      "sources_matched": 48,
+      "targets_matched": 275,
+      "controls": 293,
+      "control_reuse_max": 4,
+      "matched_variable": 23,
+      "max_smd": 0.0866257222947457
+    },
+    "lkml": {
+      "eligible": 4971,
+      "sample_fraction": 1.0,
+      "n": 4971,
+      "sources": 1148,
+      "targets": 946,
+      "times": 4519,
+      "m_ge2": 3919,
+      "movable": 2029,
+      "matches": 468,
+      "sources_matched": 264,
+      "targets_matched": 343,
+      "controls": 382,
+      "control_reuse_max": 5,
+      "matched_variable": 78,
+      "max_smd": 0.16037678823525875
+    },
+    "hn": {
+      "eligible": 15534,
+      "sample_fraction": 1.0,
+      "n": 15534,
+      "sources": 1704,
+      "targets": 1329,
+      "times": 15500,
+      "m_ge2": 12160,
+      "movable": 7579,
+      "matches": 376,
+      "sources_matched": 265,
+      "targets_matched": 273,
+      "controls": 285,
+      "control_reuse_max": 4,
+      "matched_variable": 184,
+      "max_smd": 0.09536723440467906
+    },
+    "w3c": {
+      "eligible": 2983,
+      "sample_fraction": 1.0,
+      "n": 2983,
+      "sources": 1032,
+      "targets": 543,
+      "times": 2773,
+      "m_ge2": 833,
+      "movable": 189,
+      "matches": 32,
+      "sources_matched": 17,
+      "targets_matched": 31,
+      "controls": 32,
+      "control_reuse_max": 1,
+      "matched_variable": 2,
+      "max_smd": 0.40297889159509603
+    },
+    "enron": {
+      "eligible": 9259,
+      "sample_fraction": 1.0,
+      "n": 9259,
+      "sources": 1002,
+      "targets": 4102,
+      "times": 2370,
+      "m_ge2": 4873,
+      "movable": 2604,
+      "matches": 691,
+      "sources_matched": 270,
+      "targets_matched": 615,
+      "controls": 540,
+      "control_reuse_max": 14,
+      "matched_variable": 151,
+      "max_smd": 0.10798675029689014
+    }
+  },
+  "decision": {
+    "failures": {
+      "facebook": [
+        "four_primary",
+        "minimum_logp",
+        "minimum_mrr",
+        "pairs",
+        "sources",
+        "balance"
+      ],
+      "greek": [
+        "four_primary",
+        "minimum_logp",
+        "minimum_mrr",
+        "sources"
+      ],
+      "lkml": [
+        "four_primary",
+        "minimum_logp",
+        "minimum_mrr",
+        "balance"
+      ],
+      "hn": [
+        "four_primary",
+        "minimum_logp",
+        "minimum_mrr"
+      ],
+      "w3c": [
+        "four_primary",
+        "minimum_logp",
+        "minimum_mrr",
+        "pairs",
+        "sources",
+        "balance"
+      ],
+      "enron": [
+        "four_primary",
+        "minimum_logp",
+        "minimum_mrr",
+        "balance"
+      ]
+    },
+    "supported_categories": [],
+    "veto": [],
+    "statistical_gate": false
+  }
+}

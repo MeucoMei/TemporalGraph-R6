@@ -1,0 +1,29 @@
+{'site': 'facebook', 'case_sets': 4641, 'term_rows': 92820, 'matched': 6, 'equal_distance_ties': np.int64(0), 'fit_and_score_digests': True, 'T': {'last_column_splits': 0, 'differing_lists_vs_C': 0}, 'S': {'last_column_splits': 0, 'differing_lists_vs_C': 0}, 'seconds': 7.650560499998392}
+{'site': 'greek', 'case_sets': 3316, 'term_rows': 66320, 'matched': 320, 'equal_distance_ties': np.int64(0), 'fit_and_score_digests': True, 'T': {'last_column_splits': 0, 'differing_lists_vs_C': 0}, 'S': {'last_column_splits': 0, 'differing_lists_vs_C': 0}, 'seconds': 8.132227499998407}
+{'site': 'lkml', 'case_sets': 4971, 'term_rows': 99420, 'matched': 468, 'equal_distance_ties': np.int64(0), 'fit_and_score_digests': True, 'T': {'last_column_splits': 12, 'differing_lists_vs_C': 4971}, 'S': {'last_column_splits': 0, 'differing_lists_vs_C': 0}, 'seconds': 10.444681599998148}
+{'site': 'hn', 'case_sets': 15534, 'term_rows': 310680, 'matched': 376, 'equal_distance_ties': np.int64(0), 'fit_and_score_digests': True, 'T': {'last_column_splits': 4, 'differing_lists_vs_C': 15534}, 'S': {'last_column_splits': 1, 'differing_lists_vs_C': 15534}, 'seconds': 11.958159699992393}
+{'site': 'w3c', 'case_sets': 2983, 'term_rows': 59660, 'matched': 32, 'equal_distance_ties': np.int64(0), 'fit_and_score_digests': True, 'T': {'last_column_splits': 0, 'differing_lists_vs_C': 0}, 'S': {'last_column_splits': 0, 'differing_lists_vs_C': 0}, 'seconds': 3.5480670999968424}
+{'site': 'enron', 'case_sets': 9259, 'term_rows': 185180, 'matched': 691, 'equal_distance_ties': np.int64(82), 'fit_and_score_digests': True, 'T': {'last_column_splits': 0, 'differing_lists_vs_C': 0}, 'S': {'last_column_splits': 0, 'differing_lists_vs_C': 0}, 'seconds': 19.09797560000152}
+Traceback (most recent call last):
+  File "<work>\rel\diagnose.py", line 99, in <module>
+    save(R/'diagnostic.json',y)
+  File "<work>\rel\events.py", line 14, in save
+    with p.open('x',encoding='utf8',newline='\n') as f:json.dump(data,f,allow_nan=False,indent=2);f.write('\n')
+                                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python>\Lib\json\__init__.py", line 179, in dump
+    for chunk in iterable:
+                 ^^^^^^^^
+  File "<python>\Lib\json\encoder.py", line 432, in _iterencode
+    yield from _iterencode_dict(o, _current_indent_level)
+  File "<python>\Lib\json\encoder.py", line 406, in _iterencode_dict
+    yield from chunks
+  File "<python>\Lib\json\encoder.py", line 406, in _iterencode_dict
+    yield from chunks
+  File "<python>\Lib\json\encoder.py", line 406, in _iterencode_dict
+    yield from chunks
+  File "<python>\Lib\json\encoder.py", line 439, in _iterencode
+    o = _default(o)
+        ^^^^^^^^^^^
+  File "<python>\Lib\json\encoder.py", line 180, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+TypeError: Object of type int64 is not JSON serializable
