@@ -1,0 +1,55 @@
+utc,doi,url,attempt,status,work,title,year,response_sha256
+2026-12-29T05:45:14.023247+00:00,10.1145/3018661.3018733,https://api.crossref.org/works/10.1145/3018661.3018733,1,web_addition,,Evolution of Ego-networks in Social Media with Link Recommendations,2017,962cf57023d933610504995df236722fe287f7c1caaecf52c4aee88b6c033c3f
+2026-12-29T05:45:14.023762+00:00,10.1126/science.abl4476,https://api.crossref.org/works/10.1126/science.abl4476,1,URLError ,,,,
+2026-12-29T05:45:15.601784+00:00,10.1126/science.abl4476,https://api.crossref.org/works/10.1126/science.abl4476,2,URLError ,,,,
+2026-12-29T05:45:17.019349+00:00,10.1126/science.abl4476,https://api.crossref.org/works/10.1126/science.abl4476,3,URLError ,,,,
+2026-12-29T05:45:18.451707+00:00,10.1126/science.abl4476,https://api.crossref.org/works/10.1126/science.abl4476,4,web_addition,,A causal test of the strength of weak ties,2022,f443b66a09f231d8f021e122729926bafe3eb174ca7c2a1b77aa1cadccdbcd29
+2026-12-29T05:45:17.090885+00:00,10.1145/3511808.3557624,https://api.crossref.org/works/10.1145/3511808.3557624,1,URLError ,,,,
+2026-12-29T05:45:19.002409+00:00,10.1145/3511808.3557624,https://api.crossref.org/works/10.1145/3511808.3557624,2,title_match,250,KuaiRand: An Unbiased Sequential Recommendation Dataset with Randomly Exposed Videos,2022,0c25bc0577e5ea30dc2298bd0aa6da4669c86c1394fa3e5f305d492c04d6ec6c
+2026-12-29T05:45:20.383257+00:00,10.1145/3604915.3608777,https://api.crossref.org/works/10.1145/3604915.3608777,1,URLError ,,,,
+2026-12-29T05:45:21.930551+00:00,10.1145/3604915.3608777,https://api.crossref.org/works/10.1145/3604915.3608777,2,URLError ,,,,
+2026-12-29T05:45:23.204609+00:00,10.1145/3604915.3608777,https://api.crossref.org/works/10.1145/3604915.3608777,3,URLError ,,,,
+2026-12-29T05:45:24.518237+00:00,10.1145/3604915.3608777,https://api.crossref.org/works/10.1145/3604915.3608777,4,URLError ,,,,
+2026-12-29T05:45:26.176687+00:00,10.1145/3604915.3608777,https://api.crossref.org/works/10.1145/3604915.3608777,5,URLError ,,,,
+2026-12-29T05:45:27.419636+00:00,10.1145/3604915.3608777,https://api.crossref.org/works/10.1145/3604915.3608777,6,URLError ,,,,
+2026-12-29T05:45:28.699105+00:00,10.1145/3604915.3608777,https://api.crossref.org/works/10.1145/3604915.3608777,7,HTTPError 429,,,,
+2026-12-29T05:45:30.992130+00:00,10.1145/3604915.3608777,https://api.crossref.org/works/10.1145/3604915.3608777,8,title_match,239,A Probabilistic Position Bias Model for Short-Video Recommendation Feeds,2023,3c55dc03a8cc61a68f84c5441f896ac0b8956800efc7cd7150ff1969122948d4
+2026-12-29T05:45:21.389095+00:00,10.1145/1772690.1772793,https://api.crossref.org/works/10.1145/1772690.1772793,1,URLError ,,,,
+2026-12-29T05:45:23.690367+00:00,10.1145/1772690.1772793,https://api.crossref.org/works/10.1145/1772690.1772793,2,URLError ,,,,
+2026-12-29T05:45:24.985525+00:00,10.1145/1772690.1772793,https://api.crossref.org/works/10.1145/1772690.1772793,3,URLError ,,,,
+2026-12-29T05:45:26.226761+00:00,10.1145/1772690.1772793,https://api.crossref.org/works/10.1145/1772690.1772793,4,URLError ,,,,
+2026-12-29T05:45:27.475161+00:00,10.1145/1772690.1772793,https://api.crossref.org/works/10.1145/1772690.1772793,5,title_match,533,Beyond position bias,2010,79be3b96449d4973343ed756e90193c489fde520aa0887aa26578e051d779a55
+2026-12-29T05:45:32.234873+00:00,10.1371/journal.pone.0098914,https://api.crossref.org/works/10.1371/journal.pone.0098914,1,URLError ,,,,
+2026-12-29T05:45:34.496257+00:00,10.1371/journal.pone.0098914,https://api.crossref.org/works/10.1371/journal.pone.0098914,2,URLError ,,,,
+2026-12-29T05:45:35.754510+00:00,10.1371/journal.pone.0098914,https://api.crossref.org/works/10.1371/journal.pone.0098914,3,URLError ,,,,
+2026-12-29T05:45:36.993167+00:00,10.1371/journal.pone.0098914,https://api.crossref.org/works/10.1371/journal.pone.0098914,4,URLError ,,,,
+2026-12-29T05:45:38.259359+00:00,10.1371/journal.pone.0098914,https://api.crossref.org/works/10.1371/journal.pone.0098914,5,URLError ,,,,
+2026-12-29T05:45:39.533755+00:00,10.1371/journal.pone.0098914,https://api.crossref.org/works/10.1371/journal.pone.0098914,6,URLError ,,,,
+2026-12-29T05:45:41.112710+00:00,10.1371/journal.pone.0098914,https://api.crossref.org/works/10.1371/journal.pone.0098914,7,HTTPError 429,,,,
+2026-12-29T05:45:44.206120+00:00,10.1371/journal.pone.0098914,https://api.crossref.org/works/10.1371/journal.pone.0098914,8,title_match,555,Leveraging Position Bias to Improve Peer Recommendation,2014,9042bae135dad4d09af6dcd1409a1088bc07297feadd61f35923dc6b7bb6e233
+2026-12-29T05:45:33.871419+00:00,10.1109/sitis.2015.52,https://api.crossref.org/works/10.1109/sitis.2015.52,1,URLError ,,,,
+2026-12-29T05:45:35.136185+00:00,10.1109/sitis.2015.52,https://api.crossref.org/works/10.1109/sitis.2015.52,2,URLError ,,,,
+2026-12-29T05:45:36.413845+00:00,10.1109/sitis.2015.52,https://api.crossref.org/works/10.1109/sitis.2015.52,3,URLError ,,,,
+2026-12-29T05:45:40.708719+00:00,10.1109/sitis.2015.52,https://api.crossref.org/works/10.1109/sitis.2015.52,4,title_match,74,Evolving Social Networks via Friend Recommendations,2015,74257b09373f82b50f4360420de3c6d1604eff78e96952f55e25efcbf1122980
+2026-12-29T05:45:42.422249+00:00,10.1145/3534678.3539192,https://api.crossref.org/works/10.1145/3534678.3539192,1,URLError ,,,,
+2026-12-29T05:45:43.717410+00:00,10.1145/3534678.3539192,https://api.crossref.org/works/10.1145/3534678.3539192,2,title_match,77,Friend Recommendations with Self-Rescaling Graph Neural Networks,2022,e04a599f4f62a1d2515e79ddb8e9217ce3a6f50cdc246d2dc4100e27586153b7
+2026-12-29T05:45:45.471432+00:00,10.1093/ije/dyac067,https://api.crossref.org/works/10.1093/ije/dyac067,1,URLError ,,,,
+2026-12-29T05:45:46.769198+00:00,10.1093/ije/dyac067,https://api.crossref.org/works/10.1093/ije/dyac067,2,URLError ,,,,
+2026-12-29T05:45:48.054859+00:00,10.1093/ije/dyac067,https://api.crossref.org/works/10.1093/ije/dyac067,3,URLError ,,,,
+2026-12-29T05:45:49.358596+00:00,10.1093/ije/dyac067,https://api.crossref.org/works/10.1093/ije/dyac067,4,title_match,631,Time-fixed vs time-varying causal diagrams for immortal time bias,2022,541626b4447d812464cb1b6f661d3f1b4a9a6bdf23ecc32c9984fbab3547dc91
+2026-12-29T05:45:46.140603+00:00,10.1145/3018661.3018699,https://api.crossref.org/works/10.1145/3018661.3018699,1,URLError ,,,,
+2026-12-29T05:45:48.438153+00:00,10.1145/3018661.3018699,https://api.crossref.org/works/10.1145/3018661.3018699,2,URLError ,,,,
+2026-12-29T05:45:49.754512+00:00,10.1145/3018661.3018699,https://api.crossref.org/works/10.1145/3018661.3018699,3,URLError ,,,,
+2026-12-29T05:45:51.483170+00:00,10.1145/3018661.3018699,https://api.crossref.org/works/10.1145/3018661.3018699,4,URLError ,,,,
+2026-12-29T05:45:53.165654+00:00,10.1145/3018661.3018699,https://api.crossref.org/works/10.1145/3018661.3018699,5,URLError ,,,,
+2026-12-29T05:45:54.566327+00:00,10.1145/3018661.3018699,https://api.crossref.org/works/10.1145/3018661.3018699,6,URLError ,,,,
+2026-12-29T05:45:55.843320+00:00,10.1145/3018661.3018699,https://api.crossref.org/works/10.1145/3018661.3018699,7,web_addition,,Unbiased Learning-to-Rank with Biased Feedback,2017,2def30148df162b34973d8d5b36976ddb1785dc19b3c8db057501195a89e8847
+2026-12-29T05:45:51.019051+00:00,10.1177/0049124111404820,https://api.crossref.org/works/10.1177/0049124111404820,1,title_match,653,Homophily and Contagion Are Generically Confounded in Observational Social Network Studies,2011,6911c55f1ccabbbb6d1ec9be1e7a85e007adad9406a4bf30c70a95812b6d5030
+2026-12-29T05:45:52.781918+00:00,10.1016/j.ipm.2019.02.017,https://api.crossref.org/works/10.1016/j.ipm.2019.02.017,1,URLError ,,,,
+2026-12-29T05:45:54.075663+00:00,10.1016/j.ipm.2019.02.017,https://api.crossref.org/works/10.1016/j.ipm.2019.02.017,2,web_addition,,Temporal expert profiling: With an application to T-shaped expert finding,2019,88b0865a89d86feac2a10d07529d74154cee98de49e960c189ad3a771a4a8cf4
+2026-12-29T05:45:56.210579+00:00,10.1007/s10994-023-06475-x,https://api.crossref.org/works/10.1007/s10994-023-06475-x,1,web_addition,,Temporal graph learning for dynamic link prediction with text in online social networks,2023,5dd6f045e6af029601cfad799ec38179686b1cbdd3e5a6e8bb1102962ae97004
+2026-12-29T05:45:57.659731+00:00,10.1140/epjds12,https://api.crossref.org/works/10.1140/epjds12,1,URLError ,,,,
+2026-12-29T05:45:58.963669+00:00,10.1140/epjds12,https://api.crossref.org/works/10.1140/epjds12,2,web_addition,,Link creation and information spreading over social and communication ties in an interest-based online social network,2012,b51d6a4a7b564657ee894e86b1737cf8ce2b11f2135a48e850d5e5a699d23698
+2026-12-29T05:45:59.533795+00:00,10.2139/ssrn.1115748,https://api.crossref.org/works/10.2139/ssrn.1115748,1,URLError ,,,,
+2026-12-29T05:46:01.158210+00:00,10.2139/ssrn.1115748,https://api.crossref.org/works/10.2139/ssrn.1115748,2,URLError ,,,,
+2026-12-29T05:46:02.414387+00:00,10.2139/ssrn.1115748,https://api.crossref.org/works/10.2139/ssrn.1115748,3,title_match,94,Opportunity and Choice in Social Networks,2008,85d4e0f26a9b95be2ab69d5576859607b44218f8f665e35a1a188252ab07c7a9

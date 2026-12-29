@@ -1,0 +1,19 @@
+sha_ok 2026-12-29T06:07:41.385041+00:00
+census 2026-12-29T06:07:55.378804+00:00 (35806596, 0) 21938 1385
+Traceback (most recent call last):
+  File "<private-workspace>\rel\sessions.py", line 51, in <module>
+    if __name__=='__main__':prepare()
+                            ^^^^^^^^^
+  File "<private-workspace>\rel\sessions.py", line 14, in prepare
+    c.execute("""COPY (SELECT raw.* FROM raw SEMI JOIN sample ON try_cast(user_id as bigint)=uid) TO 'private/sampled.parquet' (FORMAT parquet)""")
+duckdb.duckdb.OutOfMemoryException: Out of Memory Error: failed to offload data block of size 64.0 KiB (1.4 GiB/1.4 GiB used).
+This limit was set by the 'max_temp_directory_size' setting.
+By default, this setting utilizes the available disk space on the drive where the 'temp_directory' is located.
+You can adjust this setting, by using (for example) PRAGMA max_temp_directory_size='10GiB'
+
+Possible solutions:
+* Reducing the number of threads (SET threads=X)
+* Disabling insertion-order preservation (SET preserve_insertion_order=false)
+* Increasing the memory limit (SET memory_limit='...GB')
+
+See also https://duckdb.org/docs/stable/guides/performance/how_to_tune_workloads

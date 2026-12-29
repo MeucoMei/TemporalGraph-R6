@@ -1,0 +1,10 @@
+source,available,opportunity,display,prior_both,transition,past_controls,evidence,url,limitation
+KuaiLive-M3,yes,no,partial,no,partial,partial,author_schema_and_live_inputs,https://imgkkk574.github.io/KuaiLive-M3/description/,未进入封面展示和进入会话分表。缺请求未展示名单和双向历史。离开时状态仅界定会话内变化
+KuaiRand-Pure,yes,partial,yes,no,no,partial,MD5_and_local_tables,https://kuairand.com/,随机替换的候选池有帮助。is_follow为按键反馈。缺入场前关系快照与独立成边时间
+RecFlow,yes,partial,yes,no,no,partial,official_dictionary,https://github.com/RecFlow-ICLR/RecFlow,请求级分阶段样本和realshow明确。follow为按钮反馈。没有核实双向关系存量和后续转移
+KuaiLive,yes,partial,no,no,no,partial,official_dictionary,https://imgkkk574.github.io/KuaiLive/,房间生命周期不等于获推荐资格。公开互动为点击评论点赞礼物
+KuaiRec,yes,partial,partial,no,no,partial,official_dictionary,https://kuairec.com/,稠密观看矩阵与关系表不能确认请求前双向无记录和逐次成边顺序
+Tumblr,unknown,unknown,yes,unknown,partial,unknown,published_research_only,https://www.lajello.com/papers/wsdm17link.pdf,论文实用展示与关系创建日志。未获得可复算的原始联合数据和候选分配
+Flickr,unknown,unknown,no,unknown,partial,unknown,published_research_only,https://www.lajello.com/papers/wsdm17link.pdf,所查研究中作者缺少Flickr推荐数据
+LinkedIn,unknown,partial,unknown,unknown,partial,unknown,published_experiment_only,https://www.science.org/doi/10.1126/science.abl4476,已有随机推荐研究。没有取得可依据本协议重建的逐人展示和历史记录
+P12 technical mailing lists,yes,no,no,partial,partial,partial,frozen_protocol,https://github.com/MeucoMei/TemporalGraph-R6/commit/88fa592ad1f83f7e201ccdd942304336cff69ec8,回复链可查但缺真实展示与未展示资格

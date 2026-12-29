@@ -1,0 +1,29 @@
+{
+ "start": "2026-12-29T06:10:28.752216+00:00",
+ "end": "2026-12-29T06:10:39.993133+00:00",
+ "seconds": 11.240776199992979,
+ "python": "3.12.10",
+ "duckdb": "1.3.2",
+ "numpy": "2.5.3",
+ "code": {
+  "m3.json": "295e306ad4d60730ac64c7b65859b5c452c03e97e4544f1ecee4b357cb013eda",
+  "common.py": "18cc0dbf56d23db0e84396f118fb1f38bd91d9a8eed6a7b379d3ebc4ea2da822",
+  "protocol.md": "d02b9e73caffbbed1f2e92ede56f3c87e3ae3cbc31740cc233759c7d7f3c2884",
+  "supplement.md": "4ce4ca9807c4f4d9a975b7819135ea2050e19c692df968abd97234accc7fac16",
+  "lock.json": "a021d54d6f12f55d628fd9de6a27ba1b43745113495c36d240031c34f075a695",
+  "rows_test.json": "4d441545e350baade0c7e85a0d0275ba46089eda0b5588364e2b223b2b006631",
+  "evaluate.py": "1562195c3704b98de9f1ed6bcf62f2df272c752ed4f2445b319897b00c39f122"
+ },
+ "files": {
+  "out.npz": "c873cd1f25b1bdd3ab5ad1fb4db4538205f7fb8b24efa59caab65480e741ae85"
+ },
+ "models": [
+  "C",
+  "CO",
+  "CV",
+  "F",
+  "S"
+ ],
+ "n": 231229,
+ "lock": "a021d54d6f12f55d628fd9de6a27ba1b43745113495c36d240031c34f075a695"
+}

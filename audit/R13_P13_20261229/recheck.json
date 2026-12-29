@@ -1,0 +1,23 @@
+{
+ "start": "2026-12-29T06:11:02.373883+00:00",
+ "end": "2026-12-29T06:11:07.901104+00:00",
+ "seconds": 5.526275700001861,
+ "stats": "ded8eebffb152c10b37142455758ef353552174f07bece2e639724abc5c644a9",
+ "max_error": 5.551115123125783e-17,
+ "status": "PASS",
+ "audit_sessions": 694462,
+ "evaluations": 231229,
+ "scores": 1156145,
+ "checks": [
+  "hash and lock order",
+  "complete query identity",
+  "previous dyad counts",
+  "earlier follow state",
+  "prior negative displays",
+  "labels",
+  "tie-group AUC and AP",
+  "loss and Brier",
+  "family adjustment",
+  "simultaneous interval algebra"
+ ]
+}

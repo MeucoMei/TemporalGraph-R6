@@ -1,0 +1,46 @@
+{
+ "start": "2026-12-29T06:10:06.324416+00:00",
+ "end": "2026-12-29T06:10:27.174833+00:00",
+ "seconds": 20.851064899994526,
+ "python": "3.12.10",
+ "duckdb": "1.3.2",
+ "numpy": "2.5.3",
+ "code": {
+  "m3.json": "295e306ad4d60730ac64c7b65859b5c452c03e97e4544f1ecee4b357cb013eda",
+  "common.py": "18cc0dbf56d23db0e84396f118fb1f38bd91d9a8eed6a7b379d3ebc4ea2da822",
+  "protocol.md": "d02b9e73caffbbed1f2e92ede56f3c87e3ae3cbc31740cc233759c7d7f3c2884",
+  "supplement.md": "4ce4ca9807c4f4d9a975b7819135ea2050e19c692df968abd97234accc7fac16",
+  "fit.py": "090b010d24e13e6e45fe6394ff922997b96024e2401e34dd4ef8dd7ea582d3b7",
+  "design.py": "5955a35d30e5576f6216b6fe893c4208c845fe8f17ae242803d91ee2e7921ca7",
+  "rows_train.json": "58ec85f0323bf474a656bda9b087b835b2b7029348abac717784243673902fbe",
+  "tests.json": "8efdacde3c0dbe3e58967257fb3a5712784e52bfeb5b7503dddbfef0bb62ab41"
+ },
+ "files": {
+  "C.txt": "6eeb6b6de4b1ba6f8c33d0bc973be4b99bec61e4aacf7a9f5e288c0a3bc6587d",
+  "CO.txt": "ca88f55a311dc1780bd5cef6afdf901f509da45edb742c1f530be78e427cdd4a",
+  "CV.txt": "8efbee55f7d8f12408c6d33e95d140562edb55fbbdb2273d9e73e89faa908fed",
+  "F.txt": "c0dd4817414c01440e77215fa21c7a5b36cdc8a59d5086064c00654b77f9ac20",
+  "S.txt": "9c169111f013ce4362db1246e946144aa2a443bb43f23f6ecdc72621ee272624"
+ },
+ "lightgbm": "4.6.0",
+ "parameters": {
+  "objective": "binary",
+  "learning_rate": 0.08,
+  "num_leaves": 15,
+  "min_data_in_leaf": 50,
+  "seed": 1110,
+  "num_threads": 1,
+  "deterministic": true,
+  "force_col_wise": true,
+  "verbosity": -1
+ },
+ "n": 463233,
+ "positive": 6845,
+ "timing": {
+  "C": 3.3774700999929337,
+  "CO": 3.8122896999993827,
+  "CV": 4.162971199999447,
+  "F": 4.491354899990256,
+  "S": 4.630002999998396
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "binding": {
+  "registration": "44ed57624e1092d6089a5731a28fc7e9b729e3cd",
+  "files": {
+   "gate.json": "2398c538574c0133d7311a99836feaeca8251ebaf2b065f903a3fc0d84ab67a9",
+   "m3.json": "295e306ad4d60730ac64c7b65859b5c452c03e97e4544f1ecee4b357cb013eda",
+   "protocol.md": "d02b9e73caffbbed1f2e92ede56f3c87e3ae3cbc31740cc233759c7d7f3c2884",
+   "supplement.md": "4ce4ca9807c4f4d9a975b7819135ea2050e19c692df968abd97234accc7fac16",
+   "common.py": "18cc0dbf56d23db0e84396f118fb1f38bd91d9a8eed6a7b379d3ebc4ea2da822",
+   "shows.json": "f0613657599ec933d6d5c86fcc105d099cbe98adad82a9d21134df00e5e52b1f",
+   "sessions.json": "90ef1f91a9fcf30a5e449936e646267c91f3fc89e179350f6724d3297e59703b",
+   "rows_train.json": "58ec85f0323bf474a656bda9b087b835b2b7029348abac717784243673902fbe",
+   "fits.json": "b41d4bd5d0d0590ae0d71206e8436005d34d5f987136981c8b639e54ccb5a31f",
+   "tests.json": "8efdacde3c0dbe3e58967257fb3a5712784e52bfeb5b7503dddbfef0bb62ab41",
+   "evaluate.py": "1562195c3704b98de9f1ed6bcf62f2df272c752ed4f2445b319897b00c39f122",
+   "fit.py": "090b010d24e13e6e45fe6394ff922997b96024e2401e34dd4ef8dd7ea582d3b7",
+   "stats.py": "f87e4434ddfca034dbc2e372d172be86383f95b529c3e7b7ca6ab8cb5e0d40d2",
+   "recheck.py": "c8cc400cd74766190212552a9aad58fda4041e11cac84c9adda333e666e7f8eb",
+   "design.py": "5955a35d30e5576f6216b6fe893c4208c845fe8f17ae242803d91ee2e7921ca7"
+  }
+ },
+ "time": "2026-12-29T06:10:28.093687+00:00"
+}

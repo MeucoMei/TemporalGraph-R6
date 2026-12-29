@@ -1,0 +1,122 @@
+[
+ {
+  "key": "m3schema",
+  "url": "https://imgkkk574.github.io/KuaiLive-M3/description/",
+  "attempts": [
+   [
+    "2026-12-29T05:40:28.626384+00:00",
+    "URLError",
+    0
+   ],
+   [
+    "2026-12-29T05:40:35.407081+00:00",
+    "URLError",
+    0
+   ],
+   [
+    "2026-12-29T05:40:39.005328+00:00",
+    "URLError",
+    0
+   ],
+   [
+    "2026-12-29T05:40:41.074729+00:00",
+    200
+   ]
+  ],
+  "sha256": "abfdba1e3e843d00fcc2747c8976e3755dc0e1a24e3773422e58492a2d7174ce",
+  "bytes": 56922
+ },
+ {
+  "key": "m3raw",
+  "url": "https://raw.githubusercontent.com/imgkkk574/KuaiLive-M3/main/README.md",
+  "attempts": [
+   [
+    "2026-12-29T05:40:28.627422+00:00",
+    "URLError",
+    0
+   ],
+   [
+    "2026-12-29T05:40:30.217100+00:00",
+    "URLError",
+    0
+   ],
+   [
+    "2026-12-29T05:40:36.437960+00:00",
+    200
+   ]
+  ],
+  "sha256": "7f879cc5934544166960cb250ba2c3f5d7833297103113d676549a25c849a2d5",
+  "bytes": 7654
+ },
+ {
+  "key": "m3api",
+  "url": "https://huggingface.co/api/datasets/imgkkk2004/KuaiLive-M3",
+  "attempts": [
+   [
+    "2026-12-29T05:40:28.627937+00:00",
+    "URLError",
+    0
+   ],
+   [
+    "2026-12-29T05:40:35.435590+00:00",
+    "URLError",
+    0
+   ],
+   [
+    "2026-12-29T05:40:36.918028+00:00",
+    "URLError",
+    0
+   ],
+   [
+    "2026-12-29T05:40:38.416181+00:00",
+    200
+   ]
+  ],
+  "sha256": "a6b6d925d7021e03381f79a3d3bc0e11819657814d19efb79cb610d6537f500d",
+  "bytes": 2413
+ },
+ {
+  "key": "m3data",
+  "url": "https://datasets-server.huggingface.co/info?dataset=imgkkk2004%2FKuaiLive-M3",
+  "attempts": [
+   [
+    "2026-12-29T05:40:37.233509+00:00",
+    200
+   ]
+  ],
+  "sha256": "5f38432142a07e20ed2f035f4d19dfccd2ec508ac088710d00af741bb5d637b6",
+  "bytes": 643
+ },
+ {
+  "key": "m3par",
+  "url": "https://datasets-server.huggingface.co/parquet?dataset=imgkkk2004%2FKuaiLive-M3",
+  "attempts": [
+   [
+    "2026-12-29T05:40:37.934752+00:00",
+    "URLError",
+    0
+   ],
+   [
+    "2026-12-29T05:40:40.395024+00:00",
+    "URLError",
+    0
+   ],
+   [
+    "2026-12-29T05:40:41.871432+00:00",
+    "URLError",
+    0
+   ],
+   [
+    "2026-12-29T05:40:43.329628+00:00",
+    "URLError",
+    0
+   ],
+   [
+    "2026-12-29T05:40:44.955565+00:00",
+    200
+   ]
+  ],
+  "sha256": "0e1e44d2c116b9c0d630d57ea4c42d7188d8234c672532a71fba2f676feae18a",
+  "bytes": 5792
+ }
+]

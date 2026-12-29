@@ -1,0 +1,29 @@
+{
+ "start": "2026-12-29T06:10:41.379141+00:00",
+ "end": "2026-12-29T06:11:01.469721+00:00",
+ "seconds": 20.0907753000065,
+ "lock": "a021d54d6f12f55d628fd9de6a27ba1b43745113495c36d240031c34f075a695",
+ "source": {
+  "evaluation.json": "c1434c935ba164d1f81f6484c24f41fe8ff3a574f6d723dd13c6ac1085bca94a",
+  "stats.py": "f87e4434ddfca034dbc2e372d172be86383f95b529c3e7b7ca6ab8cb5e0d40d2",
+  "metrics.csv": "b235087eb897d194ef8ef5516d0a599c3ecf6d6c3cd0d85e24ccfc15c78e6925",
+  "groups.csv": "f2cd328de6a77d48cea97e56c4be040762a9175dedd440e123959bb7792907e9",
+  "tests.csv": "b4dd3a6144d649cb81899e04776be2dcea4821b59c5135d52bc30f71ae4f0075"
+ },
+ "users": 1348,
+ "authors": 82531,
+ "days": 7,
+ "clusters": 162603,
+ "rows": 231229,
+ "audit": {
+  "missing_counts": 0,
+  "state_count_mismatch": 447,
+  "positive_without_add": 298,
+  "unfollow_in_session": 324
+ },
+ "draws": 5000,
+ "critical": 2.813801899312344,
+ "passed": 0,
+ "supplement": "NOT_ESTABLISHED",
+ "strict": "DATA_BLOCKED"
+}

@@ -1,0 +1,46 @@
+{
+ "initial_partial_bytes": {
+  "live_interaction.csv": 260308992,
+  "live_show.parquet": 248250368
+ },
+ "files": {
+  "live_interaction.csv": {
+   "segments": 257,
+   "hash": "2db0daab66ec18062d453cdbbc43cbb44f75559914ef53756dfd6635812ec653",
+   "verified_utc": "2026-12-29T06:07:31.425197+00:00",
+   "log_sha": "8f5cf575522ec05378b091a9aeaaaa83e0f39cadc5bcf19e836c58b85086d2a7",
+   "all_bytes": 4565993701
+  },
+  "live_show.parquet": {
+   "segments": 35,
+   "hash": "94a93d314fe3dd925fc3144bce77bf3a8ecdf1532b8c7f683085f2a5c4544423",
+   "verified_utc": "2026-12-29T06:07:32.405658+00:00",
+   "log_sha": "907191038d735489a42d365d554dc47e580b485a4aa766eb03ea8a5ccf5b07cc",
+   "all_bytes": 820915553
+  }
+ },
+ "attempts": {
+  "live_interaction.csv": {
+   "SSLError": 99,
+   "ChunkedEncodingError": 16,
+   "completed": 260,
+   "ConnectionError": 2,
+   "ProxyError": 1
+  },
+  "live_show.parquet": {
+   "ChunkedEncodingError": 7,
+   "completed": 38,
+   "SSLError": 248,
+   "ReadTimeout": 1,
+   "ConnectionError": 1
+  }
+ },
+ "range_log_sha256": "2d98b1e09b7f36e2d752de3639aca98c4536ec813ca4776278a44d9802fe3284",
+ "start_log_sha256": "33b839112a22103e04dd2adcadb12df36f1a7a307623c6aec9ddd6c67dc02337",
+ "entrypoints": {
+  "download.py": "26f77fd1d12de59661aa67d085c8317be8cf86838bfdabc44d557217e9bef695",
+  "chunks.py": "485637a440f34e340422e3e58dbbf6e8b54a63092336cfc3c9fa4aa469b53f34",
+  "keepalive.py": "c8737dac9be14a66b337abc5f4e4e04bc8705b139a864ca7492979400792edb6"
+ },
+ "network": "Preserved partial files when switching from serial to non-overlapping ranged transfers, then per-worker persistent connections. All incomplete ranges were overwritten only with exact original bytes. Full SHA-256 verified before research."
+}
