@@ -1,0 +1,184 @@
+[
+ {
+  "step": "get",
+  "sha256": "9ad45ff4306049b86766ea30bb221629308cefa0242ead23e385e3b55c6bdb4e",
+  "lines": [
+   "ub01 1272485",
+   "py01 11861334",
+   "ub02 1140459",
+   "py02 12182443",
+   "ub03 939465",
+   "py03 9589269",
+   "ub04 1124893",
+   "py04 7925131",
+   "py05 8750869",
+   "ub05 1235105",
+   "py06 11777010",
+   "ub06 834931",
+   "ub07 1020079",
+   "py07 9579524",
+   "py08 10599581",
+   "ub08 849615",
+   "py09 7651149",
+   "ub09 1096028",
+   "py10 8088954",
+   "py11 7737945",
+   "ub10 1111136",
+   "ub11 1040055",
+   "py12 5898527",
+   "ub12 695499"
+  ]
+ },
+ {
+  "step": "convert02",
+  "sha256": "043c158dd41234918bda1f08bee96448af3b766115d3cd26d431fe315868a21a",
+  "lines": [
+   "py Counter({'total': 64296, 'duplicate': 32263, 'valid': 31897, 'parent': 21290, 'edge': 20255, 'warm': 6730, 'unresolved': 5320, 'vocab': 5312, 'actors': 3272, 'empty': 441, 'clock_drop': 113, 'sender_drop': 23, 'late': 2})",
+   "ub Counter({'total': 31391, 'valid': 30241, 'parent': 23341, 'edge': 22383, 'warm': 5737, 'vocab': 4049, 'late': 3894, 'unresolved': 2459, 'actors': 1508, 'duplicate': 925, 'empty': 748, 'clock_drop': 225})"
+  ]
+ },
+ {
+  "step": "self",
+  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "lines": []
+ },
+ {
+  "step": "probe",
+  "sha256": "2d2b7fda56b202c2ea6bfa3f15611d28e4a4bd1928a407a00b136a7aaac3c7d2",
+  "lines": [
+   "py fit risk sets 4997 2026-12-29T05:22:04.349109+00:00",
+   "py G 2026-12-29T05:22:05.265245+00:00",
+   "py C 2026-12-29T05:22:06.580824+00:00",
+   "py F 2026-12-29T05:22:08.080697+00:00",
+   "py noN 2026-12-29T05:22:09.516047+00:00",
+   "py noD 2026-12-29T05:22:10.988766+00:00",
+   "py noX 2026-12-29T05:22:12.531195+00:00",
+   "py S 2026-12-29T05:22:14.042982+00:00",
+   "ub fit risk sets 3322 2026-12-29T05:22:26.933369+00:00",
+   "ub G 2026-12-29T05:22:27.501730+00:00",
+   "ub C 2026-12-29T05:22:28.410700+00:00",
+   "ub F 2026-12-29T05:22:29.450833+00:00",
+   "ub noN 2026-12-29T05:22:30.432474+00:00",
+   "ub noD 2026-12-29T05:22:31.426497+00:00",
+   "ub noX 2026-12-29T05:22:32.450002+00:00",
+   "ub S 2026-12-29T05:22:33.506534+00:00"
+  ]
+ },
+ {
+  "step": "score_py",
+  "sha256": "bb2d2d15ebeccb15a01502887a298e723450327a6f0fbf2cf4cc580a3c80644d",
+  "lines": [
+   "py 2392 2026-12-29T05:23:45.278240+00:00"
+  ]
+ },
+ {
+  "step": "score_ub",
+  "sha256": "f4fee1147ceb4d7eba81d5e03c9e5e5c9d9ac7e88232e6e392f2e1375d2c53ac",
+  "lines": [
+   "ub 2123 2026-12-29T05:24:07.609054+00:00"
+  ]
+ },
+ {
+  "step": "stats",
+  "sha256": "34e9def6905b69af81f7ee6efc57b9d5b57826648330e4831abbb18db23837e9",
+  "lines": [
+   "{'primary': {'critical': np.float64(3.7956052049347178), 'n': 24, 'passed': 0}, 'secondary': {'critical': np.float64(5.424177038466896), 'n': 46, 'passed': 0}}"
+  ]
+ },
+ {
+  "step": "check",
+  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "lines": []
+ },
+ {
+  "step": "review",
+  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "lines": []
+ },
+ {
+  "step": "doi",
+  "sha256": "1cada19e798cbca9e0dbd4c3777b193b1237c62bb8791c48d2415f07f0e979ec",
+  "lines": [
+   "10.1007/s10994-023-06475-x title_match",
+   "10.1140/epjds12 title_match",
+   "10.1609/aaai.v40i32.39956 title_match",
+   "10.1145/3308560.3316587 URLError ",
+   "10.1145/3308560.3316587 URLError ",
+   "10.1145/3308560.3316587 URLError ",
+   "10.1145/3308560.3316587 URLError ",
+   "10.1145/3308560.3316587 URLError ",
+   "10.1145/3308560.3316587 title_match",
+   "10.1145/2396761.2398493 URLError ",
+   "10.1145/2396761.2398493 URLError ",
+   "10.1145/2396761.2398493 URLError ",
+   "10.1145/2396761.2398493 title_match",
+   "10.1016/j.ipm.2019.02.017 URLError ",
+   "10.1016/j.ipm.2019.02.017 title_match",
+   "10.1016/j.ipm.2017.04.002 title_match",
+   "10.1016/j.ipm.2012.07.002 title_match",
+   "10.1080/17517575.2016.1177204 URLError ",
+   "10.1080/17517575.2016.1177204 title_match",
+   "10.1016/j.socnet.2018.05.001 title_match",
+   "10.18653/v1/N16-1171 web_addition",
+   "10.18653/v1/D16-1231 web_addition",
+   "10.1177/0049124111404820 URLError ",
+   "10.1177/0049124111404820 URLError ",
+   "10.1177/0049124111404820 URLError ",
+   "10.1177/0049124111404820 URLError ",
+   "10.1177/0049124111404820 web_addition",
+   "10.1140/epjds/s13688-015-0062-0 web_addition"
+  ]
+ },
+ {
+  "step": "search",
+  "sha256": "d7a41bbfcdb5b25ab2cd4354318e66d45c5511aa85decf228be2e541a2308f58",
+  "lines": [
+   "OpenAlex 1 0",
+   "Crossref 1 25",
+   "Crossref 2 25",
+   "Crossref 3 23",
+   "Crossref 4 25",
+   "Crossref 5 25",
+   "Crossref 6 25",
+   "Crossref 7 25",
+   "Crossref 8 25",
+   "Crossref 9 25",
+   "Crossref 10 25",
+   "Crossref 11 25",
+   "Crossref 12 25",
+   "Crossref 13 25",
+   "Crossref 14 25",
+   "Crossref 15 25",
+   "Crossref 16 25",
+   "Crossref 17 25",
+   "Crossref 18 25",
+   "Crossref 19 25",
+   "Crossref 20 25",
+   "Crossref 21 25",
+   "Crossref 22 25",
+   "Crossref 23 25",
+   "Crossref 24 25",
+   "Crossref 25 25",
+   "Crossref 26 25",
+   "Crossref 27 25",
+   "Crossref 28 25",
+   "Crossref 29 25",
+   "Crossref 30 25",
+   "53 748 691 691"
+  ]
+ },
+ {
+  "step": "screen",
+  "sha256": "bfba921912ada41cb7f2d4da03d59f80d93a4016f6a7efdfea9f77e58fab37ef",
+  "lines": [
+   "kubuntu [[0, 200, 19401, 'a82ef079424cae91117104ea654b3de02598f64853354e70c0cccb9ee4d58571']]",
+   "list [[0, 200, 115077, '7fecbebf5f2d5383c9feaea20ebc225928ed9bcd34a53cace2409544b3bc6c12']]",
+   "pymail [[0, 200, 132140, '91884fa9d222e080cfdf66d239cffcb9c7e4d4c7ed16592d201a11553b99e813']]",
+   "sf [[0, 'URLError', 0], [1, 200, 115890, 'dc02f524b253627e93a509da6b12721cdea7d0fe3853ef4d742a5d24713262e5']]",
+   "irc [[0, 'URLError', 0], [1, 'URLError', 0], [2, 'URLError', 0], [3, 200, 352609, 'cfd119eee6b7c6f295c31d942c62abaadf27d3191aa90b0da3c8225d3ccbaa07']]",
+   "gnome [[0, 'URLError', 0], [1, 200, 62186, 'b12a85bf9a14d0d9bef4448d2d45efd2005627bbdb540ec50a00bc6726da0e0f']]",
+   "deb [[0, 'URLError', 0], [1, 200, 73701, '67b114f3702988a636cb7b140ffd74dff56de9008da0ea238c8f750e9321416c']]",
+   "mail [[0, 200, 1272485, 'f1d2ebdacbdcdd240c5f749ade6c6d437287c3a4de28131b08e4658a865efc15']]"
+  ]
+ }
+]

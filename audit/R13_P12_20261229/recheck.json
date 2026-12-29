@@ -1,0 +1,20 @@
+{
+ "status": "PASS",
+ "time": "2026-12-29T05:24:09.972596+00:00",
+ "stats": "56a28880e3141b8eeef7bfcbfc4d583e2997954116c154f6ba130ae5a7ce1052",
+ "rows": 31605,
+ "max_abs": 1.7763568394002505e-15,
+ "contrasts": 70,
+ "checks": [
+  "hashes",
+  "query uniqueness",
+  "candidates",
+  "shared quote subset",
+  "tie enumeration",
+  "logp",
+  "aggregate contrasts",
+  "Holm",
+  "interval algebra",
+  "pass flags"
+ ]
+}

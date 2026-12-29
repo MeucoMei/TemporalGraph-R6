@@ -1,0 +1,30 @@
+{
+ "start": "2026-12-29T05:25:17.124735+00:00",
+ "end": "2026-12-29T05:25:25.271011+00:00",
+ "seconds": 8.145991800003685,
+ "source": {
+  "review.py": "b32852b26bede7e94926de91e928b0bd8d2fddc716b911449947f46ac39e73fa",
+  "stats.json": "56a28880e3141b8eeef7bfcbfc4d583e2997954116c154f6ba130ae5a7ce1052",
+  "recheck.json": "f4c0ad3157c112df2cb6994b41ae7360c812e45b1e7adc8904c628f5bd2cd57e"
+ },
+ "independent_risk_sets": {
+  "py": {
+   "fit": 4997,
+   "heldout": 2392,
+   "alternatives_verified": 45448,
+   "tied_valid_records": 26,
+   "max_batch": 3,
+   "time_blocks_occupied": 20
+  },
+  "ub": {
+   "fit": 3322,
+   "heldout": 2123,
+   "alternatives_verified": 40337,
+   "tied_valid_records": 3912,
+   "max_batch": 395,
+   "time_blocks_occupied": 20
+  }
+ },
+ "bootstrap_max_error": 6.217248937900877e-15,
+ "status": "PASS"
+}

@@ -1,0 +1,29 @@
+utc,doi,url,attempt,status,work,title,year,response_sha256
+2026-12-29T05:14:59.465335+00:00,10.1007/s10994-023-06475-x,https://api.crossref.org/works/10.1007/s10994-023-06475-x,1,title_match,26,Temporal graph learning for dynamic link prediction with text in online social networks,2023,5dd6f045e6af029601cfad799ec38179686b1cbdd3e5a6e8bb1102962ae97004
+2026-12-29T05:14:59.466362+00:00,10.1140/epjds12,https://api.crossref.org/works/10.1140/epjds12,1,title_match,370,Link creation and information spreading over social and communication ties in an interest-based online social network,2012,b51d6a4a7b564657ee894e86b1737cf8ce2b11f2135a48e850d5e5a699d23698
+2026-12-29T05:15:06.252882+00:00,10.1609/aaai.v40i32.39956,https://api.crossref.org/works/10.1609/aaai.v40i32.39956,1,title_match,222,Unlocking Multi-Modal Potentials for Link Prediction on Dynamic Text-Attributed Graphs,2026,bd39667226a40c577ac68e55d307d76cae92aff80981865fcc1344c5718bf10a
+2026-12-29T05:15:06.317513+00:00,10.1145/3308560.3316587,https://api.crossref.org/works/10.1145/3308560.3316587,1,URLError ,,,,
+2026-12-29T05:15:08.588677+00:00,10.1145/3308560.3316587,https://api.crossref.org/works/10.1145/3308560.3316587,2,URLError ,,,,
+2026-12-29T05:15:09.813051+00:00,10.1145/3308560.3316587,https://api.crossref.org/works/10.1145/3308560.3316587,3,URLError ,,,,
+2026-12-29T05:15:11.108900+00:00,10.1145/3308560.3316587,https://api.crossref.org/works/10.1145/3308560.3316587,4,URLError ,,,,
+2026-12-29T05:15:12.370650+00:00,10.1145/3308560.3316587,https://api.crossref.org/works/10.1145/3308560.3316587,5,URLError ,,,,
+2026-12-29T05:15:17.871306+00:00,10.1145/3308560.3316587,https://api.crossref.org/works/10.1145/3308560.3316587,6,title_match,225,Link Prediction with Mutual Attention for Text-Attributed Networks,2019,eaa02347f3144e491d3e8a2f97ee70b270ade4418b37c6e2bc32b1e948c2fd62
+2026-12-29T05:15:07.957041+00:00,10.1145/2396761.2398493,https://api.crossref.org/works/10.1145/2396761.2398493,1,URLError ,,,,
+2026-12-29T05:15:10.257898+00:00,10.1145/2396761.2398493,https://api.crossref.org/works/10.1145/2396761.2398493,2,URLError ,,,,
+2026-12-29T05:15:11.528117+00:00,10.1145/2396761.2398493,https://api.crossref.org/works/10.1145/2396761.2398493,3,URLError ,,,,
+2026-12-29T05:15:17.549780+00:00,10.1145/2396761.2398493,https://api.crossref.org/works/10.1145/2396761.2398493,4,title_match,259,Topic-sensitive probabilistic model for expert finding in question answer communities,2012,f88bf19f27cd5c5aa9f8094688e79b8b571241ecc01027d27da9cacc5262c541
+2026-12-29T05:15:19.466911+00:00,10.1016/j.ipm.2019.02.017,https://api.crossref.org/works/10.1016/j.ipm.2019.02.017,1,URLError ,,,,
+2026-12-29T05:15:20.895422+00:00,10.1016/j.ipm.2019.02.017,https://api.crossref.org/works/10.1016/j.ipm.2019.02.017,2,title_match,262,Temporal expert profiling: With an application to T-shaped expert finding,2019,88b0865a89d86feac2a10d07529d74154cee98de49e960c189ad3a771a4a8cf4
+2026-12-29T05:15:20.208457+00:00,10.1016/j.ipm.2017.04.002,https://api.crossref.org/works/10.1016/j.ipm.2017.04.002,1,title_match,264,On dynamicity of expert finding in community question answering,2017,b96a6c344f79519a59d056a51fc8098f27ba64d290b4a1126cc73693968adb84
+2026-12-29T05:15:21.993127+00:00,10.1016/j.ipm.2012.07.002,https://api.crossref.org/works/10.1016/j.ipm.2012.07.002,1,title_match,267,"Integrating expert profile, reputation and link analysis for expert finding in question-answering websites",2013,6e278f05c223a85c733bd399cd23e57570b923baf1ba6b4dc5fcbd81d1cf9f75
+2026-12-29T05:15:22.440808+00:00,10.1080/17517575.2016.1177204,https://api.crossref.org/works/10.1080/17517575.2016.1177204,1,URLError ,,,,
+2026-12-29T05:15:23.670941+00:00,10.1080/17517575.2016.1177204,https://api.crossref.org/works/10.1080/17517575.2016.1177204,2,title_match,200,The dynamic evolution of social ties and user-generated content: a case study on a Douban group,2016,6a31fe757eeee4b5e808e8dc85763c76466724e98e6426db5673ac4ff60a2e6f
+2026-12-29T05:15:23.525928+00:00,10.1016/j.socnet.2018.05.001,https://api.crossref.org/works/10.1016/j.socnet.2018.05.001,1,title_match,348,Homophily and prestige: An assessment of their relative strength to explain link formation in the online climate change debate,2018,0bd3f22141296f9f6a5b6f3ae97d1ea34bce34e26cf405e5490bb083dfad11c5
+2026-12-29T05:15:25.301850+00:00,10.18653/v1/N16-1171,https://api.crossref.org/works/10.18653/v1/N16-1171,1,web_addition,,Activity Modeling in Email,2016,82ab2a7a8e50b4636b5c58de2360afd52723c182bce03d41346dcc092c841ba7
+2026-12-29T05:15:25.458030+00:00,10.18653/v1/D16-1231,https://api.crossref.org/works/10.18653/v1/D16-1231,1,web_addition,,Addressee and Response Selection for Multi-Party Conversation,2016,146c1edc489b57f480fb7aaf3f2870d7b223978d333b19f40ddc18e1d3338c98
+2026-12-29T05:15:31.505671+00:00,10.1177/0049124111404820,https://api.crossref.org/works/10.1177/0049124111404820,1,URLError ,,,,
+2026-12-29T05:15:32.762430+00:00,10.1177/0049124111404820,https://api.crossref.org/works/10.1177/0049124111404820,2,URLError ,,,,
+2026-12-29T05:15:34.016434+00:00,10.1177/0049124111404820,https://api.crossref.org/works/10.1177/0049124111404820,3,URLError ,,,,
+2026-12-29T05:15:35.273879+00:00,10.1177/0049124111404820,https://api.crossref.org/works/10.1177/0049124111404820,4,URLError ,,,,
+2026-12-29T05:15:36.545379+00:00,10.1177/0049124111404820,https://api.crossref.org/works/10.1177/0049124111404820,5,web_addition,,Homophily and Contagion Are Generically Confounded in Observational Social Network Studies,2011,6911c55f1ccabbbb6d1ec9be1e7a85e007adad9406a4bf30c70a95812b6d5030
+2026-12-29T05:15:31.640900+00:00,10.1140/epjds/s13688-015-0062-0,https://api.crossref.org/works/10.1140/epjds/s13688-015-0062-0,1,web_addition,,Predicting links in ego-networks using temporal information,2016,d12cc3be19385178bd74f878894a2b44073aa8f00889cc1f88913f34759224e4

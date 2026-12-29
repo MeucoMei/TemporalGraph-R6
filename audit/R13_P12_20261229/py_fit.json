@@ -1,0 +1,54 @@
+{
+ "site": "py",
+ "start": "2026-12-29T05:21:45.052863+00:00",
+ "end": "2026-12-29T05:22:14.045475+00:00",
+ "seconds": 28.9928893000033,
+ "code": {
+  "inputs.json": "a81e2224f45115aa417d716f8f07f1a5e9cbefe4b0823b69b0b3095bbac2f7ce",
+  "protocol.md": "20e39eb2e1e1e0dccf84dc3f6254c58096f83172af8c0e0bf069631617649198",
+  "erratum.md": "2333414b4da4ac6a58ff914c68bb2ab1bd3f74c9cdcef1e89642ac27be4e872c",
+  "archive.py": "e1c54a157ab66e31cb4c79ccbb00e086417a9c1b6c1ccb61eb02ed2870dcbff3",
+  "features.py": "928b99cf30500fa67413547d5fd23bc6d6b136d82a199c66591b26ac892e81a5",
+  "selftest.py": "803c07d51282456016b18c685a4f6eeabf4f166d41bf09c3292bbd9743805ea4",
+  "tests.json": "02dccb2965e9c815c1c810a7dd1b1902f3f86fe6cc175ac872cb35b40957ed37",
+  "probe.py": "b69dfae0de72e8bb9cc311fc24779703a57a0be0dcd78f6394233b7da76ef03d",
+  "py_archive.json": "4ff4df987239f0f4e11e15e554da52a5af7e7993602fc0d6392e152028d2aef0"
+ },
+ "lightgbm": "4.6.0",
+ "params": {
+  "objective": "binary",
+  "learning_rate": 0.08,
+  "num_leaves": 15,
+  "min_data_in_leaf": 50,
+  "seed": 1110,
+  "num_threads": 1,
+  "deterministic": true,
+  "force_col_wise": true,
+  "verbosity": -1
+ },
+ "sample": {
+  "n_eligible": 4997,
+  "n": 4997,
+  "coverage": 1.0,
+  "fit_prefix": "add637f81d9bb3a29844fe3a7a5d1365de8faef6d0717d2cd855325d90c29734",
+  "sample": "5ecfa0f63260436cefa7d01734f962a9a9702a2a0c363d37330a00e0c181f409"
+ },
+ "models": {
+  "py_G.txt": "a9fa60797885d9a16a45d202eb731b59160c44ecece37b302175f01a7984e313",
+  "py_C.txt": "506edcdbbd87e88f028ca599c8ceff3d5fb1e9b24976dd0ac1e2b5a855af2511",
+  "py_F.txt": "ac9ecc9535a5a9c72635f843fa2258f9ee1fe20f3769b404c10181cf88b6054b",
+  "py_noN.txt": "e8dfb8eecc8baa47a7f7605b3a81a50e6aec68aa6982d55918bf2e34e39fd335",
+  "py_noD.txt": "f227eec833ec3147520d55df619d71653eb0ec556e797fe24ac853be83abac7f",
+  "py_noX.txt": "04915566db5843107651401da97dc18083732aa9b2612d34b97a918ba90ba09b",
+  "py_S.txt": "4dbdbf3a148c50d0667eb9dc9e8d2e96b1a42d0a9f37e038c855aa3cfeee5bd4"
+ },
+ "fit_seconds": {
+  "G": 0.9124590999999782,
+  "C": 1.3134656999900471,
+  "F": 1.4965655999985756,
+  "noN": 1.4324597000086214,
+  "noD": 1.469089599995641,
+  "noX": 1.539601099997526,
+  "S": 1.5085918000113452
+ }
+}

@@ -1,0 +1,75 @@
+{
+ "site": "py",
+ "start": "2026-12-29T05:23:17.534993+00:00",
+ "end": "2026-12-29T05:23:45.268522+00:00",
+ "seconds": 27.73357450000185,
+ "lock": "b29db12885cc9f2a0447bc2a09dbcfd71b1ca986fca2590c19b493d88280a298",
+ "sample": {
+  "n_eligible": 2392,
+  "n": 2392,
+  "coverage": 1.0,
+  "fit_prefix": "add637f81d9bb3a29844fe3a7a5d1365de8faef6d0717d2cd855325d90c29734",
+  "sample": "f1f48e7fc0b599a2f44ce4bf045dbca175fe69acb7645a115b2154da790ec2f3"
+ },
+ "file": "7a60dc5ba54e0a99770266bdd3ba14d55fa76bf05c375d05eecc75780bffc5a8",
+ "support": {
+  "N": {
+   "variation": 2352,
+   "sources": 344,
+   "true_nonzero": 2043,
+   "control_nonzero": 33471,
+   "nonzero_sets": 2352
+  },
+  "D": {
+   "variation": 2392,
+   "sources": 360,
+   "true_nonzero": 2387,
+   "control_nonzero": 45161,
+   "nonzero_sets": 2392
+  },
+  "X": {
+   "variation": 670,
+   "sources": 124,
+   "true_nonzero": 158,
+   "control_nonzero": 718,
+   "nonzero_sets": 670
+  },
+  "quote": {
+   "variation": 588,
+   "sources": 116,
+   "true_nonzero": 135,
+   "control_nonzero": 598,
+   "nonzero_sets": 588
+  },
+  "drift": {
+   "variation": 1672,
+   "sources": 173,
+   "true_nonzero": 724,
+   "control_nonzero": 4734,
+   "nonzero_sets": 1672
+  },
+  "N_recent": {
+   "variation": 2299,
+   "sources": 323,
+   "true_nonzero": 1901,
+   "control_nonzero": 17379,
+   "nonzero_sets": 2299
+  },
+  "same_parent": {
+   "variation": 670,
+   "sources": 124,
+   "true_nonzero": 158,
+   "control_nonzero": 718,
+   "nonzero_sets": 670
+  },
+  "same_thread": {
+   "variation": 1215,
+   "sources": 178,
+   "true_nonzero": 354,
+   "control_nonzero": 1893,
+   "nonzero_sets": 1215
+  }
+ },
+ "sources": 360,
+ "targets": 769
+}

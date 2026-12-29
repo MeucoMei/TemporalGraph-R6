@@ -1,0 +1,692 @@
+work,doi,year,title,first_author,openalex,key_type
+1,10.3115/v1/w14-4504,2014,Proposition Knowledge Graphs,Stanovsky,,doi
+2,10.1016/j.socnet.2026.08.002,2026,Birds of a feather at first sight: Decomposing homophily into tie formation and persistence,Grund,,doi
+3,10.3115/v1/w14-4502,2014,Mining temporal footprints from Wikipedia,Filannino,,doi
+4,10.7717/peerj.13498/supp-38,,"Supplemental Information 38: Raw data exported from endothelial cell tube formation assays in HUVEC at 6 h (the first experiment pictures, repeat the first time)",,,doi
+5,10.7717/peerj.13498/supp-35,,"Supplemental Information 35: Raw data exported from endothelial cell tube formation assays in control group at 6 h (the first experiment data, repeat the first time)",,,doi
+6,10.7717/peerj.13498/supp-47,,"Supplemental Information 47: Raw data exported from endothelial cell tube formation assays from control group exosomes at 6 h (the first experiment pictures, repeat the first time)",,,doi
+7,10.31899/pgy18.1011,2006,Meeting the health and social needs of married girls in India: The First Time Parents Project's implementation and reach,,,doi
+8,10.7717/peerj.13498/supp-66,,"Supplemental Information 66: Raw data exported from endothelial cell tube formation assays from U-937 exosomes at 6 h (the first experiment pictures, repeat the first time)",,,doi
+9,10.7717/peerj.13498/supp-41,,"Supplemental Information 41: Raw data exported from endothelial cell tube formation assays from U-937 exosomes at 6 h (the first experiment data, repeat the first time)",,,doi
+10,10.7717/peerj.13498/supp-28,,"Supplemental Information 28: Raw data exported from endothelial cell tube formation assays in p62 knockdown group at 3 h (the first experiment pictures, repeat the first time)",,,doi
+11,10.7717/peerj.13498/supp-53,,"Supplemental Information 53: Raw data exported from endothelial cell tube formation assays from p62 knockdown group exosomes at 6 h (the first experiment pictures, repeat the first time)",,,doi
+12,10.7717/peerj-cs.3127/supp-1,,Supplemental Information 1: First part of unlabeled text data.,,,doi
+13,10.1016/j.ins.2026.124024,2027,Predicting Mpox outbreaks: the influence of higher-order interactions and temporal network structure on Turing pattern formation,Li,,doi
+14,10.1037/t37525-000,2007,First-Time Mothers' Health Literacy Needs Interview,Carolan,,doi
+15,10.7312/jack18600-024,2018,First Things First,,,doi
+16,10.5210/fm.v18i9.4633,2013,Effects of gender and tie strength on Twitter interactions,Kivran-Swaine,,doi
+17,10.1108/jd-07-2019-0142,2020,The complex information needs of disadvantaged young first-time mothers: insights into multiplicity of needs,Buchanan,,doi
+18,10.33915/etd.8810,,"First-time mothers' parenting knowledge during their infant's first year: Relations with information sources, social support networks, maternal self-efficacy, and infant development.",Elliott,,doi
+19,10.1016/j.ipl.2010.03.015,2010,Unrestricted and complete Breadth-First Search of trapezoid graphs in time,Crespelle,,doi
+20,10.31274/etd-180810-2798,,Predicting negative attributions in first-time mothers who are teens,Parsons,,doi
+21,10.7717/peerj.13498/supp-94,,Supplemental Information 94: Raw data exported from endothelial cell tube formation assays in HUVEC at 4 h (repeat the first time),,,doi
+22,10.67272/qtet-monograph-2026,2026,Quantum Time-Energy Theory,Machwaya,,doi
+23,10.5210/fm.v30i2.13742,2025,Humanities scholars’ needs for open social scholarship platforms as online scholarly information sharing infrastructure,Tracy,,doi
+24,10.52202/079017-4034,2024,State Space Models on Temporal Graphs: A First-Principles Study,Li,,doi
+25,10.17816/kazmj97213-53299,,Fig. 1. Volumetric rheopulmonogram and its first time derivative. Explanations in the text.,,,doi
+26,10.1007/s10994-023-06475-x,2023,Temporal graph learning for dynamic link prediction with text in online social networks,Dileo,,doi
+27,10.1016/j.comnet.2025.111596,2025,Temporal graph attention and contrastive learning model for link prediction in dynamic networks,Zhang,,doi
+28,10.1109/tnnls.2026.3711317,2026,Multiway Autoregressive Network: A Dynamic Graph Representation Framework for Temporal Link Prediction,He,,doi
+29,10.1109/ijcnn60899.2024.10650904,2024,Dynamic Link Prediction for New Nodes in Temporal Graph Networks,Zhu,,doi
+30,10.5220/0013688900004670,2025,Temporal Graph Networks for Bank Customer Churn Prediction with Dynamic,Sun,,doi
+31,10.36227/techrxiv.22658380,2023,Robust Temporal Link Prediction in Dynamic Complex Networks via Stable Gated Networks with Reinforcement Learning,Yang,,doi
+32,10.36227/techrxiv.22658380.v4,2023,Robust Temporal Link Prediction in Dynamic Complex Networks via Stable Gated Networks with Reinforcement Learning,Yang,,doi
+33,10.36227/techrxiv.22658380.v3,2023,Robust Temporal Link Prediction in Dynamic Complex Networks via Stable Gated Networks with Reinforcement Learning,Yang,,doi
+34,10.1016/j.ipm.2023.103292,2023,Temporal group-aware graph diffusion networks for dynamic link prediction,Huang,,doi
+35,10.1038/s41598-025-01696-7,2025,Dynamic graph convolutional networks with Temporal representation learning for traffic flow prediction,Zhang,,doi
+36,10.1109/ijcnn69854.2026.11728875,2026,An Enhanced Temporal Graph Network with Retrieval-Augmented Graph for Dynamic Link Prediction in Cryptocurrency Transactions,Obiri,,doi
+37,10.32469/10355/78601,,Dynamic spatio-temporal graph neural networks for hot topic prediction in scientific literature,Ren,,doi
+38,10.1109/tnnls.2026.3680219,2026,Explainable Multihop Social Link Prediction Based on Temporal Logical Rules in Dynamic Social Networks,Jia,,doi
+39,10.1109/eais58494.2024.10570036,2024,Correlation-enhanced Dynamic Graph Learning for Temporal Link Prediction,Chen,,doi
+40,10.2139/ssrn.6695189,2026,DyG-STEF: A Structural–Temporal Enhanced Transformer for Dynamic Graph Link Prediction,Wei,,doi
+41,10.1038/s41598-023-50977-6,2024,Dynamic network link prediction with node representation learning from graph convolutional networks,Mei,,doi
+42,10.1038/s41598-026-77774-1,2026,A lightweight graph neural network with decoupled static and dynamic representations for temporal link prediction in social networks,Han,,doi
+43,10.1109/icitcom70739.2026.11714387,2026,Dynamic Link Prediction for Smart Information Systems: A Systematic Literature Review of Graph Attention and Temporal Graph Neural Networks,Arfiani,,doi
+44,10.52611/11447/7125,,Text-based link prediction in social networks,,,doi
+45,10.3390/make5040069,2023,Entropy-Aware Time-Varying Graph Neural Networks with Generalized Temporal Hawkes Process: Dynamic Link Prediction in the Presence of Node Addition and Deletion,Najafi,,doi
+46,10.1016/j.neunet.2025.107963,2026,Dynamic graph transformation with multi-task learning for enhanced spatio-temporal traffic prediction,Bu,,doi
+47,10.1109/tnnls.2025.3545021,2025,Time-Aware Graph Learning for Link Prediction on Temporal Networks,Pan,,doi
+48,10.3390/e26060477,2024,"Link Prediction in Dynamic Social Networks Combining Entropy, Causality, and a Graph Convolutional Network Model",Huang,,doi
+49,10.1109/tnnls.2024.3398253/mm1,,Robust Temporal Link Prediction in Dynamic Complex Networks via Stable Gated Models With Reinforcement Learning_supp1-3398253.pdf,Liu,,doi
+50,10.2139/ssrn.5916324,2025,IVGAE-TAMA-BO: A novel temporal dynamic variational graph model for link prediction in global food trade networks with momentum structural memory and Bayesian optimization,Wang,,doi
+51,10.1016/j.eswa.2018.04.034,2018,Exploiting user-to-user topic inclusion degree for link prediction in social-information networks,Wang,,doi
+52,10.1109/pdcat.2014.33,2014,Topic Block: Mining User Inner Interests for Text and Link Analysis in Social Networks,Zang,,doi
+53,10.3998/mpub.12414985.cmp.12,,Topic-Term Similarity over Time,,,doi
+54,10.29252/jsdp.16.4.45,2020,Providing a Link Prediction Model based on Structural and Homophily Similarity in Social Networks,Eshaghpoor,,doi
+55,10.21203/rs.3.rs-574927/v1,2021,A Novel Similarity Measure of Link Prediction in Multi-Layer Social Networks Based on Reliable Paths,Rezaeipanah,,doi
+56,10.3390/math12020285,2024,Community-Aware Evolution Similarity for Link Prediction in Dynamic Social Networks,Choudhury,,doi
+57,10.1109/wccais.2014.6916658,2014,Using rough sets in homophily based link prediction in online social networks,Aboo Khachfeh,,doi
+58,10.4018/978-1-5225-9096-5.ch001,2019,Similarity-Based Indices or Metrics for Link Prediction,Bhanodia,,doi
+59,10.1109/cason.2009.30,2009,Enriching Trust Prediction Model in Social Network with User Rating Similarity,Borzymek,,doi
+60,10.1145/3487351.3492706,2021,My friends also prefer diverse music,Duricic,,doi
+61,10.33140/jrar.04.01.04,2023,An Online Topic Diffusion Prediction Approach on Heterogeneous Social Networks,,,doi
+62,10.70675/d1c68219z19c0z4727z96bcze7ab60445b00,,"Mining user similarity in online social networks : analysis,modeling and applications",Han,,doi
+63,10.1038/s41598-020-76799-4,2020,Similarity-based link prediction in social networks using latent relationships between the users,Zareie,,doi
+64,10.1093/geroni/igy023.137,2018,EDUCATIONAL HOMOPHILY WITHIN SOCIAL NETWORKS: COHORT EFFECTS OVER TIME,Webster,,doi
+65,10.1109/inventive.2016.7823266,2016,User behavior based link prediction in online social networks,Srilatha,,doi
+66,10.5220/0006276900730079,2017,Using a Time based Relationship Weighting Criterion to Improve Link Prediction in Social Networks,P. M. T. Muniz,,doi
+67,10.1007/978-3-662-45558-6_22,2014,A Method of User Recommendation in Social Networks Based on Trust Relationship and Topic Similarity,Ma,,doi
+68,10.1109/comcomap46287.2019.9018733,2019,User anchor link identification based on integrated similarity decision in multiple heterogeneous social networks,Wang,,doi
+69,10.32657/10356/141719,,Link prediction and recommendation in signed social networks,,,doi
+70,10.1145/3243082.3243088,2018,Context-based Time Score,Cavalcante,,doi
+71,10.4135/9781412994170.n150,2011,Homophily,,,doi
+72,10.1109/smarttechcon.2017.8358434,2017,Structural similarity based link prediction in social networks using firefly algorithm,Srilatha,,doi
+73,10.1145/3209219.3213595,2018,Towards Practical Link Prediction Approaches in Signed Social Networks,Li,,doi
+74,10.32920/24191931.v1,2023,Feature-Based Question Routing in Community Question Answering Platforms,Sorkhani,,doi
+75,10.32920/24191931,2023,Feature-Based Question Routing in Community Question Answering Platforms,Sorkhani,,doi
+76,10.1007/978-3-319-56756-3_4,2017,Online Question-Answering (Q&amp;A),Shah,,doi
+77,10.1016/j.ins.2022.06.072,2022,Feature-based question routing in community question answering platforms,Sorkhani,,doi
+78,10.1145/2766462.2767849,2015,Cross-Platform Question Routing for Better Question Answering,Bagdouri,,doi
+79,10.1109/icsc.2012.34,2012,Evaluating Temporal Information Understanding with Temporal Question Answering,UzZaman,,doi
+80,10.1145/2505515.2505670,2013,Learning to rank for question routing in community question answering,Ji,,doi
+81,10.1108/oir-10-2016-0299,2018,Online investigation of users’ attitudes using automatic question answering,Zhang,,doi
+82,10.18653/2026.emnlp-main.140,2026,DiscoTrace: Representing and Comparing Answering Strategies of Humans and LLMs in Information-Seeking Question Answering,Srikanth,,doi
+83,10.1145/2063576.2063885,2011,Question routing in community question answering,Li,,doi
+84,10.1109/educon54358.2023.10125207,2023,MyOracle: A Question-Answering application to improve access to information for low-literacy users,Didi,,doi
+85,10.1007/11766254_55,2006,Question Answering with Imperfect Temporal Information,Schockaert,,doi
+86,10.1016/j.ijinfomgt.2012.07.007,2013,Why users keep answering questions in online question answering communities: A theoretical and empirical investigation,Jin,,doi
+87,10.1109/cita.2015.7349828,2015,Information seeking features of a PICO-based medical question-answering system,Vong,,doi
+88,10.1145/1871437.1871678,2010,Routing questions to appropriate answerers in community question answering services,Li,,doi
+89,10.21236/ada460042,1999,Information Extraction Supported Question Answering,Srihari,,doi
+90,10.1016/j.ipm.2023.103367,2023,Biomedical extractive question answering based on dynamic routing and answer voting,Hu,,doi
+91,10.5755/j01.itc.52.3.33449,2023,Deep Semantic Understanding and Sequence Relevance Learning for Question Routing in Community Question Answering,Li,,doi
+92,10.2139/ssrn.7166863,2026,HAF-FinQA: Software for uncertainty-aware honesty evaluationand response routing in financial question answering,WANG,,doi
+93,10.18653/v1/2021.emnlp-main.293,2021,Adaptive Information Seeking for Open-Domain Question Answering,Zhu,,doi
+94,10.6028/nist.sp.500-246.qa-cymfony,1999,Information Extraction Supported Question Answering,Srihari,,doi
+95,10.2139/ssrn.7067175,2026,KGtelescope: Knowledge Graph Guided Model Routing for Factual Question Answering,Spahiu,,doi
+96,10.1145/3774905.3793911,2026,Temporal Information Retrieval And Question Answering in the Age of LLMs,Piryani,,doi
+97,10.6028/nist.sp.500-246.cymfony,1999,Information Extraction Supported Question Answering,Srihari,,doi
+98,10.1145/3019612.3019762,2017,Text-based question routing for question answering communities via deep learning,Azzam,,doi
+99,10.1007/s10489-022-03369-8,2022,ExpRec: Deep knowledge-awared question routing in software question answering community,Liu,,doi
+100,10.1145/2491172.2491177,2013,Towards human-centric personalized expertise ranking in community-based question answering,Yang,,doi
+101,10.1145/2187980.2188201,2012,A classification-based approach to question routing in community question answering,Zhou,,doi
+102,10.1109/icde.2018.00240,2018,A Multi-Objective Optimization Approach for Question Routing in Community Question Answering Services (Extended Abstract),Cheng,,doi
+103,10.1145/2505515.2505720,2013,CQArank,Yang,,doi
+104,10.1609/icwsm.v12i1.15015,2018,QDEE: Question Difficulty and Expertise Estimation in Community Question Answering Sites,Sun,,doi
+105,10.32657/10356/174975,,The effects of question cues on responses and responders in community question-answering: a goal-framing approach,,,doi
+106,10.24963/ijcai.2020/449,2020,EndCold: An End-to-End Framework for Cold Question Routing in Community Question Answering Services,Sun,,doi
+107,10.1145/3589335.3651445,2024,SE-PQA: Personalized Community Question Answering,Kasela,,doi
+108,10.1145/2492517.2492559,2013,Routing questions for collaborative answering in community question answering,Chang,,doi
+109,10.3390/electronics13163260,2024,Predicting Question Popularity for Community Question Answering,Wu,,doi
+110,10.1109/tkde.2017.2696008,2017,A Multi-Objective Optimization Approach for Question Routing in Community Question Answering Services,Cheng,,doi
+111,10.1007/s10489-018-1286-z,2018,Formulation of a hybrid expertise retrieval system in community question answering services,Kundu,,doi
+112,10.1016/j.knosys.2020.106535,2021,Topic sensitive hybrid expertise retrieval system in community question answering services,Kundu,,doi
+113,10.1016/j.dss.2019.113164,2020,Preference enhanced hybrid expertise retrieval system in community question answering services,Kundu,,doi
+114,10.1109/asonam.2014.6921604,2014,Exploring user expertise and descriptive ability in community question answering,Yang,,doi
+115,10.1109/wcnc49053.2021.9417482,2021,QAAN: Question Answering Attention Network for Community Question Classification,Wang,,doi
+116,10.1007/s10588-021-09340-1,2021,Online discussion threads as conversation pools: predicting the growth of discussion threads on reddit,Horawalavithana,,doi
+117,10.3102/ip.24.2101341,2024,Types of Online Discussion Threads and Student Two-Way Interaction in Online Discussion,Yen,,doi
+118,10.1177/1461444812445877,2012,Social media and online political discussion: The effect of cues and informational cascades on participation in online political communities,Velasquez,,doi
+119,10.3102/ip.23.2006496,2023,Student Closeness in Online Social Interaction and Online Discussion Threads,Yen,,doi
+120,10.4324/9780203381113-21,2013,"Claims- makers versus counter claims- makers: new sites of civic empowerment in the construction, affirmation and contestation of moral panic narratives through online newspaper discussion- threads J AME S MORR I S ON",,,doi
+121,10.1016/j.osnem.2023.100273,2023,Using social-media-network ties for predicting intended protest participation in Russia,Kopacheva,,doi
+122,10.31235/osf.io/ayu6k,2017,The co-evolution of emotional well-being with weak and strong friendship ties,Elmer,,doi
+123,10.1093/comnet/cny010,2018,Modelling structure and predicting dynamics of discussion threads in online boards,Medvedev,,doi
+124,10.31234/osf.io/d8t4h,2017,The co-evolution of emotional well-being with weak and strong friendship ties,Elmer,,doi
+125,10.14220/9783737002813.121,2014,Friendship and Loyalty in Early Modern Europe,Loiselle,,doi
+126,10.35542/osf.io/gkxzm_v1,2026,Echo Matrix Analysis: An Analytical Approach to Tracing Knowledge Co-Construction in Discussion Threads,Flor,,doi
+127,10.2139/ssrn.2103352,2012,Promoting Critical Thinking in Online Discussion Threads: Lessons Learned Teaching Economics,Onodipe,,doi
+128,10.1109/ichi.2015.82,2015,Predicting User Participation and Detecting User Role Diffusion in Online Health Communities,Wang,,doi
+129,10.14220/9783737002813.137,2014,"Friendship, Loyalty and Allegiance in Civil War: Scotland, 1637 – 51",Adams,,doi
+130,10.1016/b978-0-12-200250-2.50011-3,1977,INFORMAL SOCIAL PARTICIPATION: VISITING AND FRIENDSHIP,CURTIS,,doi
+131,10.1007/978-94-007-1633-9_3,2011,"Common Ties: Immigrant, Refugee, and Ethnic Communities",Bruhn,,doi
+132,10.1177/1065912916652503,2016,Predicting Online Political Participation,Feezell,,doi
+133,10.4324/9781315224961-22,2018,Common Threads,Kaimann,,doi
+134,10.1093/geronj/24.4.461,1969,The Relationship of Occupational Status to Friendship Ties in Three Planned Retirement Communities,Bultena,,doi
+135,10.1515/9783110884807-017,1992,Communities,,,doi
+136,10.1108/tc-10-2021-0021,2022,Italian and British therapeutic communities: common threads from the 1960s to the 2010s,Haigh,,doi
+137,10.4324/9780203722381-13,2013,‘It’s Mine!’ – Participation and ownership within virtual co-creation environments,,,doi
+138,10.5860/choice.30-4613,1993,Common threads: a parade of American clothing,,,doi
+139,10.1163/9789401210805_015,2014,Blood Ties: Interpretive Communities and Popular (Gender) Genres,Ginés,,doi
+140,10.5860/choice.29-5745,1992,AIDS and the social sciences: common threads,,,doi
+141,10.20378/irb-112483,,Interaction as Power and Responsibility : How Social Media Reshapes User Roles and Communication Patterns,,,doi
+142,10.1109/fruct.2016.7584770,2016,Improved topic models for social media via community detection using user interaction and content similarity,Prateek,,doi
+143,10.18653/v1/w17-4420,2017,"Distributed Representation, LDA Topic Modelling and Deep Learning for Emerging Named Entity Recognition from Social Media",Jansson,,doi
+144,10.71284/ihsc.20251,2025,HEALTH THROUGH COMMUNICATION BUTTONS: REFLECTIONS OF INTERACTION TOOLS ON SERVICE DELIVERY IN SOCIAL MEDIA,Turan,,doi
+145,10.5220/0010559000600070,2021,textPrep: A Text Preprocessing Toolkit for Topic Modeling on Social Media Data,Churchill,,doi
+146,10.1145/3527188.3561927,2022,"Does Media Format Matter? Investigating the Toxicity, Sentiment and Topic of Audio Versus Text Social Media Messages",Li,,doi
+147,10.2196/preprints.26310,2020,Cancer Communication and User Engagement on Chinese Social Media: Content Analysis and Topic Modeling Study (Preprint),Chen,,doi
+148,10.1109/access.2019.2890826,2019,Predicting Topic Participation by Jointly Learning User Intrinsic and Extrinsic Preference,Zhou,,doi
+149,10.22323/377720260509071409,2026,User perceptions of incidental exposure to science content on social media — a qualitative study,Meier,,doi
+150,10.32920/21692879.v1,2022,"Does Media Format Matter? Investigating the Toxicity, Sentiment and Topic of Audio Versus Text Social Media Messages",Li,,doi
+151,10.32920/21692879.v2,2023,"Does Media Format Matter? Investigating the Toxicity, Sentiment and Topic of Audio Versus Text Social Media Messages",Li,,doi
+152,10.32920/21692879,2023,"Does Media Format Matter? Investigating the Toxicity, Sentiment and Topic of Audio Versus Text Social Media Messages",Li,,doi
+153,10.18297/etd/2834,,A framework for clustering and adaptive topic tracking on evolving text and social media data streams.,Nutakki,,doi
+154,10.2196/preprints.65631,2024,Predicting User Engagement in Health Misinformation Correction on Social Media Platforms in Taiwan: Content Analysis and Text Mining Study (Preprint),Kuo,,doi
+155,10.1007/978-981-10-2993-6_16,2016,Generating User-oriented Text Summarization Based on Social Networks Using Topic Models,Xu,,doi
+156,10.1109/iceca52323.2021.9676120,2021,Prediction of Hot Topic in Social Media Based on User Participation Behavior in Social Hotspots,Ravi Krishna,,doi
+157,10.1080/23311983.2020.1837461,2020,Digital media vs mainstream media: Exploring the influences of media exposure and information preference as correlates of media credibility,Salaudeen,,doi
+158,10.36287/setsci.4.5.040,2019,Classification of User Comments for Social Media Applications using Text Mining,Dandıl,,doi
+159,10.1109/bigdata66926.2025.11402391,2025,Effects of a “Topic Diversification System” Facilitating Diverse Topic Exposure on Topic Interest and Social Media Engage Behavior*,Nagura,,doi
+160,10.14711/thesis-991013285659503412,,Cultivating user engagement in multimodal crisis communication on social media,He,,doi
+161,10.23883/ijrter.2017.3018.k3lxm,2017,Predicting user preference for movies using movie lens dataset,,,doi
+162,10.5220/0010986100003122,2022,"Predicting Depression with Text, Image, and Profile Data from Social Media",Ignatiev,,doi
+163,10.17918/etd-6016,,Understanding user interaction patterns in health social media,Chuang,,doi
+164,10.1021/acs.jcim.7b00249.s003,,Chemical Topic Modeling: Exploring Molecular Data Sets Using a Common Text-Mining Approach,,,doi
+165,10.1021/acs.jcim.7b00249.s002,,Chemical Topic Modeling: Exploring Molecular Data Sets Using a Common Text-Mining Approach,,,doi
+166,10.1016/j.socnet.2026.06.006,2026,Not all bonds are created equal: Dyadic latent class models for relational event data,Lakdawala,,doi
+167,10.1017/nws.2019.57,2019,Reliability of relational event model estimates under sampling: How to fit a relational event model to 360 million dyadic events,Lerner,,doi
+168,10.32657/10356/70621,,Monitoring of dyadic conversations : a social signal processing approach,,,doi
+169,10.1016/j.socnet.2015.05.001,2015,Relational event models for social learning in MOOCs,Vu,,doi
+170,10.1371/journal.pone.0339579,2025,Generating interaction gestures in dyadic conversations using a diffusion model,Okadome,,doi
+171,10.1016/j.socnet.2024.05.004,2024,Modeling non-linear effects with neural networks in Relational Event Models,Filippi-Mazzola,,doi
+172,10.1016/j.socnet.2021.08.004,2022,Non-parametric estimation of reciprocity and triadic effects in relational event networks,Juozaitienė,,doi
+173,10.21437/interspeech.2026-3052,2026,Predicting Cognitive Load from Speech and Interaction Dynamics in Dyadic Conversations,Chowdhury,,doi
+174,10.61686/pupcc78679,,,,,doi
+175,10.1016/j.socnet.2018.02.001,2018,Trading favors—Examining the temporal dynamics of reciprocity in congressional collaborations using relational event models,Brandenberger,,doi
+176,10.1109/aciiw71585.2026.11712079,2026,A Relational-Latent World Model for Long-Horizon Dyadic Interaction: Results on the ACII-DaiKon 2026 Challenge,Abraham,,doi
+177,10.1515/9783110907643.199,1975,"Interaction Units during Speaking Turns in Dyadic, Face-to-Face Conversations",DUNCAN,,doi
+178,10.1016/j.patcog.2021.107920,2021,Dyadic relational graph convolutional networks for skeleton-based human interaction recognition,Zhu,,doi
+179,10.1016/j.socnet.2026.10.001,2027,Receiver inference in relational event history data: Reconstructing communication networks with large language models,Prins,,doi
+180,10.1016/j.socnet.2010.02.001,2010,A generalized model of relational similarity,Kovács,,doi
+181,10.64240/0993f63c62,2025,Social network formation and strategic interaction in large networks,,,doi
+182,10.4324/9781351003063-2,2020,Relational concepts and challenges to network analysis in social archaeology,Knappett,,doi
+183,10.1016/j.socnet.2020.02.009,2020,The duality of firms and directors in board interlock networks: A relational event modeling approach,Valeeva,,doi
+184,10.1016/j.socnet.2023.03.004,2023,What is the Point of Change? Change Point Detection in Relational Event Models,Shafiee Kamalabad,,doi
+185,10.1016/j.chaos.2018.11.027,2019,Modeling the evolution of interaction behavior in social networks: A dynamic relational event approach for real-time analysis,Mulder,,doi
+186,10.2307/2095042,1982,A Stochastic Model of Relational Control in Dyadic Interaction,Manderscheid,,doi
+187,10.1145/3308560.3316707,2019,Onto Model-based Anomalous Link Pattern Mining on Feature-Rich Social Interaction Networks,Atzmueller,,doi
+188,10.1109/tcss.2021.3070239,2022,Connections Between Relational Event Model and Inverse Reinforcement Learning for Characterizing Group Interaction Sequences,Wu,,doi
+189,10.1016/j.lcsi.2018.05.003,2018,"The interplay between parental argumentative strategies, children's reactions and topics of disagreement during family conversations",Bova,,doi
+190,10.1016/j.ins.2017.05.018,2017,User clustering in a dynamic social network topic model for short text streams,Qiu,,doi
+191,10.1002/9781118562796.ch5,2012,Topic‐based Generative Models for Text Information Access,,,doi
+192,10.1109/ssp.2011.5967741,2011,Dynamic relational topic model for social network analysis with noisy links,Wang,,doi
+193,10.5220/0005101803000307,2014,Web Content Classification based on Topic and Sentiment Analysis of Text,Liu,,doi
+194,10.4135/9781483399782.n15,2017,Topic Models,,,doi
+195,10.5220/0011826700003467,2023,Novel Topic Models for Content Based Recommender Systems,Maanicshah,,doi
+196,10.1016/b978-0-12-411511-8.00003-7,2014,"Discovery of Emergent Issues and Controversies in Anthropology Using Text Mining, Topic Modeling, and Social Network Analysis of Microblog Content",Marwick,,doi
+197,10.2139/ssrn.1520110,2009,Social Ties and User Generated Content: Evidence from an Online Social Network,Shriver,,doi
+198,10.4135/9781071878828.n13,2022,Modeling Text Data: Topic Models,,,doi
+199,10.3390/g1030317,2010,"Coevolution of Cooperation, Response to Adverse Social Ties and Network Structure",Van Segbroeck,,doi
+200,10.1080/17517575.2016.1177204,2016,The dynamic evolution of social ties and user-generated content: a case study on a Douban group,Shan,,doi
+201,10.5753/isys.2021.1799,2021,Topical Rumor Detection based on Social Network Topic Models Relationship,Nolasco,,doi
+202,10.1007/978-3-319-94105-9_8,2018,On Dynamic Topic Models for Mining Social Media,Jaradat,,doi
+203,10.5040/9780755620029.0010,2014,Commonwealth Accredited Organisations,,,doi
+204,10.5040/9780755620029.ch-004,2014,Old Links and New Ties,,,doi
+205,10.1108/ajim-02-2022-0091,2022,Detecting the research structure and topic trends of social media using static and dynamic probabilistic topic models,Inaam ul haq,,doi
+206,10.1145/2348283.2348360,2012,Social-network analysis using topic models,Cha,,doi
+207,10.32657/10356/65539,,Ranking user generated content using topic models,Ma,,doi
+208,10.1287/isre.2018.0790,2019,A Coevolution Model of Network Structure and User Behavior: The Case of Content Generation in Online Social Networks,Bhattacharya,,doi
+209,10.1111/2041-210x.70303/v1/review2,2025,"Review for ""Trait coevolution and causal inference using generalized dynamic phylogenetic models""",,,doi
+210,10.2139/ssrn.3117827,2018,What's Alter Got to Do with It? A Consideration of Network Content and the Social Ties That Provide It,Greenberg,,doi
+211,10.1111/2041-210x.70303/v2/review2,2026,"Review for ""Trait coevolution and causal inference using generalized dynamic phylogenetic models""",,,doi
+212,10.1111/2041-210x.70303/v1/review1,2025,"Review for ""Trait coevolution and causal inference using generalized dynamic phylogenetic models""",,,doi
+213,10.1007/978-1-4614-6170-8_100781,2014,Topic Information Diffusion,,,doi
+214,10.1007/978-1-4939-7131-2_101362,2018,Topic Information Diffusion,,,doi
+215,10.14428/esann/2024.es2024-141,2024,Link prediction heuristics for temporal graph benchmark,Dileo,,doi
+216,10.1016/j.neucom.2026.133720,2026,TriAdapt-DGNN: Triple adaptive dynamic graph neural network for temporal link prediction,Peng,,doi
+217,10.1109/iciibms70799.2026.11842243,2026,Dynamic Feature Interaction Graph Network for Temporal Tabular Prediction,Lin,,doi
+218,10.1007/s13042-026-03361-5,2026,TESS: dynamic graph link prediction based on temporal awareness and feature compensation fusion,Chang,,doi
+219,10.1109/peeec67807.2025.00173,2025,Evaluating the Temporal Generalization of TGAT for Link Prediction on Dynamic Wikipedia Graph,Cui,,doi
+220,10.1007/s10489-025-06691-z,2025,A dynamic graph-based multiscale spatio-temporal feature enhancement network applied to ENSO prediction,Shao,,doi
+221,10.1007/s11192-026-05851-3,2026,FOS: a large-scale temporal graph benchmark for scientific interdisciplinary link prediction,Rezaee,,doi
+222,10.1609/aaai.v40i32.39956,2026,Unlocking Multi-Modal Potentials for Link Prediction on Dynamic Text-Attributed Graphs,Xu,,doi
+223,10.1109/tsmc.2025.3572738/mm1,,Link-Based Attributed Graph Clustering via Approximate Generative Bayesian Learning_supp1-3572738.pdf,Hu,,doi
+224,10.2139/ssrn.4837238,2024,Dynfttl: Dynamic Graph Clustering with Historical Feature Transition and Local Temporal Learning,Ma,,doi
+225,10.1145/3308560.3316587,2019,Link Prediction with Mutual Attention for Text-Attributed Networks,Brochier,,doi
+226,10.7717/peerj-cs.1073/table-3,,Table 3: Statistics about link prediction benchmark datasets.,,,doi
+227,10.1109/cscwd57460.2023.10152711,2023,Dynamic Link Prediction Using Graph Representation Learning with Enhanced Structure and Temporal Information,Wu,,doi
+228,10.3233/ida-216169,2023,Temporal motif-based attentional graph convolutional network for dynamic link prediction,Wu,,doi
+229,10.1109/ic2e365635.2025.11166701,2025,Dynamic Link Prediction Analysis Using Temporal Adaptive Graph Convolutional Long Short-Term Memory,Jaggi,,doi
+230,10.1145/3569930,2023,A Critical Study on Data Leakage in Recommender System Offline Evaluation,Ji,,doi
+231,10.1145/3705328.3759329,2025,Don't Get Ahead of Yourself: A Critical Study on Data Leakage in Offline Evaluation of Sequential Recommenders,Le,,doi
+232,10.1145/3773078.3831857,2026,We've Already Been There: A Study of Data Leakage in Ephemeral Group Recommender Systems,Lupicki,,doi
+233,10.21203/rs.3.rs-11529962/v1,2026,Hybrid recommendation of healthcare interventions for personalised patient engagement: a leakage-free offline evaluation on synthetic electronic health records,Ajayi,,doi
+234,10.3390/geohazards7030090,2026,"Spatial Leakage in Classifying NASA FIRMS Thermal Anomalies as Wildfire Incidents: A Leakage-Controlled Evaluation of Radiometric, Temporal, and Spatiotemporal Features",Soltan,,doi
+235,10.3390/en0004748438,2026,Quantifying Temporal Data Leakage in Machine Learning-Based Fault Classification for Grid-Connected Photovoltaic Systems: A Leakage-Guarded Evaluation Protocol,Puiul,,doi
+236,10.1109/icecai72248.2026.11808703,2026,Temporal Data Leakage in Decomposition-Based Deep Learning: A Leakage-Free CNN-LSTM Fusion Framework for Time-Series Forecasting,Han,,doi
+237,10.1145/3773078.3831937,2026,From Click Modeling to Offline and Off-Policy Evaluation in Carousel Recommendation,Kang,,doi
+238,10.1145/3298689.3347069,2019,Revisiting offline evaluation for implicit-feedback recommender systems,Jeunen,,doi
+239,10.1145/3705328.3748762,2025,Bayesian Perspectives on Offline Evaluation for Recommender Systems,Benigni,,doi
+240,10.1109/bigdata52589.2021.9671419,2021,Compressive Features in Offline Reinforcement Learning for Recommender Systems,Pham,,doi
+241,10.1021/acssuschemeng.6c08315.s001,,Temporal Data Leakage Inflates Machine Learning Performance in Compostable PBAT/PLA Polymer Biodegradation Modeling,,,doi
+242,10.1145/3705328.3748051,2025,Privacy-Preserving Social Recommendation: Privacy Leakage and Countermeasure,Chen,,doi
+243,10.1145/2532508.2532509,2013,Offline evaluation of recommender systems,Levy,,doi
+244,10.1145/3705328.3748164,2025,Time to Split: Exploring Data Splitting Strategies for Offline Evaluation of Sequential Recommenders,Gusak,,doi
+245,10.1145/3604915.3608839,2023,Widespread Flaws in Offline Evaluation of Recommender Systems,Hidasi,,doi
+246,10.1145/3383313.3412259,2020,On Target Item Sampling in Offline Recommender System Evaluation,Cañamares,,doi
+247,10.1145/3523227.3547371,2022,Tutorial on Offline Evaluation for Group Recommender Systems,Barile,,doi
+248,10.3389/fdata.2022.910030,2022,Offline Evaluation of Recommender Systems in a User Interface With Multiple Carousels,Ferrari Dacrema,,doi
+249,10.1007/978-1-4614-2053-8_8,2012,Future Trends in Data Leakage,Shabtai,,doi
+250,10.5220/0011691900003405,2023,Data Leakage in Isolated Virtualized Enterprise Computing Systems,Wolf,,doi
+251,10.1145/3800587,2026,Improving Methodological Standards in Recommender Systems Offline Evaluation,Jannach,,doi
+252,10.1145/3460231.3474608,2021,Offline Evaluation Standards for Recommender Systems,Wong,,doi
+253,10.1145/3240323.3240334,2018,REVEAL 2018,Joachims,,doi
+254,10.21203/rs.3.rs-10217060/v1,2026,FinGPT Under Scrutiny for Look-Ahead Bias: Evaluating Temporal Reasoning Capability Against Data Leakage.,Leckat,,doi
+255,10.7717/peerj-cs.532/supp-1,,Supplemental Information 1: Python code for finding similarity between user input question and questions from the corpus.,,,doi
+256,10.1109/waina.2014.108,2014,"Reputation on Stack Exchange: Tag, You're It!",MacLeod,,doi
+257,10.14711/thesis-991012615767003412,,Transfer learning for detecting question similarity between stack overflow posts,Kwan,,doi
+258,10.1177/01655515221118665,2022,Is this question going to be closed? Answering question closibility on Stack Exchange,Roy,,doi
+259,10.1145/2396761.2398493,2012,Topic-sensitive probabilistic model for expert finding in question answer communities,Zhou,,doi
+260,10.7717/peerj-cs.3988/supp-1,,Supplemental Information 1: Semantic Question Similarity Dataset.,,,doi
+261,10.1109/clei56649.2022.9959915,2022,Question Similarity Detection on Stack Overflow Sites,Botto-Tobar,,doi
+262,10.1016/j.ipm.2019.02.017,2019,Temporal expert profiling: With an application to T-shaped expert finding,Dehghan,,doi
+263,10.1016/j.inffus.2024.102581,2024,TS-align: A temporal similarity-aware entity alignment model for temporal knowledge graphs,Zhang,,doi
+264,10.1016/j.ipm.2017.04.002,2017,On dynamicity of expert finding in community question answering,Neshati,,doi
+265,10.70675/4cc30d33z4a62z4702zaf1cz54bc6900cb64,,Belief detection and temporal analysis of experts in question answering communities : case strudy on stack overflow,Attiaoui,,doi
+266,10.1016/j.eswa.2021.116281,2022,Finding most informative common ancestor in cross-ontological semantic similarity assessment: An intrinsic information content-based approach,Adhikari,,doi
+267,10.1016/j.ipm.2012.07.002,2013,"Integrating expert profile, reputation and link analysis for expert finding in question-answering websites",Liu,,doi
+268,10.3390/info10060183,2019,A Hypergraph Data Model for Expert-Finding in Multimedia Social Networks,Amato,,doi
+269,10.1016/j.eswa.2023.120502,2023,HLGST: Hybrid local–global spatio-temporal model for travel time estimation using Siamese graph convolutional with triplet networks,Tag Elsir,,doi
+270,10.1016/j.eswa.2023.120042,2023,Here are the answers. What is your question? Bayesian collaborative tag-based recommendation of time-sensitive expertise in question-answering communities,Costa,,doi
+271,10.1615/jautomatinfscien.v48.i2.30,2016,On the Question of Finding the Value of Routing Problem with Constraints,Chentsov,,doi
+272,10.64628/ab.apmr7fr9x,2021,The UK needs a rebrand – an expert explains how,Temporal,,doi
+273,10.14293/s2199-ssp-am26-01012,2026,Collaborating with Societies: Finding the Right Publication Model and Meeting Needs in Changing Times,Vrooman,,doi
+274,10.3998/mpub.6731.cmp.h989r6784,,Tag Question &amp; Reassurance,,,doi
+275,10.3390/app122110750,2022,Game Development Topics: A Tag-Based Investigation on Game Development Stack Exchange,Almansoury,,doi
+276,10.1016/j.eswa.2021.115044,2021,Intern retrieval from community question answering websites: A new variation of expert finding problem,Rostami,,doi
+277,10.1016/j.eswa.2010.09.033,2011,Techniques for finding similarity knowledge in OLAP reports,Hsu,,doi
+278,10.1016/j.array.2026.100793,2026,Scalable conversion of Stack Exchange network-based question answering sites’ data dump to SQL Server database – A case of Stack Overflow data dump,Fatima,,doi
+279,10.1007/s12626-013-0038-0,2013,Mining History of Gamification Towards Finding Expertise in Question and Answering Communities: Experience and Practice with Stack Exchange,Thongtanunam,,doi
+280,10.1016/j.lcsi.2017.04.002,2017,Group-work discussions and content knowledge gains: Argumentative inner speech as the missing link?,Larraín,,doi
+281,10.2139/ssrn.4929074,2024,Deriving Marketing Intelligence Using Online User Generated Textual Content: a Review of Text Mining Applications,Fernando,,doi
+282,10.18653/v1/w18-5602,2018,Treatment Side Effect Prediction from Online User-generated Content,Nguyen,,doi
+283,10.2139/ssrn.7389081,2026,Content in Graph Clothing: Structural Link Prediction Does Not Beat a Text Baseline for Weakness Classification of Vulnerability Reports,Rashidi,,doi
+284,10.1007/978-1-4842-3267-5_14,2017,Notes on Online Discussions,Lull,,doi
+285,10.1007/978-3-319-73830-7_20,2018,Predicting App Usage Based on Link Prediction in User-App Bipartite Network,Tan,,doi
+286,10.21203/rs.3.rs-939985/v1,2021,Better Network Modeling For Link Prediction In Protein-Protein Interaction Networks,Yuen,,doi
+287,10.5210/fm.v17i3.3533,2012,"Free interactions, hierarchical structure: Factors explaining replies attraction in online discussions",Himelboim,,doi
+288,10.1109/skg.2010.14,2010,User Interaction Based Network Growth Model of Semantic Link Network,Ren,,doi
+289,10.3390/info10010001,2018,User-Personalized Review Rating Prediction Method Based on Review Text Content and User-Item Rating Matrix,Wang,,doi
+290,10.52851/wt.v4i1.47,2023,Development of a Thread-Based Interaction Model to Increase User Connection in Online Communities,Afrita,,doi
+291,10.70675/c8feb7d9zadfdz4b9dz83cdza9f1ef419d5a,,Predicting User-Centric Behavior : mobility and content popularity,Tatar,,doi
+292,10.1109/icnidc.2009.5360901,2009,User behaviors in an Online Social Network,Guo,,doi
+293,10.2139/ssrn.5337616,2025,Analyzing the Cultural Landscape of Chinese Art Districts Through Online Social Media: A Text Mining and Theoretical Interpretation Using User-Generated Content,HAO,,doi
+294,10.1109/icdmw.2014.72,2014,Cost-Effective User Monitoring for Popularity Prediction of Online User-Generated Content,Yang,,doi
+295,10.29007/qvd2,2019,Standard APIs and link prediction for the digital thread,Reichwein,,doi
+296,10.1007/s11257-007-9033-x,2007,Predicting time-sharing in mobile interaction,Miettinen,,doi
+297,10.1349/ddlp.2219,,Link prediction for network data,Xu,,doi
+298,10.21203/rs.3.rs-6611813/v1,2025,Analyzing the Cultural Landscape of Chinese Art Districts through Online Social Media —A Text Mining and Theoretical Interpretation Using User-Generated Content,HAO,,doi
+299,10.1016/b978-0-08-026058-7.50062-5,1980,DISCUSSIONS AND REPLIES,,,doi
+300,10.7717/peerjcs.1549/fig-2,,Figure 2: User interaction to shape network structure and user characteristics.,,,doi
+301,10.18535/ijecs/v5i10.47,2016,A Review on Prediction of User Action Interpretation for Online Content Optimization,,,doi
+302,10.70675/deffaec5z9178z4a1dzaccez45eda2f2f028,,From semantic-aware to semantic-enhanced knowledge graph embedding models for link prediction,Hubert,,doi
+303,10.1109/hpec55821.2022.9926326,2022,Edge-Connected Jaccard Similarity for Graph Link Prediction on FPGA,Sathre,,doi
+304,10.2139/ssrn.4236237,2022,Graph Attention Network Via Node Similarity for Link Prediction,Yang,,doi
+305,10.1186/s12859-017-1460-z,2017,Link prediction in drug-target interactions network using similarity indices,Lu,,doi
+306,10.36227/techrxiv.13312610,2020,On Edge Reweighting for Link Prediction with Graph Auto-Encoders,Huang,,doi
+307,10.36227/techrxiv.13312610.v1,2020,On Edge Reweighting for Link Prediction with Graph Auto-Encoders,Huang,,doi
+308,10.36227/techrxiv.13312610.v2,2020,On Edge Reweighting for Link Prediction with Graph Auto-Encoders,Huang,,doi
+309,10.1109/icwr61162.2024.10533376,2024,Inter-Layer Similarity-Based Graph Neural Network for Link Prediction in Social Multiplex Networks,Abedini,,doi
+310,10.20944/preprints202305.0797.v1,2023,Graph Neural Network Based Efficient Subgraph Embedding 2 Method for Link Prediction in Mobile Edge Computing,Deng,,doi
+311,10.1021/acs.macromol.5c03015.s001,,MacroSimGNN: Efficient and Accurate Prediction of Macromolecule Pairwise Similarity via A Graph Neural Network,,,doi
+312,10.3390/s23104936,2023,Graph Neural Network-Based Efficient Subgraph Embedding Method for Link Prediction in Mobile Edge Computing,Deng,,doi
+313,10.1142/9781786345097_0018,2018,Link Prediction: Node-Similarity-based Methods,,,doi
+314,10.1109/bigdata66926.2025.11401467,2025,"Evaluating Knowledge Graph Complexity via Semantic, Spectral, and Structural Metrics for Link Prediction",Gul,,doi
+315,10.7763/ijet.2010.v2.143,2010,Using Semantic Information to Improve Link Prediction Results in Network Datasets,Sachan,,doi
+316,10.2139/ssrn.4883752,2024,Semantic Scene Graph Generation Based on an Edge Dual Scene Graph and Message Passing Neural Network,Kim,,doi
+317,10.1109/access.2023.3283029,2023,LeL-GNN: Learnable Edge Sampling and Line Based Graph Neural Network for Link Prediction,Morshed,,doi
+318,10.4304/jsw.7.5.1022-1029,2012,Semantic Based Graph Mining Technology for Automatic Service Semantic Link Network Navigation,Zhao,,doi
+319,10.1155/2021/1277579,2021,Adaptive Similarity Function with Structural Features of Network Embedding for Missing Link Prediction,Zhang,,doi
+320,10.70675/97146c55z0728z4e96zb15ez784cb0776cd0,,Evaluating and improving explanation quality of graph neural network link prediction on knowledge graphs,Halliwell,,doi
+321,10.1140/epjb/s10051-023-00495-1,2023,Graph attention network via node similarity for link prediction,Yang,,doi
+322,10.1021/acs.jctc.3c00995.s001,,Graph-Neural-Network-Based Unsupervised Learning of the Temporal Similarity of Structural Features Observed in Molecular Dynamics Simulations,,,doi
+323,10.64898/2026.02.21.707210,2026,LinkDTI: Drug-Target Interactions prediction through a Link Prediction framework on Biomedical Knowledge Graph,Mondal,,doi
+324,10.58837/chula.the.2023.106,,Integrated edge feature into graph convolution neural network for drug-protein binding affinity prediction,,,doi
+325,10.1109/icaice63571.2024.10863930,2024,Heterogeneous Graph Neural Network Focused on Structural Features for Link Prediction,Bai,,doi
+326,10.3390/electronics15112413,2026,Type-Constrained Structural–Semantic Fusion with Dynamic Relation Priors for Industrial Knowledge Graph Link Prediction and Its Application in Fault Diagnosis,Luo,,doi
+327,10.1016/j.socnet.2021.06.003,2022,Worth the weight: Conceptualizing and measuring strong versus weak tie homophily,McMillan,,doi
+328,10.1016/j.socnet.2014.08.002,2015,"Why does everybody hate me? Balance, status, and homophily: The triumvirate of signed tie formation",Yap,,doi
+329,10.1016/j.socnet.2021.06.004,2023,Drivers of tie formation in the Canadian climate change policy network: Belief homophily and social structural processes,Howe,,doi
+330,10.1016/s0378-8733(00)00015-0,2000,Personal network integration: transitivity and homophily in strong-tie relations,Louch,,doi
+331,10.1016/j.osnem.2025.100310,2025,Explaining homophily without social selection: The role of transitivity in the formation of homophilic ties,Gubanov,,doi
+332,10.1016/j.socnet.2023.01.006,2023,“Defriending” in a polarized age: Political and racial homophily and tie dissolution,Paik,,doi
+333,10.1109/passat/socialcom.2011.177,2011,Tie Formation on Twitter: Homophily and Structure of Egocentric Networks,De Choudhury,,doi
+334,10.1016/j.socnet.2011.05.003,2011,The “unfriending” problem: The consequences of homophily in friendship retention for causal estimates of social influence,Noel,,doi
+335,10.2139/ssrn.3313404,2019,Homophily in Indian Social Networks: A Model of Signed Network Formation,Gyan Pandey,,doi
+336,10.4324/9780429354328-14,2021,The directionality of homophily,Bastos,,doi
+337,10.1016/j.socnet.2018.07.001,2018,Homophily of music listening in online social networks of China,Zhou,,doi
+338,10.1016/j.socnet.2021.07.003,2022,Friendship network formation in Chinese middle schools: Patterns of inequality and homophily,An,,doi
+339,10.1017/cbo9780511804564.003,2007,"Causal Graphs, Identification, and Models of Causal Exposure",,,doi
+340,10.1016/j.osnem.2017.06.001,2017,Semantic homophily in online communication: Evidence from Twitter,Šćepanović,,doi
+341,10.47749/t/unicamp.2018.1060094,,Topical homophily on the meme spreading in online social networks,Andrade Oliveira,,doi
+342,10.31234/osf.io/47q39,2020,Overchoosing: A Mechanism of Tie-Formation in Social Networks,Igarashi,,doi
+343,10.1016/j.socnet.2015.02.002,2015,Ethnic segregation of friendship networks in school: Testing a rational-choice argument of differences in ethnic homophily between classroom- and grade-level networks,Leszczensky,,doi
+344,10.1016/j.osnem.2022.100203,2022,Community detection for access-control decisions: Analysing the role of homophily and information diffusion in Online Social Networks,Díaz Ferreyra,,doi
+345,10.5220/0010845100003116,2022,A Survey on Tie Strength Estimation Methods in Online Social Networks,Perikos,,doi
+346,10.1016/j.socnet.2021.12.005,2024,Networks from culture: Mechanisms of tie-formation follow institutionalized rules in social fields,Fuhse,,doi
+347,10.1093/oso/9780195160369.003.0015,2003,"Homophily, Proximity, and Social Support Theories",Monge,,doi
+348,10.1016/j.socnet.2018.05.001,2018,Homophily and prestige: An assessment of their relative strength to explain link formation in the online climate change debate,Schmid-Petri,,doi
+349,10.5860/choice.37-1270,1999,TV tie-ins: a bibliography of American TV tie-in paperbacks,,,doi
+350,10.1108/oir-10-2020-0475/v1/review2,2021,"Review for ""Predicting information exposure and continuous consumption: self-level interest similarity, peer-level interest similarity and global popularity""",,,doi
+351,10.1108/oir-10-2020-0475/v2/review2,2021,"Review for ""Predicting information exposure and continuous consumption: self-level interest similarity, peer-level interest similarity and global popularity""",,,doi
+352,10.1587/transinf.2025dkp0005,2026,Predicting Image Diffusion in Social Networks via Visual Interest Similarity,TAKANO,,doi
+353,10.7717/peerj.18436/supp-1,,Supplemental Information 1: Critical characteristics in the unmatched and propensity-score matched cohorts.,,,doi
+354,10.1108/oir-10-2020-0475/v1/review1,2021,"Review for ""Predicting information exposure and continuous consumption: self-level interest similarity, peer-level interest similarity and global popularity""",,,doi
+355,10.1108/oir-10-2020-0475/v2/review1,2021,"Review for ""Predicting information exposure and continuous consumption: self-level interest similarity, peer-level interest similarity and global popularity""",,,doi
+356,10.1108/oir-10-2020-0475/v1/decision1,2021,"Decision letter for ""Predicting information exposure and continuous consumption: self-level interest similarity, peer-level interest similarity and global popularity""",,,doi
+357,10.1108/oir-10-2020-0475/v2/decision1,2021,"Decision letter for ""Predicting information exposure and continuous consumption: self-level interest similarity, peer-level interest similarity and global popularity""",,,doi
+358,10.1080/13607863.2026.2745100,2026,The role of social ties in the cognitive function of older informal caregivers: findings from a population-based propensity-matched analysis,Tian,,doi
+359,10.1007/s13278-025-01572-2,2026,Revisiting information diffusion beyond explicit social ties: a study of implicit-link diffusion on Twitter,Tamura,,doi
+360,10.1007/s13278-026-01606-3,2026,Correction: Revisiting information diffusion beyond explicit social ties: a study of implicit-link diffusion on Twitter,Tamura,,doi
+361,10.1037/e507822019-001,2019,Attention to Similarity Information on Interest and the Role of Individuals' Social Needs,Shim,,doi
+362,10.1108/oir-10-2020-0475/v2/response1,2021,"Author response for ""Predicting information exposure and continuous consumption: self-level interest similarity, peer-level interest similarity and global popularity""",Lu Guan,,doi
+363,10.31235/osf.io/cgftk,2017,Social Space Diffusion: Applications of a Latent Space Model to Diffusion with Uncertain Ties,Fisher,,doi
+364,10.1108/oir-10-2020-0475,2021,"Predicting information exposure and continuous consumption: self-level interest similarity, peer-level interest similarity and global popularity",Guan,,doi
+365,10.1037/e518542011-003,2006,Newer Approaches to Controlling Confounding: Propensity Scores,Sonis,,doi
+366,10.4324/9781315634050-27,2015,"Invention, Diffusion, and Transformation of the Social Movement Repertoire",,,doi
+367,10.7717/peerj.7074/supp-5,,"Dataset S1: DSM scores, confounding variables and variables of interest",,,doi
+368,10.1103/physreve.82.016105,2010,Weak ties: Subtle role of information diffusion in online social networks,Zhao,,doi
+369,10.1145/3799682.3840234,2026,Multi-Mode Interest Diffusion for Online Activity Tensor Forecasting,Yamaguchi,,doi
+370,10.1140/epjds12,2012,Link creation and information spreading over social and communication ties in an interest-based online social network,Aiello,,doi
+371,10.1021/acs.jcim.6b00709.s003,,Matched Molecular Series: Measuring SAR Similarity,,,doi
+372,10.1021/acs.jcim.6b00709.s004,,Matched Molecular Series: Measuring SAR Similarity,,,doi
+373,10.4018/978-1-4666-4490-8.ch028,2014,Differences between Role of Strong Ties and Weak Ties in Information Diffusion on Social Network Sites,Kavianpour,,doi
+374,10.1021/acs.jcim.6b00709.s002,,Matched Molecular Series: Measuring SAR Similarity,,,doi
+375,10.46303/ressat.03.01.6,2018,Students' Impressions on the Effectiveness of Online Discussion Forums,Vijayavalsalan,,doi
+376,10.1109/raics.2015.7488402,2015,Social network analysis in student online discussion forums,Suraj,,doi
+377,10.1016/j.lcsi.2026.101012,2026,Using epistemic network analysis to examine learners' cognitive processes and emotions in MOOC discussion forums,Yu,,doi
+378,10.3102/ip.22.1882439,2022,Social Network Interaction in Weekly Online Discussion and Online Cognitive Presence (Poster 31),Miller,,doi
+379,10.4324/9780203148617-9,2013,Second Stories Told in Discussion Forums,,,doi
+380,10.9743/jeo.2025.22.1.2,2025,University Distance Learners’ Interaction and Engagement in Online Asynchronous Discussion Forums,Hidayat,,doi
+381,10.2139/ssrn.4187526,2022,Public Perspectives on Automated Vehicles in Online Discussion Forums: A Social Constructionist Perspective,Waltermann,,doi
+382,10.1007/978-1-4939-7131-2_100797,2018,Online Forums,,,doi
+383,10.5353/th_b4660327,,Detection of sockpuppets in online discussion forums,Zheng,,doi
+384,10.26686/wgtn.24629574,,Reflexive Metadiscourse in Online Academic Discussion Forums,,,doi
+385,10.1007/978-1-4614-6170-8_110105,2014,Online Forums,,,doi
+386,10.5220/0005452002530259,2015,Modeling Programming Learning in Online Discussion Forums,Hsiao,,doi
+387,10.14742/apubs.2008.2477,2008,Student views on participation and interaction in student centred online discussion forums,Harris,,doi
+388,10.1109/eitt61659.2023.00036,2023,Using Social Knowledge Networks (SKNs) Enhances Participation and Interaction in Online Discussion Forums: A Comparative Study. *,Duan,,doi
+389,10.14742/apubs.2009.2190,2009,A conceptual framework for assessing interaction quality in online discussion forums,Nandi,,doi
+390,10.1080/01587910500081285,2005,Interaction and interpersonality in online discussion forums,Beuchot,,doi
+391,10.4018/978-1-61520-863-0.ch014,,Democratic Deliberation in Online Consultation Forums,Wang,,doi
+392,10.26634/jet.3.2.732,2006,Teachers' Online Discussion Forums In Saudi Arabia,,,doi
+393,10.1108/oir-11-2021-0596/v2/review1,2022,"Review for ""Exploring the sociotechnical system of Chinese internet literature online forums: a social network analytical approach""",,,doi
+394,10.1108/ssrp-01-2016-b0009,2016,Talking It Out: Online Discussion Forums in the Social Studies Classroom,Blankenship,,doi
+395,10.5296/jei.v3i1.10975,2017,Types of Interaction in Online Discussion Forums: A Case Study,Khlaif,,doi
+396,10.3102/ip.23.2005043,2023,Using Data-Informed Learning Design as Teaching Pedagogy to Enhance Social Network Interaction Development in Online Discussion,Tu,,doi
+397,10.1109/fie43999.2019.9028485,2019,Cognitive and Social Interaction Analysis in Graduate Discussion Forums,GOKARN,,doi
+398,10.1007/s10991-011-9092-2,2011,Peer Interaction and Engagement Through Online Discussion Forums: A Cautionary Tale,Clarke,,doi
+399,10.1109/icdle.2010.5606025,2010,Analysis of interaction patterns and scaffolding practices in online discussion forums,Jacob,,doi
+400,10.1037/t87715-000,2022,Information Seeking and Destination Evangelism in Social Media-Based Tourism Communities--Model,Sharma,,doi
+401,10.4018/978-1-61520-797-8.ch005,,Collaborative Information Behavior,Reddy,,doi
+402,10.4135/9781483346427.n232,2014,"Health Information-Seeking Behavior, Social Determinants of",,,doi
+403,10.1017/cbo9781316665619.005,2016,Synaptic Connections,,,doi
+404,10.1353/sls.2016.0000,2016,Connections between Fingerspelling and Print: The Impact of Working Memory and Temporal Dynamics on Lexical Activation,Williams,,doi
+405,10.5220/0008819602300232,2018,Information Seeking Behaviour in the Mualaf Communities of Al Falah Mosque in Surabaya,Panji,,doi
+406,10.62986/dp1995.13,1995,Health-Seeking Behavior of Urban Poor Communities,Tan-Torres,,doi
+407,10.1515/9780748691784-002,2014,1. Language attrition and lexical variation and change,,,doi
+408,10.33137/ijidi.v4i2.33144,2020,Seeking Employment in a Non-Native Language,Köhler,,doi
+409,10.23860/diss-sternlight-dennis-1975,,Information Seeking Behavior,,,doi
+410,10.29085/9781856049740.004,,Information behavior and seeking,Wang,,doi
+411,10.2139/ssrn.5338755,2025,Information Needs and Seeking Behavior of Santal Communities in Mayurbhanj: A Comparative Study of Urban and Rural Contexts,Tudu,,doi
+412,10.1353/lan.0.0247,2020,Morphological convergence as on-line lexical analogy,Rácz,,doi
+413,10.1177/053901846700600225,1967,Language and Language Behavior Abstracts,,,doi
+414,10.4324/9781351294720-11,2017,"Interrelationships between Information- Seeking Skills, Information-Seeking Behavior, and the Usage of Information Sources",Head,,doi
+415,10.1080/23311886.2017.1302785,2017,Health information seeking in the digital age: An analysis of health information seeking behavior among US adults,Jacobs,,doi
+416,10.54499/covid/bd/152518/2022,,,,,doi
+417,10.61686/mulvf51984,,,,,doi
+418,10.22459/el.2024.07,2024,Connections between learners’ communities of practice and their use of social language learning strategies: A case study,Quigley,,doi
+419,10.1089/cyber.2014.0533,2015,Mothers' Use of Information and Communication Technologies for Information Seeking,Jang,,doi
+420,10.1007/978-3-319-56756-3_7,2017,Social and Collaborative Information Seeking,Shah,,doi
+421,10.1016/j.bandl.2014.03.006,2014,Spectro-temporal correlates of lexical access during auditory lexical decision,Brennan,,doi
+422,10.4018/ijissc.2016100104,2016,Investigating the Seeking Behavior for Religious Information in Social Media,Almobarraz,,doi
+423,10.4018/978-1-4666-6042-7.ch038,,A Proposal to Study of Cross Language Information Retrieval (CLIR) System Users' Information Seeking Behavior,Ha,,doi
+424,10.1089/cyber.2009.0365,2010,Emotional Responses During Social Information Seeking on Facebook,Wise,,doi
+425,10.2139/ssrn.4379933,2023,Explainable Recommendation System Using Topic Graph and Graph Convolutional Networks,Kim,,doi
+426,10.1145/3848861.3849018,2026,JQU: A Joint Question Understanding Model for Knowledge-Graph-Based Question Answering in Graduation Thesis Topic Selection,Peng,,doi
+427,10.1109/asonam.2014.6921702,2014,Tag-based expert recommendation in community question answering,Yang,,doi
+428,10.1016/j.neunet.2024.106816,2025,Language-based reasoning graph neural network for commonsense question answering,Yang,,doi
+429,10.1016/j.neucom.2025.132447,2026,Retrieving on a topic graph for long document question answering,Chen,,doi
+430,10.2139/ssrn.4925744,2024,Cross-Domain Explainable Recommendation Using Graph Convolutional Networks and a Topic Model,Kim,,doi
+431,10.59350/3ar10-pfb19,2024,Question-Answering enhanced by Knowledge Graphs,He,,doi
+432,10.59350/tfrff-c2c,2024,Question-Answering enhanced by Knowledge Graphs,He,,doi
+433,10.59350/3tjjt-7eq47,2024,Question-Answering enhanced by Knowledge Graphs,He,,doi
+434,10.59350/tfrff-c2c20,2024,Question-Answering enhanced by Knowledge Graphs,He,,doi
+435,10.1016/j.neunet.2025.108094,2026,Dual-level dynamic heterogeneous graph network for video question answering,Zhang,,doi
+436,10.18653/v1/w16-0104,2016,Open-domain Factoid Question Answering via Knowledge Graph Search,Aghaebrahimian,,doi
+437,10.18653/v1/2021.maiworkshop-1.12,2021,GraghVQA: Language-Guided Graph Neural Networks for Graph-based Visual Question Answering,Liang,,doi
+438,10.1145/2835776.2835809,2016,A Semantic Graph based Topic Model for Question Retrieval in Community Question Answering,Chen,,doi
+439,10.1117/12.2637109,2022,Graph attention network with edge weights for question answering over knowledge graph,Li,,doi
+440,10.21203/rs.3.rs-3909958/v1,2024,A Content-based Reasoning Method for Multi-hop Question Answering using Graph Neural Networks,Ghafouri,,doi
+441,10.1109/asonam.2016.7752346,2016,Personalized recommendation for new questions in community question answering,Wang,,doi
+442,10.3390/electronics13081436,2024,Knowledge Graph Multi-Hop Question Answering Based on Dependent Syntactic Semantic Augmented Graph Networks,Cai,,doi
+443,10.1109/tpami.2023.3292266/mm2,,Contrastive Video Question Answering via Video Graph Transformer_supp1-3292266.pdf,Xiao,,doi
+444,10.1109/ijcnn69854.2026.11728891,2026,RoGTR: Robust Table Question Answering via Graph-based Textual Reasoning,Guo,,doi
+445,10.1109/tpami.2023.3292266/mm1,,Contrastive Video Question Answering via Video Graph Transformer_supp1-3292266.pdf,Xiao,,doi
+446,10.1016/j.oceaneng.2024.119115,2024,Intelligent maritime question-answering and recommendation system based on maritime vessel activity knowledge graph,Xie,,doi
+447,10.5220/0012316700003636,2024,Metrics for Popularity Bias in Dynamic Recommender Systems,Braun,,doi
+448,10.1145/2365952.2365982,2012,Ranking with non-random missing ratings,Pradel,,doi
+449,10.7717/peerj-cs.3658/table-2,,Table 2: Methodological categorization of studies on popularity bias in recommender systems.,,,doi
+450,10.1145/3452740,2021,Popularity Bias in False-positive Metrics for Recommender Systems Evaluation,Mena-Maldonado,,doi
+451,10.1145/3383313.3411555,2020,Behavior-based Popularity Ranking on Amazon Video,Ramachandran,,doi
+452,10.1145/3604915.3610651,2023,"On the Consistency, Discriminative Power and Robustness of Sampled Metrics in Offline Top-N Recommender System Evaluation",Liu,,doi
+453,10.5220/0012612800003690,2024,EQNet: A Post-Processing Approach to Manage Popularity Bias in Collaborative Filter Recommender Systems,Machado,,doi
+454,10.1038/s41598-026-76829-7,2026,Count-based popularity control under-corrects semantic-popularity exposure in text-aware recommender systems,Esmeli,,doi
+455,10.18297/etd/3182,,Modeling and counteracting exposure bias in recommender systems.,Khenissi,,doi
+456,10.1145/3705328.3759310,2025,Opening the Black Box: Interpretable Remedies for Popularity Bias in Recommender Systems,Ahmadov,,doi
+457,10.1145/3523227.3547430,2022,Fair Ranking Metrics,Raj,,doi
+458,10.18122/b2w012,,Scripts for Recommender Response to Diversity and Popularity Bias in User Profiles,Channamsetty,,doi
+459,10.23860/thesis-humphreys-ryan-2023,,RECOVERING THE FULL NETWORK USING A SAMPLING BIAS ADJUSTMENT IN SAMPLED NETWORK,,,doi
+460,10.1145/3705328.3748024,2025,Popularity‑Bias Vulnerability: Semi‑Supervised Label Inference Attack on Federated Recommender Systems,Shinoda,,doi
+461,10.1145/3640457.3688102,2024,Putting Popularity Bias Mitigation to the Test: A User-Centric Evaluation in Music Recommenders,Ungruh,,doi
+462,10.2139/ssrn.5390469,2025,Beyond Popularity Bias: Dual Social Effect Modeling for Causal Recommender Systems,Song,,doi
+463,10.1145/3450613.3456821,2021,User-centered Evaluation of Popularity Bias in Recommender Systems,Abdollahpouri,,doi
+464,10.2139/ssrn.4710039,2024,Mitigating Popularity Bias in Recommendation Systems Via Negative Sample Mixing,Song,,doi
+465,10.1145/3383313.3412262,2020,Doubly Robust Estimator for Ranking Metrics with Post-Click Conversions,Saito,,doi
+466,10.5220/0014286900004848,2025,Temporal Popularity-Based Recommender Systems for e-Commerce: A Comprehensive Evaluation,Keskin,,doi
+467,10.7717/peerj-cs.3658/supp-3,,Supplemental Information 3: MATLAB code implementing the proposed RelPref-based DUoR method introduced in this study for reducing popularity bias in multi-criteria recommender systems.,,,doi
+468,10.1109/ubmk52708.2021.9558877,2021,Blockbuster: A New Perspective on Popularity-bias in Recommender Systems,Yalcin,,doi
+469,10.1145/3306618.3314309,2019,Popularity Bias in Ranking and Recommendation,Abdollahpouri,,doi
+470,10.18038/estubtda.1678307,2025,CALIBRATED POPULARITY RE-RANKING WITH ALTERNATIVE DIVERGENCE MEASURES FOR POPULARITY BIAS MITIGATION,Yalçın,,doi
+471,10.7717/peerj-cs.3658,2026,Popularity bias reduction in multi-criteria recommender systems: the RelPref and PriRelPref approaches,Ballı,,doi
+472,10.7717/peerj-cs.4194/supp-6,,"Supplemental Information 6: Prompt templates for intent classification, knowledge graph entity selection, and answer generation in an elderly care question-answering system.",,,doi
+473,10.3390/info17010007,2025,Bimodal Gender Classification Across Community Question-Answering Platforms,Figueroa,,doi
+474,10.7717/peerj-cs.3679/supp-4,,Supplemental Information 4: Experimental results of medical visual question answering model classification.,,,doi
+475,10.1109/soca.2010.5707167,2010,Chinese question classification in community question answering,Lei,,doi
+476,10.7717/peerj-cs.4194/supp-3,,"Supplemental Information 3: Intent category definitions for elderly care knowledge graph question answering, mapping natural language queries to graph traversal patterns.",,,doi
+477,10.1002/asi.24196,2019,Improving question retrieval in community question answering service using dependency relations and question classification,Bae,,doi
+478,10.3390/info12020048,2021,Coming to Grips with Age Prediction on Imbalanced Multimodal Community Question Answering Data,Figueroa,,doi
+479,10.1080/01638539009544758,1990,Psychological research on question answering and question asking,Graesser,,doi
+480,10.1109/tpami.2026.3690561/mm1,,IntentQA: Intent Question Answering in Videos by Cognitive Context Reasoning_supp1-3690561.pdf,Wei,,doi
+481,10.1145/1645953.1646096,2009,Socializing or knowledge sharing?,Mendes Rodrigues,,doi
+482,10.5220/0007396907010706,2019,Question and Answer Classification in Czech Question Answering Benchmark Dataset,Kušniráková,,doi
+483,10.1109/ccdc.2016.7531980,2016,The research of multi-label question classification in community question answering,Shu,,doi
+484,10.1109/icist.2011.5765271,2011,Chinese question answering system based on question classification and similarity,Guo Dongwei,,doi
+485,10.1145/3529372.3533287,2022,Asking for help in community question-answering,Wu,,doi
+486,10.1145/2187980.2188206,2012,Understanding user intent in community question answering,Chen,,doi
+487,10.1109/ictrc.2015.7156484,2015,Question classification for Arabic Question Answering Systems,Al Chalabi,,doi
+488,10.1145/2396761.2398669,2012,Question-answer topic model for question retrieval in community question answering,Ji,,doi
+489,10.1007/978-3-642-38634-3_7,2013,Question Classification for Polish Question Answering,Przybyła,,doi
+490,10.1371/journal.pone.0085236,2014,Question Popularity Analysis and Prediction in Community Question Answering Services,Liu,,doi
+491,10.9776/16512,,"Understanding User Motivations for Asking and Answering a Question on Brainly, Online Social Learning Network",Choi,,doi
+492,10.2139/ssrn.7543541,2026,Automated Text Analysis and Similarity-based Grading Using Semantic Embeddings and GraphRAG,Sharma,,doi
+493,10.15626/lud.571.2025,,Using Multiple Embeddings for Visually Guided Text Similarity Analysis,,,doi
+494,10.1109/icufn.2017.7993838,2017,Supervised temporal link prediction using time series of similarity measures,Ozcan,,doi
+495,10.31979/etd.dw9r-5f63,,Higher-order Link Prediction Using Graph Embeddings,Chavan,,doi
+496,10.31979/etd.8uax-sea8,,Higher-order Link Prediction using Node and Subgraph Embeddings,Anjan,,doi
+497,10.1109/ibdap62940.2024.10689695,2024,Enhancing Short Text Semantic Similarity Measurement Using Pretrained Word Embeddings and Big Data,Jinarat,,doi
+498,10.2139/ssrn.3769876,2021,Benchmarking Neural Embeddings for Link Prediction in Knowledge Graphs Under Semantic and Structural Changes,Agibetov,,doi
+499,10.1038/s41598-025-25702-0,2025,Leveraging similarity and community-based features for link prediction in temporal social networks using attention-enabled LSTM,Ahuja,,doi
+500,10.1016/j.knosys.2023.111308,2024,Learning dynamic embeddings for temporal attributed networks,Luodi,,doi
+501,10.7717/peerj-cs.526/table-8,,"Table 8: Text embeddings on Cora for link prediction (micro-F1, metric lies between (0,1) and higher value means better results).",,,doi
+502,10.7717/peerj-cs.526/table-9,,"Table 9: Text embeddings on Citeseer-M10 for link prediction (micro-F1, metric lies between (0,1) and higher value means better results).",,,doi
+503,10.21203/rs.3.rs-7697652/v1,2025,Semantic Similarity Effect on Delayed Free Recall Using Word Embeddings for Turkish,Büyükyaprak,,doi
+504,10.1007/978-3-031-60916-9_9,2024,Using Similarity Based on Embeddings,Alfaqeeh,,doi
+505,10.1109/t4e.2014.57,2014,Semantic Similarity Based Approach for Automatic Evaluation of Free Text Answers Using Link Grammar,Chakraborty,,doi
+506,10.1038/s41598-026-46749-7,2026,Reducing social biases in text-based emotion prediction using semantic blinding and semantic propagation graph neural networks,Plisiecki,,doi
+507,10.1109/icosc.2019.8665664,2019,NeLSTM: A New Model for Temporal Link Prediction in Social Networks,Meng,,doi
+508,10.2139/ssrn.4813565,2024,Detecting Adversarial Examples Using Cross-Modal Semantic Embeddings from Images and Text,Park,,doi
+509,10.1109/iccea62105.2024.10603869,2024,CTSP: Chinese Text Semantic Similarity Prediction,He,,doi
+510,10.58225/mpmma.2026.213,2026,A FRAMEWORK FOR SEMANTIC DOCUMENT SIMILARITY DETECTION BASED ON AUTOMATIC TEXT SUMMARIZATION AND TRANSFORMER EMBEDDINGS,Bekchanov,,doi
+511,10.2139/ssrn.4572178,2023,Semantic Hierarchy-Aware Cylinder Embeddings for Link Prediction Over Knowledge Graph,Xiaonan,,doi
+512,10.30970/eli.30.4,2025,SEMANTIC SIMILARITY ANALYSIS USING TRANSFORMER-BASED SENTENCE EMBEDDINGS,Pavlyshenko,,doi
+513,10.1038/s41598-026-42911-3,2026,"Network inequality through preferential attachment, triadic closure, and homophily",Bachmann,,doi
+514,10.2139/ssrn.2473494,2018,"Homophily, Preferential Attachment or Triadic Closure? How the Topology of Acquaintance Networks is Determined by Processes of Link Creation",Kuhnt,,doi
+515,10.2139/ssrn.4083033,2022,"Characterizing the Diffusion of Research Leadership Flows in Research Collaborations: The Effect of Reciprocity, Triadic Closure, Preferential Attachment, and Homophily",He,,doi
+516,10.1016/j.osnem.2023.100248,2023,"A nontrivial interplay between triadic closure, preferential, and anti-preferential attachment: New insights from online data",Kozitsin,,doi
+517,10.3390/math12050643,2024,Network Evolution Model with Preferential Attachment at Triadic Formation Step,Sidorov,,doi
+518,10.3390/sym10110654,2018,Online Social Networks (OSN) Evolution Model Based on Homophily and Preferential Attachment,Khan,,doi
+519,10.1007/s41109-026-00847-7,2026,Selection mechanisms in triadic closure networks: systematic analysis of uniform and preferential rules,Sidorov,,doi
+520,10.1016/j.joi.2015.02.002,2015,"Assortative mixing, preferential attachment, and triadic closure: A longitudinal study of tie-generative mechanisms in journal citation networks",Peng,,doi
+521,10.1103/physrevx.12.011004,2022,"Disentangling Homophily, Community Structure, and Triadic Closure in Networks",Peixoto,,doi
+522,10.1007/s11280-015-0333-5,2015,A triadic closure and homophily-based recommendation system for online social networks,Carullo,,doi
+523,10.1126/sciadv.aax7310,2020,Cumulative effects of triadic closure and homophily in social networks,Asikainen,,doi
+524,10.1007/978-981-97-4084-0_3,2024,Triadic Closure in Social Networks,Wu,,doi
+525,10.47749/t/unicamp.2016.973821,,Topical homophily in an online social network,Maciel Cardoso,,doi
+526,10.53846/goediss-5854,,Triadic Closure and Its Influence in Social Networks,,,doi
+527,10.1007/978-3-030-71292-1_17,2021,"Characterizing Research Leadership Flow Diffusion: Assortative Mixing, Preferential Attachment, Triadic Closure and Reciprocity",He,,doi
+528,10.2139/ssrn.2764633,2016,Homophily and Transitivity in Dynamic Network Formation,Graham,,doi
+529,10.1140/epjds/s13688-016-0080-6,2016,Gender homophily in online dyadic and triadic relationships,Laniado,,doi
+530,10.1287/isre.2019.0838,2019,"Triadic Closure, Homophily, and Reciprocation: An Empirical Investigation of Social Ties Between Content Providers",Song,,doi
+531,10.2139/ssrn.4755157,2024,Homophily in Network Formation and Social Coordination1,Cui,,doi
+532,10.2307/j.ctvdf0dxq.11,2014,Expanding the EU news space:,,,doi
+533,10.1016/j.osnem.2023.100266,2023,Characterizing growth in decentralized socio-economic networks through triadic closure-related network motifs,Ba,,doi
+534,10.1038/s41598-018-29224-w,2018,Weighted Betweenness Preferential Attachment: A New Mechanism Explaining Social Network Formation and Evolution,Topirceanu,,doi
+535,10.1201/9781315369594-7,2017,Analysis and Prediction of Triadic Closure in Online Social Networks,Huang,,doi
+536,10.1177/0738894212443344,2012,"Preferential Attachment, Homophily, and the Structure of International Networks, 1816–2003",Maoz,,doi
+537,10.5353/th_b4784995,,Automatic identification of hot topics and user clusters from online discussion forums,Lai,,doi
+538,10.1515/9783110214468.55,2013,3. Mailing list communication,Gruber,,doi
+539,10.1109/socialinformatics.2012.88,2012,Supporting Ubiquitous Interaction in Dynamic Shared Spaces through Automatic Group Formation Based on Social Context,Rana,,doi
+540,10.1007/978-1-4302-0273-8_8,,Sending E-mail and Building a Newsletter Mailing List,,,doi
+541,10.1021/acs.est.8b01467.s001,,Toward Capturing the Exposome: Exposure Biomarker Variability and Coexposure Patterns in the Shared Environment,,,doi
+542,10.1111/j.1083-6101.2003.tb00359.x,2006,Language Choice on a Swiss Mailing List,Durham,,doi
+543,10.1109/saint.2001.905185,,A mailing list system enabling consummatory communication,Sakata,,doi
+544,10.4324/9781315840291-19,2014,Mailing list archives,,,doi
+545,10.1093/oed/4334571674,2026,"mailing list, n.",,,doi
+546,10.1093/acprof:oso/9780195371284.003.0006,2010,Modalities of Communication,Schroeder,,doi
+547,10.4135/9781452229669.n1964,2004,Mailing List,,,doi
+548,10.4324/9781315840291-18,2014,Mailing list commands and exchanges,,,doi
+549,10.53055/icimod.363,2000,The ITrain Collective: Mailing List Facilitation: Student Manual,,,doi
+550,10.1101/2022.10.03.510639,2022,A shared neural code for social interaction encoding and memory in the human superior temporal sulcus,Lee Masson,,doi
+551,10.1287/mnsc.1060.0551,2006,Strategic Interaction and Knowledge Sharing in the KDE Developer Mailing List,Kuk,,doi
+552,10.4135/9781452229669.n1965,2004,Mailing List Profile,,,doi
+553,10.53055/icimod.362,2000,The ITrain Collective: Mailing List Facilitation: Instructor's Manual,,,doi
+554,10.1037/e533362009-003,2007,Automatic mailing list pet peeves,Rego,,doi
+555,10.31219/osf.io/8acdz,2024,Communication Games: Social Interaction in the Formation of Novel Communication Systems,Eisenmann,,doi
+556,10.1007/978-981-10-7035-8_7-2,2026,Communication as Context for Interaction,Gómez-Diago,,doi
+557,10.1007/978-981-10-7035-8_7-3,2026,Communication as Context for Interaction,Gómez-Diago,,doi
+558,10.4135/9781526488176,2019,The Joys and Pains of Working With a Mailing List: A Study Using Direct Marketing and Appropriate Sampling Techniques to Gain a Successful Mailing List,Tapp,,doi
+559,10.4018/978-1-60566-656-3.ch012,,Asynchronous Communication,Amento,,doi
+560,10.1109/arftg.1988.323906,1988,ARFTG Mailing List,,,doi
+561,10.1145/1104973.1104975,2005,qwikWeb,Eto,,doi
+562,10.1017/cbo9780511606649.009,2006,AFFECTIONATE COMMUNICATION IN HUMAN INTERACTION,,,doi
+563,10.1109/access.2026.3753575/mm1,,Internal Temporal Conditioning of Selective State-Space Models for Event-Time Prediction: A Controlled Evaluation_supp1-3753575.pdf,LEE,,doi
+564,10.1016/j.eswa.2013.06.016,2013,Proximity measures for link prediction based on temporal events,Soares,,doi
+565,10.1115/imece2018-88101,2018,On the Temporal Network Analysis With Link Prediction,Wu,,doi
+566,10.18130/v31j51,,Temporal Considerations for Spatial Event Prediction,Fox,,doi
+567,10.1016/j.eswa.2025.126648,2025,Dynamic link prediction: Using language models and graph structures for temporal knowledge graph completion with emerging entities and relations,Ong,,doi
+568,10.1016/j.procs.2012.01.021,2012,Using Temporal Indicator Functions with Generalized Linear Models for Spatial-Temporal Event Prediction,Fox,,doi
+569,10.1109/icerect56837.2022.10060562,2022,Link Prediction in Social Networks Using Proximity-Based Algorithms,M,,doi
+570,10.1109/caribcon67938.2026.11832396,2026,"Degree-Mass Backbone Dominance in Temporal Network Link Prediction: A Cross-Dataset, Architecture-Agnostic Structural Audit",Iraheta,,doi
+571,10.1101/2020.11.14.382655,2020,Proximity Measures as Graph Convolution Matrices for Link Prediction in Biological Networks,Coşkun,,doi
+572,10.1016/j.eswa.2025.130461,2026,ReST-Pre: Event prediction by spatial-temporal structural replay on generative implicit event pattern induction,Huang,,doi
+573,10.5220/0013647000003967,2025,Next-Event Prediction in Cybercrime Complaint Narratives Using Temporal Event Scene Graphs,Rafeeq,,doi
+574,10.7717/peerjcs.2522/table-1,,Table 1: A summary of link prediction models.,,,doi
+575,10.1145/2063576.2063744,2011,Temporal link prediction by integrating content and structure information,Gao,,doi
+576,10.1145/3269206.3271740,2018,Exploiting Structural and Temporal Evolution in Dynamic Link Prediction,Chen,,doi
+577,10.1016/b978-0-08-101225-3.00004-9,2017,"Structural engineering principles in coal mine ground control—the common link between empirical models, numerical models, and practical solutions",Frith,,doi
+578,10.1016/j.trc.2025.105413,2026,Real-time OD connection demand forecasting based on streaming temporal link prediction in dynamic graphs,Yang,,doi
+579,10.17760/d20128341,,Video event recognition and prediction based on temporal structure analysis,Li,,doi
+580,10.7717/peerj-cs.1073/fig-6,,Figure 6: A schematic visualisation of link prediction models.,,,doi
+581,10.7717/peerj-cs.2648/table-4,,Table 4: Comparison of models on link prediction tasks.,,,doi
+582,10.1109/ictai52525.2021.00165,2021,Leveraging Static Models for Link Prediction in Temporal Knowledge Graphs,Radstok,,doi
+583,10.1017/cbo9781316418321.003,2016,Similarity/Proximity Measures between Nodes,,,doi
+584,10.1109/access.2026.3753575,2026,Internal Temporal Conditioning of Selective State-Space Models for Event-Time Prediction: A Controlled Evaluation,Lee,,doi
+585,10.4156/jdcta.vol6.issue23.8,2012,Collaborative Topic Prediction Model for User Interest Recommendation in Online Social Networks,-,,doi
+586,10.1007/978-3-319-51367-6_2,2017,A System for Email Recipient Prediction,Sofershtein,,doi
+587,10.1109/access.2025.3637590,2025,A Multimodal Feature Fusion Model for User Interest Prediction in Social Networks,Wu,,doi
+588,10.1007/s10791-026-09975-1,2026,Game user interest prediction based on social relationships and spatio-temporal behavior,Wang,,doi
+589,10.37200/ijpr/v24i5/pr2020131,2020,User Interest Prediction Model for Hybrid Tag Recommender Automation Systems,T.,,doi
+590,10.21203/rs.3.rs-5347585/v2,2025,WITHDRAWN: User Voice Mining and Prediction: Topic Evolution and Prediction on E-commerce Using Hybrid BERTopic-LDA-RF Model,Wei,,doi
+591,10.1109/tsipn.2017.2670498,2018,When to Make a Topic Popular Again? A Temporal Model for Topic Rehotting Prediction in Online Social Networks,Wang,,doi
+592,10.21203/rs.3.rs-5347585/v1,2024,WITHDRAWN: User Voice Mining and Prediction: Topic Evolution and Prediction on E-commerce Using Hybrid BERTopic-LDA-RF Model,Wei,,doi
+593,10.1016/j.neucom.2017.04.078,2018,Model-based non-Gaussian interest topic distribution for user retweeting in social networks,Li,,doi
+594,10.36227/techrxiv.171470775.50205594/v1,2024,Temporal Graph Networks For User-Item Interaction Prediction In E-Commerce Platforms,K,,doi
+595,10.2139/ssrn.6313327,2026,Modelling Temporal Primacy-Recency Dynamics for Social Media Networks: A Graph Attention Approach for Long-term User Behavior Prediction,Yang,,doi
+596,10.70675/dc616dd7zc772z45ecz82d2z8b3f1315e7a0,,Analysis of user popularity pattern and engagement prediction in online social networks,Mohammadi,,doi
+597,10.1016/j.ipm.2025.104558,2026,Topic propagation prediction model based on topic lifecycle and user social circle,Jia,,doi
+598,10.21203/rs.3.rs-1494775/v1,2022,Artificial Neural Networks Model in the Prediction of Pancreas Transplantation Recipient Survival,G,,doi
+599,10.1038/s41598-026-74718-7,2026,Dynamic user interest modeling and prediction integrating query box embedding with graph neural networks,Wang,,doi
+600,10.70675/71673330zc310z43c3zba41z3c8a9bc7d885,,Temporal and semantic analysis of richly typed social networks from user-generated content sites on the web,Meng,,doi
+601,10.1145/2392622.2392635,2012,Topic evolution prediction of user generated contents considering enterprise generated contents,Qi,,doi
+602,10.1007/s10791-018-9337-y,2018,User interest prediction over future unobserved topics on social networks,Zarrinkalam,,doi
+603,10.4108/icst.collaboratecom.2012.250428,2012,Towards Hierarchical Email Recipient Prediction,Bartel,,doi
+604,10.5220/0014752600004934,2025,The Development and Research of User Behavior Prediction Methods in Social Networks,Jin,,doi
+605,10.1609/aaai.v34i01.5447,2020,Topic Enhanced Sentiment Spreading Model in Social Networks Considering User Interest,Wang,,doi
+606,10.2139/ssrn.7630478,2026,Social Influence Under Unequal Information: A Reproducible Agent-Based Model of Network Homophily and Belief Accuracy,Rashwan,,doi
+607,10.1287/mnsc.2014.1928,2015,Latent Homophily or Social Influence? An Empirical Analysis of Purchase Within a Social Network,Ma,,doi
+608,10.21203/rs.3.rs-9787134/v1,2026,Estimating Rare Collective Absence Events Under Social Dependence and Latent External Forcing,Bodai,,doi
+609,10.1109/compsac51774.2021.00240/video,,Video for Shared-latent Variable Network Alignment,,,doi
+610,10.1037/e620972012-030,2011,Affect and social information in persuasion: Investigating when homophily cues influence judgment,Faraji-Rad,,doi
+611,10.1017/nws.2014.1,2014,The influence of social networks and homophily on correct voting,WATTS,,doi
+612,10.31390/gradschool_theses.166,,Perceptions of social support within the context of religious homophily: a social network analysis,,,doi
+613,10.1017/cbo9781139088510.009,2014,Influence and Homophily,,,doi
+614,10.2139/ssrn.2373273,2013,Separating Homophily and Peer Influence with Latent Space,Davin,,doi
+615,10.1007/978-1-4614-6170-8_100232,2014,Homophily,,,doi
+616,10.1093/jrsssa/qnaf131,2025,A Bayesian approach to estimate causal peer influence accounting for latent network homophily,Um,,doi
+617,10.1016/j.ins.2024.120729,2024,Causality-aware social recommender system with network homophily informed multi-treatment confounders,Zan,,doi
+618,10.1007/978-1-4939-7131-2_100470,2018,Homophily,,,doi
+619,10.1007/978-3-211-77280-5_49,,Employing’ social Network Analysis’ to Influence Tourism Events Decision-Making: A Pilot Study,McGrath,,doi
+620,10.5210/fm.v15i4.2897,2010,Emotion homophily in social network site messages,Thelwall,,doi
+621,10.1016/j.tele.2018.11.009,2019,"Shared contexts, shared background, shared values – Homophily in Finnish parliament members’ social networks on Twitter",Koiranen,,doi
+622,10.2139/ssrn.2220375,2013,The Influence of Social Networks and Homophily on Correct Voting,Watts,,doi
+623,10.1080/19407963.2018.1414987,2017,Social network analysis and the hunt for homophily: diversity and equality within festival communities,Jarman,,doi
+624,10.36934/tr2024_235,,Causal Inference With Contagion and Latent Homophily Under Full Interference,Wu,,doi
+625,10.5465/ambpp.2021.14052abstract,2021,Intersectional Homophily: A New Measure of Multi-Dimensional Homophily in Social Network,Kalantari,,doi
+626,10.1109/tcss.2024.3476030/mm1,,Influence of External Information on Large Language Models Mirrors Social Cognitive Patterns_supp1-3476030.pdf,Lin,,doi
+627,10.1521/soco.2022.40.5.411,2022,Social Influence and Autobiographical Recall: Shared Reality and Epistemic Trust Shape Perceptions of Autobiographical Events,Boytos,,doi
+628,10.1016/j.ipm.2025.104391,2026,Emotion-semantic interaction network for fake news detection: Perspectives on question and non-question comment semantics,Tan,,doi
+629,10.1016/j.ipm.2019.102075,2019,Tracking user-role evolution via topic modeling in community question answering,Fu,,doi
+630,10.1016/j.ipm.2011.09.002,2012,User interest modeling and its application for question recommendation in user-interactive question answering systems,Ni,,doi
+631,10.1016/j.ipm.2022.103232,2023,Reinforcement learning-driven deep question generation with rich semantics,Guan,,doi
+632,10.1016/j.ipm.2025.104578,2026,Question-guided attention and cross-modal alignment for knowledge-based visual question answering,Li,,doi
+633,10.1016/j.ipm.2025.104274,2025,Enhancing long-form question answering via reflection with question decomposition,Xiao,,doi
+634,10.1016/j.ipm.2020.102318,2020,HCA: Hierarchical Compare Aggregate model for question retrieval in community question answering,Zahedi,,doi
+635,10.1016/j.ipm.2017.10.004,2018,Questioner or question: Predicting the response rate in social question and answering on Sina Weibo,Liu,,doi
+636,10.1109/spire.2001.989765,,Using semantics for paragraph selection in question answering systems,Vicedo,,doi
+637,10.1016/j.ipm.2026.105107,2027,Research on automatic generation of question CoT prompt based on user-generated question and answer,Bai,,doi
+638,10.1016/j.ipm.2022.103207,2023,A question-guided multi-hop reasoning graph network for visual question answering,Xu,,doi
+639,10.1145/1871437.1871658,2010,Expert identification in community question answering,Pal,,doi
+640,10.1016/j.ipm.2022.103094,2022,Question classification using limited labelled data,Mallikarjuna,,doi
+641,10.1016/j.ipm.2026.105393,2027,Marginal risk control does not imply within-question safety: A counterfactual-twin audit of selective medical question answering with LLMs,Liu,,doi
+642,10.1016/j.ipm.2018.01.001,2018,Unsupervised Latent Dirichlet Allocation for supervised question classification,Momtazi,,doi
+643,10.1016/j.ipm.2006.06.006,2007,User simulations for evaluating answers to question series,Lin,,doi
+644,10.1080/23311886.2023.2167570,2023,The link between social media exposure and students’ moral reasoning and environmental concern: A generational analysis in Chile,Barrera-Verdugo,,doi
+645,10.1007/978-3-319-22735-1_2,2015,Link Prediction for Directed Graphs,Schall,,doi
+646,10.31234/osf.io/7rzem,2022,"Person perception from voices: Impressions of physical, trait, and social characteristics emerge with 800ms of exposure",Lavan,,doi
+647,10.4135/9781452244723.n465,2014,Selective Exposure,,,doi
+648,10.1177/2056305118772827,2018,The Antecedents of Incidental News Exposure on Social Media,Ahmadi,,doi
+649,10.1108/oir-09-2023-0505/v2/review1,2024,"Review for ""Factors influencing correction upon exposure to health misinformation on social media: the moderating role of active social media use""",,,doi
+650,10.1108/oir-09-2023-0505/v1/review1,2023,"Review for ""Factors influencing correction upon exposure to health misinformation on social media: the moderating role of active social media use""",,,doi
+651,10.1108/oir-09-2023-0505/v4/review2,2024,"Review for ""Factors influencing correction upon exposure to health misinformation on social media: the moderating role of active social media use""",,,doi
+652,10.1108/oir-09-2023-0505/v4/review1,2024,"Review for ""Factors influencing correction upon exposure to health misinformation on social media: the moderating role of active social media use""",,,doi
+653,10.1016/j.osnem.2018.05.001,2018,"Social trust model for rating prediction in recommender systems: Effects of similarity, centrality, and social ties",Davoudi,,doi
+654,10.1177/2056305119843619,2019,Incidental News Exposure on Social Media: A Campaign Communication Mediation Approach,Yamamoto,,doi
+655,10.31234/osf.io/rc5nz_v1,2025,Beyond exposure: Subjective appraisal of evening social media use,Jansen,,doi
+656,10.1007/978-3-030-33698-1_9,2019,Mining Habitual User Choices from Google Maps History Logs,Varlamis,,doi
+657,10.1108/oir-09-2023-0505/v3/review1,2024,"Review for ""Factors influencing correction upon exposure to health misinformation on social media: the moderating role of active social media use""",,,doi
+658,10.1108/oir-09-2023-0505/v3/review2,2024,"Review for ""Factors influencing correction upon exposure to health misinformation on social media: the moderating role of active social media use""",,,doi
+659,10.1108/oir-09-2023-0505/v2/review2,2024,"Review for ""Factors influencing correction upon exposure to health misinformation on social media: the moderating role of active social media use""",,,doi
+660,10.1108/oir-09-2023-0505/v1/review2,2023,"Review for ""Factors influencing correction upon exposure to health misinformation on social media: the moderating role of active social media use""",,,doi
+661,10.2139/ssrn.3785265,2021,Exposure to Social Media and Gender Purchasing Behavior,Belza,,doi
+662,10.2139/ssrn.6372439,2026,On Social Media Exposure and Bank Deposit Sensitivity to Fundamentals,Meng,,doi
+663,10.1109/smap63474.2024.00030,2024,C-LINK Agent. Connecting social media post generation with recommender systems*,Ordoumpozanis,,doi
+664,10.1145/3773078.3831833,2026,From User--Item Edges to Exposure Allocation: Matching Evidence to Platform-Level Recommender Claims,Zhang,,doi
+665,10.7287/peerj-cs.4v0.1/reviews/2,2015,"Peer Review #2 of ""Navigating the massive world of reddit: using backbone networks to map user interests in social media (v0.1)""",,,doi
+666,10.1016/j.ssresearch.2008.12.004,2009,"Change in attitudes about employed mothers: Exposure, interests, and gender ideology discrepancies",Kroska,,doi
+667,10.1177/20563051231167335,2023,From Silicon to Himalayan Valley(s): Tales of Serendipitous Exposure and Interfaith Contact on Social Media,Masood,,doi
+668,10.21275/sr25909210040,2025,Understanding How Recommender Systems Shape Consumer Behavior Using Implicit Feedback,Dev,,doi
+669,10.1145/3773078.3831945,2026,Unbiased Recommender Systems with Implicit Feedback,Islam,,doi
+670,10.32614/cran.package.recometrics,2021,recometrics: Evaluation Metrics for Implicit-Feedback Recommender Systems,,,doi
+671,10.1007/978-1-0716-2197-4_4,2021,Item Recommendation from Implicit Feedback,Rendle,,doi
+672,10.5220/0014446800004052,2026,Learning User Similarity from Heterogeneous Implicit Feedback in Recommender Systems,Vy,,doi
+673,10.1145/3640457.3691718,2024,Recommender Systems Algorithm Selection for Ranking Prediction on Implicit Feedback Datasets,Wegmeth,,doi
+674,10.52202/085713-0459,2025,Counterfactual Implicit Feedback Modeling,Zhou,,doi
+675,10.1145/3251587,2012,Session details: Implicit feedback and user preference,Mobasher,,doi
+676,10.1145/2507157.2507217,2013,Acquiring user profiles from implicit feedback in a conversational recommender system,Blanco,,doi
+677,10.1016/j.dss.2014.09.005,2014,Recommender systems based on quantitative implicit customer feedback,Bauer,,doi
+678,10.1145/3640457.3688015,2024,CEERS: Counterfactual Evaluations of Explanations in Recommender Systems,Baklanov,,doi
+679,10.1145/3460231.3474274,2021,Debiased Explainable Pairwise Ranking from Implicit Feedback,Damak,,doi
+680,10.1109/smc63593.2026.11788308,2026,Denoising Implicit Feedback in Recommender Systems via Hierarchical Temporal Evidence Accumulation,Huo,,doi
+681,10.1145/1297231.1297272,2007,Evaluating sources of implicit feedback in web searches,Fu,,doi
+682,10.1145/2645710.2645770,2014,Convex AUC optimization for top-N recommendation with implicit feedback,Aiolli,,doi
+683,10.1109/bigdata.2018.8622127,2018,Restricted Boltzmann Machines for Recommender Systems with Implicit Feedback,Yang,,doi
+684,10.1145/2645710.2645759,2014,Using graded implicit feedback for bayesian personalized ranking,Lerche,,doi
+685,10.1145/3383313.3412256,2020,A Method to Anonymize Business Metrics to Publishing Implicit Feedback Datasets,Seki,,doi
+686,10.1145/3773078.3831796,2026,TRACE: Targeted Ranking-Aware Counterfactual Explanation for Sequential Recommendation,Kim,,doi
+687,10.1145/2792838.2799671,2015,Top-N Recommendation with Missing Implicit Feedback,Lim,,doi
+688,10.1145/2516641.2516644,2013,Personalized news recommendation based on implicit feedback,Ilievski,,doi
+689,10.1145/3240323.3240355,2018,Unbiased offline recommender evaluation for missing-not-at-random implicit feedback,Yang,,doi
+690,10.1145/2480362.2480536,2013,gSVD++,Manzato,,doi
+691,10.1145/3460231.3474262,2021,Stronger Privacy for Federated Collaborative Filtering With Implicit Feedback,Minto,,doi

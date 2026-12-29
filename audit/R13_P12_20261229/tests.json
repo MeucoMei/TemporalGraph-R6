@@ -1,0 +1,31 @@
+{
+ "status": "PASS",
+ "start": "2026-12-29T05:21:24.166733+00:00",
+ "end": "2026-12-29T05:21:27.434320+00:00",
+ "source": {
+  "archive.py": "e1c54a157ab66e31cb4c79ccbb00e086417a9c1b6c1ccb61eb02ed2870dcbff3",
+  "features.py": "928b99cf30500fa67413547d5fd23bc6d6b136d82a199c66591b26ac892e81a5",
+  "selftest.py": "803c07d51282456016b18c685a4f6eeabf4f166d41bf09c3292bbd9743805ea4"
+ },
+ "prefix": {
+  "py": [
+   119,
+   "58f4fcc2f1ebb8411ed2d2f496b9382fdd5f6671c71b9ff092c0ec7a0cd9c8cf"
+  ],
+  "ub": [
+   66,
+   "c96ec9e09db4ade3d10d00218d4e9467352108279c55ef7b00e19d48d4e24842"
+  ]
+ },
+ "checks": [
+  "future truncation",
+  "batch ties",
+  "late query exclusion",
+  "deduplication",
+  "reverse contact",
+  "common quote",
+  "question",
+  "signature",
+  "current text mutation"
+ ]
+}

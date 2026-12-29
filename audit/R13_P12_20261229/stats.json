@@ -1,0 +1,105 @@
+{
+ "start": "2026-12-29T05:24:08.186772+00:00",
+ "end": "2026-12-29T05:24:08.510196+00:00",
+ "seconds": 0.3232694999896921,
+ "lock": "b29db12885cc9f2a0447bc2a09dbcfd71b1ca986fca2590c19b493d88280a298",
+ "draws": 5000,
+ "receipts": {
+  "py_score.json": "ca8e0d3c59a2d5325abd8d98426fc398d81ec418ec134b6d4c0f6f499d9e1baf",
+  "ub_score.json": "27cf6ef725df6601663b9df4bcd8e0f9cd63182167ce398bc7d02faf4e487fe0"
+ },
+ "tables": {
+  "metrics.csv": "efe30ebe17272c523585043b9fc080d028028870a9d3ac194002d13e03ab8c18",
+  "contrasts.csv": "07ac4b2a596155ebf2db102f12a8e74b22a85f507d065dfc4fcb6c980bd54d33",
+  "support.csv": "2c132f12751a527bb03b646db28a5bd12fb29d05004d0446692c407fafc60510"
+ },
+ "summary": {
+  "primary": {
+   "critical": 3.7956052049347178,
+   "n": 24,
+   "passed": 0
+  },
+  "secondary": {
+   "critical": 5.424177038466896,
+   "n": 46,
+   "passed": 0
+  }
+ },
+ "decision": {
+  "N": {
+   "status": "NOT_ADMITTED",
+   "reasons": [
+    "py_noN_logp",
+    "py_size_logp",
+    "py_noN_mrr",
+    "py_size_mrr",
+    "py_G_logp",
+    "py_G_mrr",
+    "py_C_logp",
+    "py_C_mrr",
+    "py_S_logp",
+    "py_S_mrr",
+    "ub_noN_logp",
+    "ub_size_logp",
+    "ub_noN_mrr",
+    "ub_size_mrr",
+    "ub_G_logp",
+    "ub_G_mrr",
+    "ub_C_logp",
+    "ub_C_mrr",
+    "ub_S_logp",
+    "ub_S_mrr"
+   ]
+  },
+  "D": {
+   "status": "NOT_ADMITTED",
+   "reasons": [
+    "py_noD_logp",
+    "py_size_logp",
+    "py_noD_mrr",
+    "py_size_mrr",
+    "py_G_logp",
+    "py_G_mrr",
+    "py_C_logp",
+    "py_C_mrr",
+    "py_S_logp",
+    "py_S_mrr",
+    "ub_noD_logp",
+    "ub_size_logp",
+    "ub_noD_mrr",
+    "ub_size_mrr",
+    "ub_G_logp",
+    "ub_G_mrr",
+    "ub_C_logp",
+    "ub_C_mrr",
+    "ub_S_logp",
+    "ub_S_mrr"
+   ]
+  },
+  "X": {
+   "status": "NOT_ADMITTED",
+   "reasons": [
+    "py_noX_logp",
+    "py_size_logp",
+    "py_noX_mrr",
+    "py_size_mrr",
+    "py_G_logp",
+    "py_G_mrr",
+    "py_C_logp",
+    "py_C_mrr",
+    "py_S_logp",
+    "py_S_mrr",
+    "ub_noX_logp",
+    "ub_size_logp",
+    "ub_noX_mrr",
+    "ub_size_mrr",
+    "ub_G_logp",
+    "ub_G_mrr",
+    "ub_C_logp",
+    "ub_C_mrr",
+    "ub_S_logp",
+    "ub_S_mrr"
+   ]
+  }
+ }
+}
