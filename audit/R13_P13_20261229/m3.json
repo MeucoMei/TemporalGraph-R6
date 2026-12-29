@@ -1,0 +1,17 @@
+{
+ "repository": "imgkkk2004/KuaiLive-M3",
+ "revision": "417923d442a793b3e92cc7e079dd4b73fe706c30",
+ "license": "license:cc-by-sa-4.0",
+ "files": [
+  {
+   "path": "live_interaction.csv",
+   "size": 4565993701,
+   "sha256": "2db0daab66ec18062d453cdbbc43cbb44f75559914ef53756dfd6635812ec653"
+  },
+  {
+   "path": "live_show.parquet",
+   "size": 820915553,
+   "sha256": "94a93d314fe3dd925fc3144bce77bf3a8ecdf1532b8c7f683085f2a5c4544423"
+  }
+ ]
+}
