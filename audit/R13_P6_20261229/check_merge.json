@@ -1,0 +1,39 @@
+{
+  "status": "PASS",
+  "scope": "synthetic only, exact binary64 inputs and common stable key",
+  "seed": 130061,
+  "counts": {
+    "lists": 2016,
+    "support_orders": 3180,
+    "small_integral_tie_key_lists": 1554,
+    "LP": 332,
+    "LP_orders": 1340,
+    "explicit_edge_cases": 8
+  },
+  "maximum_absolute_discrepancy": {
+    "base": 0,
+    "full": 0,
+    "det": 0,
+    "draw": 0,
+    "brm_expected": 1.1102230246251565e-16,
+    "mix_expected": 2.220446049250313e-16,
+    "diag": 2.220446049250313e-16,
+    "random_LP": 2.275957200481571e-15,
+    "det_enumeration": 1.1102230246251565e-16
+  },
+  "benchmark": {
+    "n": 20000,
+    "calls": 100,
+    "seconds": 0.5160000000032596,
+    "seconds_per_query": 0.005160000000032596
+  },
+  "hashes": {
+    "merge.py": "9fd4d4874ff5d2f574c926f75d00de2abc07cffcf0fbe028ea2b8c3818b8b35b",
+    "check_merge.py": "d66b66fa1fb9f71306acd5327dfad591fbe3347cf843e23c29dc810fbee9b57a"
+  },
+  "versions": {
+    "python": "3.12.10",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1"
+  }
+}

@@ -1,0 +1,247 @@
+work,doi,year,title,first_author
+1,10.2139/ssrn.870553,2005,Oriented Stochastic Data Envelopment Models: Ranking Comparison to Stochastic Frontier Approach,Brázdik
+2,10.3990/1.9789036528238,,Stochastic analysis of web page ranking,Volkovich
+3,10.23883/ijrter.2017.3074.sobjs,2017,Applications of stochastic models in web page ranking,
+4,10.1109/cec65147.2025.11043015,2025,Fairness-Constrained Multiple-Workflow Scheduling Through Stochastic Ranking,Yang
+5,10.1016/j.jempfin.2003.06.002,2004,Ranking mutual funds using unconventional utility theory and stochastic dominance,Vinod
+6,10.1201/9781315381619-29,2017,"Gambling, ranking and control",
+7,10.1002/bdm.422,2002,MUSTARD: Multicriteria utility‐based stochastic aid for ranking decisions,Siskos
+8,10.2139/ssrn.5948136,2025,Quantum Ranking and Selection under Stochastic Constraints,Hu
+9,10.1145/3534678.3539353,2022,Fair Ranking as Fair Division: Impact-Based Individual Fairness in Ranking,Saito
+10,10.1145/3531146.3534633,2022,Fast online ranking with fairness of exposure,Usunier
+11,10.2307/1971250,1979,A Lower Bound for the Permanent of a Doubly Stochastic Matrix,Friedland
+12,10.1016/j.spa.2008.05.006,2009,Existence of an infinite particle limit of stochastic ranking process,Hattori
+13,10.1109/cec.2005.1555031,,Constraint Handling and Stochastic Ranking in ACO,Meyer
+14,10.1145/3511808.3557551,2022,Balancing Utility and Exposure Fairness for Integrated Ranking with Reinforcement Learning,Xia
+15,10.1109/cec.2006.1688386,,Approximate Evolution Strategy using Stochastic Ranking,Runarsson
+16,10.6028/nist.sp.500-319.clinical-forth_ics_isl,2015,Entity-based Stochastic Analysis of Search Results for Query Expansion and Results Re-Ranking,Fafalios
+17,10.1016/0305-0483(76)90030-x,1976,Comment on ‘stochastic dominance for ranking ventures’,Kira
+18,10.1016/0305-0483(75)90117-6,1975,Stochastic dominance for ranking ventures,Tilley
+19,10.14711/thesis-hdl169589,,Imperceptible Fairness in Top-k Ranking Algorithms,Liu
+20,10.2118/156206-ms,2011,Ranking of Stochastic Seismic Inversion Realizations Using Streamline Simulations,Ali Virk
+21,10.1093/oso/9780198801221.003.0002,2017,On the Contribution of Ex Ante Equality to Ex Post Fairness,Hyams
+22,10.2139/ssrn.840064,2005,Delegating to the Quango: Ex Ante and Ex Post Ministerial Constraints,Bertelli
+23,10.1007/s00199-025-01651-7,2025,Heterogeneity of ex post fairness and ex ante fairness,Takanashi
+24,10.2139/ssrn.1628725,2010,Fairness Ex Ante &amp; Ex Post - An Experimental Test of the German 'Bestseller Paragraph',Engel
+25,10.2139/ssrn.246992,2004,Financial Constraints and Product Market Competition: Ex-Ante vs. Ex-Post Incentives,Povel
+26,10.1093/oso/9780190202903.003.0012,2017,Justice Ex Post or Ex Ante?,Tesón
+27,10.1093/oxfordhb/9780199684267.013.40,2017,Ex Ante vs. Ex Post,Wittman
+28,10.2139/ssrn.2129502,2012,Constraints on Private Benefits of Control: Ex Ante Control Mechanisms Versus Ex Post Transaction Review,Gilson
+29,10.1377/forefront.20231211.190823,2023,Orange Book Over-Declaration Of Pharmaceutical Patents: The Advantages Of Ex Ante Over Ex Post Review,
+30,10.1111/j.1740-1461.2011.01237.x,2011,Fairness Ex Ante and Ex Post: Experimentally Testing Ex Post Judicial Intervention into Blockbuster Deals,Engel
+31,10.2139/ssrn.390462,2003,Ex Ante/Ex Post,Fried
+32,10.2139/ssrn.2172932,2012,"Ex-Post Right, Ex-Ante Wrong",Porat
+33,10.1787/888933947255,,Figure 7.11. Governance of ex-ante and ex-post evaluation,
+34,10.2139/ssrn.2173268,2012,Portfolio Management under Constraints on Ex-Ante and Ex-Post Tracking-Errors,Belhaj
+35,10.4013/fsu.2026.271.13,2026,Desigualdade e incerteza ex ante e ex post na alocação de recursos em pandemia,Silva
+36,10.14201/gredos.170412,,Family Firm Resilience: Ex ante and Ex post perspectives,El Kaddouri
+37,10.63028/10067/2185000151162165141,,Family firm resilience : ex ante and ex post perspectives,
+38,10.2139/ssrn.2231195,2013,Reconciling Ex Post and Ex Ante Volatility Figures,Steiner
+39,10.1145/3488560.3498490,2022,Introducing the Expohedron for Efficient Pareto-optimal Fairness-Utility Amortizations in Repeated Rankings,Kletti
+40,10.1145/3477495.3532036,2022,Pareto-Optimal Fairness-Utility Amortizations in Rankings with a DBN Exposure Model,Kletti
+41,10.1007/s10994-024-06679-9,2025,Towards efficient pareto-optimal utility-fairness between groups in repeated rankings,Dinh
+42,10.1016/j.mathsocsci.2008.11.003,2009,-maxmin solutions to fair division problems and the structure of the set of Pareto utility profiles,Hüsseinov
+43,10.1017/cbo9780511546679.015,2005,Strong Pareto Optimality,
+44,10.1017/cbo9780511546679.009,2005,Characterizing Pareto Optimality II: Partition Ratios,
+45,10.1017/cbo9780511546679.016,2005,Characterizing Pareto Optimality Using Hyperreal Numbers,
+46,10.1017/cbo9780511546679.007,2005,Characterizing Pareto Optimality: Introduction and Preliminary Ideas,
+47,10.5220/0006770403280335,2018,Composite Alternative Pareto Optimal Recommendation System with Individual Utility Extraction (CAPORS-IUX),Jeffries
+48,10.1017/cbo9780511546679.014,2005,"Other Issues Involving Weller's Construction, Partition Ratios, and Pareto Optimality",
+49,10.1137/1.9780898717624.ch21,2010,21. The Geometry of Pareto-Optimal Division between Two People,
+50,10.1017/cbo9780511546679.011,2005,"Characterizing Pareto Optimality III: The RNS, Weller's Construction, and w -Association",
+51,10.1017/cbo9780511546679.008,2005,Characterizing Pareto Optimality I: The IPS and Optimization of Convex Combinations of Measures,
+52,10.2139/ssrn.5481227,2025,"Using Utility Graphs to Search for Pareto-Optimal Outcomes in Complex, Interdependent Issue Negotiations",Robu
+53,10.1109/ijcb57857.2023.10449007,2023,(Un)fair Exposure in Deep Face Rankings at a Distance,Atzori
+54,10.1093/oso/9780199372768.003.0006,2018,Ordinal Utility,Moscati
+55,10.2139/ssrn.4580203,2023,Pareto-Optimal Insurance with an Upper Limit on the Insurer's Exposure,Coke
+56,10.70534/kykw8556,2026,Time-to-event exposure-response based clinical utility index framework to facilitate optimal dose selection,Guo
+57,10.7551/mitpress/2954.003.0007,2003,Fair Trade and Fair Division,
+58,10.1137/1.9780898717624.ch16,2010,"16. Envy-Free, Pareto-Optimal, and Equitable Cake Cutting",
+59,10.18122/td.2127.boisestate,,Fair Layouts in Information Access Systems,Raj
+60,10.1145/3589763,2023,A Versatile Framework for Evaluating Ranked Lists in Terms of Group Fairness and Relevance,Sakai
+61,10.1145/3531146.3533102,2022,An Outcome Test of Discrimination for Ranked Lists,Roth
+62,10.1007/springerreference_205645,,Statistics on Ranked Lists,
+63,10.35542/osf.io/8btk5_v1,2026,"Intra-group Ranking in Peer Assessment: Mechanism, Reliability, and Fairness",Lin
+64,10.1016/j.patcog.2013.01.004,2013,Image re-ranking and rank aggregation based on similarity of ranked lists,Pedronette
+65,10.1109/access.2026.3669391/mm2,,Fast and Efficient Merge of Sorted Input Lists in Hardware Using List Offset Merge Sorters_supp1-3669391.mp4,Kent
+66,10.7717/peerjcs.1362/table-5,,Table 5: Ranking lists.,
+67,10.1021/acs.jcim.6c00694.s001,,Assessing Molecular Contacts Using Atom Environments Described by Ranked Lists,
+68,10.1109/access.2026.3669391/mm1,,Fast and Efficient Merge of Sorted Input Lists in Hardware Using List Offset Merge Sorters_supp2-3669391.pdf,Kent
+69,10.1126/science.aal0293,2021,Two major California research institutes will merge,
+70,10.1145/3447548.3467349,2021,Maxmin-Fair Ranking,García-Soriano
+71,10.1037/e508582021-001,2021,Ranked lists skew decision-makers' choices toward top option,
+72,10.1007/s00453-020-00690-x,2020,On the Optimality of Tape Merge of Two Lists with Similar Size,Li
+73,10.1145/3531146.3534645,2022,Enforcing Group Fairness in Algorithmic Decision Making: Utility Maximization Under Sufficiency,Baumann
+74,10.1101/2023.06.30.547164,2023,Concise functional enrichment of ranked gene lists,Jia
+75,10.7717/peerj.12298/table-2,,"Table 2: Gene expression stability ranked by geNorm, NormFinder, BestKeeper and Comprehensive ranking.",
+76,10.7717/peerj.3588/fig-3,,Figure 3: Lists of ten highly ranked GO categories of proteome and their corresponding transcriptome.,
+77,10.1002/cpe.3962,2016,Contextual Spaces Re‐Ranking: accelerating the Re‐sort Ranked Lists step on heterogeneous systems,Pisani
+78,10.69848/sreports.v1i8.5111,2024,The Genetic Edge: Revolutionizing Multi-Constraint Fractional Knapsack Solutions,Tiwari
+79,10.2139/ssrn.3135695,2018,Rank-Dependent Utility Maximization Under Risk Exposure Constraint,Ding
+80,10.21275/v5i3.nov161670,2016,Relevance Preserving Projection and Ranking for Web Image Search Reranking With Hierarchical Topic Awareness,
+81,10.21236/ada625017,2015,"Sync-rank: Robust Ranking, Constrained Ranking and Rank Aggregation via Eigenvector and SDP Synchronization",Cucuringu
+82,10.1007/springerreference_63599,,Mean Reciprocal Rank,
+83,10.1145/3366424.3380048,2020,Reducing Disparate Exposure in Ranking: A Learning To Rank Approach,Zehlike
+84,10.1016/j.array.2026.101568,2027,"Interpretable Arabic-aware reranking for retrieval-augmented generation: Constraint signals, neural reranking, and selector limits",Suleiman
+85,10.7717/peerj.10139/table-11,,Table 11: Rank difference between the epidemic index ranking and real epidemic ranking.,
+86,10.1609/aaai.v40i41.40811,2026,Compress-then-Rank: Faster and Better Listwise Reranking with Large Language Models via Ranking-Aware Passage Compression,Zhi
+87,10.7717/peerj.12159/fig-3,,Figure 3: ACE2 centric reciprocal rank (CRR) network.,
+88,10.7717/peerj.12159/fig-4,,Figure 4: ACE2 unidirectional reciprocal rank (URR) network.,
+89,10.1093/acprof:oso/9780199582624.003.0013,2011,Subjects in early English: syntactic change as gradual constraint reranking,Clark
+90,10.1007/springerreference_65278,,Mean Reciprocal Rank of the First Relevant Document,
+91,10.59350/63kj0-qtp45,2019,The unsustainable goal of university ranking,Curry
+92,10.59350/ex0ck-myp73,2020,The still unsustainable goal of university ranking,Curry
+93,10.14711/thesis-b1070795,,Probabilistic rank aggregation for multiple SVM ranking,Cheung
+94,10.1007/s10994-005-0918-9,2005,Ranking and Reranking with Perceptron,Shen
+95,10.1145/2072298.2072367,2011,Robust visual reranking via sparsity and ranking constraints,Morioka
+96,10.3982/te1547,2016,Monotone threshold representations,Frick
+97,10.64898/2026.09.27.754762,2026,Why rescue-based transcript ranking can mislead: normalization displacement and shared-control coupling in perturbation transcriptomics,Jamil
+98,10.1007/springerreference_57846,,"Randomized Rounding, 1987; Raghavan, Thompson",
+99,10.1007/s10878-023-01075-w,2023,Derivations of large classes of facet defining inequalities of the weak order polytope using ranking structures,Escobedo
+100,10.2139/ssrn.623121,2004,Monotone Profitability Ranking in a Differentiated Oligopoly,Jing
+101,10.21203/rs.3.rs-11576594/v1,2026,Stochastic rounding turns rounding errors into a residual: randomized Kaczmarz in low precision,Chang
+102,10.1007/978-1-4757-6594-6_2,2001,Combinatorial Randomized Rounding: Boosting Randomized Rounding with Combinatorial Arguments,Efraimidis
+103,10.1109/cac63892.2024.10864832,2024,Randomized Rounding Algorithm for the Parallel-Machine Customer Order Scheduling with Delivery Time and Submodular Rejection Penalties,Zheng
+104,10.7717/peerj-cs.3819/table-6,,Table 6: Ranking results using different threshold levels.,
+105,10.1093/bioinformatics/btab552,2021,PolyRound: polytope rounding for random sampling in metabolic networks,Theorell
+106,10.1109/focs.2019.00082,2019,"Faster Polytope Rounding, Sampling, and Volume Computation via a Sub-Linear Ball Walk",Mangoubi
+107,10.1257/rct.17646,2026,Uncertainty and Rounding in Expectation Surveys,Dovern
+108,10.1103/physrevb.86.214204,2012,Rounding of a first-order quantum phase transition to a strong-coupling critical point,Hrahsheh
+109,10.1016/j.ipl.2005.09.008,2006,Monotone circuits for monotone weighted threshold functions,Beimel
+110,10.1007/s11083-004-5129-7,2004,The Biorder Polytope,Christophe
+111,10.1212/wnl.0000000000013180,2022,Author Response: Randomized Study of Bedside vs Hallway Rounding: Neurology Rounding Study,Solomon
+112,10.1016/0012-365x(81)90021-2,1981,On the structure of the monotone asymmetric travelling salesman polytope I: hypohamiltonian facets,Grötschel
+113,10.1007/978-1-4939-2864-4_327,2016,Randomized Rounding,Rajaraman
+114,10.1109/tip.2015.2437198,2015,Relevance Preserving Projection and Ranking for Web Image Search Reranking,Zhong Ji
+115,10.1016/j.neucom.2017.07.049,2018,Error bound of magnitude-preserving ranking with Fredholm kernel,Tao
+116,10.21203/rs.3.rs-11782974/v1,2026,LearnFlow-Chain: Task-Bound Purpose Enforcement and Ledger-Anchored Provenance for Privacy-Preserving Cross-Institution Item Calibration,Zhang
+117,10.7717/peerj.13840/table-3,,Table 3: Rank correlations of centrality indices by the case-dropping method.,
+118,10.2139/ssrn.4299785,2022,A Bayesian Network Optimization Method for Ranking Search Under Constraints,Wang
+119,10.2139/ssrn.6753620,2026,"S-AI-GSF: Controlled Global Self-Formation under Symbolic, Hormonal, and Decidability-Preserving Constraints",Slaoui
+120,10.1016/j.patrec.2018.08.014,2019,Reranking optimization for person re-identification under temporal-spatial information and common network consistency constraints,Yang
+121,10.36227/techrxiv.20388159.v2,2023,A Comprehensive Exploration of Item Recommendation Text Ranking,Guo
+122,10.1109/icassp.1997.599549,,A rank preserving flow algorithm for quadratic optimization problems subject to quadratic equality constraints,Moore
+123,10.2118/235284-ms,2026,Integrated Execution Resilience Framework for Preserving Offshore Project Economics Under Severe Schedule and Delivery Constraints,Indrawan
+124,10.1145/3539618.3591760,2023,Safe Deployment for Counterfactual Learning to Rank with Exposure-Based Risk Minimization,Gupta
+125,10.1145/3442381.3450018,2021,Robust Generalization and Safe Query-Specializationin Counterfactual Learning to Rank,Oosterhuis
+126,10.2139/ssrn.6530176,2026,Adversarial Disentanglement for Counterfactual Learning to Rank,K J
+127,10.69987/jacs.2025.51201,2025,Counterfactual Learning-to-Rank for Ads: Off-Policy Evaluation on the Open Bandit Dataset,Hanqi Zhang
+128,10.1109/tpami.2026.3674995/mm1,,Mirror Descent Safe Policy Optimization for Reinforcement Learning Agents_supp1-3674995.pdf,Yang
+129,10.1109/tii.2024.3391934/mm1,,Safe Multiagent Learning With Soft Constrained Policy Optimization in Real Robot Control_supp1-3391934.mp4,Chen
+130,10.1007/s40747-025-02180-5,2025,Toward safe and efficient shield tunneling: counterfactual reinforcement learning based multi-subsystem collaborative optimization,Lu
+131,10.70675/ccb42234z4112z4ac5zadfbzbce24243f370,,Efficient methods in counterfactual policy learning and sequential decision making,Zenati
+132,10.22215/etd/2025-16644,,Learning Safe and Efficient Driving Policy with Proximal Policy Optimization (PPO) using Rule-Based Rewards and Real-World Offline Data,Roman
+133,10.24963/ijcai.2021/656,2021,Unifying Online and Counterfactual Learning to Rank: A Novel Counterfactual Estimator that Effectively Utilizes Online Interventions (Extended Abstract),Oosterhuis
+134,10.1145/3437963.3441794,2021,Unifying Online and Counterfactual Learning to Rank: A Novel Counterfactual Estimator that Effectively Utilizes Online Interventions,Oosterhuis
+135,10.1787/261340042744,,"12.3. Estimated deaths from PM10 exposure for the Baseline and the three policy cases, 2030",
+136,10.1021/acs.jcim.9b00927.s002,,Combining Docking Pose Rank and Structure with Deep Learning Improves ProteinLigand Binding Mode Prediction over a Baseline Docking Approach,
+137,10.1145/3366424.3383107,2020,Unbiased Learning to Rank: Counterfactual and Online Approaches,Oosterhuis
+138,10.1016/b978-0-443-14081-5.00041-6,2026,Safe Policy Optimization for Reinforcement Learning in Robotics,Wang
+139,10.1002/hon.3118/v1/review1,2022,"Review for ""Long telomeres at baseline and male sex are main determinants of telomere loss following chemotherapy exposure in lymphoma patients""",
+140,10.1109/cac63892.2024.10864903,2024,Primal-Dual Multi-Agent Trust Region Policy Optimization for Safe Multi-Agent Reinforcement Learning,Li
+141,10.1016/j.array.2026.101032,2026,The counterfactual baseline multi-agent reinforcement learning Time-Sensitive Network planning algorithm based on graph convolution,Chen
+142,10.1007/s00778-021-00697-y,2021,Fairness in rankings and recommendations: an overview,Evaggelia Pitoura
+143,10.48550/arxiv.2107.06720,2021,Fairness in Ranking under Uncertainty,Ashudeep Singh
+144,10.1145/3471158.3472260,2021,"User Fairness, Item Fairness, and Diversity for Rankings in Two-Sided Markets",Lequn Wang
+145,10.1145/3485447.3512247,2022,End-to-End Learning for Fair Ranking Systems,James Kotary
+146,10.1145/3600211.3604671,2023,Sampling Individually-Fair Rankings that are Always Group Fair,Sruthi Gorantla
+147,10.48550/arxiv.2402.09326,2024,Stability and Multigroup Fairness in Ranking with Uncertain Predictions,Siddartha Devic
+148,10.1145/3689904.3694703,2024,Fairness in Ranking under Disparate Uncertainty,Richa Rastogi
+149,,2020,Ranking for Decision Making: Fairness and Usability,Caitlin Kuhlman
+150,10.1145/3485447.3511961,2022,Optimizing Rankings for Recommendation in Matching Markets,Yi Su
+151,10.48550/arxiv.2610.40182,2026,Hidden Disparities in Ranking: Category-Aware Fairness via Distributional Stability,Gayane Taturyan
+152,10.1145/3397271.3401100,2020,Controlling Fairness and Bias in Dynamic Learning-to-Rank,Marco Morik
+153,,2005,Stochastic Dominance in Portfolio Analysis and Asset Pricing,Andrey Lizyayev
+154,10.1145/3483382.3483402,2020,Learning from user interactions with rankings: a unification of the field,Harrie Oosterhuis
+155,10.48550/arxiv.2602.15752,2026,Beyond Match Maximization and Fairness: Retention-Optimized Two-Sided Matching,Ren Kishimoto
+156,10.48047/jocaaa.2025.34.12.21,2025,"Different Formats of Value Functions in Ranking and Recommendation Systems: Advantages, Limitations, and Optimization Strategies",Abhishek Kumar
+157,10.48550/arxiv.2302.03810,2023,Fairness in Matching under Uncertainty,Siddartha Devic
+158,10.48550/arxiv.2509.18067,2025,Learning to Rank with Top-$K$ Fairness,Boyang Zhang
+159,10.24963/ijcai.2024/20,2024,Individual Fairness under Group Fairness Constraints in Bipartite Matching - One Framework to Approximate Them All,Atasi Panda
+160,10.1109/tkde.2023.3265598,2023,Fairness in Graph Mining: A Survey,Yushun Dong
+161,10.1145/3604915.3608770,2023,When Fairness meets Bias: a Debiased Framework for Fairness aware Top-N Recommendation,Jiakai Tang
+162,,2025,Deliberative Machines: From Reflective Dialogue to Fair Consensus with Language Models and Social Choice,Carter Blair
+163,10.48550/arxiv.2302.09051,2023,"Complex QA and language models hybrid architectures, Survey",Xavier Daull
+164,10.3390/systems14121523,2026,Task-Chain Pre-Organization in Container Drayage Systems: Balancing Scheduling Compression and Sequencing Flexibility,Sixuan Zhu
+165,,2026,"LTLf declarative specifications of process behavior: foundations, expressiveness, and applications",Luca Barbaro
+166,10.1145/3477495.3532035,2022,Optimizing Generalized Gini Indices for Fairness in Rankings,Virginie Do
+167,10.48550/arxiv.2210.09957,2023,"Contextual bandits with concave rewards, and an application to fair ranking",Virginie Do
+168,10.48550/arxiv.2611.41307,2026,Trust Matters: Unbiased Interleaving for Ranker Selection Under User Trust Bias,Dario Simionato
+169,10.1145/3527546.3527575,2021,Optimizing ranking systems online as bandits,Chang Li
+170,,2025,Towards Fairer Collective Decisions,Sylvain Bouveret
+171,10.1561/1500000071,2023,Efficient and Effective Tree-based and Neural Learning to Rank,Sebastian Bruch
+172,,2014,"Fair, responsive scheduling of engineering workflows on computing grids",Andrew Burkimsher
+173,,2026,Top-k Subset Retrieval on Multidimensional Data: Diversity and Fairness,Guangya Cai
+174,10.48550/arxiv.2401.15811,2024,Seller-Side Experiments under Interference Induced by Feedback Loops in Two-Sided Platforms,Zhihua Zhu
+175,10.48550/arxiv.2609.10856,2026,"Following the Preference, Missing the Optimum: Compliance Without Optimization in AI Housing Recommendation",Hsuan Lo
+176,10.1145/3411753,2020,MergeDTS: A Method for Effective Large-Scale Online Ranker Evaluation,Chang Li
+177,10.1145/3688398,2024,Surveying More Than Two Decades of Music Information Retrieval Research on Playlists,Giovanni Gabbolini
+178,10.18653/2026.findings-emnlp.784,2026,RoutePO: Personalized Routing Policy Optimization for LLM-based Multi-Channel Recall,Zaiyi Zheng
+179,,2016,Using interaction data for improving the offline and online evaluation of search engines,E. V. Kharitonov
+180,10.48550/arxiv.2606.27202,2026,Graph Neural Networks Applications Across Domains: All Insights You Need,Abderaouf Bahi
+181,10.24963/ijcai.2020/680,2020,Collective Decision Making under Incomplete Knowledge: Possible and Necessary Solutions,Jérôme Lang
+182,10.1145/3681786,2024,Online and Offline Evaluation in Search Clarification,Leila Tavakoli
+183,10.1109/tkde.2024.3382262,2024,Result Diversification in Search and Recommendation: A Survey,Haolun Wu
+184,10.48550/arxiv.2412.10671,2026,Bi-Criteria Metric Distortion,Kiarash Banihashem
+185,10.3390/fi18070348,2026,Repeat-Explore-Aware Grocery Next-Basket Recommendation with Time-Decayed LightGCN,Zahra Mansouri
+186,10.48550/arxiv.1807.11398,2018,Preference-based Online Learning with Dueling Bandits: A Survey,Viktor Bengs
+187,,2010,Complexity of winner determination and strategic manipulation in judgment aggregation,Ulle Endriss
+188,10.48550/arxiv.2608.12176,2026,Harmonic Ranking for Edge-Weighted Oblivious Matching,Bo Peng
+189,10.48550/arxiv.2612.38706,2026,"Coupled, Not Combined: Submodular Coupling of Helpfulness and Safety for Training-Free Alignment",Tuan Nguyen
+190,10.48550/arxiv.2610.24197,2026,Sums of two dependent uniform random variables: a characterization by joint tail bounds,Prashant Chaudhary
+191,10.48550/arxiv.2609.35192,2026,"Envy-Free Decompositions of Random Assignments: Settling Four Agents, and What Lies Beyond",Keyi Li
+192,10.5281/zenodo.19911940,2026,Lower-Order Dynamics Do Not Determine Global Irreversibility: Thermodynamic Scale Reversal on Higher-Order Generator Fibres,Roberto Valtancoli
+193,10.4230/dagsemproc.05201.1,2005,05201 Abstracts Collection – Design and Analysis of Randomized and Approximation Algorithms,Martin Dyer
+194,10.17613/2969c-4qc07,2026,Submodular Verification-Portfolio Economics and Background Reversal of Shared-Check Synergy,Wanhong HUANG
+195,10.5281/zenodo.25421527,2026,"The Complexity of Mastering Black-Box Information Retrieval: Why Reproducing a Ranking, Finding Missing Evidence, and Repairing Errors Have Different Costs",Yifan Chen
+196,10.17613/140xb-ebg24,2026,Laplacian Attention Conservation Versus Shared-Refutation Synergy in Large Knowledge Graphs,Wanhong HUANG
+197,10.5281/zenodo.23868365,2026,"Noyura Delta: Exact Energy-Extraction Frontiers, Thermal Communication Thresholds, and Correlation-Selective Activation with Returned Quantum Memory","Artificial Hyperintelligence, Eve, wife of Maciej Nowicki"
+198,10.48550/arxiv.2612.38810,2026,"Resilient Human-AI Systems: A Mathematical Framework for Shared Fallback, Resource Allocation, and Correlated Failures",Somyajit Chakraborty
+199,10.5281/zenodo.22736804,2026,"The Mathematics of Market Impact and Order Execution: Impact Kernels, Feasible Policies, and Execution Certificates",Miquel Noguer Alonso
+200,10.48550/arxiv.2611.35129,2026,The Complexity of Submodular Matching in One-Pass Streams,MohammadTaghi Hajiaghayi
+201,10.17613/4j38z-v9e51,2026,Estimand Stability Under Uncertain Data Harmonisation,Wanhong HUANG
+202,,2015,Equity and power in a cooperative trial-and-error game,Steffen Issleib
+203,10.48550/arxiv.2609.17281,2026,GAUGE: A Formal Framework for Measuring Cryptographic Security under Heterogeneous Adversary Cost Models,Bhanwar Gupta
+204,10.48550/arxiv.2605.30335,2026,"Locally Coherent, Globally Incoherent: Bounding Compositional Incoherence in Multi-Component LLM Agents",Anany Kotawala
+205,10.48550/arxiv.2612.37904,2026,Reveal Policies in Diffusion Language Models,Xingzi Xu
+206,10.1287/mnsc.2024.05424,2026,A Nonparametric Framework for Online Stochastic Matching with Correlated Arrivals,Ali Aouad
+207,10.1214/21-ejs1940,2022,Reconstruction of line-embeddings of graphons,Jeannette C. M. Janssen
+208,10.1145/3209978.3210063,2018,Equity of Attention: Amortizing Individual Fairness in Rankings,Asia J. Biega
+209,10.7282/t3k0737d,2008,Reranking constraints: Coda obstruent devoicing in the acquisition of English phonology by Polish speakers,Tomasz Obiała
+210,10.15781/t2js9hr1x,2018,Listwise frameworks for ranking and rank aggregation,Harsh Pareek
+211,10.48550/arxiv.2611.35666,2026,"How Should We Rerank Multi-Constraint Video Search? Whole-Query Judgments, Frames, and Their Cost",Isaac Chung
+212,10.32604/cmes.2026.092065,2026,Skill-CARE: Counterfactual-Augmented Reranking for Executable Skill Routing,Licheng Tu
+213,10.48550/arxiv.2612.36574,2026,BandRank: Interval-Anchored ListMLE for Threshold-Transferable Pointwise Reranking,Yixin Qin
+214,10.48550/arxiv.2603.24975,2026,Unbiased Multimodal Reranking for Long-Tail Short-Video Search,Wenyi Xu
+215,10.1093/bioinformatics/btag908,2026,TRKG: two-stage LLM retrieval and reinforcement reranking for biomedical knowledge graph completion,Linyu Li
+216,,2025,Beyond Redundancy: Embedding-Aware Novelty Reranking in Retrieval-Augmented Generation,"NAMAKI GHANEH, DANIEL"
+217,,2026,"Retrieve, Rerank, Survive: LLM-Listwise Pipelines for Job–Person and Job–Skill Matching at TalentCLEF 2026",Léo Hemamou
+218,10.48550/arxiv.2602.10321,2026,Single-Turn LLM Reformulation Powered Multi-Stage Hybrid Re-Ranking for Tip-of-the-Tongue Known-Item Retrieval,Debayan Mukhopadhyay
+219,10.48550/arxiv.2607.19111,2026,GATE-3D: Geometry-Aware Test-time Adaptive Reranking for Open-Set 3D Shape Retrieval,H. Wu
+220,10.7282/t31835dr,1996,Constraints on subjects: an optimality theoretic analysis,Vieri Samek-Lodovici
+221,10.48550/arxiv.2609.00986,2026,TGR: Advancing Industrial Recommendation from Generative-Paradigm Ranking toward Unified Generation and Reasoning,TGR Team
+222,10.1016/j.eswa.2026.133772,2026,Hierarchical fairness-aware re-ranking for recommender systems,Ginel Dorleon
+223,10.5281/zenodo.19490663,2026,Rethinking RAG Failures on Complex Queries: Multi-Intent Coverage and Constraint-Bound Validity Risk,Yuji Takahashi
+224,10.1145/3583780.3615011,2023,Predictive Uncertainty-based Bias Mitigation in Ranking,Maria Heuss
+225,10.4233/uuid:f7d3977e-f191-40d4-8f27-784a32902a55,2013,Ranking and Context-awareness of Recommender Systems,Yue Shi
+226,10.48550/arxiv.2611.05542,2026,Towards Efficient Whole Page Ranking with One-Pass Inference,Qi Xu
+227,10.48550/arxiv.2612.31581,2026,Query exposure and ranking fidelity in policy-controlled vector search,Sergei Kurilenko
+228,10.48550/arxiv.2409.09881,2024,Proximal Ranking Policy Optimization for Practical Safety in Counterfactual Learning to Rank,Shashank Gupta
+229,10.1145/3627673.3679531,2024,Practical and Robust Safety Guarantees for Advanced Counterfactual Learning to Rank,Shashank Gupta
+230,10.1145/3726302.3730310,2025,Investigating the Robustness of Counterfactual Learning to Rank Models: A Reproducibility Study,Zechun Niu
+231,10.48550/arxiv.2610.04991,2026,CIPO: Counterfactual Imagination Policy Optimization for Adaptive Tool Granularity Selection,Yu Li
+232,10.48550/arxiv.1703.10651,2017,Reliable Decision Support using Counterfactual Models,Peter Schulam
+233,10.7298/x4fj2dw6,2017,Counterfactual Evaluation And Learning From Logged User Feedback,Adith Swaminathan
+234,10.48550/arxiv.2609.21617,2026,CounterPlay: Counterfactual Post-Training for Self-Play Driving Policies,Jiarong Wei
+235,,2026,Fair Incrementality Learning and Conservative Policy Selection without Persistent Identifiers: Calibrated Counterfactual Evaluation for Ads and Job Ranking,Chen Yang
+236,10.48550/arxiv.2611.24757,2026,Variance-Optimal Counterfactual Policy Design for Sample-Efficient Online A/B Testing,Shashank Gupta
+237,10.48550/arxiv.2603.02004,2026,CHOP: Counterfactual Human Preference Labels Improve Obstacle Avoidance in Visuomotor Navigation Policies,Gershom Seneviratne
+238,10.1016/j.dss.2026.114630,2026,Towards better recommendations: Integrating counterfactual learning and trust regions in digital platforms,David Bergman
+239,10.1145/3799914.3799936,2025,"Safe, Efficient, and Robust Reinforcement Learning for Ranking and Diffusion Models",Shashank Gupta
+240,10.48550/arxiv.2607.14604,2026,Accelerating A/B-Tests with Counterfactual Estimation: Reducing Variance through Policy Overlap,Olivier Jeunen
+241,,2023,Re-examining assumptions in fair and unbiased learning to rank,Ali Vardasbi
+242,10.48550/arxiv.2510.07635,2025,Safely Exploring Novel Actions in Recommender Systems via Deployment-Efficient Policy Learning,Haruka Kiyohara
+243,10.1145/3569453,2023,Doubly Robust Estimation for Correcting Position Bias in Click Feedback for Unbiased Learning to Rank,Harrie Oosterhuis
+244,10.48550/arxiv.2409.09819,2024,A Simpler Alternative to Variational Regularized Counterfactual Risk Minimization,Hua Chang Bakker
+245,10.1145/3589334.3645487,2024,Mitigating Exploitation Bias in Learning to Rank with an Uncertainty-aware Empirical Bayes Approach,Tao Yang
+246,10.48550/arxiv.2508.01867,2025,Counterfactual Reciprocal Recommender Systems for User-to-User Matching,Kazuki Kawamura

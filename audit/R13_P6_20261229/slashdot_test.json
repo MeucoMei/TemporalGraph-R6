@@ -1,0 +1,135 @@
+{
+  "start": "2026-12-29T00:17:49.878950+00:00",
+  "lock": "85172fe9376b0a6542316bdb11e1b33ee02b652128377c6cb0a6310bf4cca854",
+  "site": "slashdot",
+  "phase": "test",
+  "events": 20967,
+  "queries": 11397,
+  "senders": 4525,
+  "lists": 11397,
+  "candidate_slots_query_weighted": 240264434,
+  "candidate_sizes": [
+    19650.0,
+    20463.0,
+    21070.0,
+    21744.0,
+    22455.0
+  ],
+  "query_sha256": "2fcba1190ef94bf00c4b0b32b2d852ab44771fb55387bd1afe5d95c724dd8676",
+  "list_sha256": "92615f1477dd7c728b369d399e21e419711a6313ea118545416d3cf3f45996dd",
+  "previous_cut": 1150104900,
+  "first_time": 1150104960,
+  "last_time": 1157361660,
+  "rows_sha256": "99cf0cc2a8406a709e592b7113d325c4f00c5ce414b4074e17b89597549fb9d1",
+  "scored_slots": 240264434,
+  "end": "2026-12-29T00:23:09.417906+00:00",
+  "seconds": 319.5362907999952,
+  "cpu_seconds": 615.390625,
+  "safety": {
+    "max_full_loss": {
+      "mean": 0.2601356702943767,
+      "max": 0.99,
+      "positive": 8872
+    },
+    "max_brm_loss": {
+      "mean": 0.05409966534827729,
+      "max": 0.1,
+      "positive": 8872
+    },
+    "max_det_loss": {
+      "mean": 0.04950044929590883,
+      "max": 0.1,
+      "positive": 8866
+    },
+    "max_global_loss": {
+      "mean": 0.05409966534827727,
+      "max": 0.10000000000000003,
+      "positive": 8872
+    },
+    "n_bound": {
+      "mean": 1.6570150039484075,
+      "max": 9.0,
+      "positive": 5270
+    },
+    "n_fractional": {
+      "mean": 1.4020356234096691,
+      "max": 5.0,
+      "positive": 5268
+    },
+    "p_global": {
+      "mean": 0.6521228325631568,
+      "max": 1.0,
+      "positive": 11397
+    },
+    "p_top": {
+      "mean": 0.07119417390541372,
+      "max": 0.2,
+      "positive": 4057
+    },
+    "mean_full_loss": {
+      "mean": 4.8429623470912986e-05,
+      "max": 0.00025626451145836765,
+      "positive": 8872
+    },
+    "max_draw_loss": {
+      "mean": 0.20302429881489548,
+      "max": 0.5,
+      "positive": 8872
+    },
+    "x_max_full_loss": {
+      "mean": 0.01298229106516277,
+      "max": 0.75,
+      "positive": 8874
+    },
+    "x_max_brm_loss": {
+      "mean": 0.006667137119053308,
+      "max": 0.1,
+      "positive": 8874
+    },
+    "x_max_det_loss": {
+      "mean": 0.00524791393853752,
+      "max": 0.1,
+      "positive": 8868
+    },
+    "x_max_global_loss": {
+      "mean": 0.006667137119053308,
+      "max": 0.1,
+      "positive": 8874
+    },
+    "x_n_bound": {
+      "mean": 0.04088795297007985,
+      "max": 3.0,
+      "positive": 366
+    },
+    "x_n_fractional": {
+      "mean": 0.04088795297007985,
+      "max": 3.0,
+      "positive": 366
+    },
+    "x_p_global": {
+      "mean": 0.9822754526044866,
+      "max": 1.0,
+      "positive": 11397
+    },
+    "x_p_top": {
+      "mean": 0.0023514960077213303,
+      "max": 0.2,
+      "positive": 134
+    },
+    "x_mean_full_loss": {
+      "mean": 2.12391690776924e-06,
+      "max": 7.02154194444057e-05,
+      "positive": 8874
+    },
+    "x_max_draw_loss": {
+      "mean": 0.012689816437336732,
+      "max": 0.5,
+      "positive": 8874
+    },
+    "has_mark": {
+      "mean": 0.7788891813635167,
+      "max": 1.0,
+      "positive": 8877
+    }
+  }
+}

@@ -1,0 +1,3 @@
+PREP slashdot {'start': '2026-12-29T00:17:03.917958+00:00', 'env': {'python': '3.12.10', 'numpy': '2.5.3', 'scipy': '1.18.1', 'lightgbm': '4.6.0'}, 'features': ['in', 'unique_in', 'out', 'since_last', 'since_first', 'exp_1d', 'common_out', 'directed_two', 'reverse'], 'code': {'fit.py': '9342648f39141dbdab3bbd7d14f8dfb3b5b49460d40fc4940d35a8e8263a7936', 'history.py': '6b241b62c57d57be993f35ec52d7b98fb928e06cc3930180ca58fcb414c7496f', 'protocol.md': '0c4f1fd11a37e839265a605f8fc5c45607cc113844887f07098c9c94051be3c9'}}
+FIT slashdot 11179 10.637657799998124
+SEALED slashdot 2026-12-29T00:17:20.608696+00:00 16.689810999996553

@@ -1,0 +1,25 @@
+{
+  "time": "2026-12-29T00:17:45.824989+00:00",
+  "binding": {
+    "registration": "15cda0090bb2e4f1e5f346ac313689dd92738ee6",
+    "sha256": {
+      "fit.py": "9342648f39141dbdab3bbd7d14f8dfb3b5b49460d40fc4940d35a8e8263a7936",
+      "history.py": "6b241b62c57d57be993f35ec52d7b98fb928e06cc3930180ca58fcb414c7496f",
+      "protocol.md": "0c4f1fd11a37e839265a605f8fc5c45607cc113844887f07098c9c94051be3c9",
+      "sources/positive_time.json": "7cc0f8d1dfa198972f3bde74259830150acdf4ac5b34f057bd5b438859f695c8",
+      "merge.py": "9fd4d4874ff5d2f574c926f75d00de2abc07cffcf0fbe028ea2b8c3818b8b35b",
+      "check_merge.py": "d66b66fa1fb9f71306acd5327dfad591fbe3347cf843e23c29dc810fbee9b57a",
+      "statistics6.py": "2ea64842105fe0b6393c0d97ec1bb2885d1d2415b44f0d232eb241ae189c3979",
+      "lock.py": "808d3b4328f3d0bd7b71d989d8ea26d5103901966e35d37b17297945feaa197d",
+      "test6.py": "9d766b6e258b62552079d9a28d0cf3b3d5e1f052338af83c896df7f1ea878c34",
+      "digg_fit.json": "2a5bd4e706696b1934f154f06a3af7fd9d8c479747c6cd2ec39825cf565635fd",
+      "slashdot_fit.json": "332ffef3f113123f18dbcfa073ce0e49d6972bb8d5b42763e38a4038e7983d04"
+    },
+    "private": {
+      "digg.npy": "56d5f396f60afadf7479b8a53ea35b4b874068ac8c2f476b4e47d6137d354409",
+      "digg.txt": "fb4a26315f028490ddc8dfaa367832c4f2132d7e13ae29f4cddc83a9731ded8d",
+      "slashdot.npy": "07e52207f658fdfd6d413235e8aa12d8e83b87cd4447cc50b40b65e4fa3170a2",
+      "slashdot.txt": "ecc4793519dee155729b357038a147154adf3060a09f96d186860121a4749fef"
+    }
+  }
+}

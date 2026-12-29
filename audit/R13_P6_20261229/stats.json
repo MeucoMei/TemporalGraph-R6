@@ -1,0 +1,57 @@
+{
+  "draws": 5000,
+  "batch": 32,
+  "rng": "PCG64",
+  "ddof": 1,
+  "sites": {
+    "digg": {
+      "n": 9005,
+      "seed": 26061,
+      "sources": 4360,
+      "destinations": 3194,
+      "nonempty_blocks": 20,
+      "min_block": 168,
+      "max_block": 720,
+      "input_sha256": "5ed13294d9882453098ca28811ea2f5bdeefa321acf0afb6b8fb7d9170f3c2e0",
+      "zero_sd": 2
+    },
+    "slashdot": {
+      "n": 11397,
+      "seed": 26062,
+      "sources": 4525,
+      "destinations": 2904,
+      "nonempty_blocks": 20,
+      "min_block": 32,
+      "max_block": 1169,
+      "input_sha256": "99cf0cc2a8406a709e592b7113d325c4f00c5ce414b4074e17b89597549fb9d1",
+      "zero_sd": 0
+    }
+  },
+  "weights": "Source x destination x time. Independent Exp(1) by observed group.",
+  "quantiles": {
+    "pointwise": [
+      0.025,
+      0.975
+    ],
+    "simultaneous": 0.95,
+    "method": "linear"
+  },
+  "tail": "(1 + count(abs(replicate - estimate) >= abs(estimate))) / 5001",
+  "blocks": "20 equal-duration bins, occupied labels in ascending order",
+  "critical": {
+    "primary": 2.7890043178174904,
+    "secondary": 3.5282264408741755
+  },
+  "numpy": "2.5.3",
+  "script_sha256": "2ea64842105fe0b6393c0d97ec1bb2885d1d2415b44f0d232eb241ae189c3979",
+  "primary_passed": 2,
+  "primary_total": 4,
+  "secondary_passed": 5,
+  "secondary_total": 18,
+  "all_primary_pass": false,
+  "decision": "NOT_CONFIRMED",
+  "outputs": {
+    "contrasts.csv": "ce875ed30f4fe912b9aeb4d168045e6901618daab8294d040e2e03de3c2b5b9f",
+    "metrics.csv": "315357ec8f684055c7e182df06f89b3d473e0deb9f1ded62d00cd04fd165685f"
+  }
+}

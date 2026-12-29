@@ -1,0 +1,72 @@
+{
+  "start": "2026-12-29T00:17:03.917958+00:00",
+  "env": {
+    "python": "3.12.10",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "lightgbm": "4.6.0"
+  },
+  "features": [
+    "in",
+    "unique_in",
+    "out",
+    "since_last",
+    "since_first",
+    "exp_1d",
+    "common_out",
+    "directed_two",
+    "reverse"
+  ],
+  "code": {
+    "fit.py": "9342648f39141dbdab3bbd7d14f8dfb3b5b49460d40fc4940d35a8e8263a7936",
+    "history.py": "6b241b62c57d57be993f35ec52d7b98fb928e06cc3930180ca58fcb414c7496f",
+    "protocol.md": "0c4f1fd11a37e839265a605f8fc5c45607cc113844887f07098c9c94051be3c9"
+  },
+  "site": "slashdot",
+  "phase": "dev",
+  "events": 20969,
+  "queries": 11179,
+  "senders": 4316,
+  "lists": 11179,
+  "candidate_slots_query_weighted": 206151996,
+  "candidate_sizes": [
+    17014.0,
+    17806.5,
+    18441.0,
+    19087.0,
+    19771.0
+  ],
+  "query_sha256": "c44e445fc67845e011c17028b18ece026050e27f19d05b93ec3602cf3cbd57b5",
+  "list_sha256": "efe2c16f2f8346bdcbb408772af9d3ee99da978296e46c97534a37f13a23c595",
+  "previous_cut": 1146254040,
+  "first_time": 1146254760,
+  "last_time": 1150104900,
+  "sample_sha256": "1f68dae892e4d243eb70772c81219585515211a26d7141b163f6f284f2b24f4b",
+  "development_seconds": 10.637657799998124,
+  "softmax": {
+    "iterations": 75,
+    "objective": 1.2127790101354925,
+    "converged": true,
+    "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+  },
+  "linear_seconds": 3.591421299999638,
+  "tree_parameters": {
+    "objective": "lambdarank",
+    "learning_rate": 0.1,
+    "num_leaves": 15,
+    "min_data_in_leaf": 20,
+    "seed": 1306,
+    "deterministic": true,
+    "force_col_wise": true,
+    "num_threads": 2,
+    "verbosity": -1
+  },
+  "rounds": 32,
+  "models": {
+    "slashdot.npy": "07e52207f658fdfd6d413235e8aa12d8e83b87cd4447cc50b40b65e4fa3170a2",
+    "slashdot.txt": "ecc4793519dee155729b357038a147154adf3060a09f96d186860121a4749fef"
+  },
+  "end": "2026-12-29T00:17:20.608696+00:00",
+  "seconds": 16.689810999996553,
+  "tree_seconds": 2.460731899998791
+}

@@ -1,0 +1,45 @@
+{
+  "scope": "synthetic only, all binary endpoint pairs a<=c, n=1..6, all intermediate ordered merges",
+  "script_sha256": "8f9adfab6fae8596481791e874bc7d8ad131ff1c30a74d4c759d924fd026a656",
+  "primary_epsilon": "1/10",
+  "epsilon_grid": [
+    "0",
+    "1/100",
+    "1/20",
+    "1/10",
+    "1/6",
+    "1/2",
+    "1"
+  ],
+  "endpoint_pairs_by_total_list_size": {
+    "1": 2,
+    "2": 5,
+    "3": 14,
+    "4": 42,
+    "5": 132,
+    "6": 429
+  },
+  "counts": {
+    "endpoints": 624,
+    "enumerated_intermediate_orders": 2618,
+    "lp_solves": 4992,
+    "deterministic_comparisons": 4992,
+    "primary": 624,
+    "primary_randomized": 390,
+    "primary_top_can_change": 232,
+    "primary_full_order_safe": 234,
+    "primary_strict_random_advantage": 390
+  },
+  "posterior": "strict exp(-4*r_full/n), plus two-level nonincreasing posterior at epsilon=1/10",
+  "max_exact_primary_expected_recipient_RR_loss": "1/10",
+  "exact_arithmetic_checks": "joint support, feasibility, exact RR, Hits, mass, rank conservation",
+  "solver": "scipy.optimize.linprog(method=highs)",
+  "solver_gap_tolerance": 2e-09,
+  "max_absolute_LP_utility_discrepancy": 2.758904216193514e-14,
+  "max_LP_RR_budget_violation": 4.7128967395337895e-14,
+  "python": "3.12.10",
+  "numpy": "2.5.3",
+  "scipy": "1.18.1",
+  "wall_seconds": 7.86,
+  "result": "PASS"
+}

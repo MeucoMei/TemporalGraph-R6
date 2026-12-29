@@ -1,0 +1,113 @@
+{
+  "start": "2026-12-29T00:25:26.298997+00:00",
+  "script_sha256": "68f0f823677b4858bf6ae1e0709f64e00e75430959894e6245aee3cff593f8f5",
+  "numpy": "2.5.3",
+  "python": "3.12.10",
+  "sites": {
+    "digg": {
+      "input_sha256": "5ed13294d9882453098ca28811ea2f5bdeefa321acf0afb6b8fb7d9170f3c2e0",
+      "query_sha256": "d70204aa7705964b877e2546496235443e68149af61869cf3aeb732f6c10f96e",
+      "n": 9005,
+      "seed": 26061,
+      "sources": 4360,
+      "destinations": 3194,
+      "nonempty_blocks": 20,
+      "min_block": 168,
+      "max_block": 720,
+      "zero_sd": 2
+    },
+    "slashdot": {
+      "input_sha256": "99cf0cc2a8406a709e592b7113d325c4f00c5ce414b4074e17b89597549fb9d1",
+      "query_sha256": "2fcba1190ef94bf00c4b0b32b2d852ab44771fb55387bd1afe5d95c724dd8676",
+      "n": 11397,
+      "seed": 26062,
+      "sources": 4525,
+      "destinations": 2904,
+      "nonempty_blocks": 20,
+      "min_block": 32,
+      "max_block": 1169,
+      "zero_sd": 0
+    }
+  },
+  "families": {
+    "primary": {
+      "critical": 2.7890043178174877,
+      "total": 4,
+      "passed": 2
+    },
+    "secondary": {
+      "critical": 3.528226440874164,
+      "total": 18,
+      "passed": 5
+    }
+  },
+  "draws_per_site": 5000,
+  "batch": 32,
+  "rng": "PCG64",
+  "comparisons": 488,
+  "discrepancies": [],
+  "max_abs_error": {
+    "n": 0.0,
+    "mrr": 3.7192471324942744e-15,
+    "hits1": 1.1102230246251565e-16,
+    "hits3": 1.3877787807814457e-16,
+    "hits10": 8.326672684688674e-16,
+    "estimate": 3.677613769070831e-16,
+    "lo": 1.0408340855860843e-17,
+    "hi": 8.326672684688674e-17,
+    "p": 0.0,
+    "sd": 1.734723475976807e-17,
+    "source_equal": 8.881784197001252e-16,
+    "destination_equal": 1.8735013540549517e-16,
+    "time_equal": 4.996003610813204e-16,
+    "delete_min": 3.885780586188048e-16,
+    "delete_max": 4.163336342344337e-16,
+    "p_holm": 0.0,
+    "critical": 1.1546319456101628e-14,
+    "lower": 5.689893001203927e-16,
+    "upper": 4.579669976578771e-16,
+    "pass": 0.0,
+    "passed": 0.0,
+    "total": 0.0
+  },
+  "atol": 1e-12,
+  "exact_fields": [
+    "p",
+    "p_holm",
+    "pass",
+    "n",
+    "counts",
+    "hashes",
+    "decision"
+  ],
+  "scope": "Sealed metric archives and public bindings only. No model, prediction or raw event replay.",
+  "design": "Independent aggregate arithmetic, normalized product weights, sorted interpolation, threshold Holm.",
+  "public_sha256": {
+    "lock.json": "85172fe9376b0a6542316bdb11e1b33ee02b652128377c6cb0a6310bf4cca854",
+    "gate.json": "1be7cc68ee4562855e494c4c01f6d6806446dc5e55d3efe050489e00d3d5de45",
+    "statistics_receipt.json": "29a6b78b719ab35379799cec296809ecdd887b87fe7a06a41f54828ae9bfe13f",
+    "fit.py": "9342648f39141dbdab3bbd7d14f8dfb3b5b49460d40fc4940d35a8e8263a7936",
+    "history.py": "6b241b62c57d57be993f35ec52d7b98fb928e06cc3930180ca58fcb414c7496f",
+    "protocol.md": "0c4f1fd11a37e839265a605f8fc5c45607cc113844887f07098c9c94051be3c9",
+    "sources/positive_time.json": "7cc0f8d1dfa198972f3bde74259830150acdf4ac5b34f057bd5b438859f695c8",
+    "merge.py": "9fd4d4874ff5d2f574c926f75d00de2abc07cffcf0fbe028ea2b8c3818b8b35b",
+    "check_merge.py": "d66b66fa1fb9f71306acd5327dfad591fbe3347cf843e23c29dc810fbee9b57a",
+    "statistics6.py": "2ea64842105fe0b6393c0d97ec1bb2885d1d2415b44f0d232eb241ae189c3979",
+    "lock.py": "808d3b4328f3d0bd7b71d989d8ea26d5103901966e35d37b17297945feaa197d",
+    "test6.py": "9d766b6e258b62552079d9a28d0cf3b3d5e1f052338af83c896df7f1ea878c34",
+    "digg_fit.json": "2a5bd4e706696b1934f154f06a3af7fd9d8c479747c6cd2ec39825cf565635fd",
+    "slashdot_fit.json": "332ffef3f113123f18dbcfa073ce0e49d6972bb8d5b42763e38a4038e7983d04",
+    "validate.py": "3677c931c374aa4a24db03d95a1914f4185ff8daa2ad5619cae59fdbcea39f46",
+    "stats.json": "cdf49e10ca6e8ded31b03c377eec22f0752a79a9c9d0d367698de74aebd4289e",
+    "metrics.csv": "315357ec8f684055c7e182df06f89b3d473e0deb9f1ded62d00cd04fd165685f",
+    "contrasts.csv": "ce875ed30f4fe912b9aeb4d168045e6901618daab8294d040e2e03de3c2b5b9f",
+    "digg_test.json": "b94933d8ae2066b15cfa5f7a45c9ad5ab078f344a3072ebea867d7d4ce9d1675",
+    "slashdot_test.json": "36dab69b1570c27bdb13fb2c02a4285d2970f90eae3823274bc385734a7bcb29"
+  },
+  "decision": "NOT_CONFIRMED",
+  "metric_rows": 26,
+  "contrast_rows": 22,
+  "status": "PASS",
+  "end": "2026-12-29T00:25:37.462513+00:00",
+  "seconds": 11.163390900001104
+}

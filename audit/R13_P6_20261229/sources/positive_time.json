@@ -1,0 +1,64 @@
+{
+  "ia-digg-reply": {
+    "url": "https://nrvis.com/download/data/dynamic/ia-digg-reply.zip",
+    "sha": "10b02cb538d353037c6ced4f379ac4e299e8c6b044204e8da75b0d2916e0094e",
+    "member": "ia-digg-reply.edges",
+    "member_sha": "dfecbc74d71465d011286daaf8a777a0349f70bb0cef3f8d8dc69041710e4344",
+    "rows": 87627,
+    "raw_nodes": 30398,
+    "invalid_timestamp": 0,
+    "loops": 1424,
+    "clean": 86203,
+    "clean_nodes": 30360,
+    "times": 82641,
+    "min": "2008-10-28T21:32:09+00:00",
+    "max": "2008-11-13T00:27:04+00:00",
+    "split": "right of zero-based index floor(n*fraction)",
+    "n_events": [
+      60343,
+      12930,
+      12930
+    ],
+    "warm_first_role_unique": [
+      32637,
+      8938,
+      9005
+    ],
+    "warm_senders": [
+      8079,
+      4290,
+      4360
+    ]
+  },
+  "ia-slashdot-reply-dir": {
+    "url": "https://nrvis.com/download/data/dynamic/ia-slashdot-reply-dir.zip",
+    "sha": "42f764296b7d3b7d7168856076e750f5592a79fb43188bce711ceda606b1a95e",
+    "member": "ia-slashdot-reply-dir.edges",
+    "member_sha": "2d001b1cd521de83ad6c9f26c7983245080967e5cb1a7defc97201b82c197255",
+    "rows": 140778,
+    "raw_nodes": 51083,
+    "invalid_timestamp": 1,
+    "loops": 989,
+    "clean": 139788,
+    "clean_nodes": 51083,
+    "times": 89861,
+    "min": "2004-01-01T00:31:00+00:00",
+    "max": "2006-09-04T09:21:00+00:00",
+    "split": "right of zero-based index floor(n*fraction)",
+    "n_events": [
+      97852,
+      20969,
+      20967
+    ],
+    "warm_first_role_unique": [
+      42217,
+      11179,
+      11397
+    ],
+    "warm_senders": [
+      8977,
+      4316,
+      4525
+    ]
+  }
+}
