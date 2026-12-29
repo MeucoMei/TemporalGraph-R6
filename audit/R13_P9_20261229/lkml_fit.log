@@ -1,0 +1,6 @@
+PREP lkml {'start': '2026-12-29T02:48:04.634096+00:00', 'env': {'python': '3.12.10', 'numpy': '2.5.3', 'scipy': '1.18.1', 'lightgbm': '4.6.0'}, 'features': ['in', 'unique_in', 'out', 'since_last', 'since_first', 'exp_1d', 'common_out', 'directed_two', 'reverse', 'reverse_count', 'reverse_delay', 'src_mutual', 'dst_mutual', 'common_in', 'reverse_two', 'since_send', 'exp_1h', 'sent_1d', 'path_time'], 'code': {'fit.py': '14d1f5e0a4b245d6e4060701436c6a462ac431f9628b15ec720beedde98dd1be', 'history.py': '7920371c3ec6c61d0d32e48e65168cea6e79c141f80b81cf0fd75154a46cc3a6', 'protocol.md': '3132eca0d0003a28fc055252c26eda74e88cd07a5da75fbf2f3d59977c72bfc3'}}
+FIT lkml 3779 59.62434270000085
+LOCKED_MODEL lkml tree 1.80392700000084
+LOCKED_MODEL lkml plain 2.5139756000062334
+LOCKED_MODEL lkml rich 3.0858145999955013
+SEALED lkml 2026-12-29T02:49:13.834312+00:00 69.19941910000489

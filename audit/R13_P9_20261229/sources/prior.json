@@ -1,0 +1,24 @@
+{
+  "roots": 17,
+  "files": 1810,
+  "read_errors": 0,
+  "scope": "local project directories, scoped source and docs only",
+  "pattern": "(?i)(?:lkml|linux.kernel|kernel.mailing|bluesky|w3c.email|truth.social|thgl.forum|epinions|ietf|Linux内核|蓝天社交|mastodon|telegram|twitch|bsky|mastodon|飞书|indieweb|matrix.org|HackerNews|hacker.news|gitter|Ubuntu.IRC)",
+  "ext": [
+    ".py",
+    ".md",
+    ".ps1",
+    ".sh",
+    ".rst",
+    ".tex",
+    ".yml",
+    ".yaml",
+    ".bib",
+    ".toml"
+  ],
+  "excl": [
+    "(?i)^(\\.git|raw|envs?|venv|\\.venv|\\.tox|__pycache__|checkpoints|data|node_modules|vendor|temp|tmp|transfer|official|site-packages|private|results|public|.cache|logs?|build|dist)$",
+    "(?i)(^|[_-])(rank[s]?|test|metrics|weights|coeff|performance|output|evaluat|result|score[s]?)([._-]|$)|PRIVATE"
+  ],
+  "hits": []
+}

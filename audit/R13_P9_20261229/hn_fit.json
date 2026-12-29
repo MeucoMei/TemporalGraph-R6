@@ -1,0 +1,91 @@
+{
+  "start": "2026-12-29T02:49:16.238790+00:00",
+  "env": {
+    "python": "3.12.10",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "lightgbm": "4.6.0"
+  },
+  "features": [
+    "in",
+    "unique_in",
+    "out",
+    "since_last",
+    "since_first",
+    "exp_1d",
+    "common_out",
+    "directed_two",
+    "reverse",
+    "reverse_count",
+    "reverse_delay",
+    "src_mutual",
+    "dst_mutual",
+    "common_in",
+    "reverse_two",
+    "since_send",
+    "exp_1h",
+    "sent_1d",
+    "path_time"
+  ],
+  "code": {
+    "fit.py": "14d1f5e0a4b245d6e4060701436c6a462ac431f9628b15ec720beedde98dd1be",
+    "history.py": "7920371c3ec6c61d0d32e48e65168cea6e79c141f80b81cf0fd75154a46cc3a6",
+    "protocol.md": "3132eca0d0003a28fc055252c26eda74e88cd07a5da75fbf2f3d59977c72bfc3"
+  },
+  "site": "hn",
+  "phase": "dev",
+  "events": 15000,
+  "queries": 9285,
+  "senders": 1199,
+  "candidate_sizes": [
+    1901.0,
+    2528.0,
+    2628.0,
+    2746.0,
+    2917.0
+  ],
+  "query_sha256": "0fd43d299862af4bc968e3c957e3fc7c7f104e42e70a036575caf2ae8f0790a2",
+  "list_sha256": "b650ece2e9e01b794adea5702c47e691cd5e0d9fe451ad4f12400769ca196d40",
+  "previous_cut": 1200686544,
+  "warm_first_role_unique": 9285,
+  "warm_senders": 1199,
+  "lists": 9285,
+  "no_reverse_queries": 7495,
+  "no_reverse_senders": 1163,
+  "candidate_min": 1901,
+  "candidate_max": 2917,
+  "slots": 24386037,
+  "list_slots": 24386037,
+  "sample_sha256": "6b1022d86bf2e64aae719ada3aabb24dd9ef9b7b2f107b106e9b1f581b6931be",
+  "development_seconds": 147.55187889999797,
+  "softmax": {
+    "iterations": 46,
+    "objective": 2.074870089508555,
+    "converged": true,
+    "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+  },
+  "linear_seconds": 1.8401812000010977,
+  "tree_seconds": 2.394614899996668,
+  "plain_seconds": 2.1156477999975323,
+  "rich_seconds": 3.083307799999602,
+  "tree_parameters": {
+    "objective": "lambdarank",
+    "learning_rate": 0.1,
+    "num_leaves": 15,
+    "min_data_in_leaf": 20,
+    "seed": 1308,
+    "deterministic": true,
+    "force_col_wise": true,
+    "num_threads": 2,
+    "verbosity": -1
+  },
+  "rounds": 32,
+  "models": {
+    "hn.npy": "aa61287d604517f5fb4a4ee261efbe887ed062e8102810633f48205a5fd8f048",
+    "hn_tree.txt": "62d9db7ccf00a4483f85a21dd4bdb74ea9a585d770183efe53c860ab98157058",
+    "hn_plain.txt": "c30d5c3a8fbd42ca9f8a54f270f407ade15f929228830e74a9cbe3497cf0225b",
+    "hn_rich.txt": "8f9a2688fadb0e69f45edc10323297d576952abf19553880282f0bf9b38c574f"
+  },
+  "end": "2026-12-29T02:51:53.235798+00:00",
+  "seconds": 156.99592380000104
+}

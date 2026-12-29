@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "<audit>\preflight.py", line 57, in <module>
+    R.update(features=verify_features(),forecasts=synthetic())
+                                                  ^^^^^^^^^^^
+  File "<audit>\preflight.py", line 49, in synthetic
+    a,extra,d=forecast(X,b,dict(plain=Mock(8,rng.random(n)),tree=Mock(13,r),rich=Mock(19,s)))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<audit>\test9.py", line 57, in forecast
+    a[mode],D=net.decision(bundle,a['adapt'],mode)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<audit>\net.py", line 83, in decision
+    if max(gap,res)>1.e-7 or not np.isfinite(list(diag.values())).all(): raise ArithmeticError(diag)
+                                                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ArithmeticError: {'residual': np.float64(6.661338147750939e-16), 'abs_gap': np.float64(3.0896657918492786e-07), 'max_loss': np.float64(0.1), 'request_gap': 0.0, 'guard_shortfall': -0.0, 'tau': 0.0, 'premium': 0.0, 'price': 0.0, 'min_rr': 0.0, 'avg_rr': 0.0, 'net': np.float64(0.0), 'fallback': 1.0, 'active': 0.0, 'moved': 0.0, 'worst_U_RR': 0.0, 'worst_U_H10': 0.0}

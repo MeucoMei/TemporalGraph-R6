@@ -1,0 +1,815 @@
+work,doi,year,title,first_author,openalex,key_type
+1,10.6028/nist.sp.1329.ikat-infosenselab,2024,Passage Query Methods for Retrieval and Reranking in Conversational Agents,,,doi
+2,10.7717/peerj-cs.2133/fig-5,,Figure 5: Correlation between network bandwidth usage and query processing performance for the low selective query.,,,doi
+3,10.7717/peerj-cs.2133/fig-6,,Figure 6: Correlation between network bandwidth usage and query processing performance for the middle selective query.,,,doi
+4,10.7717/peerj-cs.2133/fig-4,,Figure 4: Correlation between network bandwidth usage and query processing performance for the least selective query.,,,doi
+5,10.7717/peerj-cs.2133/fig-8,,Figure 8: Correlation between network bandwidth usage and query processing performance for the most selective query.,,,doi
+6,10.7717/peerj-cs.2133/fig-7,,Figure 7: Correlation between network bandwidth usage and query processing performance for the high selective query.,,,doi
+7,10.21203/rs.3.rs-11160774/v1,2026,SupersedeRank: Query-Time-Aware Reranking of Superseded CVSS Evidence in Retrieval-Augmented Generation,Demirol,,doi
+8,10.6028/nist.sp.500-338.crisis-ohm_kiz,2022,Combining Deep Neural Reranking and Unsupervised Extraction for Multi-Query Focused Summarization,Seeberger,,doi
+9,10.1145/3442381.3449941,2021,Long Short-Term Session Search: Joint Personalized Reranking and Next Query Prediction,Cheng,,doi
+10,10.32920/ryerson.14654253.v1,2021,Neural Embedding-Based Metrics for Pre-retrieval Query Performance Prediction,Negar,,doi
+11,10.32920/ryerson.14654253,2021,Neural Embedding-Based Metrics for Pre-retrieval Query Performance Prediction,Negar,,doi
+12,10.1145/3404835.3463039,2021,Is Query Performance Prediction With Multiple Query Variations Harder Than Topic Performance Prediction?,Zendel,,doi
+13,10.6028/nist.sp.500-321.realtime-udel_fang,2016,Query Performance Prediction and Topic Shift in Microblog Retrieval,Lu,,doi
+14,10.66245/jyi.v1.i1.002,2026,The Impact of Query Decomposition and Cross-Encoder Reranking in Multi-Hop Retrieval-Augmented Generation,Lim,,doi
+15,10.21203/rs.3.rs-7506627/v1,2025,Optimizing Information Retrieval in RAG through Intelligent Reranking and Follow-Up Query Predictions,Ong,,doi
+16,10.1145/3774427,2026,"Uncovering the Limitations of Query Performance Prediction: Failures, Insights, and Implications for Selective Query Processing",Chifu,,doi
+17,10.21275/v5i5.nov163826,2016,Improving Performance of Hindi-English based Cross Language Information Retrieval using Selective Documents Technique and Query Expansion,,,doi
+18,10.14778/2983200.2983205,2016,Query reranking as a service,Asudeh,,doi
+19,10.21090/ijaerd.etcw06,2017,RERANKING OF IMAGES USING TEXT QUERY AND ATTRIBUTES OF IMAGES,,,doi
+20,10.1145/1631272.1631398,2009,Query aware visual similarity propagation for image search reranking,Wang,,doi
+21,10.1016/j.neucom.2013.05.033,2013,Large-scale image retrieval based on boosting iterative quantization hashing with query-adaptive reranking,Fu,,doi
+22,10.21203/rs.3.rs-8425174/v1,2026,LegalMALR:Multi-Agent Query Understanding and LLM-Based Reranking for Chinese Statute Retrieval,Li,,doi
+23,10.14236/ewic/fdia2009.5,2009,Query Performance Prediction Based on Ranking List Dispersion,Pérez-Iglesias,,doi
+24,10.21090/ijaerd.02126,2015,SEMANTIC BASED QUERY APPROACH FOR WEB IMAGE SEARCH THROUGH RERANKING ALGORITHM,,,doi
+25,10.1109/iccvw.2013.52,2013,An Adaptive Query Prototype Modeling Method for Image Search Reranking,Lu,,doi
+26,10.70675/870bb5f4zeea8z46acz8e17ze84ebb657521,,"Improving the Robustness, Efficiency and Effectiveness of Neural Rankers in Information Retrieval",Vast,,doi
+27,10.1145/3608474,2023,Selective Query Processing: A Risk-Sensitive Selection of Search Configurations,Mothe,,doi
+28,10.1109/nlpke.2007.4368068,2007,Automatic Topic-oriented Multi-document Summarization with Combination of Query-dependent and Query-independent Rankers,Li,,doi
+29,10.1088/1361-6560/ae8c0e/data1,,Search query,,,doi
+30,10.3324/haematol.2026.s1.21,2026,CO06 | Absent CD38 expression negatively impacts and further discriminates outcome on the high-risk subgroup Ph-like acute lymphoblastic leukemia,Cappelli,,doi
+31,10.1108/oir-07-2015-0243,2016,Search engine effectiveness using query classification: a study,Ali,,doi
+32,10.1109/mmsp.2007.4412891,2007,Object-Sensitive Query Analysis for Video Search,Liu,,doi
+33,10.1109/iccitechn.2016.7860264,2016,A search log mining based query expansion technique to improve effectiveness in code search,Satter,,doi
+34,10.7717/peerj-cs.1069/table-3,,Table 3: Search group used for search query.,,,doi
+35,10.3324/haematol.2026.s1.134,2026,P069 | Characterization of FAK-p53 functional relationship in chronic lymphocytic leukemia cells,Capasso,,doi
+36,10.3324/haematol.2026.s1.136,2026,P072 | Focal adhesion kinase FAK interplays with ROR1 in chronic lymphocytic leukemia,Gramegna,,doi
+37,10.3324/haematol.2026.s1.137,2026,P073 | Focal adhesion kinase as a novel therapeutic target in hairy cell leukemia,Fantato,,doi
+38,10.3324/haematol.2026.s1.74,2026,CO72 | CK2 drives immune cell recruitment via cytokine modulation in Hodgkin lymphoma,Beltrame,,doi
+39,10.7717/peerj-cs.632/fig-1,,Figure 1: Search query.,,,doi
+40,10.7717/peerj-cs.2568/table-19,,List 2: Search query.,,,doi
+41,10.3324/haematol.2026.s1.169,2026,SIES Award | Neutrophil extracellular traps in myeloproliferative neoplasms: impact of cytoreductive therapy,Torre,,doi
+42,10.1007/springerreference_64513,,Cache-Sensitive Query Processing,,,doi
+43,10.3324/haematol.2026.s1.111,2026,P042 | PU.1 as master regulator of acute myeloid leukemia venetoclax resistance,Ferrando,,doi
+44,10.7717/peerjcs.1204/fig-3,,Figure 3: Search query.,,,doi
+45,10.1109/cw.2008.35,2008,Query Triggered Crawling Strategy: Build a Time Sensitive Vertical Search Engine,Wu,,doi
+46,10.3324/haematol.2026.s1.60,2026,CO57 | Molecular characterization of a cohort of patients with polycythemia vera: a single-center study,Nacca,,doi
+47,10.3324/haematol.2026.s1.35,2026,CO22 | UMG1-TriNK15: a first-in-class trispecific NK engager targeting multiple myeloma,Caracciolo,,doi
+48,10.1145/2348283.2348455,2012,Active query selection for learning rankers,Bilgic,,doi
+49,10.3324/haematol.2026.s1.99,2026,P028 | Flow cytometric characterization of myelodysplastic syndrome stem cells: a new prognostic tool,Sicuranza,,doi
+50,10.1088/1361-6498/ae8aff/data1,,Search query in PubMed syntax,,,doi
+51,10.7717/peerj-cs.1483/supp-4,,Figure S2: Box plot of lower and upper bounds of the confidence intervals,,,doi
+52,10.32614/cran.package.serieslcb,2018,serieslcb: Lower Confidence Bounds for Binomial Series System,,,doi
+53,10.1007/978-1-4612-3140-0_4,1991,The Table of Lower and Upper Confidence Bounds,Wright,,doi
+54,10.31274/etd-180810-5994,,Solution methods and bounds for two-stage risk-neutral and multistage risk-averse stochastic mixed-integer programs with applications in energy and manufacturing,Guo,,doi
+55,10.7717/peerj.5106/supp-8,,Supplemental Information 8: Table S2. The coefficients from the choice experiment. Lower and upper bounds are 95% confidence intervals.,,,doi
+56,10.1109/mlise70044.2026.11607685,2026,BayesDR-LCB: Bayesian Doubly Robust Off-Policy Evaluation with Posterior Lower Confidence Bounds for Industrial Recommender Systems,Yan,,doi
+57,10.2307/2337187,1993,Lower Confidence Bounds for Time to Cure,Rabinowitz,,doi
+58,10.1006/jeth.1996.0031,1996,Ranking Auctions with Risk Averse Bidders,Smith,,doi
+59,10.5220/0005753301860196,2016,Distributionally Robust Games with Risk-averse Players,Loizou,,doi
+60,10.21236/ada085741,1980,Bounds for Optimal Confidence Limits for Series Systems,Harris,,doi
+61,10.1093/biomet/80.3.681,1993,Lower confidence bounds for time to cure,RABINOWITZ,,doi
+62,10.1007/978-3-319-98355-4_23,2018,$$\mathcal {NP}$$-Hardness of Equilibria in Case of Risk-Averse Players,Mavronicolas,,doi
+63,10.1613/jair.1.22332,2026,Accelerated Online Risk-Averse Policy Evaluation in POMDPs with Theoretical Guarantees and Novel CVaR Bounds,Pariente,,doi
+64,10.1016/0197-2456(93)90078-r,1993,S12 Lower confidence bounds for time to cure,Rabinowitz,,doi
+65,10.1007/springerreference_2402,,"Risk Averse, Risk Neutral, Risk Lover",,,doi
+66,10.1287/mnsc.35.1.51,1989,On Stochastic Dominance and Decreasing Absolute Risk Averse Option Pricing Bounds,Ritchken,,doi
+67,10.2139/ssrn.3401726,2019,Are Women Status-Ranking Averse?,Brandts,,doi
+68,10.59350/pct49-3g803,2026,"Feminist Metascience, Risk-Averse Peer Review, &amp;amp; Systems Change Theory",Rubin,,doi
+69,10.5220/0007578204590466,2019,The Risk-averse Profitable Tour Problem,Bruni,,doi
+70,10.1016/j.ejor.2003.06.019,2005,Ranking lower bounds for the bin-packing problem,Elhedhli,,doi
+71,10.1007/978-3-031-57988-2_8,2024,Risk-Averse Control of Markov Systems,Dentcheva,,doi
+72,10.52202/075280-1640,2023,Information Theoretic Lower Bounds for Information Theoretic Upper Bounds,Livni,,doi
+73,10.59350/pn8nd-p1m53,2026,"Feminist Metascience, Risk-Averse Peer Review, &amp;amp; Systems Change Theory",Rubin,,doi
+74,10.5220/0009208400150024,2020,An Interest Rate Decision Method for Risk-averse Portfolio Optimization using Loan,Tagawa,,doi
+75,10.31274/rtd-180814-5345,,Optimal confidence bounds,Guerrero,,doi
+76,10.21236/ada625017,2015,"Sync-rank: Robust Ranking, Constrained Ranking and Rank Aggregation via Eigenvector and SDP Synchronization",Cucuringu,,doi
+77,10.21275/v4i12.nov151889,2015,Ranking Models and Learning to Rank: A Survey,,,doi
+78,10.1109/tnse.2016.2523761,2016,"Sync-Rank: Robust Ranking, Constrained Ranking and Rank Aggregation via Eigenvector and SDP Synchronization",Cucuringu,,doi
+79,10.2139/ssrn.5987415,2025,Regret in Machine Learning and AI under Uncertainty,Aldridge,,doi
+80,10.2139/ssrn.5399511,2025,"Regret in Machine Learning, AI and Optimization under Uncertainty",Aldridge,,doi
+81,10.2139/ssrn.5342204,2025,Set-to-Rank with Transformers: Learning to Rank from Optimal Ranking Oracle,Xu,,doi
+82,10.1109/icaicta.2014.7005943,2014,Ranking prediction for time-series data using learning to rank (Case Study: Top mobile games prediction),Ramadhan,,doi
+83,10.1016/j.neunet.2019.10.002,2020,Joint Ranking SVM and Binary Relevance with robust Low-rank learning for multi-label classification,Wu,,doi
+84,10.1145/2348283.2348384,2012,Top-k learning to rank,Niu,,doi
+85,10.1007/978-3-642-14267-3_15,2011,Statistical Learning Theory for Ranking,Liu,,doi
+86,10.1007/s10115-025-02601-4,2025,Learning to rank under uncertainty: a robust neural approach,Khodabakhsh,,doi
+87,10.1145/1571941.1571987,2009,Robust sparse rank learning for non-smooth ranking measures,Sun,,doi
+88,10.1007/978-3-642-14267-3_6,2011,Relational Ranking,Liu,,doi
+89,10.1007/978-3-642-14267-3_9,2011,Transfer Ranking,Liu,,doi
+90,10.1007/978-3-642-14267-3_16,2011,Statistical Ranking Framework,Liu,,doi
+91,10.1007/978-3-642-14267-3_8,2011,Semi-supervised Ranking,Liu,,doi
+92,10.1007/978-3-642-14267-3_7,2011,Query-Dependent Ranking,Liu,,doi
+93,10.2139/ssrn.6799358,2026,Robust Learning in Creator Markets: Algorithm and Optimal Regret Guarantee,Li,,doi
+94,10.2139/ssrn.6976578,2026,"Yukti: From Natural-Language Situations to Robust, Verifiable Decisions: An Uncertainty-Typed Proposition IR, Assumption-Robust Pareto Frontiers, and a Regret Certificate – Why a Language Model Should Formulate, Not Solve",Mishra,,doi
+95,10.2139/ssrn.7048938,2026,Scoring vs. Ranking in Cold-Start Fraud Detection: A Premature Top K Rate Metric for Uncertainty-Aware Queue Placement,Sirohi,,doi
+96,10.1007/978-3-642-14267-3_18,2011,Statistical Consistency for Ranking,Liu,,doi
+97,10.1007/978-3-642-14267-3_17,2011,Generalization Analysis for Ranking,Liu,,doi
+98,10.7717/peerj.10139/table-11,,Table 11: Rank difference between the epidemic index ranking and real epidemic ranking.,,,doi
+99,10.3390/math14193463,2026,"Byzantine-Robust Aggregation of Uncertainty Sets, Decision Regret and Closed-Loop Resilience: A Robust Optimization Analysis of Multi-Agent Supply Chain Planning",Singthong,,doi
+100,10.1016/j.omega.2023.102893,2023,Beyond kemeny rank aggregation: A parameterizable-penalty framework for robust ranking aggregation with ties,Akbari,,doi
+101,10.4324/9780203358061-10,2004,Subjective probability and expected utility without additivity,,,doi
+102,10.1016/j.jmateco.2015.06.017,2015,Worst-case expected utility,Alon,,doi
+103,10.1007/978-94-017-3329-8_3,1982,Expected Utility for Probability Measures,Fishburn,,doi
+104,10.1016/b978-0-444-53685-3.00001-5,2014,Axiomatic Foundations of Expected Utility and Subjective Probability,Karni,,doi
+105,10.2139/ssrn.7446202,2026,"Offer-Side Uncertainty in Relative Rationality Theory: Emotional Adjusted Expected Utility, Emotional Regret Expected Value, and Emotional Regret Expected Utility",Di Toro,,doi
+106,10.4324/9780203388600-6,2013,EXPECTED UTILITY,,,doi
+107,10.4324/9780203358061_chapter_5,,Subjective probability and expected utility without additivity,Schmeidler,,doi
+108,10.1007/bf00056141,1988,Non-expected utility risk premiums: The cases of probability ambiguity and outcome uncertainty,Segal,,doi
+109,10.1007/978-1-4615-5083-9_1,1999,"Risk and Uncertainty Aversion with Reference to the Theories Of Expected Utility, Rank Dependent Expected Utility, and Choquet Expected Utility.",Montesano,,doi
+110,10.1007/978-1-349-20568-4_11,1990,Expected Utility Hypothesis,Machina,,doi
+111,10.12681/eadd/36281,,Essays in expected utility,Καυκαλάς,,doi
+112,10.5040/9781350403260.ch-001,1997,The Expected Utility Theory,,,doi
+113,10.5040/9781350403260.ch-005,1997,Non-Expected Utility Theories,,,doi
+114,10.1007/978-94-017-2298-8_7,1994,Estimation of Expected Utility and Non-Expected Utility Preference Functionals Using Complete Ranking Data,Carbone,,doi
+115,10.1007/978-1-349-20568-4_10,1990,Expected Utility and Mathematical Expectation,Schmeidler,,doi
+116,10.1007/978-94-011-2838-4_14,1992,The Effect of Explicit Probability Estimates on Violations of Subjective Expected Utility Theory in the Allais Paradox,Erev,,doi
+117,10.1007/978-94-017-3329-8_8,1982,Multilinear Utility for Probability Measures,Fishburn,,doi
+118,10.1007/978-94-011-2182-8_1,1993,Uncertainty,Quiggin,,doi
+119,10.1017/cbo9780511840203.021,,Maxmin Expected Utility,Gilboa,,doi
+120,10.1017/cbo9780511840203.019,,Choquet Expected Utility,Gilboa,,doi
+121,10.1007/0-387-29311-6_2,,Expected Utility Theory,,,doi
+122,10.4324/9780203358061-12,2004,A simple axiomatization of nonadditive expected utility,,,doi
+123,10.2139/ssrn.3755171,2021,"Accounting Information, Disclosure and Expected Utility: Do Investors Really Abhor Uncertainty?",Johnstone,,doi
+124,10.4324/9780203358061-11,2004,MAxmin expected utility with non-unique prior,,,doi
+125,10.1007/978-94-011-2838-4_9,1992,Risk Aversion Measures with Expected and Non-Expected Utility,Montesano,,doi
+126,10.2139/ssrn.7005998,2026,Equitable Auction Design with Provable Regret Guarantees,Wang,,doi
+127,10.1109/tpwrs.2025.3613360,2026,Predict-and-Optimize Robust Unit Commitment With Statistical Guarantees via Weight Combination,Xie,,doi
+128,10.2139/ssrn.830048,2005,"Regret, Portfolio Choice, and Guarantees in Defined Contribution Schemes",Muermann,,doi
+129,10.2139/ssrn.5383908,2025,"Optimize, Then Predict",Aldridge,,doi
+130,10.52202/075280-1446,2023,Nash Regret Guarantees for Linear Bandits,Sawarni,,doi
+131,10.2139/ssrn.5378623,2025,"Optimize, Then Predict",Aldridge,,doi
+132,10.1021/acs.jcim.8b00959.s001,,Ranking Reversible Covalent Drugs: From Free Energy Perturbation to Fragment Docking,,,doi
+133,10.2139/ssrn.5190315,2025,Optimize-then-Predict (Conditional Optimization),Aldridge,,doi
+134,10.2139/ssrn.6518299,2026,On the Convergence Properties of Runtime Prompt Synthesis in Multi-Provider LLM Systems: A Bandit-Theoretic Framework with Sub-Linear Regret Guarantees,M,,doi
+135,10.1109/infocom.2019.8737606,2019,No Regret in Cloud Resources Reservation with Violation Guarantees,Liakopoulos,,doi
+136,10.21273/hortsci.40.1.142,2005,Do Plant Guarantees Matter? The Role of Satisfaction and Regret when Guarantees are Present,Dennis,,doi
+137,10.1109/tii.2025.3606875,2025,Optimal Distributed Energy Management for Local Energy Community: A Decision Regret Oriented Smart Predict and Optimize Approach,Ding,,doi
+138,10.1016/j.ins.2022.02.021,2022,Predict-then-optimize or predict-and-optimize? An empirical evaluation of cost-sensitive learning strategies,Vanderschueren,,doi
+139,10.2139/ssrn.7529638,2026,When are Mathematical Guarantees Informative? Perturbation Theory and Noise Filtering in Indian Stock Correlations,Khanna,,doi
+140,10.58931/cdt.2025.61136,2025,Tattoo Regret? Principles and Pearls to Optimize Laser Tattoo Removal,Richer,,doi
+141,10.2139/ssrn.4215596,2022,Leveraging Consensus Effect to Optimize Ranking in Online Discussion Boards,Allon,,doi
+142,10.1109/access.2025.3555393/mm1,,Predict+Optimize Problem in Renewable Energy Scheduling._supp1-3555393.pdf,Bergmeir,,doi
+143,10.1145/3580507.3597772,2023,Liquid Welfare Guarantees for No-Regret Learning in Sequential Budgeted Auctions,Fikioris,,doi
+144,10.1109/cdc51059.2022.9993300,2022,Online Learning for Predictive Control with Provable Regret Guarantees,Muthirayan,,doi
+145,10.7717/peerj.10112/fig-5,,Figure 5: Conditional variables importance ranking to predict COVID-19 Case Fatality Ratio.,,,doi
+146,10.31390/gradschool_theses.860,,Study of ranking irregularities when evaluating alternatives by using some ELECTRE methods and a proposed new MCDM method based on regret and rejoicing,,,doi
+147,10.1037/e503672025-001,2023,"Childhood trauma, cybervictimization, and cyberperpetration predict regret about cyberbehavior",Broughton,,doi
+148,10.2139/ssrn.5045864,2025,Conditional Optimization: A Theoretical Framework for Predict-then-Optimize Problems,Aldridge,,doi
+149,10.2139/ssrn.5046179,2025,Conditional Optimization: A Theoretical Framework for Predict-then-Optimize Problems,Aldridge,,doi
+150,10.1016/j.peva.2026.102586,2026,Quantized Online Gradient Descent for constant-time caching with dynamic regret guarantees,Pinillo Esquivel,,doi
+151,10.1007/springerreference_65665,,Risk-Utility Tradeoff,,,doi
+152,10.1109/icc.2009.5199289,2009,Optimal Utility-Energy Tradeoff in Delay Constrained Random Access Networks,Khodaian,,doi
+153,10.2139/ssrn.2505828,2014,"A Theory of Decision-Making Under Risk as a Tradeoff between Expected Utility, Expected Utility Deviation and Expected Utility Skewness",Blavatskyy,,doi
+154,10.1007/s11768-010-9177-9,2010,Tradeoff between utility and lifetime in energy-constrained wireless sensor networks,Zheng,,doi
+155,10.1007/978-0-387-39940-9_3483,2009,Risk-Utility Tradeoff,,,doi
+156,10.7717/peerj-cs.3345/fig-4,,Figure 4: Ranking of alternatives based on utility function.,,,doi
+157,10.7717/peerjcs.2308/table-2,,"Table 2: Optimality function, utility degree, and ranking of alternatives.",,,doi
+158,10.2139/ssrn.1872943,2011,Towards a Theory of Constrained Economic Utility: Localized Constrained Utility Maximization Paradoxically Results in Greater Welfare and Global Utility Maximization,Sharma,,doi
+159,10.21203/rs.3.rs-579007/v1,2021,Research a New Tradeoff Method Between Privacy and Utility in Differential privacy,sun,,doi
+160,10.2139/ssrn.5164568,2025,Points of the Local Optimal Privacy Utility Tradeoff,Chen,,doi
+161,10.2139/ssrn.5268536,2025,Assortment and Price Optimization under Nested Logit Model with Profit-Utility Tradeoff,Wang,,doi
+162,10.1101/2021.10.27.466120,2021,Risk-utility tradeoff shapes memory strategies for evolving patterns,Schnaack,,doi
+163,10.2307/2554761,1996,Ranking Income Distributions: The Tradeoff between Efficiency and Equality,Tam,,doi
+164,10.2139/ssrn.5164566,2025,Points of the Local Optimal Privacy Utility Tradeoff,Chen,,doi
+165,10.7249/n2009,1983,The tradeoff between equity and efficiency in electric utility rate structures: A comment on the TVA approach,,,doi
+166,10.1145/3511808.3557551,2022,Balancing Utility and Exposure Fairness for Integrated Ranking with Reinforcement Learning,Xia,,doi
+167,10.26434/chemrxiv.15013323/v1,2026,Decoupling Ranking and Abstention in Formula-Constrained Raman–IR Retrieval,Li,,doi
+168,10.1002/ps.1126,2005,Comparing ecological risks of pesticides: the utility of a Risk Quotient ranking approach across refinements of exposure,Peterson,,doi
+169,10.2139/ssrn.7793478,2026,Diversity-aware Movie Ranking with Constrained Relevance Optimization,Antonov,,doi
+170,10.2139/ssrn.870553,2005,Oriented Stochastic Data Envelopment Models: Ranking Comparison to Stochastic Frontier Approach,Brázdik,,doi
+171,10.1007/s00236-008-0085-0,2008,A complexity tradeoff in ranking-function termination proofs,Ben-Amram,,doi
+172,10.52044/hfsp.lt0003162020-l.pc.gr.165152,,,,,doi
+173,10.2139/ssrn.4862090,2024,Optimizing Federated Learning with Local Differential Privacy: A Game-Theoretic Approach for Privacy-Utility Tradeoff,Zeng,,doi
+174,10.1002/9781118445112.stat04682,2014,Risk Utility Ranking,J. Goovaerts,,doi
+175,10.1145/3534678.3539353,2022,Fair Ranking as Fair Division: Impact-Based Individual Fairness in Ranking,Saito,,doi
+176,10.6028/nist.sp.1250.fair-ir-cologne,2019,Fair ranking in academic search - Notebook for the TREC 2019 Fair Ranking Track,Bonart,,doi
+177,10.1145/3447548.3467349,2021,Maxmin-Fair Ranking,García-Soriano,,doi
+178,10.2139/ssrn.4923332,2024,Preference Eigensystems for Fair Ranking,Melucci,,doi
+179,10.1109/caibda70336.2026.11621270,2026,Counterfactual Group-Aware Debiasing for Fair Ad Ranking under Exposure Confounding,Wu,,doi
+180,10.6028/nist.sp.1266.fair-macewan_biz,2020,MacEwan University at the TREC 2020 Fair Ranking Track,Almquist,,doi
+181,10.6028/nist.sp.1266.fair-nle,2020,Naver Labs Europe at TREC 2020 Fair Ranking Track,Kletti,,doi
+182,10.2139/ssrn.6423338,2026,Fair Ranking Design for Medical Crowdfunding,Huang,,doi
+183,10.1145/3799682.3841031,2026,Beyond Exposure: Dynamic Income-Fair Ranking under Time-Varying Provider Value,Li,,doi
+184,10.1145/3624918.3625313,2023,Vertical Allocation-based Fair Exposure Amortizing in Ranking,Yang,,doi
+185,10.1016/0890-5401(89)90036-9,1989,Faster optimal parallel prefix sums and list ranking,Cole,,doi
+186,10.6028/nist.sp.1266.fair-uogtr,2020,University of Glasgow Terrier Team at the TREC 2020 Fair Ranking Track,McDonald,,doi
+187,10.18122/td.2127.boisestate,,Fair Layouts in Information Access Systems,Raj,,doi
+188,10.1145/3506803,2021,When Fair Ranking Meets Uncertain Inference,Ghosh,,doi
+189,10.6028/nist.sp.500-335.fair-rmit-ir,2021,RMIT at TREC 2021 Fair Ranking Track,Pathiyan Cherumanal,,doi
+190,10.6028/nist.sp.1266.fair-umd_ir,2020,The University of Maryland at the TREC 2020 Fair Ranking Track,Sayed,,doi
+191,10.6028/nist.sp.500-338.fair-overview,2022,Overview of the TREC 2022 Fair Ranking Track,Ekstrand,,doi
+192,10.1145/3523227.3547430,2022,Fair Ranking Metrics,Raj,,doi
+193,10.1021/acs.chemrestox.6c00300.s001,,In Vitro Exposure Assessment Improves Hazard Ranking of Bisphenol A Alternatives,,,doi
+194,10.6028/nist.sp.500-335.fair-overview,2021,Overview of the TREC 2021 Fair Ranking Track,Ekstrand,,doi
+195,10.6028/nist.sp.1250.fair-ictnet,2019,ICT at TREC 2019: Fair Ranking Track,Wang,,doi
+196,10.1021/acs.chemrestox.6c00300.s002,,In Vitro Exposure Assessment Improves Hazard Ranking of Bisphenol A Alternatives,,,doi
+197,10.1093/acprof:oso/9780195384994.003.0008,2011,Ranking ActionsPrioritarianism under Uncertainty,Adler,,doi
+198,10.1109/ultsym.1975.196593,1975,Feasibility of Ranking Fracture Toughness by Ultrasonic Measurements,Vary,,doi
+199,10.1007/978-3-319-24612-3_302541,2020,Social Ranking,,,doi
+200,10.1145/3477495.3531860,2022,Long Document Re-ranking with Modular Re-ranker,Gao,,doi
+201,10.7717/peerj.4732/table-12,,Table 12: Performance improvement (%) over the original baseline (NTA-18) with confidence interval.,,,doi
+202,10.1145/3799682.3841105,2026,Rich-Media Re-Ranker: A User Satisfaction-Driven LLM Re-ranking Framework for Rich-Media Search,Guo,,doi
+203,10.1007/s11192-025-05250-0,2025,GDP baseline ranking of scientific performance,Prathap,,doi
+204,10.7717/peerjcs.1328/table-11,,"Table 11: Paraphrase test sets versus CAsT baselines performance after reformulation, retrieval, and re-ranking.",,,doi
+205,10.7717/peerj-cs.1639/table-2,,"Table 2: Comparisons of precision, recall, and ${F_1}$ of the baseline, with EDSE data, bidirectional knowledge distillation method (BKDGEC), fine-tuning, as well as L2R re-ranking.",,,doi
+206,10.21437/interspeech.2019-1817,2019,Rescoring Keyword Search Confidence Estimates with Graph-Based Re-Ranking Using Acoustic Word Embeddings,Piunova,,doi
+207,10.1787/888934002661,,Figure 6.3. Teachers' ranking of vignettes at baseline,,,doi
+208,10.1108/pmm-12-2024-0061,2025,Performance ranking of metasearch engines based on recall and re-ranking aggregations approach,Kumar,,doi
+209,10.6028/nist.sp.1250.cast-mpii,2019,MPII at TREC CAsT 2019: Incoporating Query Context into a BERT Re-ranker,Mehrotra,,doi
+210,10.18653/v1/2024.emnlp-main.997,2024,Improving Zero-shot LLM Re-Ranker with Risk Minimization,Yuan,,doi
+211,10.3115/v1/w14-0301,2014,Word Confidence Estimation for SMT N-best List Re-ranking,Luong,,doi
+212,10.2139/ssrn.7373459,2026,"AI Volatility Forecasts Under Stress: Performance, Tail Risk, and Ranking Reversals",Yang,,doi
+213,10.1109/access.2024.3492693,2024,"Education Quality Ranker: A Novel Internet-Scale, Graph-Learning-Based, and Multi-View Quality Model for College/Univeristy Ranking",Chen,,doi
+214,10.7717/peerjcs.107/fig-10,,Figure 10: Content comparison between the proposed and the baseline ranking methods.,,,doi
+215,10.1109/cvpr46437.2021.00172,2021,CRFace: Confidence Ranker for Model-Agnostic Face Detection Refinement,Vesdapunt,,doi
+216,10.2139/ssrn.4525086,2023,"Performance Ranking, Regulatory Penalty, and Improper Risk Adjustment Behavior of Fund Managers",Yang,,doi
+217,10.2470/rf.v1986.n1.4708,1986,"Performance of Long-Term Marketable Securities: Risk-Return, Ranking and Timing, 1961–1984",,,doi
+218,10.5194/hess-2018-298-sc5,2018,Re-ranking the transformations,,,doi
+219,10.32657/10356/152805,,Moving towards centers : re-ranking with attention and memory for re-identification,,,doi
+220,10.1007/978-1-4613-8505-9_52,1977,Conditional Confidence and Estimated Confidence in Multidecision Problems (With Applications to Selection and Ranking),Kiefer,,doi
+221,10.7717/peerj-cs.3987/table-2,,Table 2: Baseline model benchmark re-evaluation.,,,doi
+222,10.1016/b978-0-12-801475-2.06001-2,2016,Foreword by Tom A. Ranker,Ranker,,doi
+223,10.21275/v4i11.nov151336,2015,Attribute Based Image Search Re-Ranking,,,doi
+224,10.32920/ryerson.14657931,2022,Re-ranking the Twitter search result,Pathak,,doi
+225,10.2139/ssrn.5872762,2025,Adaptive Merit Framework: Merit-Anchored Fairness via SES Correction,Lee,,doi
+226,10.64240/ca78e2b443,2026,Sporting Merit and Fairness in UEFA Champions League Qualification,Cabral,,doi
+227,10.2139/ssrn.4580500,2023,Robust Maximum Fairness Consensus Model with Limited Cost Under Trust Relationship and Individual Weight Uncertainties,Zhou,,doi
+228,10.2139/ssrn.2888696,2016,Political Uncertainty Exposure of Individual Companies: The Case of the Brexit Referendum,Hill,,doi
+229,10.1017/9781009576857.008,2025,Tests Used for Merit-Based Scholarships,,,doi
+230,10.14711/thesis-hdl169589,,Imperceptible Fairness in Top-k Ranking Algorithms,Liu,,doi
+231,10.1007/978-981-287-532-7_544-1,2017,Merit and Fairness in Education,Elford,,doi
+232,10.52202/079017-1344,2024,Wasserstein Distributionally Robust Optimization through the Lens of Structural Causal Models and Individual Fairness,Ehyaei,,doi
+233,10.2139/ssrn.7498167,2026,B-MERIT: Budgeted randomized selection under interval-order uncertainty,Doane,,doi
+234,10.4337/9781839108020.00015,2021,Fairness from the perspective of an individual or group,McCain,,doi
+235,10.1515/9781620974872-007,2020,6. The Fight for Fairness,,,doi
+236,10.4324/9780203127384-11,2012,Fairness and merit: a reappraisal of educational policy,,,doi
+237,10.2139/ssrn.2443255,2014,Price Discrimination under Uncertainty of Consumers’ Fairness Concerns: Revisiting the Long-Term Effects of Fairness,Okada,,doi
+238,10.2307/jj.26193394.9,2020,THE FIGHT FOR FAIRNESS,,,doi
+239,10.47191/jefms/v9-i12-04,2026,Algorithmic Appraisal: Evaluating Perceived Fairness and Bias In AI-Driven Merit Pay Systems,(PhD),,doi
+240,10.1093/ww/9780199540884.013.u26548,2007,"Mansfield, Dr Eric Harold, (born 24 May 1923), Chief Scientific Officer (Individual Merit), Royal Aircraft Establishment, 1980–83",,,doi
+241,10.2139/ssrn.4035744,2022,Fairness Perceptions Under Uncertainty: A Theoretical Explanation,Paschall,,doi
+242,10.1016/j.ress.2026.112305,2026,Distributionally robust fairness-based last-mile relief network optimization with casualty uncertainty,Yang,,doi
+243,10.31234/osf.io/fy9mp,2022,Merit is not meritorious everywhere: Fairness in first and third-party tasks among Kogi children,Angarita Cáceres,,doi
+244,10.5040/9781782258384.ch-011,,Written Records of Statements and Fairness,,,doi
+245,10.1017/cbo9780511510939.026,2004,"Freedoms, responsibility, desert, merit, equality of opportunity, capacities, capabilities, basic needs",,,doi
+246,10.2307/jj.18979315.5,2024,EXTRADITION AND INDIVIDUAL PROTECTIONS,,,doi
+247,10.5040/9781782258384.ch-009,,Fairness and Expediency in International Criminal Procedure,,,doi
+248,10.1515/zfsoz-2024-2026,2024,"Merit, Need, Entitlement? Investigating Fairness of Housing Evaluations",Wolter,,doi
+249,10.4337/9781786435149.00023,2019,Expert determinations and procedural fairness,,,doi
+250,10.31274/itaa_proceedings-180814-1858,2017,Price Fairness and Brand Credibility by Effective Disclosure of Cost Information,Jung,,doi
+251,10.2139/ssrn.4771716,2024,Ultimatum Game: Regret or Fairness?,Aleksanyan,,doi
+252,10.1166/asl.2015.5937,2015,From Price Fairness to Price Acceptance: The Study of Low-Cost Carrier Airlines in Indonesia,Simanjuntak,,doi
+253,10.2139/ssrn.2359208,2013,Is Decision Regret Relevant for Auctions? A Reconsideration of Anticipated Regret in First Price Auctions,Ratan,,doi
+254,10.2307/jj.33610737,2017,A Theory of Regret,Price,,doi
+255,10.1515/9781478092759,2017,A Theory of Regret,Price,,doi
+256,10.31390/gradschool_dissertations.1343,,"Essays on three price judgments: price fairness, price magnitude, and price expectation",,,doi
+257,10.1145/3531146.3534641,2022,Measuring Fairness of Rankings under Noisy Sensitive Information,Ghazimatin,,doi
+258,10.2139/ssrn.6263538,2026,Algorithmic Price Fairness,Grochowski,,doi
+259,10.1215/9780822372394,2017,A Theory of Regret,Price,,doi
+260,10.2139/ssrn.5219903,2025,The Cost of Regret in Climate Tipping Points,Titton,,doi
+261,10.1145/3471158.3472260,2021,"User Fairness, Item Fairness, and Diversity for Rankings in Two-Sided Markets",Wang,,doi
+262,10.2139/ssrn.2015112,2012,Price Fairness Versus Pricing Fairness,Chapuis,,doi
+263,10.21203/rs.3.rs-7106095/v1,2025,Collaborative decision-making research on customized cultural and creative products considering regret avoidance and fairness degree,Song,,doi
+264,10.15722/jds.12.10.201410.123,2014,The Influence of Low Cost Airline's Flexible Fare Policy on Consumers' Perceptions of Price Fairness,황희중,,doi
+265,10.55776/pat1899926,,,,,doi
+266,10.2139/ssrn.5188432,2025,"Price Gouging, Greedflation, and Price Fairness Perceptions",Çakır,,doi
+267,10.2139/ssrn.7609543,2026,Solving the Multi-depot VRPTW with Route Fairness Considerations using Clustering and Regret-based Heuristics,Samal,,doi
+268,10.2139/ssrn.1736487,2011,Dynamic Purchase Decisions Under Regret: Price and Availability,Diecidue,,doi
+269,10.2139/ssrn.6322898,2026,Regret-Based Portfolio Allocation: Minimizing Opportunity Cost and Its Dispersion,Bajo Traver,,doi
+270,10.3280/dt2013-008001,2013,Doing the fairness test of some price-related clauses used by low-cost airlines in Spain,Bech,,doi
+271,10.4018/978-1-4666-9787-4.ch123,2016,Telecommunications Subscriber's Satisfaction and Loyalty,Rezaei,,doi
+272,10.1109/mdm52706.2021.00013,2021,Fairness-aware Methods in Rankings and Recommenders,Pitoura,,doi
+273,10.32989/rel.2019.23.2.133,2019,A Study on Improvement of Fairness and Transparency of Estimating Public Construction Cost: Focusing on the Estimated Price and Arranged Price,Kwon,,doi
+274,10.1787/141506556368,,Figure 4.4. Starting employment: income gain net of childcare cost,,,doi
+275,10.7717/peerj.5106/fig-3,,Figure 3: The Net Present Value (NPV) of net household opportunity cost of conservation restrictions estimated from the choice experiment.,,,doi
+276,10.7287/peerj.preprints.2122v1/supp-3,,,,,doi
+277,10.7287/peerj.preprints.2122/supp-3,,,,,doi
+278,10.20944/preprints202611.1194.v1,2026,Candidate-Set Sampling in Temporal Job Recommendation: Cross-Dataset Evidence on Model-Selection Agreement,Yarima,,doi
+279,10.31390/gradschool_theses.53,,Improved opportunity cost algorithm for carrier selection in combinatorial auctions,,,doi
+280,10.18122/td.2238.boisestate,,Best Practices for Offline Evaluation for Top- N Recommendation,Ihemelandu,,doi
+281,10.3390/sym18122081,2026,HBA-Net: Frequent-Pattern Weighted Hypergraph with Bidirectional Attention for Set-to-Set Recommendation,Jin,,doi
+282,10.2139/ssrn.7303269,2026,Sidelining Good News? An Opportunity-Cost Perspective on the Pricing of Analyst Recommendation Upgrades,Sun,,doi
+283,10.3389/fpubh.2024.1212439,2024,Aligning opportunity cost and net benefit criteria: the health shadow price,Eckermann,,doi
+284,10.1109/slt.2016.7846284,2016,Unsupervised k-means clustering based out-of-set candidate selection for robust open-set language recognition,Zhang,,doi
+285,10.3168/jdsc.2024-0705,2025,Relative effectiveness in genetic gain from genomic selection of candidate dams versus genomic selection of their progeny,Berry,,doi
+286,10.1016/j.automatica.2015.06.005,2015,Efficient subset selection for the expected opportunity cost,Gao,,doi
+287,10.2139/ssrn.7286502,2026,Gain--Cost Candidate Regulation for Efficient Multi-UAV Exploration under Sparse Sharing,Lin,,doi
+288,10.1007/springerreference_19593,,net gain,,,doi
+289,10.1007/springerreference_2096,,Opportunity Set,,,doi
+290,10.3390/s26227214,2026,LMOR-Net: Lightweight Local-Manifold Open-Set Detection and Candidate-Region Retrieval for Compound Radar Interference,Zheng,,doi
+291,10.1086/284548,1986,"Limits on Stabilizing, Disruptive, and Correlational Selection Set by the Opportunity for Selection",Arnold,,doi
+292,10.2139/ssrn.4987018,2024,Feature Selection of a Set-Valued Decision System Using Fuzzy Similarity-Based Gain Ratio,Dubey,,doi
+293,10.1007/springerreference_2199,,Portfolio Opportunity Set,,,doi
+294,10.3410/f.726734194.793523170,2016,Faculty Opinions recommendation of Dopamine manipulation affects response vigor independently of opportunity cost.,Berridge,,doi
+295,10.1364/ofc.2025.tu2f.7,2025,Cost-Gain Analysis of Sequence Selection for Nonlinearity Mitigation,Civelli,,doi
+296,10.1109/slt.2014.7078605,2014,Training candidate selection for effective rejection in open-set language identification,Zhang,,doi
+297,10.2523/iptc-16615-ms,2013,Hydraulic Fracturing Candidate-Well Selection by Interval Type-2 Fuzzy Set and System,Zoveidavianpoor,,doi
+298,10.2523/16615-ms,2013,Hydraulic Fracturing Candidate-Well Selection by Interval Type-2 Fuzzy Set and System,Zoveidavianpoor,,doi
+299,10.1080/02331939608844235,1996,Optimizing of sums and products of linear fractional functions under linear constraints,Hirche,,doi
+300,10.69829/oper-025-0201-ta04,2025,"Optimality theorems for linear fractional optimization problems involving integral functions defined on $C^n [0,1]$: inequality constraints",,,doi
+301,10.1080/02331938908843465,1989,Efficiency in linear fractional vector maximization problem with nonlinear constraints,Gulati,,doi
+302,10.1080/02331939508844094,1995,An active set method for general linear problem subject to box constraints,Xu,,doi
+303,10.1080/02331939308843896,1993,A paradox in linear fractional transportation problems with mixed constraints,Gupta,,doi
+304,10.1007/springerreference_72601,,Price of Robustness for Linear Optimization Problems,,,doi
+305,10.1201/9781420019612-27,2018,ROBUSTNESS AND FRAGILITY,,,doi
+306,10.1109/icfda.2014.6967406,2014,Optimization of distributed order fractional PID controller under constraints on robustness and sensitivity to measurement noise,Jakovljevic,,doi
+307,10.1007/s10957-008-9481-4,2008,Linear Optimization with Box Constraints in Banach Spaces,Sivakumar,,doi
+308,10.47974/jios-1936,2025,New algorithms for solving fuzzy linear fractional programming problems by ranking functions,Ouda,,doi
+309,10.1201/9781420019612-21,2018,THE LINEAR QUADRATIC REGULATOR,,,doi
+310,10.1137/1.9780898717730.ch3,,Representation of Linear Constraints,,,doi
+311,10.1201/9781420019612-25,2018,B NORMS FOR LINEAR SYSTEMS,,,doi
+312,10.1007/s11081-021-09626-y,2021,A wide neighborhood arc-search interior-point algorithm for convex quadratic programming with box constraints and linear constraints,Zhang,,doi
+313,10.1007/s10898-011-9695-0,2011,"A Differential Evolution algorithm to deal with box, linear and quadratic-convex constraints for boundary optimization",Spadoni,,doi
+314,10.1109/isda.2009.231,2009,"Handling Box, Linear and Quadratic-Convex Constraints for Boundary Optimization with Differential Evolution Algorithms",Spadoni,,doi
+315,10.1201/9781420036084.ch22,2000,Linear Constraints in a Linear Model,Das Gupta,,doi
+316,10.1023/a:1026546230851,2000,A Global Linear and Local Quadratic Continuation Smoothing Method for Variational Inequalities with Box Constraints,Chen,,doi
+317,10.1023/b:casa.0000041990.90992.bd,2004,Solution of Optimization Problems with Fractional-Linear Objective Functions and Additional Linear Constraints on Permutations,Emets,,doi
+318,10.1007/978-0-387-74759-0_523,2008,Price of Robustness for Linear Optimization Problems,Sim,,doi
+319,10.1109/tac.2016.2575832,2017,Approaches to Determining Box Consistent Parameter Sets for Polytopic Output Constraints on Linear Fractional Models Using Structured Singular Values,Kishida,,doi
+320,10.1016/j.amc.2006.05.102,2006,Global optimization of generalized linear fractional programming with nonlinear constraints,Jiao,,doi
+321,10.1201/9781420019612.pt4,2009,Robustness And Fragility,,,doi
+322,10.2139/ssrn.4299785,2022,A Bayesian Network Optimization Method for Ranking Search Under Constraints,Wang,,doi
+323,10.1201/9781420019612-24,2018,A SIGNAL SPACES,,,doi
+324,10.2139/ssrn.7804809,2026,Maxmin utility or minmax regret? Consistency and falsifiability under multiple priors,Zapechelnyuk,,doi
+325,10.2139/ssrn.1988819,2012,Finding Maxmin Allocations in Cooperative and Competitive Fair Division,Dall'Aglio,,doi
+326,10.1257/rct.7912,2021,Fair AI in personnel selection,Kandul,,doi
+327,10.1257/rct.7912-2.0,2021,Fair AI in personnel selection,Kandul,,doi
+328,10.1257/rct.7912-1.0,2021,Fair AI in personnel selection,Kandul,,doi
+329,10.13189/ujms.2013.010210,2013,Material Selection in Manufacturing Environment Using Compromise Ranking and Regret Theory-based Compromise Ranking Methods: A Comparative Study,Rai,,doi
+330,10.1145/3404835.3462850,2021,When Fair Ranking Meets Uncertain Inference,Ghosh,,doi
+331,10.1109/infcom.2002.1019322,,Maxmin fair scheduling in wireless networks,Tassiulas,,doi
+332,10.1016/j.patter.2024.100944,2024,FRAMM: Fair ranking with missing modalities for clinical trial site selection,Theodorou,,doi
+333,10.1016/j.econlet.2011.12.045,2012,"Optimal annuitization, uncertain survival probabilities, and maxmin preferences",d’Albis,,doi
+334,10.1007/978-1-4419-9380-9_2,2011,Probabilistic Ranking Queries on Uncertain Data,Hua,,doi
+335,10.1007/978-1-4419-9380-9_6,2011,Continuous Ranking Queries on Uncertain Streams,Hua,,doi
+336,10.1007/978-1-4419-9380-9_5,2011,Probabilistic Ranking Queries on Uncertain Data,Hua,,doi
+337,10.1109/saint.2008.91,2008,Evolutionary Approach to Maxmin-Fair Network-Resource Allocation,Köppen,,doi
+338,10.1145/3820899,2026,No Stakeholder Left Behind: Regret-Aware Re-Ranking for Two-Sided Fair Recommendation,Ye,,doi
+339,10.1109/4234.662632,1998,The structural property of network bottlenecks in maxmin fair flow control,Wangdong Qi,,doi
+340,10.1109/icct.2000.890938,,The convergence properties of distributed maxmin fair rate allocation algorithms,Wangdong Qi,,doi
+341,10.1145/3670865.3673458,2024,Minimax-Regret Sample Selection in Randomized Experiments,Hu,,doi
+342,10.24963/ijcai.2019/7,2019,Weighted Maxmin Fair Share Allocation of Indivisible Chores,Aziz,,doi
+343,10.22541/au.177385893.32317660/v1,2026,Robotic Strategy Adaptation via Monte Carlo Regret Minimization in Uncertain Multi-Agent Environments,Shivankar,,doi
+344,10.1109/wsc.2017.8248226,2017,A multi-objective perspective on robust ranking and selection,Liu,,doi
+345,10.1109/wsc.2016.7822139,2016,Sequential sampling for Bayesian robust ranking and selection,Zhang,,doi
+346,10.7717/peerjcs.1760/table-8,,Table 8: Comprehensive ranking results on feature selection.,,,doi
+347,10.7717/peerjcs.487/table-2,,Table 2: Information gain ratio attribute selection ranking.,,,doi
+348,10.1109/wsc.2010.5679087,2010,Bootstrapping-based fixed-width confidence intervals for ranking and selection,Bekki,,doi
+349,10.21236/ad0652847,1966,RANKING AND SELECTION PROCEDURES,Gupta,,doi
+350,10.1109/wsc.2017.8247944,2017,A multi-objective perspective on robust ranking and selection,Liu,,doi
+351,10.1007/springerreference_205559,,Ranking and Selection Procedures and Related Inference Problems,,,doi
+352,10.1109/wsc63780.2024.10838826,2024,Input Parameter Uncertainty Quantification with Robust Simulation and Ranking and Selection,Shi,,doi
+353,10.1137/1.9780898719161.ch10,2002,10. Bayesian Selection and Ranking Procedures,,,doi
+354,10.21236/ada060470,1978,Multiple-Decision Selection and Ranking Procedures.,Bechhofer,,doi
+355,10.21236/ada103687,1981,Multiple-Decision Selection and Ranking Procedures.,Bechhofer,,doi
+356,10.21236/ad0766965,1973,Multiple-Decision Selection and Ranking Procedures,Bechhofer,,doi
+357,10.7717/peerj.12245/supp-6,,Supplemental Information 6: Selection of model structure by qAIC ranking.,,,doi
+358,10.21236/ad0705181,1970,ASYMPTOTICALLY OPTIMAL RANKING AND SELECTION PROCEDURES,Bawa,,doi
+359,10.21236/ada033478,1976,Multiple-Decision Selection and Ranking Procedures.,Bechhofer,,doi
+360,10.1016/j.automatica.2017.03.019,2017,Robust ranking and selection with optimal computing budget allocation,Gao,,doi
+361,10.1137/1.9780898719161.ch4,2002,4. Ranking and Selection Problems for Discrete Distributions,,,doi
+362,10.1109/wsc.2012.6465209,2012,Ranking and selection meets robust optimization,Ryzhov,,doi
+363,10.7717/peerj.7783/table-4,,"Table 4: Logit scale estimates and 95% confidence intervals for covariate effects from the top-ranking Huggins robust design model for Humboldt’s flying squirrels captured on 16 sites during 2 studies in Oregon, USA.",,,doi
+364,10.2139/ssrn.4786970,2024,Ranking and Selection with Two-Stage Decision,Wang,,doi
+365,10.1201/9781584888796-26,2007,Aggressive Feature Selection by Feature Ranking,,,doi
+366,10.1016/j.ejor.2025.05.052,2025,Alternative ranking in trust network group decision-making: A distributionally robust optimization method,Shao,,doi
+367,10.21236/ada199689,1988,On Sequential Ranking and Selection Procedures,Gupta,,doi
+368,10.5220/0015189400004091,2026,Query Adaptive Rank Fusion: A Training Free per Query Weighting Scheme for Sparse–Dense Hybrid Retrieval,Rafeeq,,doi
+369,10.5220/0014803000004018,2026,When to Rerank? Adaptive Reranking Decisions for Efficient Information Retrieval,Gonzalez-Gamella,,doi
+370,10.1787/888933950067,,Figure B. Income gains per inhabitant are slow,,,doi
+371,10.1007/978-94-017-2298-8_9,1994,Gains and Losses in Nonadditive Expected Utility,Sarin,,doi
+372,10.4324/9781410602831-11,2014,GENERAL GAMBLES OF GAINS,,,doi
+373,10.31234/osf.io/xvmzg,2023,At variance with Schmidt and Hunter (1998): Distinguishing utility gains from validity gains,Oswald,,doi
+374,10.7717/peerjcs.1175/fig-5,,Figure 5: Per query performance differences for CW12B.,,,doi
+375,10.4324/9781410602831-9,2014,BINARY GAMBLES OF GAINS,,,doi
+376,10.4324/9781410602831-10,2014,JOINT RECEIPT OF GAINS,,,doi
+377,10.7717/peerjcs.1175/fig-4,,Figure 4: Per query performance differences for CW09B.,,,doi
+378,10.1007/s11166-011-9125-1,2011,Asymmetric discounting of gains and losses: A query theory account,Appelt,,doi
+379,10.1007/springerreference_64402,,Adaptive Query Optimization,,,doi
+380,10.66669/cineforum.v66is9.2403,2026,Utility-Aware Temporal Attention and Regime-Adaptive Learning for Risk-Calibrated Stock Market Forecasting,,,doi
+381,10.1007/springerreference_63891,,Adaptive Query Processing,,,doi
+382,10.18653/v1/2023.findings-acl.768,2023,"Expand, Rerank, and Retrieve: Query Reranking for Open-Domain Question Answering",Chuang,,doi
+383,10.4324/9781410602831-12,2014,ADDITIVE UTILITY OVER MIXED CONSEQUENCES,,,doi
+384,10.7717/peerj-cs.3284/fig-5,,Figure 5: Query time scalability with increasing transactions per block.,,,doi
+385,10.1016/j.future.2011.08.014,2012,Utility-driven adaptive query workload execution,Paton,,doi
+386,10.1109/vts.2018.8368662,2018,Online information utility assessment for per-device adaptive test flow,Li,,doi
+387,10.1575/1912/29344,,Query-driven adaptive sampling,,,doi
+388,10.1109/ucc.2018.00027,2018,Confluence: Adaptive Spatiotemporal Data Integration Using Distributed Query Relaxation over Heterogeneous Observational Datasets,Mitra,,doi
+389,10.7717/peerj-cs.3614/fig-10,,"Figure 10: Task count per query by join strategy ($SF = 1$, $RF = 4$).",,,doi
+390,10.4324/9781410602831-7,2014,INTRODUCTION,,,doi
+391,10.4324/9781410602831,2014,Utility of Gains and Losses,Luce,,doi
+392,10.1787/532020630216,,"Potential income gains per head due to imports of offshored goods - Dollars, average 2003-2005",,,doi
+393,10.47004/wp.cem.2025.0425,2025,Prediction sets and conformal inference with censored outcomes,,,doi
+394,10.1017/9781009702799.011,2026,Prediction Sets and Conformal Inference,,,doi
+395,10.21203/rs.3.rs-9822449/v1,2026,Conformal Prediction Sets for Tabular Regression Under Covariate Shift,Banerjee,,doi
+396,10.1016/b978-0-12-398537-8.00014-6,2014,Conformal Prediction for Reliable Machine Learning,,,doi
+397,10.1016/b978-0-12-398537-8.00015-8,2014,Conformal Prediction for Reliable Machine Learning,,,doi
+398,10.1016/j.patcog.2025.112330,2026,Reliable classification through rank-based conformal prediction sets,Luo,,doi
+399,10.1016/b978-0-12-398537-8.00001-8,2014,The Basic Conformal Prediction Framework,Vovk,,doi
+400,10.21203/rs.3.rs-11648470/v1,2026,When Reported Coverage Is Not Coverage: A Controlled Audit of Conformal Prediction Implementations,Shaoxuan,,doi
+401,10.2139/ssrn.7451640,2026,Attribute-Blind Locally-weighted Conformal Calibration for Subgroup-robust Clinical Risk Prediction,Elelidy,,doi
+402,10.52202/075280-0041,2023,Conformal Prediction Sets for Ordinal Classification,Dey,,doi
+403,10.1016/b978-0-12-398537-8.00002-x,2014,Beyond the Basic Conformal Prediction Framework,Vovk,,doi
+404,10.17771/pucrio.acad.71621,,ENHANCING ASSET PRICE PREDICTION: CONFORMAL PREDICTION ENSEMBLES,SERGIO DA SILVA,,doi
+405,10.1109/smartiot70864.2026.00014,2026,Risk-Controlled Lightweight IoT Intrusion Detection via SHAP-Guided Feature Pruning and Conformal Prediction,Zhao,,doi
+406,10.2139/ssrn.4848752,2024,Harnessing Conformal Updating for Enhanced Risk Prediction,Rigana,,doi
+407,10.2139/ssrn.6868419,2026,Conformal Prediction Sets for Tabular Regression Under Covariate Shift: Finite-Sample Marginal and Conditional Coverage Guarantees for Gradient-Boosted Models,Banerjee,,doi
+408,10.1117/12.3053534,2025,Confidence calibration for prediction powered inference and conformal prediction sets in robust open set ATR,Grubaugh,,doi
+409,10.1016/j.hcc.2026.100454,2026,An uncertainty-aware decision framework for academic risk prediction using conformal prediction,Muresan,,doi
+410,10.1093/biomet/asac040,2022,Localized conformal prediction: a generalized inference framework for conformal prediction,Guan,,doi
+411,10.1093/biomet/asag048,2026,Aggregating conformal prediction sets via $ \alpha $-allocation,Xu,,doi
+412,10.1021/acs.jcim.1c00208.s002,,Deep Learning-Based Conformal Prediction of Toxicity,,,doi
+413,10.1109/dipca70202.2026.11565935,2026,Risk-Aware Fruit Ripeness Recognition under Synthetic Distribution Shift via Selective Classification and Conformal Prediction Sets,V.,,doi
+414,10.1021/acs.jcim.1c00208.s001,,Deep Learning-Based Conformal Prediction of Toxicity,,,doi
+415,10.64898/2026.09.15.751772,2026,Benchmarking Uncertainty and Improving Risk Ranking in Multi-task Bioactivity Prediction,Wang,,doi
+416,10.1016/b978-0-12-398537-8.00008-0,2014,Prediction Quality Assessment,Kukar,,doi
+417,10.1057/s41283-026-00243-6,2026,Reliable value at risk estimation with conformal prediction,Ivancevic,,doi
+418,10.1109/ijcnn55064.2022.9891935,2022,SQL-Rank++: A Novel Listwise Approach for Collaborative Ranking with Implicit Feedback,Yuan,,doi
+419,10.1016/j.patrec.2024.01.015,2024,Listwise learning to rank method combining approximate NDCG ranking indicator with Conditional Generative Adversarial Networks,Li,,doi
+420,10.7717/peerj-cs.3948/fig-6,,Figure 6: Reliability diagrams before and after temperature scaling calibration.,,,doi
+421,10.4304/jcp.6.11.2302-2309,2011,A Co-Ranking Algorithm for Learning Listwise Ranking Functions from Unlabeled Data,He,,doi
+422,10.1142/9789813200739_0009,2017,Score–Rank Inconsistency in International Ranking: An Example from PISA 2009–2012,,,doi
+423,10.1021/acs.jcim.5c00556.s001,,Uncertainty Quantification and Temperature Scaling Calibration for Protein-RNA Binding Site Prediction,,,doi
+424,10.1007/978-3-642-14267-3_4,2011,The Listwise Approach,Liu,,doi
+425,10.1007/springerreference_63599,,Mean Reciprocal Rank,,,doi
+426,10.1609/aaai.v40i41.40811,2026,Compress-then-Rank: Faster and Better Listwise Reranking with Large Language Models via Ranking-Aware Passage Compression,Zhi,,doi
+427,10.3837/tiis.2018.01.006,2018,Recommendations Based on Listwise Learning-to-Rank by Incorporating Social Information,,,doi
+428,10.13164/ma.2018.03,2018,Kernelized cost-sensitive listwise ranking,Olinto,,doi
+429,10.2139/ssrn.4379258,2023,Adaptive Temperature Scaling for Robust Calibration of Deep Neural Networks,A.Balanya,,doi
+430,10.7717/peerj.12159/fig-3,,Figure 3: ACE2 centric reciprocal rank (CRR) network.,,,doi
+431,10.7717/peerj.12159/fig-4,,Figure 4: ACE2 unidirectional reciprocal rank (URR) network.,,,doi
+432,10.1109/access.2019.2925430,2019,Listwise View Ranking for Image Cropping,Lu,,doi
+433,10.1007/s11704-012-1170-7,2012,Listwise approaches based on feature ranking discovery,Wang,,doi
+434,10.1145/3669754.3669821,2024,Zeroshot Listwise Learning to Rank Algorithm for Recommendation,Wang,,doi
+435,10.1609/aaai.v36i8.20826,2022,Listwise Learning to Rank Based on Approximate Rank Indicators,Thonet,,doi
+436,10.1145/3341981.3344245,2019,Listwise Neural Ranking Models,Rahimi,,doi
+437,10.1007/springerreference_65278,,Mean Reciprocal Rank of the First Relevant Document,,,doi
+438,10.1007/s11227-026-09021-3,2026,RECO-Rank: query-aware multi-evidence calibration and dynamic history retention for scalable reviewer re-ranking,Chen,,doi
+439,10.59350/63kj0-qtp45,2019,The unsustainable goal of university ranking,Curry,,doi
+440,10.59350/nttvm-8j211,2019,The unsustainable goal of university ranking,Curry,,doi
+441,10.1109/isdfs65363.2025.11011968,2025,Edge-Focused Temporal Graph Autoencoders for Anomalous Link Prediction in OT Networks,Howe,,doi
+442,10.1111/2041-210x.70368/v1/review2,2025,"Review for ""Link prediction in ecological meta-networks under extreme taxonomic bias""",,,doi
+443,10.1111/2041-210x.70368/v2/review1,2026,"Review for ""Link prediction in ecological meta-networks under extreme taxonomic bias""",,,doi
+444,10.1111/2041-210x.70368/v1/review1,2025,"Review for ""Link prediction in ecological meta-networks under extreme taxonomic bias""",,,doi
+445,10.1111/2041-210x.70368/v2/review2,2026,"Review for ""Link prediction in ecological meta-networks under extreme taxonomic bias""",,,doi
+446,10.1111/2041-210x.70368/v1/decision1,2026,"Decision letter for ""Link prediction in ecological meta-networks under extreme taxonomic bias""",,,doi
+447,10.1111/2041-210x.70368/v1/review3,2025,"Review for ""Link prediction in ecological meta-networks under extreme taxonomic bias""",,,doi
+448,10.1111/2041-210x.70368/v2/decision1,2026,"Decision letter for ""Link prediction in ecological meta-networks under extreme taxonomic bias""",,,doi
+449,10.1111/2041-210x.70368/v3/decision1,2026,"Decision letter for ""Link prediction in ecological meta-networks under extreme taxonomic bias""",,,doi
+450,10.36227/techrxiv.13312610.v1,2020,On Edge Reweighting for Link Prediction with Graph Auto-Encoders,Huang,,doi
+451,10.36227/techrxiv.13312610.v2,2020,On Edge Reweighting for Link Prediction with Graph Auto-Encoders,Huang,,doi
+452,10.36227/techrxiv.13312610,2020,On Edge Reweighting for Link Prediction with Graph Auto-Encoders,Huang,,doi
+453,10.1007/s11192-016-2003-5,2016,Time-aware link prediction to explore network effects on temporal knowledge evolution,Choudhury,,doi
+454,10.1145/3366423.3380073,2020,Continuous-Time Link Prediction via Temporal Dependent Graph Neural Network,Qu,,doi
+455,10.1109/icufn.2017.7993838,2017,Supervised temporal link prediction using time series of similarity measures,Ozcan,,doi
+456,10.21203/rs.3.rs-9852649/v1,2026,Sensor-Level EEG Residual Prediction of Temporal Reproduction Bias,jannatipour,,doi
+457,10.1007/978-3-030-52485-2_9,2020,Beyond Accuracy in Link Prediction,Sanz-Cruzado,,doi
+458,10.17760/d20698948,,Enhancing generalizability in static and temporal link prediction with applications in drug discovery,Chatterjee,,doi
+459,10.5220/0010639900003064,2021,Link Prediction for Wikipedia Articles based on Temporal Article Embedding,Ma,,doi
+460,10.3390/rel17090994,2026,"Governed by Time, Governing Time: Temporal Order and Theurgical Reciprocity in Bnei Yissachar",Gross,,doi
+461,10.1016/j.neunet.2023.01.043,2023,Few-shot link prediction for temporal knowledge graphs based on time-aware translation and attention mechanism,Zhang,,doi
+462,10.1109/icmla.2016.0068,2016,Temporal Link Prediction Using Time Series of Quasi-Local Node Similarity Measures,Ozcan,,doi
+463,10.1007/s10791-026-10875-7,2026,Embedded edge intelligence for real-time congestion prediction using temporal convolutional networks,Paulmoses Sam,,doi
+464,10.61784/its4025,2024,PREFIXKD-EDGE: REAL-TIME LOCOMOTION-INTENT PREDICTION WITH PREFIX SELF-DISTILLATION ON LIGHTWEIGHT TEMPORAL NETWORKS,Shang,,doi
+465,10.2139/ssrn.7060498,2026,Target-Edge Leakage Inflates Topological Link Prediction: A Quantification and a Corrected Protocol,Hoppe,,doi
+466,10.14711/thesis-b1198293,,Link prediction via ranking with a multiple membership nonparametric Bayesian model,Chan,,doi
+467,10.1007/s13278-015-0288-7,2015,Link sign prediction and ranking in signed directed social networks,Song,,doi
+468,10.1007/978-1-4614-6170-8_100919,2014,Link-Based Ranking,,,doi
+469,10.1007/978-1-4939-7131-2_100606,2018,Link-Based Ranking,,,doi
+470,10.1109/icosec49089.2020.9215236,2020,Recommendations in Social Network using Link Prediction Technique,Ramya,,doi
+471,10.32657/10356/141719,,Link prediction and recommendation in signed social networks,,,doi
+472,10.1109/asonam.2011.54,2011,Applying Link Prediction to Ranking Candidates for High-Level Government Post,Liu,,doi
+473,10.1007/978-3-319-28922-9_3,2016,Locally Adaptive Link Prediction,Srinivas,,doi
+474,10.1007/978-3-319-28922-9_5,2016,Applications of Link Prediction,Srinivas,,doi
+475,10.1007/978-3-030-32523-7_40,2019,An Experiment with Link Prediction in Social Network: Two New Link Prediction Methods,Rawashdeh,,doi
+476,10.3030/101116987,,,,,doi
+477,10.1007/978-3-319-28922-9_4,2016,Two-Phase Framework for Link Prediction,Srinivas,,doi
+478,10.70675/e6586204z2d5az4be9z8163zf9dce28c9052,,Social Network Analysis : Link prediction under the Belief Function Framework,Mallek,,doi
+479,10.1007/springerreference_179193,,Link Prediction,,,doi
+480,10.1007/978-981-97-4084-0_13,2024,Link Prediction in Social Networks,Wu,,doi
+481,10.1007/978-3-319-28922-9_2,2016,Link Prediction Using Thresholding Nodes Based on Their Degree,Srinivas,,doi
+482,10.18260/1-2--58921,,A Federated Learning Approach for Link Prediction in Social Learning Networks with Varying Link Definitions,Wong,,doi
+483,10.52611/11447/7125,,Text-based link prediction in social networks,,,doi
+484,10.1109/scac.2014.8,2014,A New Link Prediction Algorithm: Node Link Strength Algorithm,Guisheng,,doi
+485,10.2139/ssrn.7597029,2026,"Training Budget, Time Parameterisation and Link Pattern Decide the Ranking of Propagation Operators on LEO Inter-Satellite-Link Graphs",Do,,doi
+486,10.9756/iajse/v5i1/1810020,2018,Improving Link Prediction in Dynamic Co-authorship Social Networks,Latif,,doi
+487,10.7717/peerj-cs.172/table-8,,Table 8: Comparing link embeddings for the link prediction problem on the Scopus dataset.,,,doi
+488,10.1007/978-1-4614-6170-8_110092,2014,Link Prediction,,,doi
+489,10.1007/978-1-4939-7131-2_100599,2018,Link Prediction,,,doi
+490,10.1201/9781003088066-6,2022,Link Prediction,Aggrawal,,doi
+491,10.1109/iciea69691.2026.11760523,2026,DTPNet: Directed Temporal Walk Matrices for Link Prediction on Directed Temporal Graphs,Wang,,doi
+492,10.7717/peerjcs.2324/table-2,,Table 2: Inductive link prediction performance on WN18RR.,,,doi
+493,10.7717/peerjcs.2324/table-3,,Table 3: Inductive link prediction performance on FB15K237.,,,doi
+494,10.1117/12.3127841,2026,Inductive link prediction based on directed subgraphs reasoning,Yang,,doi
+495,10.7717/peerjcs.2324/fig-2,,Figure 2: (A–B) Inductive link prediction in knowledge graph.,,,doi
+496,10.21203/rs.3.rs-4748885/v1,2024,Inductive link prediction boosts data availability and enables cross-community link prediction in ecological networks,Pilosof,,doi
+497,10.21203/rs.3.rs-9616685/v1,2026,Long-Memory and Cyclical Link Prediction in Temporal Social Networks,Yan,,doi
+498,10.2139/ssrn.5865722,2025,A Multivariate Bernoulli Framework for Temporal Link Prediction with Gegenbauer Long Memory,Yan,,doi
+499,10.1016/j.ins.2024.121202,2024,Inductive link prediction on temporal networks through causal inference,Pan,,doi
+500,10.32942/x2js75,2024,Inductive link prediction boosts data availability and enables cross-community link prediction in ecological networks,Biton,,doi
+501,10.1145/3778534.3778582,2025,TS-RAConv: Two-Stage Subgraph Extraction and Relation-Aware Convolutional Network for Inductive Link Prediction,Shi,,doi
+502,10.5821/dissertation-2117-95691,,Link prediction in large directed graphs,Garcia Gasulla,,doi
+503,10.1016/j.ins.2018.06.051,2018,"Extension of neighbor-based link prediction methods for directed, weighted and temporal social networks",Bütün,,doi
+504,10.2139/ssrn.7551598,2026,Temporal Directed F-Hypergraphs for Hyperlink Prediction,Boudourides,,doi
+505,10.1109/iccke68588.2025.11273817,2025,PersianILP: Construction and Evaluation of a Standard Persian Dataset for Inductive Link Prediction,Rahimi,,doi
+506,10.3233/ida-205524,2022,Temporal link prediction in directed networks based on self-attention mechanism,Li,,doi
+507,10.2139/ssrn.5575990,2025,DyTILP: Dynamic Type-Informed Inductive Link Prediction via Adaptive Semantic Fusion of Pre-trained Language Models,Heidari,,doi
+508,10.1109/tnnls.2023.3328924,2025,Distance-Aware Learning for Inductive Link Prediction on Temporal Networks,Pan,,doi
+509,10.1109/asonam.2016.7752355,2016,"A new topological metric for link prediction in directed, weighted and temporal networks",Butun,,doi
+510,10.1088/1742-5468/abd310,2021,Tensor decomposition for link prediction in temporal directed networks*,Zhang,,doi
+511,10.1109/tcss.2026.3763139/mm1,,Directed Subgraph Encoding for Future Link Prediction in a Longitudinal MSM Geosocial Network_supp1-3763139.pdf,Jing,,doi
+512,10.1007/s13278-026-01640-1,2026,Long-memory and cyclical link prediction in temporal social networks,Yan,,doi
+513,10.1007/978-3-319-22735-1_2,2015,Link Prediction for Directed Graphs,Schall,,doi
+514,10.2139/ssrn.5027301,2025,Evaluation Of Link Prediction Techniques,Sahoo,,doi
+515,10.1016/j.chaos.2022.112107,2022,Graph regularized nonnegative matrix factorization for link prediction in directed temporal networks using PageRank centrality,Lv,,doi
+516,10.2139/ssrn.4420261,2023,A Ranking Principle for Fairness in Information Retrieval,Melucci,,doi
+517,10.2139/ssrn.6729418,2026,Two-Stage CLIP Re-Ranking with VLM-Augmented Hybrid Search for Scalable Personal Image Retrieval,Marthak,,doi
+518,10.1016/j.cie.2026.112161,2026,A two-stage stochastic optimization approach for supply storage and allocation with fairness in humanitarian relief,Wu,,doi
+519,10.1109/cec65147.2025.11043015,2025,Fairness-Constrained Multiple-Workflow Scheduling Through Stochastic Ranking,Yang,,doi
+520,10.1109/tpami.2023.3290949/mm1,,Bipartite Ranking Fairness through a Model Agnostic Ordering Adjustment_supp1-3290949.pdf,Cui,,doi
+521,10.1145/3774398.3811563,2026,Fairness Audits for Learning at Scale: A Two-Stage Audit of Threshold Fairness and Capacity-Limited Support Allocation,Meng,,doi
+522,10.1109/ispds67367.2025.11390978,2025,Two-Stage Multimodal Retrieval and Multi-Task Ranking for E-Commerce Recommendation,Tang,,doi
+523,10.1007/springerreference_7349,,TWO-STAGE ALLOCATION PROCESS,,,doi
+524,10.58837/chula.the.2024.296,,Improving question answering retrieval system through multi-result ranking model,,,doi
+525,10.21203/rs.3.rs-3839288/v1,2024,A two-stage stochastic programming for the integrated emergency mobility facility allocation and road network design under uncertainty,Huatian,,doi
+526,10.1007/s10506-026-09513-w,2026,BERT-TSR: A BERT-based two-stage ranking model for legal case retrieval,Li,,doi
+527,10.3390/systems14010023,2025,Two-Stage Bi-Objective Stochastic Models for Supplier Selection and Order Allocation Under Uncertainty,Zhang,,doi
+528,10.21872/annual2025_6662,,Branch and Incremental Benders cuts for two stage stochastic hub and spoke location-allocation problem,,,doi
+529,10.1016/j.tre.2025.104633,2026,Cost allocation in a robust two-stage resource allocation game: Fairness and robustness,Wang,,doi
+530,10.1080/07362990008809668,2000,A two–stage sequential allocation scheme for estimating the product of several means,Rekab,,doi
+531,10.1109/tfuzz.2014.2362550,2015,Planning Water Resources Allocation Under Multiple Uncertainties Through a Generalized Fuzzy Two-Stage Stochastic Programming Method,Fan,,doi
+532,10.1002/2050-7038.13067/v1/review1,2021,"Review for ""A two‐stage stochastic model based on information gap decision theory method for optimal allocation of intelligent parking lots in distribution systems considering severe uncertainties""",,,doi
+533,10.1002/2050-7038.13067/v1/review2,2021,"Review for ""A two‐stage stochastic model based on information gap decision theory method for optimal allocation of intelligent parking lots in distribution systems considering severe uncertainties""",,,doi
+534,10.22541/au.172516292.27968016/v1,2024,Optimizing Resource Allocation in Multi-Robot Systems through Game-Theoretic Strategies: A Two-Stage Model Approach,Xiaoyao,,doi
+535,10.1109/iiiec.2019.8720621,2019,A Two-Stage Stochastic Problem for Location &amp; Allocation Model with Bernoulli Demands,Sadrnia,,doi
+536,10.1109/cvprw50498.2020.00514,2020,Two-stage Discriminative Re-ranking for Large-scale Landmark Retrieval,Yokoo,,doi
+537,10.2139/ssrn.6963959,2026,A Stochastic Ranking and Allocation Framework for Dependent Performance Measures,Herrero,,doi
+538,10.31219/osf.io/x2d6s,2023,Achieving Fairness Through Ethical Allocation Of Resources In Science Research,Han,,doi
+539,10.1007/springerreference_72768,,Two-Stage Stochastic Programming: Quasigradient Method,,,doi
+540,10.1145/3841905.3841996,2026,Trustworthy Diabetes Risk Prediction via Probability Calibration and Selective Prediction,Cao,,doi
+541,10.1177/0093854820953449,2020,Risk Assessment Overrides: Shuffling the Risk Deck Without Any Improvements in Prediction,Cohen,,doi
+542,10.1021/acs.est.3c07764.s001,,One-Week-Ahead Prediction of Cyanobacterial Harmful Algal Blooms in Iowa Lakes,,,doi
+543,10.31223/x5zq4v,2026,Harmful Algal Bloom Prediction using Empirical Dynamic Modelling,Baydaroğlu,,doi
+544,10.2139/ssrn.7813478,2026,Confidence-Calibrated Selective Prediction for Risk-Aware Credit Default Classification Using Deep Tabular Learning,Erumadi,,doi
+545,10.1016/j.hal.2023.102386,2023,Sub-monthly prediction of harmful algal blooms based on automated cell imaging,Agarwal,,doi
+546,10.1016/j.hal.2022.102189,2022,"A deep learning method for cyanobacterial harmful algae blooms prediction in Taihu Lake, China",Cao,,doi
+547,10.24415/9789048510634-004,2009,3. On costs and benefits in archaeological prospection,Verbruggen,,doi
+548,10.3390/bioengineering13101184,2026,Uncertainty-Aware Selective Prediction in Brain-Tumour MRI Classification: Selective Risk Reduction and Component-Wise Reliability Findings,Alshamlan,,doi
+549,10.26226/m.634060653701db4fe353035b,2022,Prediction of Harmful Algal Blooms in Lake Erie at Sub-Monthly Timescales,Gupta,,doi
+550,10.1021/acs.jpclett.7b01406.s002,,Improving the Carrier Lifetime of Tin Sulfide via Prediction and Mitigation of Harmful Point Defects,,,doi
+551,10.1021/acs.jpclett.7b01406.s001,,Improving the Carrier Lifetime of Tin Sulfide via Prediction and Mitigation of Harmful Point Defects,,,doi
+552,10.1117/12.3130173,2026,Selective prediction in medical image classification with provable selective risk control,Zeng,,doi
+553,10.62891/8e51a710,2025,Stroke Risk Prediction Machine Learning Techniques,Ankit,,doi
+554,10.2139/ssrn.7510238,2026,Predictability before Prediction: A Selective-prediction Framework for Household SKU Choice,Lin,,doi
+555,10.1016/j.hal.2011.04.012,2011,A model for the prediction of harmful algae blooms in the Vietnamese upwelling area,Dippner,,doi
+556,10.15351/3068-2320.1109,2025,CA harmful algae risk mapping (C-HARM),Anderson,,doi
+557,10.5194/egusphere-egu24-14691,2025,Development of a Deep Learning Model for Harmful Algal Blooms Prediction,Jeong,,doi
+558,10.1332/26352338y2024d000000021,2024,Selective navigation: risk prediction cultures in criminal justice practices,Gundhus,,doi
+559,10.31390/gradschool_theses.5793,,Remote Sensing and Artificial Intelligence-Based Modeling and Prediction of Harmful Algal Blooms in Lake Pontchartrain,,,doi
+560,10.7551/mitpress/13872.003.0003,2023,Prediction and Risk,,,doi
+561,10.1016/b978-0-443-13681-8.00015-1,2024,"Triage, diagnosis and risk prediction: The benefits and challenges of digital health and AI technologies",Lippolis,,doi
+562,10.21203/rs.3.rs-2083319/v1,2022,An exploratory approach to the implicit and explicit assessment of risk: Benefits of their combined use for the prediction of risk attitudes and risky behavior,Kim,,doi
+563,10.15351/3068-2320.1113,2025,CA harmful algae risk mapping (C-HARM),Anderson,,doi
+564,10.7249/rba1360-1,2022,Resetting Recidivism Risk Prediction,,,doi
+565,10.14711/thesis-991012698467903412,,Multi-resource fair sharing with constraints in heterogeneous clusters,Qi,,doi
+566,10.3390/info17090895,2026,Group-Aware Fair and Diverse Recommendation via Dual-View Preference Modeling and Rank-Sensitive Re-Ranking: Evidence from Real Travel Groups,Panteli,,doi
+567,10.5220/0006200702520259,2017,An Off-line Evaluation of Users’ Ranking Metrics in Group Recommendation,Rossi,,doi
+568,10.1613/jair.1.13779,2023,On Fair Division under Heterogeneous Matroid Constraints,Dror,,doi
+569,10.1109/bigdata66926.2025.11401663,2025,"Learning Recommendation under an Identical-Pool Protocol: Top-K Ranking on Skill Graphs with Fair, Reproducible Evaluation",Hu,,doi
+570,10.1016/j.neucom.2014.07.011,2015,Ranking on heterogeneous manifolds for tag recommendation in social tagging services,Zhao,,doi
+571,10.24072/pci.rr.101098,2025,Recommendation of: The Effect of Individual and Group Punishment on Individual and Group-Based Dishonesty. Round#2,,,doi
+572,10.7717/peerjcs.2288/fig-2,,Figure 2: Average ranking by recommendation.,,,doi
+573,10.2139/ssrn.7416942,2026,TRACER: Dependency-Aware Heterogeneous Multi-Task Learning with Confidence-Gated Constraints for Coordinated Trauma Resource Recommendation,Prasetya,,doi
+574,10.2139/ssrn.4994873,2024,Enhancing Group Recommendation Performance by Integrating Individual Prediction Uncertainty,Zhang,,doi
+575,10.1109/mercon71835.2026.11691530,2026,A Fair and Explainable Reciprocal Recommendation Framework for Online Labor Marketplaces Using Heterogeneous Graph Transformers,Herath,,doi
+576,10.1021/acssuschemeng.9b04230.s001,,Ranking of Heterogeneous Catalysts Metals by Their Greenness,,,doi
+577,10.21437/interspeech.2024-461,2024,An Investigation of Group versus Individual Fairness in Perceptually Fair Speech Emotion Recognition,Chien,,doi
+578,10.31390/gradschool_dissertations.1641,,String Searching with Ranking Constraints and Uncertainty,,,doi
+579,10.3410/f.717989435.793479936,2013,Faculty Opinions recommendation of Heterogeneous differentiation patterns of individual CD8+ T cells.,Chen,,doi
+580,10.1145/3461702.3462588,2021,Measuring Group Advantage: A Comparative Study of Fair Ranking Metrics,Kuhlman,,doi
+581,10.1609/aaai.v35i6.16670,2021,On Fair Division under Heterogeneous Matroid Constraints,Dror,,doi
+582,10.1007/978-1-4614-8265-9_80617,2018,Expected Reciprocal Rank,Sakai,,doi
+583,10.1007/978-1-4899-7993-3_80617-1,2017,Expected Reciprocal Rank,Sakai,,doi
+584,10.2139/ssrn.5246853,2025,Risk-Aware Policy Iteration in Markov Decision Processes: Integrating Expected and Rank-Dependent Utilities for Robust Sequential Decision-Making,amraouy,,doi
+585,10.48047/nq.2021.19.7.nq21126,2023,The Expected Loss Optimization Framework for Active Learning for Ranking,,,doi
+586,10.1007/s10489-018-1330-z,2018,ERR.Rank: An algorithm based on learning to rank for direct optimization of Expected Reciprocal Rank,Ghanbari,,doi
+587,10.1007/978-3-642-25631-8_9,2011,Learning to Rank by Optimizing Expected Reciprocal Rank,Zhang,,doi
+588,10.1145/2187980.2188132,2012,Tuning parameters of the expected reciprocal rank,Logachev,,doi
+589,10.2139/ssrn.4438326,2023,Adjusted Distributionally Robust Bounds on Expected Loss Functions,Merzifonluoglu,,doi
+590,10.1787/888934278503,,"Figure 1.9. A robust recovery is expected, supported by fiscal policy",,,doi
+591,10.1109/wsc.2017.8247948,2017,Efficient expected improvement estimation for continuous multiple ranking and selection,Pearce,,doi
+592,10.1145/1645953.1646033,2009,Expected reciprocal rank for graded relevance,Chapelle,,doi
+593,10.1145/2348283.2348500,2012,Optimizing parameters of the expected reciprocal rank,Logachev,,doi
+594,10.64898/2026.04.19.719536,2026,WITHDRAWN: Agent-Guided Ranking Policy Improvement for Peptide Drug Candidate Prioritization,Wijaya,,doi
+595,10.1145/2507157.2507227,2013,xCLiMF,Shi,,doi
+596,10.1007/978-3-642-36973-5_73,2013,Is Intent-Aware Expected Reciprocal Rank Sufficient to Evaluate Diversity?,Leelanupab,,doi
+597,10.1145/1277741.1277872,2007,Probability ranking principle via optimal expected rank,Wu,,doi
+598,10.6028/nist.sp.500-338.fair-udel_fang,2022,An Exploration of Learning-to-re-rank Using a Two-step Framework for Fair Ranking,Chen,,doi
+599,10.1021/acs.jcim.9b00927.s002,,Combining Docking Pose Rank and Structure with Deep Learning Improves ProteinLigand Binding Mode Prediction over a Baseline Docking Approach,,,doi
+600,10.1021/acs.jcim.9b00927.s001,,Combining Docking Pose Rank and Structure with Deep Learning Improves ProteinLigand Binding Mode Prediction over a Baseline Docking Approach,,,doi
+601,10.1109/mlsp.2011.6064549,2011,Ensemble Ranking SVM for learning to rank,Cheolkon Jung,,doi
+602,10.21203/rs.3.rs-2025455/v1,2022,A Heuristics approach based hybrid method for Feature Selection for Ranking using Machine Learning with Learning to Rank,Chavhan,,doi
+603,10.5753/ctd.2019.6329,2019,Evolutionary Risk-Sensitive Feature Selection for Learning to Rank,De Sousa,,doi
+604,10.1109/cdc49753.2023.10383524,2023,Risk-Sensitive Inhibitory Control for Safe Reinforcement Learning,Lederer,,doi
+605,10.1038/s41598-026-64656-9,2026,Risk-sensitive safe reinforcement learning for joint cyber insurance and cybersecurity investment planning in cyber-physical power systems,Alhazmi,,doi
+606,10.1007/springerreference_302119,,Risk-Sensitive Reinforcement Learning,,,doi
+607,10.3390/info16040308,2025,MultiLTR: Text Ranking with a Multi-Stage Learning-to-Rank Approach,Yang,,doi
+608,10.65069/ara31202732,2026,"Robust Warehouse Storage Policy Selection under Cost Uncertainty: An Integrated Pareto, Minimax-Regret, and CRITIC-TOPSIS Approach",Badi,,doi
+609,10.65286/icic.v21i4.44435,2025,Safe Policy Improvement with Baseline Bootstrapping under State Abstraction,Zhuang,,doi
+610,10.1609/aaai.v33i01.33014967,2019,Safe Policy Improvement with Baseline Bootstrapping in Factored Environments,Simão,,doi
+611,10.2139/ssrn.7643298,2026,Design-Safe mmWave WLAN Reuse LoA-Informed Baseline Selection Using IEEE 802.11ad/802.11ay,Belakavady Sundaresha Moorthy,,doi
+612,10.65109/hlnw2204,2020,Safe Policy Improvement with an Estimated Baseline Policy,Simão,,doi
+613,10.22541/essoar.15004233/v1,2026,Dynamic adaptive policy pathways fail under accelerating sea-level rise due to wrong-action selection: a unified decision framework combining robust satisficing and real-options pricing,Jakaite,,doi
+614,10.5220/0010786600003116,2022,Safe Policy Improvement Approaches on Discrete Markov Decision Processes,Scholl,,doi
+615,10.22541/essoar.15004233/v2,2026,Dynamic adaptive policy pathways fail under accelerating sea-level rise due to wrong-action selection: a unified decision framework combining robust satisficing and real-options pricing,Jakaite,,doi
+616,10.21236/ada225833,1990,After-Action Report for the Next-Generation Computer Resources (NGCR) operating Systems Interface Standard Baseline Selection Process,Oblinger,,doi
+617,10.2139/ssrn.5334373,2025,Safe Policy Exploration Improvement Via Subgoals,Panov,,doi
+618,10.2139/ssrn.5059808,2024,Safe Policy Exploration Improvement Via Subgoals,Gorbov,,doi
+619,10.2139/ssrn.4403276,2023,Adaptive Robust Revenue Management with Adjustable Regret,Lan,,doi
+620,10.1037/e722292011-170,2007,The regret frequencies and the ease retrieval of action/inaction regret,Dohke,,doi
+621,10.1109/tase.2026.3742790/mm1,,Adaptive Robust Safe Policy Optimization with Distributional Risk Modeling for Uncertainty-aware Autonomous Navigation_supp1-3742790.mp4,Wang,,doi
+622,10.3741/jkwra.2017.50.3.191,2017,Robust parameter set selection of unsteady flow model using Pareto optimums and minimax regret approach,,,doi
+623,10.1016/j.cie.2020.106646,2020,A minimax regret approach for robust multi-objective portfolio selection problems with ellipsoidal uncertainty sets,Li,,doi
+624,10.1017/cbo9780511720185.009,2009,Regret and irrational action,D'Arms,,doi
+625,10.20944/preprints202607.0838.v1,2026,Spatial AI Needs Reflex-Policy: Safe Local Action in Physical AI,Perlo,,doi
+626,10.1016/j.jesp.2019.103821,2019,Regret-action effect: Action-inaction asymmetries in inferences drawn from perceived regret,Feldman,,doi
+627,10.7228/manchester/9781526141866.003.0004,2019,Partners for improvement? Corporate vandalism in Islington and Camden,Hodkinson,,doi
+628,10.1007/978-3-030-46133-1_4,2020,Safe Policy Improvement with Soft Baseline Bootstrapping,Nadjahi,,doi
+629,10.20944/preprints202611.2115.v1,2026,DoubtDrive-VLA: Decision-Critical Uncertainty Estimation and Risk-Adaptive Action Selection for Safe Autonomous Driving,Noor,,doi
+630,10.4324/9781315013497-20,2013,Selection of Target Areas,,,doi
+631,10.1561/107.00000044,2017,Regret of Action or Regret of Inaction: Examining Divergent Regret Patterns for Experiential and Material Gifts,Shiri,,doi
+632,10.14293/pr2199.004715.v1,2026,Quantum Safe Ledger Architecture and the Thermostatic 4D Cycle of Excellence,Akinde,,doi
+633,10.1016/j.ins.2025.122710,2026,FedGraph-Fair: Federated learning with personalization and fairness via dynamic graphs and distributionally robust optimization,Khan,,doi
+634,10.1007/978-981-97-2566-3_5,2024,f-Divergence Distributionally Robust Optimization,Xie,,doi
+635,10.1007/978-981-97-2566-3_4,2024,Moment-Based Distributionally Robust Optimization,Xie,,doi
+636,10.64388/irev10i4-1724283,2026,Fairness-Constrained Distributionally Robust Causal Policy Optimization for Adaptive Instruction in Higher Education,Vijay,,doi
+637,10.1007/978-981-97-2566-3_6,2024,Wasserstein-Distance Distributionally Robust Optimization,Xie,,doi
+638,10.1145/3805689.3812330,2026,RobustDebias: Debiasing Language Models using Distributionally Robust Optimization,Gandhi,,doi
+639,10.1007/978-981-97-2566-3_3,2024,Basic Distributionally Robust Optimization,Xie,,doi
+640,10.70675/98669a4bzf185z4e1cza9bbzb5ac475cec2d,,Distributionally Robust Shape and Topology Optimization,Prando,,doi
+641,10.15760/honors.1147,,Distributionally Robust Optimization Utilizing Facility Location Problems,,,doi
+642,10.2139/ssrn.6249652,2026,Distributionally Robust Optimization with Decision-Dependent Wasserstein Ambiguity,Yang,,doi
+643,10.1021/acs.iecr.5c00380.s001,,Risk-Averse Distributionally Robust Optimization for Resilient Biomass Supply Chain Network Design,,,doi
+644,10.1021/acs.iecr.6c00714.s001,,Sustainable ElectricityHydrogenCoal-Chemical Coupled Systems Scheduling: A Structured Distributionally Robust Optimization Approach,,,doi
+645,10.14711/thesis-991013340450303412,,Efficient algorithms for nonconvex optimization with applications in proton therapy and distributionally robust optimization,Fan,,doi
+646,10.70675/d584991cza57cz4ea2zbb74zd1e5e6e22fe3,,A Distributionally Robust Optimization Approach to Model Risk in Mathematical Finance,Sauldubois,,doi
+647,10.1021/acs.iecr.5c01440.s002,,A Distributionally Robust Optimization Model for Cracking Furnace Scheduling under Product Price Uncertainty,,,doi
+648,10.2139/ssrn.5888422,2026,Measure-Theoretic and Distributionally Robust Portfolio Optimization,Noguer I Alonso,,doi
+649,10.1080/02331934.2026.2614724,2026,Distributionally robust optimization via regularized robust optimization,Piat,,doi
+650,10.2139/ssrn.5413221,2025,Distributionally Robust Optimization under Ambiguity across Two Layers,Lu,,doi
+651,10.2139/ssrn.5376964,2025,Distributionally Robust Shape and Topology Optimization,Dapogny,,doi
+652,10.1007/978-3-030-54621-2_786-1,2022,Distributionally Robust Optimization in Facility Location Problems,Basciftci,,doi
+653,10.5220/0012262100003639,2024,A Neurodynamic Duplex for Distributionally Robust Joint Chance-Constrained Optimization,Tassouli,,doi
+654,10.5220/0011670800003396,2023,Distributionally Robust Optimization of Adaptive Cruise Control Under Uncertainty,Zhang,,doi
+655,10.1109/tpami.2026.3703554/mm1,,Stochastic Approximation Approaches to Group Distributionally Robust Optimization and Beyond_supp1-3703554.pdf,Zhang,,doi
+656,10.2139/ssrn.5375660,2025,Utility Maximization Under Endogenous Uncertainty,Gupta,,doi
+657,10.70675/84ef8393ze1baz4447z8c2bz0fa95987ecd4,,Utility Maximization Problem with Uncertainty and Stochastic Algorithms for Systemic Risk Measures,Tamtalini,,doi
+658,10.1016/j.econlet.2026.113373,2027,Utility maximization under endogenous uncertainty,Gupta,,doi
+659,10.2307/2551777,1973,Managerial Utility Maximization under Uncertainty,Yarrow,,doi
+660,10.1145/3531146.3534645,2022,Enforcing Group Fairness in Algorithmic Decision Making: Utility Maximization Under Sufficiency,Baumann,,doi
+661,10.1142/9789812702852_0007,2004,Multivariate Utility Maximization under Transaction Costs,Kamizono,,doi
+662,10.1080/15326340903088495,2009,Utility Maximization Under Bounded Expected Loss,Gabih,,doi
+663,10.1007/978-3-319-21708-6_15,2016,Non-expected Utility and Stochastic Dominance,Levy,,doi
+664,10.31390/cosa.7.2.03,2013,CRRA utility maximization under dynamic risk constraints,Moreno-Bromberg,,doi
+665,10.1111/mafi.12068,2014,UTILITY MAXIMIZATION UNDER MODEL UNCERTAINTY IN DISCRETE TIME,Nutz,,doi
+666,10.1007/978-3-319-21708-6_2,2016,Expected Utility Theory,Levy,,doi
+667,10.1016/j.spa.2010.05.013,2010,Power utility maximization under partial information: Some convergence results,Covello,,doi
+668,10.2139/ssrn.325080,2002,Discrete Choice and Stochastic Utility Maximization,Koning,,doi
+669,10.2139/ssrn.3612503,2020,Robust Utility Maximization Under Model Uncertainty via a Penalization Approach,Guo,,doi
+670,10.1145/3689904.3694703,2024,Fairness in Ranking under Disparate Uncertainty,Rastogi,,doi
+671,10.1214/18-aap1428,2019,Exponential utility maximization under model uncertainty for unbounded endowments,Bartl,,doi
+672,10.2139/ssrn.2005047,2012,Asset Pricing Under Quantile Utility Maximization,Giovannetti,,doi
+673,10.1109/smartgridcomm.2011.6102341,2011,Optimal real-time pricing under load uncertainty based on utility maximization for smart grid,Tarasak,,doi
+674,10.1080/07362994.2016.1165121,2016,Utility maximization underg*-expectation,Jiang,,doi
+675,10.2307/2526202,1984,"Utility Theory, Value Maximization and the Quality Decision under Uncertainty",Brick,,doi
+676,10.1111/mafi.12284,2020,On utility maximization under model uncertainty in discrete‐time markets,Rásonyi,,doi
+677,10.1016/0165-1765(94)90057-4,1994,Three-moments ranking and expected-utility maximization,Kang,,doi
+678,10.2139/ssrn.7257161,2026,Utility Maximization with Consumption Inaction under Borrowing Constraints,Jeon,,doi
+679,10.1016/j.jval.2023.03.2243,2023,SA27 Utility Maximization Vs Regret Minimization: Choice Behavior Under Uncertainty,Jiao,,doi
+680,10.1016/0360-5442(90)90020-3,1990,Application of stochastic dominance tests to utility resource planning under uncertainty,Lesser,,doi
+681,10.5465/ambpp.2019.18486abstract,2019,Does Marginal Inclusion on a Ranking Enhance Firm Value?,Lewis,,doi
+682,10.1007/978-3-031-45464-6_4,2023,"Functional Quantization, Small Ball Probabilities, Metric Entropy and Series Expansions for Gaussian Processes",Luschgy,,doi
+683,10.1109/wsc.2017.8247953,2017,Optimal computing budget allocation for ranking the top designs with stochastic constraints,Xiao,,doi
+684,10.7717/peerj.12532/table-3,,"Table 3: Prior probabilities, posterior probabilities, and inclusion Bayes factors for each effect on therapy effectiveness ratings.",,,doi
+685,10.2139/ssrn.370241,2003,Estimation of Default Probabilities ­ Part 3: Stochastic Default Probabilities: Credit Risk+,Wehrspohn,,doi
+686,10.7717/peerj-cs.3245/fig-1,,Figure 1: Feature importance ranking—TOP 15.,,,doi
+687,10.1109/iembs.2006.260828,2006,"Overlapping Probabilities of Top Ranking Gene Lists, Hypergeometric Distribution, and Stringency of Gene Selection Criterion",Fury,,doi
+688,10.7717/peerj.16318/table-2,,Table 2: Transcription factor top ranking gene targets.,,,doi
+689,10.1016/j.automatica.2018.12.008,2019,An efficient simulation procedure for ranking the top simulated designs in the presence of stochastic constraints,Xiao,,doi
+690,10.1002/smj.3642,2024,Corporate social responsibility at the margins: Firms' responses to marginal inclusion on the Vault Law 100 ranking,Jung,,doi
+691,10.1787/263100160028,,Figure 1.10. Top marginal tax wedge on labour,,,doi
+692,10.1787/646760888554,,4.6. Top marginal rates and corresponding income threshold,,,doi
+693,10.1016/j.jmp.2026.102970,2026,Representing choice probabilities by ranking probabilities via entropy maximization,Kilani,,doi
+694,10.7717/peerj-cs.1686/table-3,,Table 3: The top-ranking hits for different thresholds.,,,doi
+695,10.32614/cran.package.probmarg,2020,ProbMarg: Computing Logit &amp; Probit Predicted Probabilities &amp; Marginal Effects,,,doi
+696,10.7717/peerj-cs.3000/fig-5,,Figure 5: Importance ranking the top forty important features.,,,doi
+697,10.70675/f5fa83c4z4407z4049zb7d7z40a60b4f3a7e,,Stochastic games with uncertain rewards and transition probabilities,Osmani,,doi
+698,10.1017/cbo9780511997044.047,2011,Regular conditional probabilities,,,doi
+699,10.1787/513702316402,,Figure 3.6. Top marginal rates and corresponding income threshold,,,doi
+700,10.2139/ssrn.7753943,2026,Covariate-indexed Inclusion Probabilities on Unbalanced Panels,Schneider,,doi
+701,10.1787/345646215645,,Figure 3.5. Top marginal rates and corresponding income threshold,,,doi
+702,10.21236/ada053659,1978,Exit Probabilities and Optimal Stochastic Control.,Fleming,,doi
+703,10.3998/mpub.11684226.cmp.24,,Figure 7.5. Marginal effect of group inclusion on democratic support,,,doi
+704,10.1007/springerreference_63949,,Probability Ranking Principle,,,doi
+705,10.1007/978-1-4899-7993-3_930-2,2016,Probability Ranking Principle,He,,doi
+706,10.1007/978-0-387-39940-9_930,2009,Probability Ranking Principle,He,,doi
+707,10.1007/978-1-4614-8265-9_930,2018,Probability Ranking Principle,He,,doi
+708,10.1108/eb026647,1977,THE PROBABILITY RANKING PRINCIPLE IN IR,ROBERTSON,,doi
+709,10.1109/iccubea.2015.65,2015,Bayesian Personalized Ranking for Optimized Personalized QoS Ranking,Patil,,doi
+710,10.7717/peerj.20403/fig-4,,Figure 4: SUCRA probability ranking plot.,,,doi
+711,10.7717/peerj.19571/fig-4,,Figure 4: Cumulative probability ranking graph.,,,doi
+712,10.1023/a:1026516825764,2000,The Probability Ranking Principle Revisited,Wechsler,,doi
+713,10.1002/(sici)1097-4571(199112)42:10<703::aid-asi3>3.0.co;2-1,1991,A utility theoretic examination of the probability ranking principle in information retrieval,Gordon,,doi
+714,10.1007/s10791-008-9045-0,2008,A probability ranking principle for interactive information retrieval,Fuhr,,doi
+715,10.5353/th_b5194774,,Personalized web search re-ranking and content recommendation,Jiang,,doi
+716,10.1007/978-1-4939-1471-5_8,2014,Probability Models for Ranking Data,Alvo,,doi
+717,10.30965/9783957438775_015,2016,A Bridge Principle for Ranking Functions and Subjective Probability,Leitgeb,,doi
+718,10.1145/1244002.1244119,2007,Personalized ranking,You,,doi
+719,10.17485/ijst/2016/v9i46/89725,2016,Classical Probability Ranking Principle based Provider Selection in Federated Cloud,Jayapraksh,,doi
+720,10.7717/peerj.22091/fig-3,,Figure 3: Area under the curve for cumulative ranking probability.,,,doi
+721,10.32920/ryerson.14655609,2021,Modeling User's Non-Functional Preferences for Personalized Service Ranking,Mirmotalebi,,doi
+722,10.32920/ryerson.14655609.v1,2021,Modeling User's Non-Functional Preferences for Personalized Service Ranking,Mirmotalebi,,doi
+723,10.2139/ssrn.7793438,2026,Temporal Preference Drift in Personalized Content Ranking,Mikhailov,,doi
+724,10.2139/ssrn.2954501,2017,Distribution-Neutral Welfare Ranking-Extending Pareto Principle,Marjit,,doi
+725,10.1007/978-981-97-1631-9_4,2024,Multiobjective Simultaneous Gene Ranking and Clustering,Mukhopadhyay,,doi
+726,10.2139/ssrn.6446118,2026,Distributionally Robust Downside Risk Optimization,Liu,,doi
+727,10.1109/tsmc.2025.3614831/mm1,,Role Assignment for Agent Evaluation Under Uncertainty: A Distributionally Robust Approach_supp1-3614831.pdf,Wang,,doi
+728,10.2139/ssrn.3709680,2020,Data-Driven Distributionally Robust Risk Parity Portfolio Optimization,Costa,,doi
+729,10.1287/ijoo.2021.0060,2022,A Solution Approach to Distributionally Robust Joint-Chance-Constrained Assignment Problems,Wang,,doi
+730,10.1515/math-2024-0010,2024,A new distributionally robust reward-risk model for portfolio optimization,Zhou,,doi
+731,10.21203/rs.3.rs-10594366/v1,2026,A Fuzzy Distributionally Robust Framework for Portfolio Optimization Under Regime-Switching Jump Risk and Endogenous Ambiguity Pricing,Ghaprial,,doi
+732,10.1080/10556788.2021.2022143,2022,Data-driven distributionally robust risk parity portfolio optimization,Costa,,doi
+733,10.2139/ssrn.5243702,2025,A Risk-Aware Distributionally Robust Method for Coupled Inertia Forecasting and Optimization,Zhou,,doi
+734,10.21314/jcr.2024.008,2024,Distributionally robust optimization approaches to credit risk management of corporate loan portfolios,Sun,,doi
+735,10.23919/acc50511.2021.9483229,2021,Consistency of Distributionally Robust Risk- and Chance-Constrained Optimization under Wasserstein Ambiguity Sets,Cherukuri,,doi
+736,10.2139/ssrn.5047893,2024,Towards Robust 3d Human Reconstruction with Uncertainty-Aware Low-Rank Adaptation,Chang,,doi
+737,10.22541/au.177430061.18235541/v1,2026,MRR-Top0: A Topology-Aware Extension of Mean Reciprocal Rank for Semantic-Sensitive Retrieval Evaluation,Moriondo,,doi
+738,10.1109/icma69663.2026.11647571,2026,CQ-Rank: Consistency-Quality-Aware Re-ranking for Robust Traffic Sign Detection under Adverse Conditions,Pan,,doi
+739,10.2139/ssrn.5286592,2025,Uncertainty-Aware Strategies: A Model-agnostic Framework for Robust Financial Optimization Through Subsampling,Buehler,,doi
+740,10.1021/acs.iecr.6b02989.s001,,New Robust Optimization Approach Induced by Flexible Uncertainty Set: Optimization under Continuous Uncertainty,,,doi
+741,10.1109/tkde.2024.3419449/mm1,,Hessian Aware Low-Rank Perturbation for Order-Robust Continual Learning_supp1-3419449.pdf,Li,,doi
+742,10.1007/bf00056140,1988,"Rank-dependent, subjective expected-utility representations",Luce,,doi
+743,10.21203/rs.3.rs-10415604/v1,2026,Cross-Granularity Ranking Disagreement for Uncertainty-Aware Image-Text Retrieval,Chen,,doi
+744,10.1016/j.eswa.2025.130578,2026,Robust treatment assignment with uncertainty-aware causal forests: Joint optimization of accuracy and estimation uncertainty,Ji,,doi
+745,10.1016/j.energy.2020.118385,2020,Smart Energy-Aware Manufacturing Plant Scheduling under Uncertainty: A Risk-Based Multi-Objective Robust Optimization Approach,Golpîra,,doi
+746,10.3390/math14152793,2026,An Adjustable Robust Approach for ESG-Aware Portfolio Optimization Under Decision-Dependent Return Uncertainty,Liu,,doi
+747,10.1007/bf00056160,1991,Comparative statics for rank-dependent expected utility theory,Quiggin,,doi
+748,10.1109/icietsd68684.2026.11584845,2026,Uncertainty-Aware Optimization Algorithms for Robust Artificial Intelligence Systems,Maddhuru,,doi
+749,10.1007/springerreference_63965,,Query Expansion for Information Retrieval,,,doi
+750,10.6028/nist.sp.500-302.microblog-isikol,2012,Query Expansion for Microblog Retrieval: 2013,Bandyopadhyay,,doi
+751,10.1007/978-3-540-24752-4_10,2004,"Query Difficulty, Robustness, and Selective Application of Query Expansion",Amati,,doi
+752,10.1109/icsec.2016.7859913,2016,Simple-phrase score for selective query expansion in health Information Retrieval,Thesprasith,,doi
+753,10.29042/2018-4480-4483,2018,Cross Language Information Retrieval using Selective Documents Technique and Query Expansion,J. Agrawal,,doi
+754,10.6028/nist.sp.500-319.microblog-uncsils,2015,Query-expansion Approaches for Microblog Retrieval,Avula,,doi
+755,10.1007/978-3-642-00958-7_57,2009,Studying Query Expansion Effectiveness,He,,doi
+756,10.6028/nist.sp.500-296.microblog-irsi,2011,Query Expansion for Microblog Retrieval,Bandyopadhyay,,doi
+757,10.1145/502585.502617,2001,The effectiveness of query expansion for distributed information retrieval,Ogilvie,,doi
+758,10.6028/nist.sp.500-308.microblog-uwm.hbut,2014,UWM-HBUT at TREC 2014 Microblog Track: Using Query Expansion (QE) and Event Identification Algorithm (EIA) to improve microblog retrieval effectiveness,You,,doi
+759,10.1145/502616.502617,2001,The effectiveness of query expansion for distributed information retrieval,Ogilvie,,doi
+760,10.6028/nist.sp.500-266.robust-cas-ict.wang,2005,CAS-ICT at TREC 2005 Robust Track: Using Query Expansion and RankFusion to Improve Effectiveness and Robustness of Ad Hoc Information Retrieval,Ding,,doi
+761,10.1017/cbo9780511809071.010,2008,Relevance feedback and query expansion,,,doi
+762,10.1145/2348283.2348354,2012,Automatic term mismatch diagnosis for selective query expansion,Zhao,,doi
+763,10.6028/nist.sp.500-272.genomics-suny-buffalo.ruiz,2006,UB at TREC Genomics 2006: Using Passage Retrieval and Pre-Retrieval Query Expansion for Genomics IR,Ruiz,,doi
+764,10.18178/ijmlc.2019.9.3.799,2019,Query Expansion and Query Fuzzy with Large-Scale Click-through Data for Microblog Retrieval,,,doi
+765,10.1145/860435.860475,2003,Re-examining the potential effectiveness of interactive query expansion,Ruthven,,doi
+766,10.6028/nist.sp.500-296.legal-ursinus,2011,Latent Semantic Indexing with selective Query Expansion,Garron,,doi
+767,10.2139/ssrn.4412730,2023,Evaluation of Semantic Relations Impact in Query Expansion-Based Retrieval Systems,Massai,,doi
+768,10.17918/etd-3539,,Cluster-based query expansion using language modeling for biomedical literature retrieval,Xu,,doi
+769,10.61424/ygk7h578,2026,"Reasoning-Focused Legal Retrieval-Augmented Question Answering under Low Lexical Overlap: Query Expansion, Evidence Citation, and Selective Abstention",Sun,,doi
+770,10.70675/604e104ezad1cz49efz8da9z31ac9b4dd52a,,Short text contextualization in information retrieval : application to tweet contextualization and automatic query expansion,Ermakova,,doi
+771,10.6028/nist.sp.500-296.microblog-qut1,2011,Microblog Retrieval Using Topical Features and Query Expansion,Han Lau,,doi
+772,10.1145/1148170.1148332,2006,A study of real-time query expansion effectiveness,White,,doi
+773,10.1145/3731120.3744599,2025,Towards Fair RAG: On the Impact of Fair Ranking in Retrieval-Augmented Generation,Kim,,doi
+774,10.1007/s10791-021-09399-z,2021,Search results diversification for effective fair ranking in academic search,McDonald,,doi
+775,10.1145/3578337.3605132,2023,Learn to be Fair without Labels: A Distribution-based Learning Framework for Fair Ranking,Chen,,doi
+776,10.1145/3397271.3401292,2020,Multi-grouping Robust Fair Ranking,Thonet,,doi
+777,10.1007/978-3-540-77659-8_11,,Web Retrieval and Ranking,Dominich,,doi
+778,10.1145/3477495.3531892,2022,A Meta-learning Approach to Fair Ranking,Wang,,doi
+779,10.1109/iccsit.2008.76,2008,A New Retrieval Ranking Method based on Document Retrieval Expected Value in Chinese Document,Wang,,doi
+780,10.1007/978-3-031-88717-8_15,2025,LambdaFair for Fair and Effective Ranking,Marcuzzi,,doi
+781,10.1109/mipr49039.2020.00071,2020,Face Aging with Conditional Generative Adversarial Network Guided by Ranking-CNN,Sheng,,doi
+782,10.1145/3539618.3591933,2023,The Role of Relevance in Fair Ranking,Balagopalan,,doi
+783,10.1109/itw61385.2024.10806953,2024,Robust Risk-Sensitive Reinforcement Learning with Conditional Value-at-Risk,Ni,,doi
+784,10.1145/3404835.3462953,2021,Policy-Gradient Training of Fair and Unbiased Ranking Functions,Yadav,,doi
+785,10.1145/3726302.3730171,2025,Bias-Aware Curriculum Sampling For Fair Ranking,Seyedsalehi,,doi
+786,10.1007/978-3-031-28238-6_13,2023,Privacy-Preserving Fair Item Ranking,Sun,,doi
+787,10.1007/springerreference_1066,,Conditional Value at Risk (C-VaR),,,doi
+788,10.29085/9781856049740.012,,"Web retrieval, ranking and personalization",Teevan,,doi
+789,10.1007/978-3-642-22898-8_3,2011,Feature-Based Ranking,Metzler,,doi
+790,10.1287/educ.1080.0052,2008,Value-at-Risk vs. Conditional Value-at-Risk in Risk Management and Optimization,Sarykalin,,doi
+791,10.29189/kaiaair.44.1.8,2026,Banks’ Information Acquisition and Value-relevance of Fair Value Hierarchy,,,doi
+792,10.3390/info17050514,2026,"Training-Free Binary Projection Filtering for Dense Retrieval: An Empirical Study of Candidate Reduction, Ranking Stability, and Failure Risk",Kiawkaew,,doi
+793,10.1257/rct.16034,2025,Merit and Job Allocation,Bhattacharya,,doi
+794,10.1257/rct.16034-1.0,2025,Merit and Job Allocation,Bhattacharya,,doi
+795,10.1257/rct.9701,2022,Procedural fairness and externalities under uncertainty,Weber,,doi
+796,10.1257/rct.9701-1.1,2022,Procedural fairness and externalities under uncertainty,Weber,,doi
+797,10.1257/rct.9701-1.0,2022,Procedural fairness and externalities under uncertainty,Weber,,doi
+798,10.1257/rct.16492-1.0,2025,Fairness and Information Exclusion in Allocation Decisions,Liang,,doi
+799,10.1257/rct.16492,2025,Fairness and Information Exclusion in Allocation Decisions,Liang,,doi
+800,10.2139/ssrn.4496438,2023,Robust portfolio allocation under dependence uncertainty and multiplier preferences,André,,doi
+801,10.1596/1813-9450-3000,2003,International Climate Regime beyond 2012: Are Quota Allocation Rules Robust to Uncertainty?,Lecocq,,doi
+802,10.2139/ssrn.4889029,2024,"Foreign Business Exposure, Policy Uncertainty, and Investment Allocation of Chinese Multinational Corporations",Hu,,doi
+803,10.21203/rs.3.rs-428382/v1,2021,Adjustable Robust Optimization for Multi-Period Water Allocation in Droughts under Uncertainty,Shuai,,doi
+804,10.17771/pucrio.acad.32733,,EFFECTIVE RESOURCE ALLOCATION FOR PLANNING AND CONTROL PROJECT PORTFOLIOS UNDER UNCERTAINTY: A ROBUST OPTIMIZATION APPROACH,RAONI DE ALENCAR MENDES,,doi
+805,10.1061/41170(400)120,2011,Robust Resource Allocation: An Info-Gap Approach,Davidovitch,,doi
+806,10.2139/ssrn.6235872,2026,Robust Energy–Latency Co-Optimization for Power Allocation and Computation Offloading in Edge Computing Systems Under Uncertainty,.,,doi
+807,10.2139/ssrn.7291001,2026,Fairness-Aware Energy Allocation in Grid-Connected Residential PV–Battery Communities under Storage Sizing and Load–Solar Uncertainty,Liza,,doi
+808,10.2139/ssrn.6137708,2026,Merit and Job Allocation *,Bhattacharya,,doi
+809,10.2139/ssrn.4836786,2024,When Demand Uncertainty Occurs in Emergency Supplies Allocation: A Robust Drl Approach,Fan,,doi
+810,10.1007/1-84628-095-8_8,,The Randomized Ellipsoid Algorithm for Constrained Robust Least Squares Problems,Kanev,,doi
+811,10.84016/v1i2-005,2026,Robust Resource Allocation Under Weather Uncertainty: A Digital-Twin and Conformal Decision Framework,Baykov,,doi
+812,10.1007/1-84628-095-8_12,,Probabilistic Robust Controller Design: Probable Near Minimax Value and Randomized Algorithms,Fujisaki,,doi
+813,10.32657/10356/182150,,Fairness and efficiency in resource allocation,,,doi
+814,10.3390/math14203743,2026,Estimation-Robust Minimum-Variance Portfolio Allocation Under Factor-Loading Uncertainty,Carvalho,,doi

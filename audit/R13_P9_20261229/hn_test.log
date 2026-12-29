@@ -1,0 +1,47 @@
+LOCK VERIFIED hn {'start': '2026-12-29T02:52:41.489901+00:00', 'lock': '8296e4cc10b1bb71980babbab0632c09b020493dee02ae483df37a2b6f7ca499', 'workers': 3}
+hn 100 lists 100 queries 7.002 s 2026-12-29T02:52:48.496103+00:00
+hn 200 lists 200 queries 11.677 s 2026-12-29T02:52:53.172368+00:00
+hn 300 lists 300 queries 16.404 s 2026-12-29T02:52:57.899264+00:00
+hn 400 lists 400 queries 21.12 s 2026-12-29T02:53:02.614600+00:00
+NUMERICAL_FAILURE zero 1.0 The HiGHS status code was not recognized. (HiGHS Status 15: model_status is Unknown; primal_status is Infeasible)
+NUMERICAL_FAILURE zero 0.125 The HiGHS status code was not recognized. (HiGHS Status 15: model_status is Unknown; primal_status is Infeasible)
+NUMERICAL_FAILURE zero 8.0 The HiGHS status code was not recognized. (HiGHS Status 15: model_status is Unknown; primal_status is Infeasible)
+concurrent.futures.process._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "process.py", line 264, in _process_worker
+    r = call_item.fn(*call_item.args, **call_item.kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "test9.py", line 77, in process
+    pred=forecast(X,b,trees)
+         ^^^^^^^^^^^^^^^^^^^
+  File "test9.py", line 57, in forecast
+    a[mode],D=net.decision(bundle,a['adapt'],mode)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "net.py", line 100, in decision
+    try:return _decision(bundle,A,mode,details,scale)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "net.py", line 60, in _decision
+    if not sol.success:raise ArithmeticError(sol.message)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ArithmeticError: The HiGHS status code was not recognized. (HiGHS Status 15: model_status is Unknown; primal_status is Infeasible)
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "test9.py", line 128, in <module>
+    if __name__=='__main__':execute(sys.argv[1])
+                            ^^^^^^^^^^^^^^^^^^^^
+  File "test9.py", line 118, in execute
+    if len(pending)>=nworker+2:consume()
+                               ^^^^^^^^^
+  File "test9.py", line 103, in consume
+    (res,extra,d),elapsed=fut.result()
+                          ^^^^^^^^^^^^
+  File "_base.py", line 456, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "_base.py", line 401, in __get_result
+    raise self._exception
+ArithmeticError: The HiGHS status code was not recognized. (HiGHS Status 15: model_status is Unknown; primal_status is Infeasible)

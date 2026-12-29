@@ -1,0 +1,14 @@
+{
+  "time": "2026-12-29T02:52:28.224140+00:00",
+  "status": "PASS",
+  "test": "a85a08b41fef0c8e78fd19a0cd725b9e52a8766ba61674f1fb8d6c0c5f258597",
+  "code": "19d934e4c67781133b25e7831692b42ac3257949d64c2a8e8dfc7cd86ba22b68",
+  "alternative_lp": 192,
+  "changed": 69,
+  "max_difference": 9.505850967483909e-15,
+  "mixture_checks": 4800,
+  "min_slack": 0.0,
+  "shift_checks": 1440,
+  "distinct_toy_permutations": 24,
+  "repeated_mass_checks": 1152
+}

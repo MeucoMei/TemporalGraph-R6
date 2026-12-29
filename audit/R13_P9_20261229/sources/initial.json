@@ -1,0 +1,134 @@
+{
+  "lkml": {
+    "url": "https://konect.unamur.be/files/download.tsv.lkml-reply.tar.bz2",
+    "sha": "37962f1b60c9b5ee0336cf2cdbedf969309bf1f0b2c1b068c30f1c077c6da804",
+    "member": "lkml-reply/out.lkml-reply",
+    "member_sha": "339f72e12798a7b2667934a74e5e7c3eb7246126b54a066803a00821b70f3bde",
+    "rows": 1096440,
+    "raw_nodes": 27927,
+    "invalid_timestamp": 0,
+    "loops": 68207,
+    "clean": 1028233,
+    "window_events": 100000,
+    "window_last": 1163954017,
+    "window_nodes": 6508,
+    "times": 82552,
+    "first": "2006-01-01T01:56:47+00:00",
+    "last": "2006-11-19T16:33:37+00:00",
+    "cut_seconds": [
+      1155262022,
+      1159710390
+    ],
+    "warm_senders": [
+      1936,
+      872,
+      890
+    ],
+    "no_reverse_senders": [
+      1823,
+      746,
+      746
+    ],
+    "reverse_senders": [
+      982,
+      470,
+      478
+    ],
+    "at_least_one_reverse_candidate": [
+      18292,
+      3371,
+      3321
+    ],
+    "candidate_max": [
+      4355,
+      5073,
+      5686
+    ],
+    "candidate_min": [
+      6,
+      3759,
+      4375
+    ],
+    "list_slots": [
+      50901054,
+      17685177,
+      20409192
+    ],
+    "lists": [
+      20930,
+      3779,
+      3841
+    ],
+    "n_events": [
+      70001,
+      15000,
+      14999
+    ],
+    "no_reverse_queries": [
+      14123,
+      2481,
+      2490
+    ],
+    "no_reverse_slots": [
+      50601650,
+      17597891,
+      20313434
+    ],
+    "reverse_queries": [
+      6811,
+      1298,
+      1351
+    ],
+    "slots": [
+      50908082,
+      17685177,
+      20409192
+    ],
+    "warm_first_role_unique": [
+      20934,
+      3779,
+      3841
+    ]
+  },
+  "epinions": {
+    "url": "https://konect.unamur.be/files/download.tsv.epinions.tar.bz2",
+    "sha": "c594502b2d693d874b780513fc06c89cb8247e592c1212a0435caf5e54d92129",
+    "member": "epinions/out.epinions",
+    "member_sha": "69396e0f6a46a4b8fde43836a3084864a938db63f68b597e395c2516859d2d01",
+    "rows": 841372,
+    "raw_nodes": 131828,
+    "invalid_timestamp": 0,
+    "loops": 573,
+    "clean": 840799,
+    "window_events": 578996,
+    "window_last": 979081200,
+    "window_nodes": 91882,
+    "times": 1,
+    "first": "2001-01-09T23:00:00+00:00",
+    "last": "2001-01-09T23:00:00+00:00",
+    "cut_seconds": [
+      979081200,
+      979081200
+    ],
+    "warm_senders": [
+      0,
+      0,
+      0
+    ],
+    "no_reverse_senders": [
+      0,
+      0,
+      0
+    ],
+    "reverse_senders": [
+      0,
+      0,
+      0
+    ],
+    "n_events": [
+      578996,
+      0,
+      0
+    ]
+  }
+}

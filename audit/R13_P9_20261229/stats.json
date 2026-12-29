@@ -1,0 +1,84 @@
+{
+  "start": "2026-12-29T03:04:30.490922+00:00",
+  "gate": "1d33720f4132d24c1cdfa8d75f0d7f9068e30c4636ec053ecbd5255bbb85ebae",
+  "code": "7061a236ad4da03b7ee0524787012777d8fc312f7282ada45f33f60d96fb51a8",
+  "draws": 5000,
+  "batch": 32,
+  "seeds": [
+    29091,
+    29092
+  ],
+  "sites": {
+    "lkml": {
+      "input": "7949ed2e64669b36e1191cc9232c493b076ed924d413c0b4ab4dffe70fd36bac",
+      "counts": {
+        "all": [
+          3841,
+          890,
+          821,
+          20
+        ],
+        "U": [
+          2490,
+          746,
+          634,
+          20
+        ],
+        "V": [
+          1351,
+          478,
+          516,
+          20
+        ]
+      }
+    },
+    "hn": {
+      "input": "58ab20726be421e4c92238aca461d133358269558086540e22cc5f4de823444e",
+      "counts": {
+        "all": [
+          9684,
+          1380,
+          1054,
+          20
+        ],
+        "U": [
+          8039,
+          1341,
+          965,
+          20
+        ],
+        "V": [
+          1645,
+          496,
+          551,
+          20
+        ]
+      }
+    }
+  },
+  "primary": {
+    "critical": 4.44119958687904,
+    "passed": 0,
+    "total": 12
+  },
+  "secondary": {
+    "critical": 4.050219442149853,
+    "passed": 5,
+    "total": 28
+  },
+  "decision": "NOT_CONFIRMED",
+  "narrow_primary_passed": 0,
+  "ablation_supported": {
+    "mean": false,
+    "free": false,
+    "zero": false
+  },
+  "end": "2026-12-29T03:04:32.348483+00:00",
+  "seconds": 1.8581651000058628,
+  "files": {
+    "metrics.csv": "ea0d94e2fc6e3187194b84316749b33d136f65f7bea464eb856022f6502d565e",
+    "contrasts.csv": "a62ca640ea120ea84559df0872e75a5b2192896c3c583e6be1f9de7c0fe387cc",
+    "changes.csv": "80c34315b3d23a4f3408c0066b8531edb579db70a64647f5f0171d980f8a23e4",
+    "coverage.csv": "174c80d8368006f5a7926e4ead55ef6314cc6f2a20a97a983fae1ca96610d5e3"
+  }
+}

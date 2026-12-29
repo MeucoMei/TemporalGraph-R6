@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "<audit>\preflight.py", line 57, in <module>
+    R.update(features=verify_features(),forecasts=synthetic())
+                                                  ^^^^^^^^^^^
+  File "<audit>\preflight.py", line 49, in synthetic
+    a,extra,d=forecast(X,b,dict(plain=Mock(8,rng.random(n)),tree=Mock(13,r),rich=Mock(19,s)))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<audit>\test9.py", line 57, in forecast
+    a[mode],D=net.decision(bundle,a['adapt'],mode)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<audit>\net.py", line 54, in decision
+    if not sol.success:raise ArithmeticError(sol.message)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ArithmeticError: The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)

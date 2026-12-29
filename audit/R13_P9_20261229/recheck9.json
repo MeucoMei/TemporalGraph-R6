@@ -1,0 +1,100 @@
+{
+  "start": "2026-12-29T03:04:32.518658+00:00",
+  "script_sha256": "c9f52ef3c4344d01993b99414e02e2fec4ee220854e5e23314d5eca75920ab58",
+  "numpy": "2.5.3",
+  "python": "3.12.10",
+  "draws_per_site": 5000,
+  "rng": "PCG64",
+  "batch": 32,
+  "ddof": 1,
+  "absolute_tolerance": 1e-12,
+  "exact_fields": [
+    "n",
+    "pass",
+    "p",
+    "p_holm"
+  ],
+  "scope": "Aggregate arithmetic and statistical criteria only. Technical admission is separate.",
+  "approach": "Full-site product factors, within-subset normalization, explicit interpolation and threshold Holm.",
+  "inputs_sha256": {
+    "lkml.npz": "7949ed2e64669b36e1191cc9232c493b076ed924d413c0b4ab4dffe70fd36bac",
+    "hn.npz": "58ab20726be421e4c92238aca461d133358269558086540e22cc5f4de823444e",
+    "metrics.csv": "ea0d94e2fc6e3187194b84316749b33d136f65f7bea464eb856022f6502d565e",
+    "contrasts.csv": "a62ca640ea120ea84559df0872e75a5b2192896c3c583e6be1f9de7c0fe387cc"
+  },
+  "sites": {
+    "lkml": {
+      "seed": 29091,
+      "n": 3841,
+      "U": 2490,
+      "V": 1351,
+      "occupied_blocks": 20,
+      "U_occupied_blocks": 20,
+      "V_occupied_blocks": 20,
+      "constant_contrasts": 0
+    },
+    "hn": {
+      "seed": 29092,
+      "n": 9684,
+      "U": 8039,
+      "V": 1645,
+      "occupied_blocks": 20,
+      "U_occupied_blocks": 20,
+      "V_occupied_blocks": 20,
+      "constant_contrasts": 0
+    }
+  },
+  "recomputed": {
+    "primary": {
+      "total": 12,
+      "passed": 0,
+      "critical": 4.441199586879042
+    },
+    "secondary": {
+      "total": 28,
+      "passed": 5,
+      "critical": 4.050219442149834
+    },
+    "all_primary_pass": false
+  },
+  "metrics": {
+    "rows": 150,
+    "comparisons": 750,
+    "max_abs_error": {
+      "n": 0.0,
+      "mrr": 3.6637359812630166e-15,
+      "hits1": 1.304512053934559e-15,
+      "hits3": 8.326672684688674e-16,
+      "hits10": 2.0539125955565396e-15
+    },
+    "mismatches_by_column": {},
+    "mismatches": 0
+  },
+  "contrasts": {
+    "rows": 40,
+    "comparisons": 640,
+    "max_abs_error": {
+      "n": 0.0,
+      "estimate": 2.7755575615628914e-17,
+      "sd": 3.469446951953614e-18,
+      "p": 0.0,
+      "lo": 3.608224830031759e-16,
+      "hi": 4.440892098500626e-16,
+      "source_equal": 6.938893903907228e-18,
+      "destination_equal": 2.7755575615628914e-17,
+      "time_equal": 1.3877787807814457e-17,
+      "delete_min": 2.7755575615628914e-17,
+      "delete_max": 2.7755575615628914e-17,
+      "p_holm": 0.0,
+      "critical": 1.865174681370263e-14,
+      "lower": 3.608224830031759e-16,
+      "upper": 3.191891195797325e-16,
+      "pass": 0.0
+    },
+    "mismatches_by_column": {},
+    "mismatches": 0
+  },
+  "status": "PASS",
+  "end": "2026-12-29T03:04:38.210315+00:00",
+  "elapsed_seconds": 5.6926949999979115
+}
