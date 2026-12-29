@@ -1,0 +1,5 @@
+PREP mathoverflow {'start': '2026-12-29T00:50:30.441225+00:00', 'env': {'python': '3.12.10', 'numpy': '2.5.3', 'scipy': '1.18.1', 'lightgbm': '4.6.0'}, 'features': ['in', 'unique_in', 'out', 'since_last', 'since_first', 'exp_1d', 'common_out', 'directed_two', 'reverse', 'reverse_count', 'reverse_delay', 'src_mutual', 'dst_mutual'], 'code': {'fit.py': '9a084a2ace14b0c13655e8da63235f50c046c0555d42b92a68f9adb906a60bed', 'history.py': '4bea4ccfedcee34de77d4eb4c78aa8ad8ffebebbf5d22f90bacaeea5953c552d', 'protocol.md': 'c7aafbfc435c68d78bb29475950b0211e9e59c9d52762295711eb11feafb75f9'}}
+FIT mathoverflow 7403 15.874259000003804
+LOCKED_MODEL mathoverflow tree 1.9579892000037944
+LOCKED_MODEL mathoverflow plain 1.8136833000025945
+SEALED mathoverflow 2026-12-29T00:50:52.756047+00:00 22.314106799996807

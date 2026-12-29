@@ -1,0 +1,140 @@
+{
+  "bitcoinotc": {
+    "url": "https://snap.stanford.edu/data/soc-sign-bitcoinotc.csv.gz",
+    "sha": "6424ac981dad3a019f697fc1b9fcd85c19d8d9f039797758e9ffb6fea100c373",
+    "member_sha": "76bd9d8f1d3ff9a1813d9fc8e6902a0ee4d0a2f8c1003842dbc9ec79149ab60c",
+    "rows": 35592,
+    "decision": "Excluded for prior use before structural analysis"
+  },
+  "mathoverflow": {
+    "url": "https://snap.stanford.edu/data/sx-mathoverflow-a2q.txt.gz",
+    "sha": "1e160dcd3e685f7467f4869451899bae0299016080ae994895a900b57812ca78",
+    "member_sha": "51a0728050659cee0a59a63f7d84db889c4d64afe36220c381046bc20464f65e",
+    "rows": 107581,
+    "retained_layer": 107581,
+    "invalid_timestamp": 0,
+    "loops": 3443,
+    "clean": 104138,
+    "clean_nodes": 21594,
+    "times": 104108,
+    "min": "2009-09-29T02:56:28+00:00",
+    "max": "2016-03-06T10:53:41+00:00",
+    "cut_seconds": [
+      1374030119,
+      1413376268
+    ],
+    "n_events": [
+      72897,
+      15621,
+      15620
+    ],
+    "warm_first_role_unique": [
+      46293,
+      9026,
+      8923
+    ],
+    "warm_senders": [
+      3077,
+      1459,
+      1576
+    ],
+    "lists": [
+      46293,
+      9026,
+      8923
+    ],
+    "no_reverse_queries": [
+      45173,
+      8851,
+      8760
+    ],
+    "no_reverse_senders": [
+      3073,
+      1453,
+      1572
+    ],
+    "candidate_min": [
+      1,
+      9327,
+      12170
+    ],
+    "candidate_max": [
+      9984,
+      12986,
+      15870
+    ],
+    "slots": [
+      199463956,
+      102915943,
+      127404383
+    ]
+  },
+  "higgs_reply": {
+    "url": "https://snap.stanford.edu/data/higgs-activity_time.txt.gz",
+    "sha": "901b199716a23b0fc0371705e3ae9941b5c9493277aec65456abc4988674ad79",
+    "member_sha": "6487c03bb5f0f966447a7a7410c5ba124f7ddf1b3d7ff9c3a94d20891214225b",
+    "rows": 563069,
+    "layers": {
+      "MT": 171237,
+      "RE": 36902,
+      "RT": 354930
+    },
+    "retained_layer": 36902,
+    "invalid_timestamp": 0,
+    "loops": 507,
+    "clean": 36395,
+    "clean_nodes": 38683,
+    "times": 32409,
+    "min": "2012-07-01T00:02:52+00:00",
+    "max": "2012-07-07T23:58:50+00:00",
+    "cut_seconds": [
+      1341449835,
+      1341511909
+    ],
+    "n_events": [
+      25477,
+      5459,
+      5459
+    ],
+    "warm_first_role_unique": [
+      1520,
+      401,
+      473
+    ],
+    "warm_senders": [
+      1132,
+      341,
+      402
+    ],
+    "lists": [
+      1518,
+      401,
+      473
+    ],
+    "no_reverse_queries": [
+      1439,
+      379,
+      432
+    ],
+    "no_reverse_senders": [
+      1086,
+      322,
+      374
+    ],
+    "candidate_min": [
+      170,
+      13106,
+      15787
+    ],
+    "candidate_max": [
+      13094,
+      15774,
+      18298
+    ],
+    "slots": [
+      10609261,
+      5773042,
+      8056561
+    ]
+  }
+}

@@ -1,0 +1,3 @@
+utc,url,status,doi,title,response_sha256
+2026-12-29T00:49:58.987113+00:00,https://api.datacite.org/dois/10.4230/LIPIcs.ICALP.2018.28,ok,10.4230/lipics.icalp.2018.28,Ranking with Fairness Constraints,4cb65aaf20a05a5c0720585ad4a3c2f20c58d314cc0ff3a175ff45d457b7b200
+2026-12-29T00:50:00.461739+00:00,https://api.crossref.org/works/10.1145/3132847.3132938,ok,10.1145/3132847.3132938,FA*IR: A Fair Top-k Ranking Algorithm,69ebcc570467bb347809c00f51d9abd333f518e11f91bd530b962ebc5b79829a

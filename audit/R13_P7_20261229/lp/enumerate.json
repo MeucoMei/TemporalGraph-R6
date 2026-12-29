@@ -1,0 +1,352 @@
+{
+  "counts": {
+    "Birkhoff_decompositions": 1986,
+    "all_permutation_columns_with_multiplicity": 843168,
+    "assignment_prefix_LPs": 1984,
+    "assignment_total_LPs": 1950,
+    "contiguous_U_including_empty": 936,
+    "larger_synthetic_union_cases": 32,
+    "length_1_comparisons": 8,
+    "length_2_comparisons": 20,
+    "length_3_comparisons": 72,
+    "length_4_comparisons": 432,
+    "length_5_comparisons": 312,
+    "length_6_comparisons": 1104,
+    "paired_cases": 1948,
+    "permutation_LPs": 1948,
+    "strict_U_contiguous_including_empty": 916,
+    "strict_value_loss_if_prefix_required": 38,
+    "support_reduction_LPs": 1986
+  },
+  "coverage": [
+    "All n! permutation columns in every comparison through n=6.",
+    "All strict proxy orders x all U masks through n=4.",
+    "For n=5,6 each strict order and each U mask covered, not Cartesian.",
+    "Additional tied, continuous and gapped-slot unit tests.",
+    "Larger synthetic top-10 unions use assignment and restricted-support LPs only."
+  ],
+  "epsilon": "1/10",
+  "examples": {
+    "bidirectional": {
+      "BRM": {
+        "U_prefix_changes": [
+          "0",
+          "-1/10"
+        ],
+        "gain": "1/40",
+        "lottery": [
+          [
+            "4/5",
+            [
+              1,
+              2,
+              3
+            ]
+          ],
+          [
+            "1/5",
+            [
+              2,
+              1,
+              3
+            ]
+          ]
+        ],
+        "risk": "1/10",
+        "x": [
+          "9/10",
+          "3/5",
+          "1/3"
+        ]
+      },
+      "U_proxy_order": [
+        3,
+        1
+      ],
+      "p": [
+        "1/10",
+        "7/20",
+        "11/20"
+      ],
+      "prefix": {
+        "U_prefix_changes": [
+          "1/5",
+          "1/10"
+        ],
+        "gain": "13/200",
+        "lottery": [
+          [
+            "1/4",
+            [
+              1,
+              2,
+              3
+            ]
+          ],
+          [
+            "3/5",
+            [
+              1,
+              3,
+              2
+            ]
+          ],
+          [
+            "3/20",
+            [
+              3,
+              2,
+              1
+            ]
+          ]
+        ],
+        "risk": "1/10",
+        "x": [
+          "9/10",
+          "2/5",
+          "8/15"
+        ]
+      },
+      "without_individual": {
+        "U_prefix_changes": [
+          "2/3",
+          "0"
+        ],
+        "gain": "3/10",
+        "lottery": [
+          [
+            "1",
+            [
+              3,
+              2,
+              1
+            ]
+          ]
+        ],
+        "risk": "2/3",
+        "x": [
+          "1/3",
+          "1/2",
+          "1"
+        ]
+      }
+    },
+    "full_proxy_order_not_enough": {
+      "U_proxy_order": [
+        2,
+        3
+      ],
+      "p": [
+        "7/20",
+        "17/50",
+        "1/100",
+        "3/10"
+      ],
+      "prefix": {
+        "U_prefix_changes": [
+          "1/12",
+          "0"
+        ],
+        "gain": "7/300",
+        "lottery": [
+          [
+            "5/6",
+            [
+              1,
+              2,
+              4,
+              3
+            ]
+          ],
+          [
+            "1/6",
+            [
+              2,
+              1,
+              4,
+              3
+            ]
+          ]
+        ],
+        "risk": "1/12",
+        "x": [
+          "11/12",
+          "7/12",
+          "1/4",
+          "1/3"
+        ]
+      }
+    },
+    "group_total_insufficient": {
+      "U_proxy_order": [
+        1,
+        4
+      ],
+      "p": [
+        "3/10",
+        "1/2",
+        "1/20",
+        "3/20"
+      ],
+      "prefix": {
+        "U_prefix_changes": [
+          "0",
+          "1/12"
+        ],
+        "gain": "1/120",
+        "lottery": [
+          [
+            "1",
+            [
+              1,
+              2,
+              4,
+              3
+            ]
+          ]
+        ],
+        "risk": "1/12",
+        "x": [
+          "1",
+          "1/2",
+          "1/4",
+          "1/3"
+        ]
+      },
+      "total": {
+        "U_prefix_changes": [
+          "-1/12",
+          "0"
+        ],
+        "gain": "1/40",
+        "lottery": [
+          [
+            "5/6",
+            [
+              1,
+              2,
+              4,
+              3
+            ]
+          ],
+          [
+            "1/6",
+            [
+              2,
+              1,
+              4,
+              3
+            ]
+          ]
+        ],
+        "risk": "1/12",
+        "x": [
+          "11/12",
+          "7/12",
+          "1/4",
+          "1/3"
+        ]
+      }
+    },
+    "observationally_equivalent_response_models": {
+      "baseline_expected_RR": "11/24",
+      "invariant_target_gain": "13/200",
+      "last_recipient_on_changed_display_gain": "-3/32"
+    },
+    "ties_require_refinement": {
+      "U_proxy_order": [
+        1,
+        2
+      ],
+      "p": [
+        "1/2",
+        "1/2"
+      ],
+      "prefix": {
+        "U_prefix_changes": [
+          "0",
+          "0"
+        ],
+        "gain": "0",
+        "lottery": [
+          [
+            "1",
+            [
+              1,
+              2
+            ]
+          ]
+        ],
+        "risk": "0",
+        "x": [
+          "1",
+          "1/2"
+        ]
+      },
+      "total": {
+        "U_prefix_changes": [
+          "-1/10",
+          "0"
+        ],
+        "gain": "0",
+        "lottery": [
+          [
+            "4/5",
+            [
+              1,
+              2
+            ]
+          ],
+          [
+            "1/5",
+            [
+              2,
+              1
+            ]
+          ]
+        ],
+        "risk": "1/10",
+        "x": [
+          "9/10",
+          "3/5"
+        ]
+      }
+    }
+  },
+  "maximum": {
+    "Birkhoff_expected_exposure": 2.8976820942716586e-14,
+    "Birkhoff_rebuild": 5.240252676230739e-14,
+    "U_prefix_shortfall": 2.55351295663786e-15,
+    "analytic_witness_vs_LP": 1.1102230246251565e-16,
+    "assignment_constraint_violation": 3.932965064734617e-13,
+    "assignment_margins": 1.4528378500244798e-12,
+    "assignment_vs_all_permutations": 5.218048215738236e-15,
+    "conservation": 1.9095836023552692e-14,
+    "contiguous_U_value_gap": 4.113376306236205e-14,
+    "dual_nonnegativity_violation": 1.2434497875801753e-14,
+    "extended_individual_shortfall": 2.0816681711721685e-16,
+    "extended_prefix_shortfall": 4.996003610813204e-16,
+    "extended_total_change": 4.440892098500626e-16,
+    "individual_floor_shortfall": 1.5626389071599078e-14,
+    "largest_Birkhoff_support": 9,
+    "largest_active_union": 20,
+    "largest_permutation_BFS_support": 5,
+    "largest_reduced_support": 9,
+    "monotone_weight_shortfall": 8.881784197001252e-15,
+    "objective_below_baseline": 1.167055869933349e-15,
+    "sorting_dual_gap": 4.474198789239381e-14,
+    "strict_contiguous_U_prefix_shortfall": 2.779998453661392e-13,
+    "support_adjusted_score_gap": 1.1102230246251565e-15,
+    "support_reduction_objective_gap": 5.2735593669694936e-15,
+    "total_relaxation_below_prefix": 4.113376306236205e-14
+  },
+  "numpy": "2.5.3",
+  "python": "3.12.10",
+  "scipy": "1.18.1",
+  "scope": "Synthetic checks only. No project or outcome data.",
+  "script_sha256": "385149e68a029d09d9a7970fabf7f06eabab789d6780c1f8097f11c3760cab7e",
+  "seed": 701229,
+  "solver": "scipy.optimize.linprog highs-ds",
+  "status": "PASS",
+  "tolerance": 1e-08
+}

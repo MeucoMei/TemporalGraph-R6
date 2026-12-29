@@ -1,0 +1,34 @@
+{
+  "scope": "Synthetic inputs only. No model or observed data.",
+  "utc": "2026-12-29T00:49:55.035253+00:00",
+  "seed": 700102,
+  "draw_seed": 700103,
+  "python": "3.12.10",
+  "numpy": "2.5.3",
+  "scipy": "1.18.1",
+  "sha256": {
+    "bidir.py": "1499b13e8ff21ad8591a6e6bc051af66cf3d7fc28d2989843752edbcce6d42a3",
+    "check_bidir.py": "8c270054f464007a4b9ef21c3ddfd924f6bbc7e66c9da146ac2e50c48e551460"
+  },
+  "checks": "Stable top-ten union, all-prefix, loss, gradient-free dual bound, lottery moments and draw support.",
+  "reference": "Every permutation as a column with HiGHS-IPM, n <= 6.",
+  "tolerance": 1e-07,
+  "status": "PASS",
+  "inputs": 88,
+  "modes": {
+    "prefix": 88,
+    "individual": 88,
+    "total": 88
+  },
+  "assignment_checks": 264,
+  "lottery_checks": 264,
+  "max_lottery_error": 1.9484414082171497e-14,
+  "permutation_checks": 144,
+  "max_optimum_difference": 2.3544535765473995e-10,
+  "max_abs_dual_gap": 9.99313076732733e-10,
+  "max_residual": 2.1316282072803006e-14,
+  "prefix_opposite_cases": 24,
+  "n16000_timed_calls": 24,
+  "n16000_median_solve_seconds": 0.012644849997741403,
+  "elapsed_seconds": 5.487532099999953
+}

@@ -1,0 +1,501 @@
+topic,source,position,work,doi,title,year,first_author,openalex
+1,Crossref,1,1,10.2139/ssrn.1761924,Efficient Random Assignment Under a Combination of Ordinal and Cardinal Information on Preferences,2011,Athanassoglou,
+1,Crossref,2,2,10.1504/ajmsa.2017.083508,Random assignment under ordinal preferences: a separation characterisation,2017,Zhan,
+1,Crossref,3,3,10.1504/ajmsa.2017.10004249,Random assignment under ordinal preferences: a separation characterisation,2017,Zhan,
+1,Crossref,4,4,10.22574/jmid.2018.12.003,Efficient Random Assignment with Cardinal and Ordinal Preferences,2018,,
+1,Crossref,5,5,10.2139/ssrn.3445120,"Accommodating Cardinal, Ordinal and Mixed Preferences: An Extended Preference Domain for the Assignment Problem",2019,Polat,
+1,Crossref,6,6,10.2139/ssrn.4360568,"First-Order Stochastic Dominance Violations, Risk Preferences and Framing Effects",2023,Ismayilli,
+1,Crossref,7,7,10.1287/mnsc.20.3.331,Assignment Problem Based on Ordinal Preferences,1973,Gardenfors,
+1,Crossref,8,8,10.2139/ssrn.3756695,Ordinal Bayesian Incentive Compatibility in Random Assignment Model,2020,Dasgupta,
+1,Crossref,9,9,10.32614/cran.package.rsd,RSD: Compares Random Distributions using Stochastic Dominance,2025,Tohidi,
+1,Crossref,10,10,10.2139/ssrn.2708293,Higher Order Stochastic Dominance and Aggregate Investor Preferences,2014,Fang,
+1,Crossref,11,11,10.1093/0199280290.003.0002,"Preferences, Risk, and Stochastic Dominance",2005,Bergin,
+1,Crossref,12,12,10.1080/07474938.2012.690653,Stochastic Dominance with Ordinal Variables: Conditions and a Test,2013,Yalonetzky,
+1,Crossref,13,13,10.2139/ssrn.272109,The Duality Approach to Stochastic Dominance with Standardized Random Variables,2001,Aboudi,
+1,Crossref,14,14,10.1016/j.artint.2015.06.002,Fair assignment of indivisible objects under ordinal preferences,2015,Aziz,
+1,Crossref,15,15,10.2139/ssrn.2336701,The Investment Home Bias With Keeping Up With the Joneses Preferences: The Stochastic Dominance Approach,2013,Levy,
+1,Crossref,16,16,10.2139/ssrn.1809204,Probabilistic Assignment: Implementation in Stochastic Dominance Nash Equilibria,2011,Heo,
+1,Crossref,17,17,10.2139/ssrn.320767,Does Risk Seeking Drive Asset Prices? A Stochastic Dominance Analysis of Aggregate Investor Preferences,2002,Post,
+1,Crossref,18,18,10.1093/analys/anaf046,Stochastic dominance for incomplete preferences,2025,Francis,
+1,Crossref,19,19,10.1016/j.jmateco.2020.10.005,Stepwise ordinal efficiency for the random assignment problem,2021,Ramezanian,
+1,Crossref,20,20,10.1016/j.ins.2008.06.013,Stochastic dominance-based rough set model for ordinal classification,2008,Kotłowski,
+1,Crossref,21,21,10.1287/mnsc.24.12.1268,Stochastic Dominance Without Transitive Preferences,1978,Fishburn,
+1,Crossref,22,22,10.1007/s10058-022-00289-4,Ordinal Bayesian incentive compatibility in random assignment model,2022,Dasgupta,
+1,Crossref,23,23,10.1016/0377-2217(95)00118-2,Stochastic dominance in an ordinal world,1996,Spector,
+1,Crossref,24,24,10.1007/978-1-4613-8922-4_3,Stochastic Dominance and Transformations of Random Variables,1989,Meyer,
+1,Crossref,25,25,10.1016/j.knosys.2014.05.017,A new dominance intensity method to deal with ordinal information about a DM’s preferences within MAVT,2014,Aguayo,
+2,Crossref,1,26,10.1007/0-387-29311-6_14,Non-Expected Utility and Stochastic Dominance,,,
+2,Crossref,2,27,10.1016/j.jempfin.2003.06.002,Ranking mutual funds using unconventional utility theory and stochastic dominance,2004,Vinod,
+2,Crossref,3,28,10.1007/978-3-319-21708-6_15,Non-expected Utility and Stochastic Dominance,2016,Levy,
+2,Crossref,4,29,10.1007/978-3-8348-9991-0_6,An Alternative Formulation for Optimization under Stochastic Dominance Constraints,2009,Gotzes,
+2,Crossref,5,30,10.1007/978-1-4757-2840-8_13,Non-Expected Utility and Stochastic Dominance,1998,Levy,
+2,Crossref,6,31,10.1007/s10107-006-0712-x,Inverse stochastic dominance constraints and rank dependent expected utility theory,2006,Dentcheva,
+2,Crossref,7,32,10.1137/20m1338447,Expected Utility Maximization with Stochastic Dominance Constraints in Complete Markets,2021,Wang,
+2,Crossref,8,33,10.1007/0-387-29311-6_2,Expected Utility Theory,,,
+2,Crossref,9,34,10.1007/978-1-349-20568-4_34,Stochastic Dominance,1990,Levy,
+2,Crossref,10,35,10.1007/978-94-015-7629-1_8,Utility and Stochastic Dominance,1979,Borch,
+2,Crossref,11,36,10.1007/978-3-8348-9536-3_3,Stochastic Dominance Constraints induced by Mixed-Integer Linear Recourse,,,
+2,Crossref,12,37,10.2139/ssrn.4669556,Almost Stochastic Dominance: Magnitude Constraints on Risk Aversion,2023,Liu,
+2,Crossref,13,38,10.1016/0305-0483(76)90030-x,Comment on ‘stochastic dominance for ranking ventures’,1976,Kira,
+2,Crossref,14,39,10.1016/0305-0483(75)90117-6,Stochastic dominance for ranking ventures,1975,Tilley,
+2,Crossref,15,40,10.2139/ssrn.5948136,Quantum Ranking and Selection under Stochastic Constraints,2025,Hu,
+2,Crossref,16,41,10.1016/0305-0483(76)90058-x,Stochastic dominance for ranking ventures: Comments and extensions,1976,Hadar,
+2,Crossref,17,42,10.2139/ssrn.4424223,Weighted Utility and Subjective Options: Some Behavioral Aspects of Stochastic Dominance,2023,Lehrer,
+2,Crossref,18,43,10.1007/978-94-011-2182-8_13,Stochastic Dominance and Independence Rules,1993,Quiggin,
+2,Crossref,19,44,10.1007/978-3-8348-9991-0,Decision Making with Dominance Constraints in Two-Stage Stochastic Integer Programming,2009,Gotzes,
+2,Crossref,20,45,10.1007/978-3-319-21708-6_2,Expected Utility Theory,2016,Levy,
+2,Crossref,21,46,10.2139/ssrn.5128154,Investors’ Subjective Utility Preferences and Optimal Portfolio Selection: A Dominance Ranking-Driven Multi-Attribute Decision Model,2025,Li,
+2,Crossref,22,47,10.1201/9781420082678.ch1,Utility in Decision Theory,2009,,
+2,Crossref,23,48,10.14736/kyb-2018-6-1231,Stochastic optimization problems with second order stochastic dominance constraints via Wasserstein metric,2018,Kaňková,
+2,Crossref,24,49,10.2139/ssrn.3063141,Portfolio Optimization with DARA Stochastic Dominance Constraints,2017,Kopa,
+2,Crossref,25,50,10.2139/ssrn.7589423,Optimization Problems with Stochastic Non-dominance Constraints: Application to Portfolio Selection,2026,Junova,
+3,Crossref,1,51,10.1145/3447548.3467349,Maxmin-Fair Ranking,2021,García-Soriano,
+3,Crossref,2,52,10.1109/caibda70336.2026.11621270,Counterfactual Group-Aware Debiasing for Fair Ad Ranking under Exposure Confounding,2026,Wu,
+3,Crossref,3,53,10.18122/td.2127.boisestate,Fair Layouts in Information Access Systems,,Raj,
+3,Crossref,4,54,10.1145/3506803,When Fair Ranking Meets Uncertain Inference,2021,Ghosh,
+3,Crossref,5,55,10.6028/nist.sp.1250.fair-ir-cologne,Fair ranking in academic search - Notebook for the TREC 2019 Fair Ranking Track,2019,Bonart,
+3,Crossref,6,56,10.14711/thesis-b818950,Combinatorial property of prefix-free trees with some regular constraints,,Yeung,
+3,Crossref,7,57,10.2139/ssrn.4923332,Preference Eigensystems for Fair Ranking,2024,Melucci,
+3,Crossref,8,58,10.1145/3534678.3539353,Fair Ranking as Fair Division: Impact-Based Individual Fairness in Ranking,2022,Saito,
+3,Crossref,9,59,10.6028/nist.sp.1266.fair-macewan_biz,MacEwan University at the TREC 2020 Fair Ranking Track,2020,Almquist,
+3,Crossref,10,60,10.6028/nist.sp.1266.fair-nle,Naver Labs Europe at TREC 2020 Fair Ranking Track,2020,Kletti,
+3,Crossref,11,61,10.3390/info17090895,Group-Aware Fair and Diverse Recommendation via Dual-View Preference Modeling and Rank-Sensitive Re-Ranking: Evidence from Real Travel Groups,2026,Panteli,
+3,Crossref,12,62,10.31390/gradschool_dissertations.1641,String Searching with Ranking Constraints and Uncertainty,,,
+3,Crossref,13,63,10.1145/3461702.3462588,Measuring Group Advantage: A Comparative Study of Fair Ranking Metrics,2021,Kuhlman,
+3,Crossref,14,64,10.2139/ssrn.6423338,Fair Ranking Design for Medical Crowdfunding,2026,Huang,
+3,Crossref,15,65,10.1145/3799682.3841031,Beyond Exposure: Dynamic Income-Fair Ranking under Time-Varying Provider Value,2026,Li,
+3,Crossref,16,66,10.1145/3624918.3625313,Vertical Allocation-based Fair Exposure Amortizing in Ranking,2023,Yang,
+3,Crossref,17,67,10.1016/0890-5401(89)90036-9,Faster optimal parallel prefix sums and list ranking,1989,Cole,
+3,Crossref,18,68,10.6028/nist.sp.1266.fair-uogtr,University of Glasgow Terrier Team at the TREC 2020 Fair Ranking Track,2020,McDonald,
+3,Crossref,19,69,10.14711/thesis-991012698467903412,Multi-resource fair sharing with constraints in heterogeneous clusters,,Qi,
+3,Crossref,20,70,10.2139/ssrn.1689101,Ranking Metrical Constraints in Music Perception - An Empirical Study,2010,Antovic,
+3,Crossref,21,71,10.6028/nist.sp.500-335.fair-rmit-ir,RMIT at TREC 2021 Fair Ranking Track,2021,Pathiyan Cherumanal,
+3,Crossref,22,72,10.1016/j.foodchem.2025.145355,Probabilistic dietary exposure and risk ranking of pesticides in peppers (Capsicum annuum): Regional and consumer group variability,2025,Lučić,
+3,Crossref,23,73,10.6028/nist.sp.1266.fair-umd_ir,The University of Maryland at the TREC 2020 Fair Ranking Track,2020,Sayed,
+3,Crossref,24,74,10.6028/nist.sp.500-338.fair-overview,Overview of the TREC 2022 Fair Ranking Track,2022,Ekstrand,
+3,Crossref,25,75,10.1145/3523227.3547430,Fair Ranking Metrics,2022,Raj,
+4,Crossref,1,76,10.2139/ssrn.3634155,Measuring Innovativeness: A ranking of the ordinal utility from consumption is more robust than either of 'outcomes of commercialization' or patent counts,2020,Obrimah,
+4,Crossref,2,77,10.1007/s10994-013-5365-4,Robust ordinal regression in preference learning and ranking,2013,Corrente,
+4,Crossref,3,78,10.1016/j.eap.2023.12.024,Measuring Innovativeness: A ranking of the ordinal utility from consumption is more robust than either of ‘outcomes of commercialization’ or patent counts,2024,Obrimah,
+4,Crossref,4,79,10.1016/j.omega.2023.102943,A ranking approach for robust portfolio decision analysis based on multilinear portfolio utility functions and incomplete preference information,2024,Zhang,
+4,Crossref,5,80,10.1016/0165-4896(86)90030-2,Ordinal ranking and preference strength,1986,Cook,
+4,Crossref,6,81,10.1287/mnsc.31.1.26,Ordinal Ranking with Intensity of Preference,1985,Cook,
+4,Crossref,7,82,10.1016/j.omega.2011.09.003,Extreme ranking analysis in robust ordinal regression,2012,Kadziński,
+4,Crossref,8,83,10.1007/978-4-431-54580-4_2,Ordinal Utility and Preference Reversal Phenomenon,2014,Takemura,
+4,Crossref,9,84,10.1007/978-981-16-5453-4_3,Ordinal Utility and Preference Reversal Phenomenon,2021,Takemura,
+4,Crossref,10,85,10.1007/springerreference_2111,Ordinal Utility,,,
+4,Crossref,11,86,10.4324/9780203462430-15,The observational equivalent of ordinal utility theory,2006,,
+4,Crossref,12,87,10.1016/j.omega.2019.03.006,Exploiting value system multiplicity and preference voting for robust ranking,2020,Oukil,
+4,Crossref,13,88,10.4324/9780203462430_chapter_6,The observational equivalent of ordinal utility theory,,,
+4,Crossref,14,89,10.1007/978-94-017-2298-8_7,Estimation of Expected Utility and Non-Expected Utility Preference Functionals Using Complete Ranking Data,1994,Carbone,
+4,Crossref,15,90,10.1093/oso/9780199372768.003.0006,Ordinal Utility,2018,Moscati,
+4,Crossref,16,91,10.1016/j.ejor.2005.03.048,Distance-based and ad hoc consensus models in ordinal preference ranking,2006,Cook,
+4,Crossref,17,92,10.1287/mnsc.32.12.1642,Note—Ordinal Ranking and Intensity of Preference: A Linear Programming Approach,1986,Ali,
+4,Crossref,18,93,10.32614/cran.package.ordinalforest,ordinalForest: Ordinal Forests: Prediction and Variable Ranking with Ordinal Target Variables,2017,Hornung,
+4,Crossref,19,94,10.3390/s22228683,A Ranking Recommendation Algorithm Based on Dynamic User Preference,2022,Wei,
+4,Crossref,20,95,10.1109/fskd.2007.59,A Method of Ranking in Group Decision Making Based on Ordinal Preference Information,2007,Chen,
+4,Crossref,21,96,10.2139/ssrn.4464804,Ordinal Utility Differences,2023,Baccelli,
+4,Crossref,22,97,10.1016/j.knosys.2019.105351,Towards sophisticated decision models: Nonadditive robust ordinal regression for preference modeling,2020,Beliakov,
+4,Crossref,23,98,10.2307/1961841,Ordinal Preference Games: An Analysis of Legislative Coalition Formation Without Transferable Utility,1983,Koehler,
+4,Crossref,24,99,10.21203/rs.3.rs-8727877/v1,Modeling Anisotropic Preference Manifolds for Robust Graph-based Fashion Recommendation,2026,Xiao,
+4,Crossref,25,100,10.5267/j.dsl.2013.03.002,Ranking fuzzy numbers using preference ratio: A utility function approach,2013,Sadi-Nezhad,
+5,Crossref,1,101,10.1016/j.spl.2008.05.005,Maximal probabilities of convolution powers of discrete uniform distributions,2008,Mattner,
+5,Crossref,2,102,10.1016/j.dam.2021.04.008,Uniform and monotone line sum optimization,2021,Koutecký,
+5,Crossref,3,103,10.1002/9780470627242.ch41,Rectangular (Uniform) Discrete Distribution,2010,,
+5,Crossref,4,104,10.18297/etd/2273,Mixture of Poisson distributions to model discrete stock price changes.,,Dona,
+5,Crossref,5,105,10.1007/978-3-319-65112-5_13,Discrete Uniform,2017,Thomopoulos,
+5,Crossref,6,106,10.1201/b19191-11,- Discrete Uniform Distribution,2016,,
+5,Crossref,7,107,10.15415/mjis.2012.11003,On Inequalities Involving Moments Of Discrete Uniform Distributions,2012,Sharma,
+5,Crossref,8,108,10.1515/dma.1999.9.3.285,Estimates of the local probabilities of convolutions of discrete distributions,1999,MUKHIN,
+5,Crossref,9,109,10.1007/978-94-009-5897-5_4,Mixtures of discrete distributions,1981,Everitt,
+5,Crossref,10,110,10.1002/0471715816.ch8,Mixture Distributions,2005,,
+5,Crossref,11,111,10.1002/0471722227.ch2,Discrete Uniform Distribution,2003,,
+5,Crossref,12,112,10.21203/rs.3.rs-3987858/v1,Generation of a recurrent fractal process using discrete uniform distributions,2024,Dheskali,
+5,Crossref,13,113,10.22541/au.174853985.58620004/v1,The Discrete uniform Distribution is The Most Secure for Random Key Distributions,2025,Harland,
+5,Crossref,14,114,10.17077/etd.00b01oyk,Monotone spline-based nonparametric estimation of longitudinal data with mixture distributions,,Lu,
+5,Crossref,15,115,10.1007/978-1-4613-8643-8_10,Discrete Univariate Distributions,1986,Devroye,
+5,Crossref,16,116,10.1002/9780470486979.ch5,"Random Variables and Discrete Probability Distributions—Uniform, Binomial, Hypergeometric, and Geometric Distributions",2009,,
+5,Crossref,17,117,10.1524/strm.1999.17.1.63,OPTIMAL RATES OF CONVERGENCE OF MONOTONE EMPIRICAL BAYES TESTS FOR UNIFORM DISTRIBUTIONS,1999,Karunamuni,
+5,Crossref,18,118,10.2478/udt-2020-0006,Quantization for a Mixture of Uniform Distributions Associated with Probability Vectors,2020,Roychowdhury,
+5,Crossref,19,119,10.1002/0471733180.ch7,Compound and Mixture Distributions,2005,,
+5,Crossref,20,120,10.1109/isit.2016.7541786,Sharp minimax bounds for testing discrete monotone distributions,2016,Wei,
+5,Crossref,21,121,10.1006/inco.1994.1024,On Learning Monotone DNF Formulae under Uniform Distributions,1994,Kucera,
+5,Crossref,22,122,10.2172/5853347,Comparisons of uniform and discrete source distributions for use in bioassay laboratory performance testing,1987,Scherpelz,
+5,Crossref,23,123,10.1201/9781482276596-31,Mixtures of Betas A. Discrete Mixture Distributions,2004,,
+5,Crossref,24,124,10.2307/2332674,The Combination of Probabilities Arising from Data in Discrete Distributions,1949,Lancaster,
+5,Crossref,25,125,10.2307/2332400,Corrigenda: The Combination of Probabilities Arising from Data in Discrete Distributions,1950,Lancaster,
+6,Crossref,1,126,10.1007/978-3-319-01451-7_4,Language Rights in the Minimum Guarantees of Fair Criminal Trial,2013,Namakula,
+6,Crossref,2,127,10.2139/ssrn.4274780,Recommendations with Minimum Exposure Guarantees: A Post-Processing Framework,2022,Lopes,
+6,Crossref,3,55,10.6028/nist.sp.1250.fair-ir-cologne,Fair ranking in academic search - Notebook for the TREC 2019 Fair Ranking Track,2019,Bonart,
+6,Crossref,4,128,10.51840/2115-010-001-060,Fair Trial Guarantees Between International And National Guarantees,2025,Mahmoudi,
+6,Crossref,5,129,10.1016/b978-044452245-0/50008-3,Fair Value Accounting and Pension Benefit Guarantees,2006,Bodie,
+6,Crossref,6,130,10.1787/888933657201,Figure 3.13. Minimum wage guarantees earnings-related pension higher than the minimum pension after 18 years of contributions,,,
+6,Crossref,7,57,10.2139/ssrn.4923332,Preference Eigensystems for Fair Ranking,2024,Melucci,
+6,Crossref,8,131,10.9756/iajss/v5i1/1810011,Guarantees of fair trial in the UK criminal system,2018,Najandimanesh,
+6,Crossref,9,132,10.1558/ijsll.v19i1.73,Language rights in the minimum guarantees of fair criminal trial,2012,Namakula,
+6,Crossref,10,133,10.1787/888932599329,Table 6.4. Cost of minimum return guarantees for a 40-year contribution period,,,
+6,Crossref,11,134,10.1016/j.eswa.2023.121164,Recommendations with minimum exposure guarantees: A post-processing framework,2024,Lopes,
+6,Crossref,12,58,10.1145/3534678.3539353,Fair Ranking as Fair Division: Impact-Based Individual Fairness in Ranking,2022,Saito,
+6,Crossref,13,135,10.2139/ssrn.414282,The Risk Management of Minimum Return Guarantees,2003,Mahayni,
+6,Crossref,14,136,10.3386/w8732,Controlling the Cost of Minimum Benefit Guarantees in Public Pension Conversions,2002,Smetters,
+6,Crossref,15,137,10.1093/acprof:oso/9780195170665.003.0022,How Market Ideology Guarantees Racial Inequality,2005,Stone,
+6,Crossref,16,138,10.2139/ssrn.4899227,Online Matching with Heterogeneous Supply and Minimum Allocation Guarantees,2024,Iyengar,
+6,Crossref,17,139,10.2139/ssrn.2942625,Minimum Return Rate Guarantees Under Default Risk - Optimal Design of Quantile Guarantees,2017,Mahayni,
+6,Crossref,18,52,10.1109/caibda70336.2026.11621270,Counterfactual Group-Aware Debiasing for Fair Ad Ranking under Exposure Confounding,2026,Wu,
+6,Crossref,19,59,10.6028/nist.sp.1266.fair-macewan_biz,MacEwan University at the TREC 2020 Fair Ranking Track,2020,Almquist,
+6,Crossref,20,60,10.6028/nist.sp.1266.fair-nle,Naver Labs Europe at TREC 2020 Fair Ranking Track,2020,Kletti,
+6,Crossref,21,140,10.1002/9781119198260.ch14,Guarantees,2012,,
+6,Crossref,22,141,10.4324/9781315564685-16,6R.H. Tawney and the Minimum Wage,2016,,
+6,Crossref,23,142,10.1163/9789004641716_031,The Fair Trial Guarantees,1997,Lafarge,
+6,Crossref,24,143,10.2139/ssrn.2190256,"Minimum Return Guarantees, Investment Caps, and Investment Flexibility",2012,Mahayni,
+6,Crossref,25,144,10.21275/v4i11.nov151273,Identify Ranking Position with Web Forum Users,2015,,
+7,Crossref,1,145,10.1088/2632-072x/ac52e6,"Reciprocity, community detection, and link prediction in dynamic networks",2022,Safdari,
+7,Crossref,2,146,10.1109/cic.2018.00-42,Link-Sign Prediction in Dynamic Signed Directed Networks,2018,Dang,
+7,Crossref,3,147,10.1103/physrevlett.93.268701,Patterns of Link Reciprocity in Directed Networks,2004,Garlaschelli,
+7,Crossref,4,148,10.1145/3481646.3481662,Link reciprocity in directed multiplex networks,2021,Ding,
+7,Crossref,5,149,10.70675/84371114z9c49z4b09z8a51z80a43f89d724,Link prediction in dynamic and human-centered mobile wireless networks,,Zayani,
+7,Crossref,6,150,10.9756/iajse/v5i1/1810020,Improving Link Prediction in Dynamic Co-authorship Social Networks,2018,Latif,
+7,Crossref,7,151,10.1103/physreve.111.024312,"Patterns of link reciprocity in directed, signed networks",2025,Gallo,
+7,Crossref,8,152,10.1007/978-3-030-49264-9_26,Link-Sign Prediction in Signed Directed Networks from No Link Perspective,2020,Dang,
+7,Crossref,9,153,10.2139/ssrn.4467894,Pqclp: Parameterized Quantum Circuit Based Link Prediction in Dynamic Networks,2023,SINGH,
+7,Crossref,10,154,10.1109/access.2019.2961399,Link Prediction by Multiple Motifs in Directed Networks,2020,Liu,
+7,Crossref,11,155,10.2139/ssrn.4881694,Pqkelp: Projected Quantum Kernel Embedding Based Link Prediction in Dynamic Networks,2024,Kumar,
+7,Crossref,12,156,10.1016/j.comnet.2024.110210,PQCLP: Parameterized quantum circuit based link prediction in dynamic networks,2024,Singh,
+7,Crossref,13,157,10.1109/tnnls.2024.3398253/mm1,Robust Temporal Link Prediction in Dynamic Complex Networks via Stable Gated Models With Reinforcement Learning_supp1-3398253.pdf,,Liu,
+7,Crossref,14,158,10.1007/s13278-014-0157-9,Link prediction in directed social networks,2014,Schall,
+7,Crossref,15,159,10.1093/biomet/asaf035,Modelling directed networks with reciprocity,2025,Feng,
+7,Crossref,16,160,10.1109/ijcnn52387.2021.9534271,Link Prediction of Directed Network Based on Node Importance,2021,Du,
+7,Crossref,17,161,10.22247/ijcna/2023/223429,A Novel Dynamic Link Prediction Protocol for Frequent Link Disconnections in Vehicular Ad Hoc Networks,2023,Ateeq Ahmed,
+7,Crossref,18,162,10.1109/access.2018.2838259,Link Prediction on Directed Networks Based on AUC Optimization,2018,Chen,
+7,Crossref,19,163,10.3390/math13050807,A Review of Link Prediction Algorithms in Dynamic Networks,2025,Sun,
+7,Crossref,20,164,10.3390/math12020285,Community-Aware Evolution Similarity for Link Prediction in Dynamic Social Networks,2024,Choudhury,
+7,Crossref,21,165,10.5821/dissertation-2117-95691,Link prediction in large directed graphs,,Garcia Gasulla,
+7,Crossref,22,166,10.36227/techrxiv.22658380,Robust Temporal Link Prediction in Dynamic Complex Networks via Stable Gated Networks with Reinforcement Learning,2023,Yang,
+7,Crossref,23,167,10.2139/ssrn.4882464,Ciagelp: Clustering Inspired Augmented Graph Embedding Based Link Prediction in Dynamic Networks,2024,SINGH,
+7,Crossref,24,168,10.1109/icicn59530.2023.10392635,Optimizing Link Prediction by Community Detection on Dynamic Networks,2023,Hu,
+7,Crossref,25,169,10.36227/techrxiv.22658380.v4,Robust Temporal Link Prediction in Dynamic Complex Networks via Stable Gated Networks with Reinforcement Learning,2023,Yang,
+8,Crossref,1,170,10.3389/fpls.2023.1143677,A novel pyramid temporal causal network for weather prediction,2023,Yuan,
+8,Crossref,2,171,10.20944/preprints202510.2481.v1,A Novel Hybrid Temporal Fusion Transformer Graph Neural Network Model for Stock Market Prediction,2025,Lynch,
+8,Crossref,3,172,10.1016/j.ress.2023.109696,MCA-DTCN: A novel dual-task temporal convolutional network with multi-channel attention for first prediction time detection and remaining useful life prediction,2024,Fu,
+8,Crossref,4,173,10.1145/3474717.3488373,Estimated Time of Arrival Prediction via Modeling the Spatial-Temporal Interactions between Links and Crosses,2021,Mao,
+8,Crossref,5,174,10.2139/ssrn.5012014,A Novel Robust Heating Load Prediction Model Based on Residual Network and Temporal Fusion Transformer,2024,Song,
+8,Crossref,6,175,10.2139/ssrn.4753921,A Novel Framework for Wind Power Prediction Based on Optimized Variational Mode Decomposition and Temporal Convolutional Network with Hybrid Attention,2024,zheng,
+8,Crossref,7,176,10.3390/appliedmath5040176,A Novel Hybrid Temporal Fusion Transformer Graph Neural Network Model for Stock Market Prediction,2025,Lynch,
+8,Crossref,8,177,10.1109/access.2021.3063372,A Novel Spatio-Temporal 3D Convolutional Encoder-Decoder Network for Dynamic Saliency Prediction,2021,Li,
+8,Crossref,9,178,10.1371/journal.pone.0288935,A novel hybrid framework based on temporal convolution network and transformer for network traffic prediction,2023,Zhang,
+8,Crossref,10,179,10.1109/tai.2025.3556627/mm1,Mobile Network Traffic Prediction Using Temporal Fusion Transformer_supp1-3556627.docx,,Kougioumtzidis,
+8,Crossref,11,180,10.3389/fenvs.2024.1408370,Novel spatio-temporal attention causal convolutional neural network for multi-site PM2.5 prediction,2024,Wang,
+8,Crossref,12,181,10.1101/2023.04.26.538385,Network inference from temporal phosphoproteomics informed by protein-protein interactions,2023,Plank,
+8,Crossref,13,182,10.1109/ccdc58219.2023.10327490,A Novel Temporal Convolutional Network Based on Position Encoding for Remaining Useful Life Prediction,2023,Yang,
+8,Crossref,14,183,10.2139/ssrn.4821909,A Novel Robust Heating Load Prediction Algorithm Based on Hybrid Residual Network and Temporal Fusion Transformer Model,2024,Song,
+8,Crossref,15,184,10.1016/j.energy.2024.130930,A novel dynamic spatio-temporal graph convolutional network for wind speed interval prediction,2024,Chen,
+8,Crossref,16,185,10.1155/cplx/4749598,Robust Controllability Network Method on Temporal Network Using Temporal Link Prediction and Network Embedding,2025,Dou,
+8,Crossref,17,186,10.1021/acschembio.8b00712.s001,A Local Allosteric Network in Heat Shock Protein 70 (Hsp70) Links Inhibitor Binding to Enzyme Activity and Distal ProteinProtein Interactions,,,
+8,Crossref,18,187,10.1021/acssuschemeng.0c07453.s002,Prediction of NanoBio Interactions through Convolutional Neural Network Analysis of Nanostructure Images,,,
+8,Crossref,19,188,10.1021/acssuschemeng.0c07453.s001,Prediction of NanoBio Interactions through Convolutional Neural Network Analysis of Nanostructure Images,,,
+8,Crossref,20,189,10.1038/nature.2012.10441,First universal quantum network prototype links two separate labs,2012,Matson,
+8,Crossref,21,190,10.3390/e25020257,A Novel Temporal Network-Embedding Algorithm for Link Prediction in Dynamic Networks,2023,Abbas,
+8,Crossref,22,191,10.3390/make7030088,A Novel Spatio-Temporal Graph Convolutional Network with Attention Mechanism for PM2.5 Concentration Prediction,2025,Guan,
+8,Crossref,23,192,10.1109/cvci63518.2024.10830020,Temporal-Aware Convolutional Network for First-Person View Pedestrian Trajectory Prediction,2024,Liu,
+8,Crossref,24,193,10.1016/j.engappai.2024.109826,A novel spatial–temporal graph convolution network based on temporal embedding graph structure learning for multivariate time series prediction,2025,Lei,
+8,Crossref,25,194,10.1088/1742-6596/1549/4/042070,Graph Wavelet Long Short-Term Memory Neural Network: A Novel Spatial-Temporal Network for Traffic Prediction,2020,Wu,
+9,Crossref,1,195,10.1109/camp51653.2021.9497989,The Prediction of the High-Cost Non-Cumulative Discounted Gain and Precision Performance Metrics in Information Retrieval Evaluation,2021,Muwanei,
+9,Crossref,2,196,10.7717/peerj.10080/supp-1,Supplemental Information 1: Cumulative dominance plots based on the spatial patterns of coral communities.,,,
+9,Crossref,3,197,10.1016/b978-0-08-045337-8.00228-x,"Dominance Relationships, Dominance Hierarchies and Rankings",2010,Bernstein,
+9,Crossref,4,198,10.2172/7119927,Metric graph structure for information retrieval. [Considers semantic distance between documents to enhance retrieval relevancy],1977,Melendez,
+9,Crossref,5,199,10.1007/978-3-642-23318-0_32,A Query-Basis Approach to Parametrizing Novelty-Biased Cumulative Gain,2011,Leelanupab,
+9,Crossref,6,200,10.1515/9781400830329-015,Chapter Fourteen. Resources for Web Information Retrieval,2006,,
+9,Crossref,7,201,10.1145/1008992.1009093,Topic prediction based on comparative retrieval rankings,2004,Buckley,
+9,Crossref,8,202,10.2307/j.ctt7t8z9.17,Resources for Web Information Retrieval,2011,,
+9,Crossref,9,203,10.7717/peerj.10501/table-1,Table 1: Feature importance rankings sorted by Info Gain.,,,
+9,Crossref,10,204,10.7717/peerj.19819/supp-4,"Supplemental Information 4: SUCRA (surface under the cumulative ranking curve) plots presenting treatment rankings for (A) PFS, (B) OS, (C) grade ≥ 3 TRAEs, and (D) QoL",,,
+9,Crossref,11,205,10.1007/978-3-642-24583-1_2,Discounted Cumulative Gain and User Decision Models,2011,Dupret,
+9,Crossref,12,206,10.1016/b978-0-12-809633-8.20774-7,"Dominance Relationships, Dominance Hierarchies and Rankings",2019,Bernstein,
+9,Crossref,13,207,10.1016/b978-0-443-29068-8.00170-7,"Dominance relationships, dominance hierarchies and rankings",2026,Bernstein,
+9,Crossref,14,208,10.64240/a241db2770,"Global University Rankings, English Dominance, and Japan’s Higher Education Dilemma",2026,Kariya,
+9,Crossref,15,209,10.1515/9781400830329-014,Chapter Thirteen. The Future of Web Information Retrieval,2006,,
+9,Crossref,16,210,10.2307/j.ctt7t8z9.16,The Future of Web Information Retrieval,2011,,
+9,Crossref,17,211,10.1007/978-3-319-06028-6_32,Metric Spaces for Temporal Information Retrieval,2014,Brucato,
+9,Crossref,18,212,10.1007/s10791-014-9247-6,MDPV: metric distance permutation vocabulary,2014,Dohnal,
+9,Crossref,19,213,10.5040/9798216977407.0012,11 AT&amp;T'S GRAND DESIGN FOR DOMINANCE IN THE GLOBAL INFORMATION AGE,1998,,
+9,Crossref,20,214,10.21236/ad1008850,Autonomous Exploration Using an Information Gain Metric,2016,Fung,
+9,Crossref,21,215,10.70675/fb87c73bz6ff4z40f7za37bz9bf0155413a6,"Goal-oriented information retrieval : knowledge modeling, gain estimation and adaptive ranking in search as learning",,Nasser,
+9,Crossref,22,216,10.7717/peerj.5430/table-2,Table 2: Model rankings for AR(2) models for which the cumulative Akaike weights sum to 0.95.,,,
+9,Crossref,23,217,10.54195/irrj.23480,An Eigensystem for Topic Term Weighting yields Fair and Effective Document Rankings,2025,Melucci,
+9,Crossref,24,218,10.1007/s10791-014-9243-x,Distance matters! Cumulative proximity expansions for ranking documents,2014,Vuurens,
+9,Crossref,25,219,10.1145/1835449.1835551,PRES,2010,Magdy,
+10,Crossref,1,220,10.3233/978-1-60750-606-5-387,Fair Division under Ordinal Preferences: Computing Envy-Free Allocations of Indivisible Goods,2010,Bouveret Sylvain,
+10,Crossref,2,221,10.26481/umagsb.2023009,Fair and efficient allocations when preferences are single-dipped,2023,Dietzenbacher,
+10,Crossref,3,222,10.1145/3490486.3538285,Fair Allocations for Smoothed Utilities,2022,Bai,
+10,Crossref,4,6,10.2139/ssrn.4360568,"First-Order Stochastic Dominance Violations, Risk Preferences and Framing Effects",2023,Ismayilli,
+10,Crossref,5,223,10.1016/j.jmateco.2024.103048,Fair and efficient allocations when preferences are single-dipped,2024,Dietzenbacher,
+10,Crossref,6,10,10.2139/ssrn.2708293,Higher Order Stochastic Dominance and Aggregate Investor Preferences,2014,Fang,
+10,Crossref,7,11,10.1093/0199280290.003.0002,"Preferences, Risk, and Stochastic Dominance",2005,Bergin,
+10,Crossref,8,12,10.1080/07474938.2012.690653,Stochastic Dominance with Ordinal Variables: Conditions and a Test,2013,Yalonetzky,
+10,Crossref,9,15,10.2139/ssrn.2336701,The Investment Home Bias With Keeping Up With the Joneses Preferences: The Stochastic Dominance Approach,2013,Levy,
+10,Crossref,10,14,10.1016/j.artint.2015.06.002,Fair assignment of indivisible objects under ordinal preferences,2015,Aziz,
+10,Crossref,11,224,10.2139/ssrn.3612670,New stochastic dominance theory for investors with risk-averse and risk-seeking utilities with applications,2020,Wong,
+10,Crossref,12,225,10.15476/elte.2024.102,Fair Allocations and Polygonal Numbers,,,
+10,Crossref,13,17,10.2139/ssrn.320767,Does Risk Seeking Drive Asset Prices? A Stochastic Dominance Analysis of Aggregate Investor Preferences,2002,Post,
+10,Crossref,14,226,10.1201/9781315383149-9,"8 New Models of Dominance of Allocations (in Network Games) That Solve Some of the Problems Inherent in Lorenz Dominance, Higher-Order Stochastic Dominance Models and Higher-Order Prospect Theory",2016,,
+10,Crossref,15,227,10.1609/aaai.v32i1.11453,Utilitarians Without Utilities: Maximizing Social Welfare for Graph Problems Using Only Ordinal Preferences,2018,Abramowitz,
+10,Crossref,16,18,10.1093/analys/anaf046,Stochastic dominance for incomplete preferences,2025,Francis,
+10,Crossref,17,228,10.1287/deca.1100.0179,Bivariate Stochastic Dominance and Substitute Risk-(In)dependent Utilities,2010,Denuit,
+10,Crossref,18,229,10.1155/2014/713738,Stochastic Dominance under the Nonlinear Expected Utilities,2014,Xiao,
+10,Crossref,19,20,10.1016/j.ins.2008.06.013,Stochastic dominance-based rough set model for ordinal classification,2008,Kotłowski,
+10,Crossref,20,230,10.1007/s10551-014-2221-9,Is There a “Fair” in Fair-Trade? Social Dominance Orientation Influences Perceptions of and Preferences for Fair-Trade Products,2014,Rios,
+10,Crossref,21,231,10.65109/kfmy7437,Fair Committee Selection under Ordinal Preferences and Limited Cardinal Information,,Gadekar,
+10,Crossref,22,21,10.1287/mnsc.24.12.1268,Stochastic Dominance Without Transitive Preferences,1978,Fishburn,
+10,Crossref,23,232,10.1609/aaai.v36i5.20436,Fair and Efficient Allocations of Chores under Bivalued Preferences,2022,Garg,
+10,Crossref,24,233,10.1609/aaai.v35i6.16689,Fair and Efficient Allocations under Lexicographic Preferences,2021,Hosseini,
+10,Crossref,25,23,10.1016/0377-2217(95)00118-2,Stochastic dominance in an ordinal world,1996,Spector,
+1,OpenAlex,1,14,10.1016/j.artint.2015.06.002,Fair assignment of indivisible objects under ordinal preferences,2015,Haris Aziz,https://openalex.org/W2107944092
+1,OpenAlex,2,234,,Fair assignment of indivisible objects under ordinal preferences,2014,Haris Aziz,https://openalex.org/W2921127968
+1,OpenAlex,3,235,10.65109/auxi8882,Fair assignment of indivisible objects under ordinal preferences,2014,Haris Aziz,https://openalex.org/W2953226663
+1,OpenAlex,4,236,10.1007/s10058-023-00329-7,The fractional Boston random assignment rule and its axiomatic characterization,2023,Yajing Chen,https://openalex.org/W4378375689
+1,OpenAlex,5,237,10.1145/3175496,The Random Assignment Problem with Submodular Constraints on Goods,2018,Satoru Fujishige,https://openalex.org/W2785129242
+1,OpenAlex,6,238,10.2139/ssrn.3691416,Two New Characterizations of Ordinal Efficiency,2018,Sulagna Dasgupta,https://openalex.org/W3196830752
+1,OpenAlex,7,239,10.1145/2904104.2904106,Two desirable fairness concepts for allocation of indivisible objects under ordinal preferences,2016,Haris Aziz,https://openalex.org/W2325722659
+1,OpenAlex,8,240,10.1016/s0022-0531(03)00091-7,Ordinal efficiency and dominated sets of assignments,2003,Atila Abdulkadiroğlu,https://openalex.org/W2001154078
+1,OpenAlex,9,3,10.1504/ajmsa.2017.10004249,Random assignment under ordinal preferences: a separation characterisation,2017,Ping Zhan,https://openalex.org/W2604479388
+1,OpenAlex,10,241,10.3982/te1010,Two axiomatic approaches to the probabilistic serial mechanism,2014,Tadashi Hashimoto,https://openalex.org/W1548481276
+1,OpenAlex,11,242,10.1006/jeth.2000.2710,A New Solution to the Random Assignment Problem,2001,Anna Bogomolnaia,https://openalex.org/W2014437184
+1,OpenAlex,12,243,10.1609/aaai.v29i1.9329,Matching with Dynamic Ordinal Preferences,2015,Hadi Hosseini,https://openalex.org/W2189755050
+1,OpenAlex,13,244,10.1016/j.jet.2013.11.002,Strategy-proof stochastic assignment,2013,Aytek Erdil,https://openalex.org/W2007097209
+1,OpenAlex,14,245,10.1007/s00199-024-01632-2,Egalitarian random assignment,2025,Conal Duddy,https://openalex.org/W4406413018
+1,OpenAlex,15,246,10.65109/lyep9074,Optimal Reallocation under Additive and Ordinal Preferences,2016,Haris Aziz,https://openalex.org/W2340867128
+1,OpenAlex,16,247,10.1007/s00199-010-0581-7,Probabilistic choice and stochastic dominance,2010,Pavlo R. Blavatskyy,https://openalex.org/W3122162791
+1,OpenAlex,17,248,10.1016/j.mathsocsci.2026.102532,Decomposition envy-freeness in random assignment,2026,Yasushi Kawase,https://openalex.org/W7154838042
+1,OpenAlex,18,249,10.1016/j.orl.2023.03.011,Random assignments with uniform preferences: An impossibility result,2023,Homa Hosseinzadeh Ranjbar,https://openalex.org/W4327719367
+1,OpenAlex,19,250,10.48550/arxiv.1603.07392,A Comment on the Averseness of Random Serial Dictatorship to Stochastic Dominance Efficiency,2016,Haris Aziz,https://openalex.org/W2308243944
+1,OpenAlex,20,251,10.1007/s40505-014-0047-3,A characterization of stochastic dominance efficiency,2014,Haris Aziz,https://openalex.org/W2039807255
+1,OpenAlex,21,252,,School choice with random assignments,2017,Martín Pablo Castillo Quintana,https://openalex.org/W2763543925
+1,OpenAlex,22,253,10.1016/j.orl.2015.02.010,A note on the assignment problem with uniform preferences,2015,Jay Sethuraman,https://openalex.org/W2070286373
+1,OpenAlex,23,254,10.24963/ijcai.2023/311,Random Assignment of Indivisible Goods under Constraints,2023,Yasushi Kawase,https://openalex.org/W4385768184
+1,OpenAlex,24,255,,Proportional allocation of indivisible resources under ordinal and uncertain preferences.,2022,Zihao Li,https://openalex.org/W7238692619
+1,OpenAlex,25,256,10.48550/arxiv.1807.10895,Exceeding Expectations: Stochastic Dominance as a General Decision Theory,2018,Christian J. Tarsney,https://openalex.org/W2884802446
+2,OpenAlex,1,257,10.48550/arxiv.2110.15781,Two-sided fairness in rankings via Lorenz dominance,2021,Virginie Do,https://openalex.org/W3208522369
+2,OpenAlex,2,58,10.1145/3534678.3539353,Fair Ranking as Fair Division: Impact-Based Individual Fairness in Ranking,2022,Yuta Saito,https://openalex.org/W4283022819
+2,OpenAlex,3,258,10.1080/09645292.2018.1512560,Sensitivity of university rankings: implications of stochastic dominance efficiency analysis,2018,Mehmet Pinar,https://openalex.org/W2888857188
+2,OpenAlex,4,259,10.1016/j.ejor.2016.10.006,On exact and approximate stochastic dominance strategies for portfolio selection,2016,Renato Bruni,https://openalex.org/W2300028994
+2,OpenAlex,5,260,10.1145/3600211.3604671,Sampling Individually-Fair Rankings that are Always Group Fair,2023,Sruthi Gorantla,https://openalex.org/W4386242369
+2,OpenAlex,6,261,10.48550/arxiv.2606.17756,A fairness-aware extension of Stochastic Multicriteria Acceptability Analysis for ranking,2026,Guilherme Dean Pelegrina,https://openalex.org/W7165061782
+2,OpenAlex,7,262,10.1145/3404835.3462850,When Fair Ranking Meets Uncertain Inference,2021,Avijit Ghosh,https://openalex.org/W3154833091
+2,OpenAlex,8,256,10.48550/arxiv.1807.10895,Exceeding Expectations: Stochastic Dominance as a General Decision Theory,2018,Christian J. Tarsney,https://openalex.org/W2884802446
+2,OpenAlex,9,263,10.1145/3471158.3472260,"User Fairness, Item Fairness, and Diversity for Rankings in Two-Sided Markets",2021,Lequn Wang,https://openalex.org/W3197548413
+2,OpenAlex,10,264,,Social Shock Sharing and Stochastic Dominance,2019,Christophe Muller,https://openalex.org/W2922623264
+2,OpenAlex,11,265,,Stochastic Dominance in Portfolio Analysis and Asset Pricing,2005,Andrey Lizyayev,https://openalex.org/W2095944602
+2,OpenAlex,12,266,10.1007/s10994-024-06679-9,Towards efficient pareto-optimal utility-fairness between groups in repeated rankings,2025,Phuong Mai Dinh,https://openalex.org/W4407197496
+2,OpenAlex,13,267,,Inference for Inverse Stochastic Dominance,2013,Francesco Andreoli,https://openalex.org/W2138473367
+2,OpenAlex,14,268,10.1145/3477495.3531959,CPFair: Personalized Consumer and Producer Fairness Re-ranking for Recommender Systems,2022,Mohammadmehdi Naghiaei,https://openalex.org/W4284677642
+2,OpenAlex,15,269,10.1145/3477495.3532035,Optimizing Generalized Gini Indices for Fairness in Rankings,2022,Virginie Do,https://openalex.org/W4223991076
+2,OpenAlex,16,270,10.48550/arxiv.2210.09957,"Contextual bandits with concave rewards, and an application to fair ranking",2023,Virginie Do,https://openalex.org/W4306891368
+2,OpenAlex,17,271,10.1145/3531146.3534633,Fast online ranking with fairness of exposure,2022,Nicolas Usunier,https://openalex.org/W4283156235
+2,OpenAlex,18,272,,Stochastically fair price for financial options in incomplete markets,2024,Rustem Sadykov,https://openalex.org/W4402338207
+2,OpenAlex,19,273,10.32469/10355/63757,Essays on decision making under uncertainty : Stochastic dominance,2017,Longhao Zhuo,https://openalex.org/W2893997995
+2,OpenAlex,20,274,10.48550/arxiv.2304.06833,Estimate-Then-Optimize versus Integrated-Estimation-Optimization versus Sample Average Approximation: A Stochastic Dominance Perspective,2023,Adam N. Elmachtoub,https://openalex.org/W4366197217
+2,OpenAlex,21,275,10.1007/978-981-96-0128-8_18,Fast Solution to the Fair Ranking Problem Using the Sinkhorn Algorithm,2024,Yuki Uehara,https://openalex.org/W4404442323
+2,OpenAlex,22,276,10.2514/6.2018-0665,Using Stochastic Dominance in Multi-Objective Optimizers for Aerospace Design Under Uncertainty,2018,Laurence W. Cook,https://openalex.org/W4235363884
+2,OpenAlex,23,277,,Stochastic Dominance and Investors’ Behavior towards Risk: The Hong Kong Stocks and Futures Markets,2016,Kin Lam,https://openalex.org/W3121389649
+2,OpenAlex,24,278,10.2139/ssrn.7211481,Tractable Relaxations of Multivariate Stochastic Dominance via Optimal Transport and CVaR,2026,Bar Light,https://openalex.org/W7172309879
+2,OpenAlex,25,279,10.1145/3630106.3661932,Learning Fair Ranking Policies via Differentiable Optimization of Ordered Weighted Averages,2024,My H. Dinh,https://openalex.org/W4399364949
+3,OpenAlex,1,280,10.1145/3219819.3220088,Fairness of Exposure in Rankings,2018,Ashudeep Singh,https://openalex.org/W2787991113
+3,OpenAlex,2,58,10.1145/3534678.3539353,Fair Ranking as Fair Division: Impact-Based Individual Fairness in Ranking,2022,Yuta Saito,https://openalex.org/W4283022819
+3,OpenAlex,3,281,10.48550/arxiv.1902.04056,Policy Learning for Fairness in Ranking,2019,Ashudeep Singh,https://openalex.org/W2922169395
+3,OpenAlex,4,282,10.1145/3533379,"Fairness in Ranking, Part I: Score-Based Ranking",2022,Meike Zehlike,https://openalex.org/W4280598593
+3,OpenAlex,5,66,10.1145/3624918.3625313,Vertical Allocation-based Fair Exposure Amortizing in Ranking,2023,Tao Yang,https://openalex.org/W4226344625
+3,OpenAlex,6,283,10.1007/s00778-021-00697-y,Fairness in rankings and recommendations: an overview,2021,Evaggelia Pitoura,https://openalex.org/W3153915279
+3,OpenAlex,7,284,10.1145/3340531.3411962,Evaluating Stochastic Rankings with Expected Exposure,2020,Fernando Díaz,https://openalex.org/W3023202929
+3,OpenAlex,8,285,10.1145/3209978.3210063,Equity of Attention: Amortizing Individual Fairness in Rankings,2018,Asia J. Biega,https://openalex.org/W4300482433
+3,OpenAlex,9,286,10.48550/arxiv.2010.06986,On the Problem of Underranking in Group-Fair Ranking,2020,Sruthi Gorantla,https://openalex.org/W3169026256
+3,OpenAlex,10,287,10.1145/3477495.3531977,Fairness of Exposure in Light of Incomplete Exposure Estimation,2022,Maria Heuss,https://openalex.org/W4281848017
+3,OpenAlex,11,288,10.1145/3539597.3570459,Pairwise Fairness in Ranking as a Dissatisfaction Measure,2023,Alessandro Fabris,https://openalex.org/W4321479971
+3,OpenAlex,12,289,10.48550/arxiv.2009.01311,Comparing Fair Ranking Metrics,2020,Amifa Raj,https://openalex.org/W3082803532
+3,OpenAlex,13,290,10.48550/arxiv.2107.06720,Fairness in Ranking under Uncertainty,2021,Ashudeep Singh,https://openalex.org/W3181903863
+3,OpenAlex,14,291,10.1145/3308558.3313443,FARE: Diagnostics for Fair Ranking using Pairwise Error Metrics,2019,Caitlin Kuhlman,https://openalex.org/W2913539872
+3,OpenAlex,15,292,10.48550/arxiv.2103.01335,How Fair is Fairness-aware Representative Ranking and Methods for Fair Ranking,2021,Akrati Saxena,https://openalex.org/W3134158449
+3,OpenAlex,16,293,10.24963/ijcai.2023/46,Sampling Ex-Post Group-Fair Rankings,2023,Sruthi Gorantla,https://openalex.org/W4385764863
+3,OpenAlex,17,294,10.1145/3366424.3380048,Reducing Disparate Exposure in Ranking: A Learning To Rank Approach,2020,Meike Zehlike,https://openalex.org/W2804585190
+3,OpenAlex,18,65,10.1145/3799682.3841031,Beyond Exposure: Dynamic Income-Fair Ranking under Time-Varying Provider Value,2026,Xuancheng Li,https://openalex.org/W7127577920
+3,OpenAlex,19,295,10.1145/3477495.3532007,Joint Multisided Exposure Fairness for Recommendation,2022,Haolun Wu,https://openalex.org/W4225378011
+3,OpenAlex,20,296,10.5281/zenodo.8369555,Decision making with fair ranking,2023,Zorica A. Dodevska,https://openalex.org/W4386943299
+3,OpenAlex,21,297,10.1145/3485447.3512247,End-to-End Learning for Fair Ranking Systems,2022,James Kotary,https://openalex.org/W3214916216
+3,OpenAlex,22,298,10.48550/arxiv.2308.13242,Optimizing Group-Fair Plackett-Luce Ranking Models for Relevance and Ex-Post Fairness,2023,Sruthi Gorantla,https://openalex.org/W4386236600
+3,OpenAlex,23,299,10.1007/978-3-031-88717-8_15,LambdaFair for Fair and Effective Ranking,2025,Federico Marcuzzi,https://openalex.org/W4409166247
+3,OpenAlex,24,300,10.1145/3583780.3614877,FARA: Future-aware Ranking Algorithm for Fairness Optimization,2023,Tao Yang,https://openalex.org/W4378711683
+3,OpenAlex,25,301,10.1145/3689904.3694703,Fairness in Ranking under Disparate Uncertainty,2024,Richa Rastogi,https://openalex.org/W4403681026
+4,OpenAlex,1,77,10.1007/s10994-013-5365-4,Robust ordinal regression in preference learning and ranking,2013,Salvatore Corrente,https://openalex.org/W2084160675
+4,OpenAlex,2,302,10.1590/0101-7438.2020.040.00226524,SAPEVO-M: A GROUP MULTICRITERIA ORDINAL RANKING METHOD,2020,Carlos Francısco Sımões Gomes,https://openalex.org/W3110712162
+4,OpenAlex,3,303,,Robust Ordinal Regression for Collaborative Preference Learning with Opinion Synergies,2023,Hugo Gilbert,https://openalex.org/W4400600472
+4,OpenAlex,4,304,10.1007/s11238-016-9560-1,Explaining robust additive utility models by sequences of preference swaps,2016,Khaled Belahcène,https://openalex.org/W2118061494
+4,OpenAlex,5,305,10.1007/s10726-011-9277-z,Selection of a Representative Value Function for Robust Ordinal Regression in Group Decision Making,2011,Miłosz Kadziński,https://openalex.org/W2088783739
+4,OpenAlex,6,306,10.1109/iscbi.2018.00009,Keynote Speakers,2018,Roman Słowiński,https://openalex.org/W4231023736
+4,OpenAlex,7,307,10.1016/j.ejor.2024.07.038,Fifty years of multiple criteria decision analysis: From classical methods to robust ordinal regression,2024,Salvatore Greco,https://openalex.org/W4401116189
+4,OpenAlex,8,308,10.1080/10705511.2017.1392247,Ordinal Factor Analysis of Graded-Preference Questionnaire Data,2017,Anna Brown,https://openalex.org/W2769958579
+4,OpenAlex,9,309,10.2478/v10175-010-0033-3,Interactive evolutionary multiobjective optimization driven by robust ordinal regression,2010,Juergen Branke,https://openalex.org/W2042810459
+4,OpenAlex,10,310,,Cold-start Active Learning with Robust Ordinal Matrix Factorization,2014,Neil Houlsby,https://openalex.org/W2108572844
+4,OpenAlex,11,311,10.48550/arxiv.2602.16476,Learning Preference from Observed Rankings,2026,Yu‐Chang Chen,https://openalex.org/W7130587293
+4,OpenAlex,12,312,10.1023/a:1013731910441,A Graded Quadrivalent Logic for Ordinal Preference Modelling: Loyola–Like Approach,2002,Philippe Fortemps,https://openalex.org/W1549022425
+4,OpenAlex,13,313,10.1016/j.ejor.2025.05.045,Ordinal regression meets online learning: Interactive preference learning for multiple criteria choice and ranking with provable guarantees,2025,Marco Grillo,https://openalex.org/W4411111548
+4,OpenAlex,14,314,10.1186/1478-7954-1-12,Reconsidering the use of rankings in the valuation of health states: a model for estimating cardinal values from ordinal data,2003,Joshua A. Salomon,https://openalex.org/W2107542240
+4,OpenAlex,15,315,10.1007/s00291-014-0361-z,Preferential reducts and constructs in robust multiple criteria ranking and sorting,2014,Miłosz Kadziński,https://openalex.org/W2077266255
+4,OpenAlex,16,316,10.1016/j.ejor.2024.07.021,Robust ordinal regression for subsets comparisons with interactions,2024,Hugo Gilbert,https://openalex.org/W4400967359
+4,OpenAlex,17,317,10.1145/3485447.3511961,Optimizing Rankings for Recommendation in Matching Markets,2022,Yi Su,https://openalex.org/W3172548541
+4,OpenAlex,18,318,10.48550/arxiv.2504.15477,In-context Ranking Preference Optimization,2025,Junda Wu,https://openalex.org/W4414631263
+4,OpenAlex,19,319,10.1007/s10107-024-02114-y,Distributional utility preference robust optimization models in multi-attribute decision making,2024,Jian Qiang Hu,https://openalex.org/W4400734042
+4,OpenAlex,20,4,10.22574/jmid.2018.12.003,Efficient Random Assignment with Cardinal and Ordinal Preferences,2018,James C. D. Fisher,https://openalex.org/W2905078240
+4,OpenAlex,21,320,10.1007/s10898-015-0359-3,Post factum analysis for robust multiple criteria ranking and sorting,2015,Miłosz Kadziński,https://openalex.org/W1535374361
+4,OpenAlex,22,321,10.1109/tnse.2016.2523761,"Sync-Rank: Robust Ranking, Constrained Ranking and Rank Aggregation via Eigenvector and SDP Synchronization",2016,Mihai Cucuringu,https://openalex.org/W2293497821
+4,OpenAlex,23,322,10.48550/arxiv.1309.6864,Preference Elicitation For General Random Utility Models,2013,Hossein Azari Soufiani,https://openalex.org/W1704253590
+4,OpenAlex,24,323,10.2139/ssrn.562982,Eliciting Consumers Preferences Using Stated Preference Discrete Choice Models: Contingent Ranking Versus Choice Experiment,2004,Anna Merino Castelló,https://openalex.org/W1599268096
+4,OpenAlex,25,324,10.1016/j.ejor.2025.05.025,"Deck of Cards Method for Hierarchical, Robust and Stochastic Ordinal Regression",2025,Salvatore Corrente,https://openalex.org/W4410775052
+5,OpenAlex,1,325,10.57805/revstat.v20i4.381,Uniform and α-Monotone Discrete Distributions,2022,M. C. Jones,https://openalex.org/W4376634079
+5,OpenAlex,2,326,10.1214/09-ejs526,Estimation of a discrete monotone distribution,2009,Hanna K. Jankowski,https://openalex.org/W2057741899
+5,OpenAlex,3,327,10.1239/jap/1378401239,"On Multiply Monotone Distributions, Continuous or Discrete, with Applications",2013,Claude Lefèvre,https://openalex.org/W1995372579
+5,OpenAlex,4,328,10.1145/2591796.2591848,Efficient density estimation via piecewise polynomial approximation,2014,Siu-On Chan,https://openalex.org/W2143122862
+5,OpenAlex,5,329,10.1111/j.1467-937x.2008.00490.x,Partial Identification in Monotone Binary Models: Discrete Regressors and Interval Data,2008,Thierry Magnac,https://openalex.org/W2132483170
+5,OpenAlex,6,330,10.48550/arxiv.2611.39749,Non-Evolvability of Monotone DNF under the Uniform Distribution,2026,Mohammad-Hadi Foroughmand-Araabi,https://openalex.org/W7242020609
+5,OpenAlex,7,331,10.1137/1.9781611973105.100,Learning mixtures of structured distributions over discrete domains,2013,Siu-On Chan,https://openalex.org/W1763164889
+5,OpenAlex,8,332,10.48550/arxiv.1907.03190,Testing Mixtures of Discrete Distributions,2019,Maryam Aliakbarpour,https://openalex.org/W2954270668
+5,OpenAlex,9,333,10.1145/195058.195155,On the learnability of discrete distributions,1994,Michael J. Kearns,https://openalex.org/W2095374884
+5,OpenAlex,10,334,10.1145/2746539.2746584,Learning Arbitrary Statistical Mixtures of Discrete Distributions,2015,Jian Li,https://openalex.org/W2090858014
+5,OpenAlex,11,335,10.1214/07-aos556,"Multivariate Archimedean copulas, d-monotone functions and ℓ1-norm symmetric distributions",2009,Alexander J. McNeil,https://openalex.org/W2040210266
+5,OpenAlex,12,336,10.1007/s00362-023-01393-5,Discrete mixture representations of spherical distributions,2023,Ludwig Baringhaus,https://openalex.org/W4315706460
+5,OpenAlex,13,337,10.4230/lipics.itcs.2020.28,Monotone Probability Distributions over the Boolean Cube Can Be Learned with Sublinear Samples,2020,Ronitt Rubinfeld,https://openalex.org/W3003360669
+5,OpenAlex,14,338,,Partial Identification in Monotone Binary Models: Discrete Regressors and Interval Data,2004,Thierry Magnac,https://openalex.org/W3022533464
+5,OpenAlex,15,339,,MODELLING CIRCULAR DATA USING A MIXTURE OF VON MISES AND UNIFORM DISTRIBUTIONS,2006,John P. Bentley,https://openalex.org/W435770185
+5,OpenAlex,16,340,10.1145/225058.225125,On the Fourier spectrum of monotone functions,1995,Nader H. Bshouty,https://openalex.org/W1519375940
+5,OpenAlex,17,341,10.32408/compositionality-5-7,Monotones in General Resource Theories,2023,Tomáš Gonda,https://openalex.org/W2994613537
+5,OpenAlex,18,342,10.13140/rg.2.2.30683.53288,DISCRETE PROBABILITY DISTRIBUTIONS AND STATISTICAL MECHANICS OF SMALL SYSTEMS,2026,Lev Borisovich Klebanov,https://openalex.org/W7170063930
+5,OpenAlex,19,343,10.1214/25-ejp1407,"General limit theorems for mixtures of free, monotone, and Boolean independence",2025,David Jekel,https://openalex.org/W4415000090
+5,OpenAlex,20,344,,Differentially Private Learning of Structured Discrete Distributions,2015,Ilias Diakonikolas,https://openalex.org/W2186645727
+5,OpenAlex,21,345,10.1007/s10208-023-09630-x,On the Representation and Learning of Monotone Triangular Transport Maps,2023,Ricardo Baptista,https://openalex.org/W4310446950
+5,OpenAlex,22,346,10.48550/arxiv.2604.12087,Adaptivity of the NPMLE to finitely discrete mixing distributions in Gaussian/Poisson mixtures,2026,Yan Zhang,https://openalex.org/W7154460026
+5,OpenAlex,23,347,10.1017/asb.2025.10059,Stationary probabilities and the monotone likelihood ratio in bonus-malus systems,2025,Kolos Csaba Ágoston,https://openalex.org/W4413996838
+5,OpenAlex,24,348,10.1007/s00224-017-9785-6,Testing Shape Restrictions of Discrete Distributions,2017,Clément Louis Canonne,https://openalex.org/W1910476567
+5,OpenAlex,25,349,10.1111/j.1467-9876.2008.00623.x,A Simple Monotone Process with Application to Radiocarbon-Dated Depth Chronologies,2008,John Haslett,https://openalex.org/W2122489548
+6,OpenAlex,1,280,10.1145/3219819.3220088,Fairness of Exposure in Rankings,2018,Ashudeep Singh,https://openalex.org/W2787991113
+6,OpenAlex,2,271,10.1145/3531146.3534633,Fast online ranking with fairness of exposure,2022,Nicolas Usunier,https://openalex.org/W4283156235
+6,OpenAlex,3,66,10.1145/3624918.3625313,Vertical Allocation-based Fair Exposure Amortizing in Ranking,2023,Tao Yang,https://openalex.org/W4226344625
+6,OpenAlex,4,282,10.1145/3533379,"Fairness in Ranking, Part I: Score-Based Ranking",2022,Meike Zehlike,https://openalex.org/W4280598593
+6,OpenAlex,5,283,10.1007/s00778-021-00697-y,Fairness in rankings and recommendations: an overview,2021,Evaggelia Pitoura,https://openalex.org/W3153915279
+6,OpenAlex,6,285,10.1145/3209978.3210063,Equity of Attention: Amortizing Individual Fairness in Rankings,2018,Asia J. Biega,https://openalex.org/W4300482433
+6,OpenAlex,7,350,10.48550/arxiv.2111.00735,Calibrating Explore-Exploit Trade-off for Fair Online Learning to Rank,2021,Yiling Jia,https://openalex.org/W3211130843
+6,OpenAlex,8,351,10.1145/3488560.3498441,Understanding and Mitigating the Effect of Outliers in Fair Ranking,2022,Fatemeh Sarvi,https://openalex.org/W4213170381
+6,OpenAlex,9,352,10.1145/3652864,"Fairness of Interaction in Ranking under Position, Selection, and Trust Bias",2024,Zohreh Ovaisi,https://openalex.org/W4394013448
+6,OpenAlex,10,262,10.1145/3404835.3462850,When Fair Ranking Meets Uncertain Inference,2021,Avijit Ghosh,https://openalex.org/W3154833091
+6,OpenAlex,11,263,10.1145/3471158.3472260,"User Fairness, Item Fairness, and Diversity for Rankings in Two-Sided Markets",2021,Lequn Wang,https://openalex.org/W3197548413
+6,OpenAlex,12,353,10.1145/3674883,Properties of Group Fairness Measures for Rankings,2025,Tobias Schumacher,https://openalex.org/W4401916644
+6,OpenAlex,13,354,10.1145/3578337.3605132,Learn to be Fair without Labels: A Distribution-based Learning Framework for Fair Ranking,2023,F.L. Chen,https://openalex.org/W4385689091
+6,OpenAlex,14,355,10.1007/s10618-024-01029-8,Intersectional fair ranking via subgroup divergence,2024,Eliana Pastor,https://openalex.org/W4398181694
+6,OpenAlex,15,297,10.1145/3485447.3512247,End-to-End Learning for Fair Ranking Systems,2022,James Kotary,https://openalex.org/W3214916216
+6,OpenAlex,16,356,10.1109/icde60146.2024.00174,Explainable Disparity Compensation for Efficient Fair Ranking,2024,Abraham Gale,https://openalex.org/W4400910168
+6,OpenAlex,17,269,10.1145/3477495.3532035,Optimizing Generalized Gini Indices for Fairness in Rankings,2022,Virginie Do,https://openalex.org/W4223991076
+6,OpenAlex,18,357,10.1145/3292500.3330691,Fairness-Aware Ranking in Search & Recommendation Systems with Application to LinkedIn Talent Search,2019,Sahin Cem Geyik,https://openalex.org/W2950173087
+6,OpenAlex,19,300,10.1145/3583780.3614877,FARA: Future-aware Ranking Algorithm for Fairness Optimization,2023,Tao Yang,https://openalex.org/W4378711683
+6,OpenAlex,20,295,10.1145/3477495.3532007,Joint Multisided Exposure Fairness for Recommendation,2022,Haolun Wu,https://openalex.org/W4225378011
+6,OpenAlex,21,358,10.26268/heal.uoi.10596,Fairness aware ranking & recommendations in networks,2021,Σωτήριος Τσιουτσιουλικλής,https://openalex.org/W3170935673
+6,OpenAlex,22,257,10.48550/arxiv.2110.15781,Two-sided fairness in rankings via Lorenz dominance,2021,Virginie Do,https://openalex.org/W3208522369
+6,OpenAlex,23,359,10.48550/arxiv.2611.22352,Fair Bubble Sort: Provably Optimal Fair Ranking with Continuous Sensitive Attributes,2026,Antonio Ferrara,https://openalex.org/W7236196430
+6,OpenAlex,24,360,10.1145/3627673.3679590,Guaranteeing Accuracy and Fairness under Fluctuating User Traffic: A Bankruptcy-Inspired Re-ranking Approach,2024,Xiaopeng Ye,https://openalex.org/W4399115321
+6,OpenAlex,25,299,10.1007/978-3-031-88717-8_15,LambdaFair for Fair and Effective Ranking,2025,Federico Marcuzzi,https://openalex.org/W4409166247
+7,OpenAlex,1,145,10.1088/2632-072x/ac52e6,"Reciprocity, community detection, and link prediction in dynamic networks",2022,Hadiseh Safdari,https://openalex.org/W4210874139
+7,OpenAlex,2,361,10.1038/srep02729,Reciprocity of weighted networks,2013,Tiziano Squartini,https://openalex.org/W2111199917
+7,OpenAlex,3,362,10.1162/qjec.2009.124.4.1815,Directed Altruism and Enforced Reciprocity in Social Networks,2009,Stephen Leider,https://openalex.org/W2114298149
+7,OpenAlex,4,363,10.1214/14-ejs943,Nonparametric link prediction in large scale dynamic networks,2014,Purnamrita Sarkar,https://openalex.org/W2018786233
+7,OpenAlex,5,151,10.1103/physreve.111.024312,"Patterns of link reciprocity in directed, signed networks",2025,Anna Gallo,https://openalex.org/W4407837264
+7,OpenAlex,6,364,10.1007/s11432-014-5237-y,Link prediction in social networks: the state-of-the-art,2014,Peng Wang,https://openalex.org/W2964126306
+7,OpenAlex,7,365,10.1103/physreve.73.015101,Multispecies grand-canonical models for networks with reciprocity,2006,Diego Garlaschelli,https://openalex.org/W2259832642
+7,OpenAlex,8,366,10.1109/access.2020.2972072,Link Prediction in Directed Networks Utilizing the Role of Reciprocal Links,2020,Jinsong Li,https://openalex.org/W3005418481
+7,OpenAlex,9,367,10.1098/rsos.210138,Reciprocity and alignment: quantifying coupling in dynamic interactions,2021,Guillaume Dumas,https://openalex.org/W3162721171
+7,OpenAlex,10,368,10.1111/ajps.12604,"Brokers, Social Networks, Reciprocity, and Clientelism",2021,Nico Ravanilla,https://openalex.org/W3158262586
+7,OpenAlex,11,369,10.1016/j.plrev.2023.05.002,Reputation and reciprocity,2023,Chengyi Xia,https://openalex.org/W4376113525
+7,OpenAlex,12,370,10.48550/arxiv.2403.00235,Geometry-free renormalization of directed networks: scale-invariance and reciprocity,2024,Margherita Lalli,https://openalex.org/W4392426140
+7,OpenAlex,13,371,10.1103/physrevresearch.3.023209,Generative model for reciprocity and community detection in networks,2021,Hadiseh Safdari,https://openalex.org/W3111864602
+7,OpenAlex,14,372,,Decoupling Homophily and Reciprocity with Latent Space Network Models,2017,Jiasen Yang,https://openalex.org/W7238564168
+7,OpenAlex,15,373,10.1038/s41598-019-41547-w,Direct reciprocity and model-predictive rationality explain network reciprocity over social ties,2019,Fabio Dercole,https://openalex.org/W3101696479
+7,OpenAlex,16,164,10.3390/math12020285,Community-Aware Evolution Similarity for Link Prediction in Dynamic Social Networks,2024,Nazim Choudhury,https://openalex.org/W4390886031
+7,OpenAlex,17,374,10.1257/jep.14.3.159,Fairness and Retaliation: The Economics of Reciprocity,2000,Ernst Fehr,https://openalex.org/W3123711457
+7,OpenAlex,18,375,,Link-Sign Prediction in Signed Directed Networks from No Link Perspective,2020,Quang-Vinh Dang,https://openalex.org/W4292640241
+7,OpenAlex,19,376,10.1016/j.csda.2026.108465,A latent space model for disentangling the effect of covariates on homophily and reciprocity in directed networks,2026,Xiangyu Wu,https://openalex.org/W7206206433
+7,OpenAlex,20,377,10.3390/g11010016,Direct Reciprocity and Model-Predictive Strategy Update Explain the Network Reciprocity Observed in Socioeconomic Networks,2020,Fabio Della Rossa,https://openalex.org/W3011667403
+7,OpenAlex,21,378,10.1109/pimrc62392.2025.11275323,Reciprocity-Aware Convolutional Neural Networks for Map-Based Path Loss Prediction,2025,Ryan G. Dempsey,https://openalex.org/W4417282402
+7,OpenAlex,22,379,10.1007/978-3-032-24141-2_6,Link Prediction in Temporal Networks: A Dynamic Stochastic Block Model Approach,2026,Silvia Pandolfi,https://openalex.org/W7214964423
+7,OpenAlex,23,380,10.3390/app13052913,Evolutionary Features for Dynamic Link Prediction in Social Networks,2023,Nazim Choudhury,https://openalex.org/W4322502387
+7,OpenAlex,24,381,10.1111/j.1558-5646.2011.01479.x,THE EVOLUTION OF GENERALIZED RECIPROCITY ON SOCIAL INTERACTION NETWORKS,2011,G. Sander van Doorn,https://openalex.org/W1603327148
+7,OpenAlex,25,382,10.1073/pnas.1913284117,Reciprocity and behavioral heterogeneity govern the stability of social networks,2020,Roslyn Dakin,https://openalex.org/W3002238620
+8,OpenAlex,1,383,,Temporal Abstraction in Temporal-difference Networks,2005,Eddie J. Rafols,https://openalex.org/W7237370260
+8,OpenAlex,2,190,10.3390/e25020257,A Novel Temporal Network-Embedding Algorithm for Link Prediction in Dynamic Networks,2023,Khushnood Abbas,https://openalex.org/W4318816694
+8,OpenAlex,3,384,10.17760/d20698948,Enhancing generalizability in static and temporal link prediction with applications in drug discovery,2024,Ayan Chatterjee,https://openalex.org/W4408219336
+8,OpenAlex,4,385,10.1145/3292500.3330895,Predicting Dynamic Embedding Trajectory in Temporal Interaction Networks,2019,Srijan Kumar,https://openalex.org/W2965683718
+8,OpenAlex,5,386,,Enhancing generalizability in static and temporal link prediction with applications in drug discovery,,,https://openalex.org/W7221427490
+8,OpenAlex,6,387,10.24963/ijcai.2017/467,Link Prediction with Spatial and Temporal Consistency in Dynamic Networks,2017,Wenchao Yu,https://openalex.org/W2739994438
+8,OpenAlex,7,388,10.1016/j.ins.2026.124341,STGRL: Spatio-Temporal graph link prediction based on group reinforcement learning,2026,Peng You,https://openalex.org/W7223929304
+8,OpenAlex,8,389,10.1007/s42979-025-04639-1,A Survey of Link Prediction in Temporal Networks,2026,Jiafeng Xiong,https://openalex.org/W7123821820
+8,OpenAlex,9,390,10.1140/epjds/s13688-015-0062-0,Predicting links in ego-networks using temporal information,2016,Lionel Tabourier,https://openalex.org/W2206127307
+8,OpenAlex,10,391,10.1103/physreve.99.032307,Tensorial and bipartite block models for link prediction in layered networks and temporal networks,2019,Marc Tarrés-Deulofeu,https://openalex.org/W2793764644
+8,OpenAlex,11,392,10.1109/tits.2019.2915525,Contextualized Spatial–Temporal Network for Taxi Origin-Destination Demand Prediction,2019,Lingbo Liu,https://openalex.org/W2946160394
+8,OpenAlex,12,393,10.1038/s41467-024-45598-0,Sequential stacking link prediction algorithms for temporal networks,2024,Xie He,https://openalex.org/W4391809718
+8,OpenAlex,13,394,10.1145/3366423.3380073,Continuous-Time Link Prediction via Temporal Dependent Graph Neural Network,2020,Liang Qu,https://openalex.org/W3012664577
+8,OpenAlex,14,395,10.48550/arxiv.2302.02128,Interaction Order Prediction for Temporal Graphs,2023,Nayana Bannur,https://openalex.org/W4319452337
+8,OpenAlex,15,396,10.1111/tgis.12975,Traffic volume prediction for scenic spots based on multi‐source and heterogeneous data,2022,Yuan Gao,https://openalex.org/W4297405392
+8,OpenAlex,16,397,10.48550/arxiv.1105.0697,Uncovering the Temporal Dynamics of Diffusion Networks,2011,Manuel Gomez-Rodriguez,https://openalex.org/W2164900957
+8,OpenAlex,17,398,10.1007/978-3-030-10928-8_1,Temporally Evolving Community Detection and Prediction in Content-Centric Networks,2019,Ana Paula Appel,https://openalex.org/W2884340484
+8,OpenAlex,18,399,10.48550/arxiv.2006.03804,Link Prediction for Temporally Consistent Networks,2020,Mohamoud Ali,https://openalex.org/W3033693697
+8,OpenAlex,19,400,10.1103/physrevx.5.021005,Analytical Computation of the Epidemic Threshold on Temporal Networks,2015,Eugenio Valdano,https://openalex.org/W2048186046
+8,OpenAlex,20,401,,Link Prediction using Temporal Information in Multilayer Networks,2019,Dionysis Nikolopoulos,https://openalex.org/W2913427198
+8,OpenAlex,21,402,10.3390/sym12010100,A Feasible Temporal Links Prediction Framework Combining with Improved Gravity Model,2020,Xinyu Huang,https://openalex.org/W2997532270
+8,OpenAlex,22,403,10.1109/bigdata50022.2020.9378360,Repeating Link Prediction over Dynamic Graphs,2020,Daniele Montesi,https://openalex.org/W3136121174
+8,OpenAlex,23,404,10.1007/s41109-023-00594-z,Link prediction for ex ante influence maximization on temporal networks,2023,Eric Yanchenko,https://openalex.org/W4387025526
+8,OpenAlex,24,405,10.1145/3018661.3018669,Temporally Factorized Network Modeling for Evolutionary Network Analysis,2017,Wenchao Yu,https://openalex.org/W2583689815
+8,OpenAlex,25,406,10.1145/3543507.3583455,HGWaveNet: A Hyperbolic Graph Neural Network for Temporal Link Prediction,2023,Qijie Bai,https://openalex.org/W4367047173
+9,OpenAlex,1,407,10.1145/3648471,"Utilizing BERT for Information Retrieval: Survey, Applications, Resources, and Challenges",2024,Jiajia Wang,https://openalex.org/W4391840390
+9,OpenAlex,2,408,10.1145/3872961,Benchmarking Information Retrieval Models on Complex Retrieval Tasks,2026,Julian Killingback,https://openalex.org/W4416065682
+9,OpenAlex,3,409,10.1145/3406522.3446023,Cognitive Biases in Search: A Review and Reflection of Cognitive Biases in Information Retrieval,2021,Leif A. Azzopardi,https://openalex.org/W3125913709
+9,OpenAlex,4,410,10.1177/1354856517736982,From ranking algorithms to ‘ranking cultures’: Investigating the modulation of visibility in YouTube search results,2018,Bernhard Rieder,https://openalex.org/W2783918171
+9,OpenAlex,5,411,,Term selection in information retrieval,2016,K. Tamsin Maxwell,https://openalex.org/W2601711314
+9,OpenAlex,6,412,10.1145/3637211,"A Systematic Review of Fairness, Accountability, Transparency, and Ethics in Information Retrieval",2025,Nolwenn Bernard,https://openalex.org/W4389833065
+9,OpenAlex,7,413,10.18653/v1/2025.findings-emnlp.568,LightRAG: Simple and Fast Retrieval-Augmented Generation,2025,Zirui Guo,https://openalex.org/W4416034797
+9,OpenAlex,8,414,10.3390/app16104813,A Multi-Stage Hybrid Retrieval Framework for the Scientific Literature with Cross-Encoder Re-Ranking,2026,Walaa Al-Joofi,https://openalex.org/W7161152276
+9,OpenAlex,9,415,10.1145/3726302.3730280,FairDiverse: A Comprehensive Toolkit for Fairness- and Diversity-aware Information Retrieval,2025,Chen Xu,https://openalex.org/W4412377028
+9,OpenAlex,10,416,10.18653/v1/2024.findings-acl.421,Cocktail: A Comprehensive Information Retrieval Benchmark with LLM-Generated Documents Integration,2024,Sunhao Dai,https://openalex.org/W4402669968
+9,OpenAlex,11,417,10.1016/j.artmed.2014.01.004,Adaptation of machine translation for multilingual information retrieval in the medical domain,2014,Pavel Pecina,https://openalex.org/W2132532452
+9,OpenAlex,12,418,,Explorations in the document vector model of information retrieval,1999,J.J. Paijmans,https://openalex.org/W1494503623
+9,OpenAlex,13,419,10.1007/978-3-031-02181-7,Pretrained Transformers for Text Ranking: BERT and Beyond,2021,Jimmy Lin,https://openalex.org/W3208821253
+9,OpenAlex,14,420,10.1145/3801438.3806927,Deep Learning–Based Intelligent Information Retrieval Optimization for English Teaching,2026,Qing Luo,https://openalex.org/W7208711635
+9,OpenAlex,15,421,10.1145/3726302.3730008,Information Retrieval in the Age of Generative AI: The RGB Model,2025,Michele Garetto,https://openalex.org/W4412378179
+9,OpenAlex,16,422,,Evaluation Methodologies for Visual Information Retrieval and Annotation,2012,Stefanie Nowak,https://openalex.org/W2411602435
+9,OpenAlex,17,423,10.70675/eb262ad0z1e3bz42f3z98edz11acf6e55a19,Towards efficient and effective vocabulary in sparse information retrieval,2026,Yuxuan Zong,https://openalex.org/W7164129416
+9,OpenAlex,18,424,10.63317/39iywyys266p,Efficient and Interpretable Information Retrieval for Product Question Answering with Heterogeneous Data,2024,Biplob Biswas,https://openalex.org/W7131778267
+9,OpenAlex,19,425,10.3390/rs13173445,A Novel Ensemble Architecture of Residual Attention-Based Deep Metric Learning for Remote Sensing Image Retrieval,2021,Qimin Cheng,https://openalex.org/W3198422076
+9,OpenAlex,20,426,10.48550/arxiv.2407.12883,BRIGHT: A Realistic and Challenging Benchmark for Reasoning-Intensive Retrieval,2025,Hongjin Su,https://openalex.org/W4406058578
+9,OpenAlex,21,427,,The Quality of Probabilistic Search in Unstructured Distributed Information Retrieval Systems,2012,Ruoxun Fu,https://openalex.org/W657439651
+9,OpenAlex,22,428,,Event based information retrieval from digital lifelogs,2020,Rashmi Gupta,https://openalex.org/W3136016467
+9,OpenAlex,23,429,10.7282/t3vh5p23,Accessing and using multilanguage information by users searching in differenct information retrieval systems,2008,"Ha, Yoo Jin",https://openalex.org/W2278383734
+9,OpenAlex,24,430,10.70675/870bb5f4zeea8z46acz8e17ze84ebb657521,"Improving the Robustness, Efficiency and Effectiveness of Neural Rankers in Information Retrieval",2026,Mathias Vast,https://openalex.org/W7239770259
+9,OpenAlex,25,431,,Evaluating Entity Relationship Recommenders in a Complex Information Retrieval Context,2014,Jack Thomas,https://openalex.org/W2259309571
+10,OpenAlex,1,432,10.1613/jair.1.11994,Fair Allocation with Diminishing Differences,2020,Erel Segal-Halevi,https://openalex.org/W3012133522
+10,OpenAlex,2,433,10.24963/ijcai.2017/174,Fair Allocation based on Diminishing Differences,2017,Erel Segal-Halevi,https://openalex.org/W2619241222
+10,OpenAlex,3,14,10.1016/j.artint.2015.06.002,Fair assignment of indivisible objects under ordinal preferences,2015,Haris Aziz,https://openalex.org/W2107944092
+10,OpenAlex,4,235,10.65109/auxi8882,Fair assignment of indivisible objects under ordinal preferences,2014,Haris Aziz,https://openalex.org/W2953226663
+10,OpenAlex,5,255,,Proportional allocation of indivisible resources under ordinal and uncertain preferences.,2022,Zihao Li,https://openalex.org/W7238692619
+10,OpenAlex,6,434,10.48550/arxiv.2011.04306,Efficient allocation with ordinal preference intensities,2020,Georgios Gerasímou,https://openalex.org/W3101215023
+10,OpenAlex,7,233,10.1609/aaai.v35i6.16689,Fair and Efficient Allocations under Lexicographic Preferences,2021,Hadi Hosseini,https://openalex.org/W3173672019
+10,OpenAlex,8,243,10.1609/aaai.v29i1.9329,Matching with Dynamic Ordinal Preferences,2015,Hadi Hosseini,https://openalex.org/W2189755050
+10,OpenAlex,9,246,10.65109/lyep9074,Optimal Reallocation under Additive and Ordinal Preferences,2016,Haris Aziz,https://openalex.org/W2340867128
+10,OpenAlex,10,435,10.2139/ssrn.1872713,"Ordinal Efficiency, Fairness, and Incentives in Large Markets",2011,Qingmin Liu,https://openalex.org/W2289552658
+10,OpenAlex,11,436,10.1007/s40505-015-0089-1,A generalization of the AL method for fair allocation of indivisible objects,2015,Haris Aziz,https://openalex.org/W1752254611
+10,OpenAlex,12,437,,Incentives in One-Sided Matching Problems With Ordinal Preferences,2016,Hadi Hosseini,https://openalex.org/W2507972431
+10,OpenAlex,13,264,,Social Shock Sharing and Stochastic Dominance,2019,Christophe Muller,https://openalex.org/W2922623264
+10,OpenAlex,14,251,10.1007/s40505-014-0047-3,A characterization of stochastic dominance efficiency,2014,Haris Aziz,https://openalex.org/W2039807255
+10,OpenAlex,15,438,10.1007/s11135-012-9726-z,Roots and effects of financial misperception in a stochastic dominance framework,2012,Rosella Castellano,https://openalex.org/W1987852646
+10,OpenAlex,16,439,10.3233/faia240909,Fairness in Repeated House Allocation,2024,Karl Jochen Micheel,https://openalex.org/W4403487026
+10,OpenAlex,17,440,,Truthful and Fair Resource Allocation,2013,John K. Lai,https://openalex.org/W1885840634
+10,OpenAlex,18,441,10.48550/arxiv.2606.16816,Verification of Stochastic Dominance Envy-Freeness in Time Proportional to Input Size,2026,Kui Wang Choi,https://openalex.org/W7164926837
+10,OpenAlex,19,442,10.1145/3391403.3399537,Best of Both Worlds: Ex-Ante and Ex-Post Fairness in Resource Allocation,2020,Rupert Freeman,https://openalex.org/W3041274884
+10,OpenAlex,20,443,10.1146/annurev-economics-080218-025559,Fair Division in the Internet Age,2019,Herve J. Moulin,https://openalex.org/W2944952006
+10,OpenAlex,21,444,10.32657/10356/182150,Fairness and efficiency in resource allocation,2025,Zihao Li,https://openalex.org/W4407130318
+10,OpenAlex,22,445,10.4230/lipics.fsttcs.2015.543,Allocation of Divisible Goods Under Lexicographic Preferences,2012,Leonard J. Schulman,https://openalex.org/W1691273146
+10,OpenAlex,23,446,10.7907/qfrht-74t85,Fairness and efficiency for probabilistic allocations with endowments,2018,Federico Echenique,https://openalex.org/W3124413808
+10,OpenAlex,24,250,10.48550/arxiv.1603.07392,A Comment on the Averseness of Random Serial Dictatorship to Stochastic Dominance Efficiency,2016,Haris Aziz,https://openalex.org/W2308243944
+10,OpenAlex,25,447,10.1007/s00355-019-01231-4,‘Fair’ welfare comparisons with heterogeneous tastes: subjective versus revealed preferences,2020,Alpaslan Akay,https://openalex.org/W2743851803

@@ -1,0 +1,292 @@
+{
+  "mathoverflow": {
+    "primary": "a2q",
+    "layers": {
+      "a2q": {
+        "rows": 107581,
+        "raw_nodes": 21688,
+        "time_nonpositive": 0,
+        "loops": 3443,
+        "clean": 104138,
+        "first": 1254192988,
+        "last": 1457261621,
+        "shared_ids": {
+          "a2q": 21688,
+          "c2q": 14040,
+          "c2a": 13415
+        }
+      },
+      "c2q": {
+        "rows": 203639,
+        "raw_nodes": 16836,
+        "time_nonpositive": 0,
+        "loops": 56990,
+        "clean": 146649,
+        "first": 1254271421,
+        "last": 1457260401,
+        "shared_ids": {
+          "a2q": 14040,
+          "c2q": 16836,
+          "c2a": 9486
+        }
+      },
+      "c2a": {
+        "rows": 195330,
+        "raw_nodes": 13840,
+        "time_nonpositive": 0,
+        "loops": 55676,
+        "clean": 139654,
+        "first": 1254206196,
+        "last": 1457261724,
+        "shared_ids": {
+          "a2q": 13415,
+          "c2q": 9486,
+          "c2a": 13840
+        }
+      }
+    },
+    "raw_union_nodes": 24818,
+    "cut_seconds": [
+      1374030119,
+      1413376268
+    ],
+    "n_events": [
+      72897,
+      15621,
+      15620
+    ],
+    "original_queries": [
+      46293,
+      9026,
+      8923
+    ],
+    "excluded_history": [
+      6478,
+      1623,
+      1769
+    ],
+    "warm_first_role_unique": [
+      39815,
+      7403,
+      7154
+    ],
+    "warm_senders": [
+      3059,
+      1424,
+      1522
+    ],
+    "lists": [
+      39815,
+      7403,
+      7154
+    ],
+    "no_reverse_queries": [
+      38271,
+      7213,
+      6943
+    ],
+    "no_reverse_senders": [
+      3051,
+      1419,
+      1505
+    ],
+    "candidate_min": [
+      2,
+      8896,
+      11561
+    ],
+    "candidate_max": [
+      9984,
+      12982,
+      15870
+    ],
+    "slots": [
+      167447256,
+      83852189,
+      101386835
+    ],
+    "list_slots": [
+      167447256,
+      83852189,
+      101386835
+    ],
+    "no_reverse_candidate_min": [
+      2,
+      8757,
+      11375
+    ],
+    "no_reverse_candidate_max": [
+      9984,
+      12980,
+      15870
+    ],
+    "no_reverse_slots": [
+      166574512,
+      83608036,
+      101095159
+    ],
+    "at_least_one_reverse_candidate": [
+      36468,
+      6894,
+      6738
+    ]
+  },
+  "higgs_reply": {
+    "primary": "RE",
+    "layers": {
+      "MT": {
+        "rows": 171237,
+        "raw_nodes": 116408,
+        "time_nonpositive": 0,
+        "loops": 7081,
+        "clean": 164156,
+        "first": 1341100972,
+        "last": 1341705552,
+        "shared_ids": {
+          "MT": 116408,
+          "RE": 38918,
+          "RT": 68208
+        }
+      },
+      "RE": {
+        "rows": 36902,
+        "raw_nodes": 38918,
+        "time_nonpositive": 0,
+        "loops": 507,
+        "clean": 36395,
+        "first": 1341100972,
+        "last": 1341705530,
+        "shared_ids": {
+          "MT": 38918,
+          "RE": 38918,
+          "RT": 21346
+        }
+      },
+      "RT": {
+        "rows": 354930,
+        "raw_nodes": 256491,
+        "time_nonpositive": 0,
+        "loops": 0,
+        "clean": 354930,
+        "first": 1341101181,
+        "last": 1341705593,
+        "shared_ids": {
+          "MT": 68208,
+          "RE": 21346,
+          "RT": 256491
+        }
+      }
+    },
+    "raw_union_nodes": 304691,
+    "cut_seconds": [
+      1341449835,
+      1341511909
+    ],
+    "n_events": [
+      25477,
+      5459,
+      5459
+    ],
+    "original_queries": [
+      1520,
+      401,
+      473
+    ],
+    "excluded_history": [
+      328,
+      54,
+      101
+    ],
+    "warm_first_role_unique": [
+      1192,
+      347,
+      372
+    ],
+    "warm_senders": [
+      929,
+      298,
+      324
+    ],
+    "lists": [
+      1192,
+      347,
+      372
+    ],
+    "no_reverse_queries": [
+      1101,
+      321,
+      326
+    ],
+    "no_reverse_senders": [
+      872,
+      274,
+      287
+    ],
+    "candidate_min": [
+      170,
+      13105,
+      15804
+    ],
+    "candidate_max": [
+      13091,
+      15772,
+      18297
+    ],
+    "slots": [
+      8521721,
+      4985637,
+      6341369
+    ],
+    "list_slots": [
+      8521721,
+      4985637,
+      6341369
+    ],
+    "no_reverse_candidate_min": [
+      170,
+      13105,
+      15803
+    ],
+    "no_reverse_candidate_max": [
+      13089,
+      15772,
+      18297
+    ],
+    "no_reverse_slots": [
+      8520270,
+      4984884,
+      6339523
+    ],
+    "at_least_one_reverse_candidate": [
+      299,
+      83,
+      122
+    ]
+  },
+  "files": {
+    "sx-mathoverflow-a2q.txt.gz": {
+      "url": "https://snap.stanford.edu/data/sx-mathoverflow-a2q.txt.gz",
+      "sha": "1e160dcd3e685f7467f4869451899bae0299016080ae994895a900b57812ca78",
+      "member_sha": "51a0728050659cee0a59a63f7d84db889c4d64afe36220c381046bc20464f65e",
+      "rows": 107581
+    },
+    "sx-mathoverflow-c2q.txt.gz": {
+      "url": "https://snap.stanford.edu/data/sx-mathoverflow-c2q.txt.gz",
+      "sha": "ee99942bc234cb3596e93a5c49ce8e3bd82af6dcca4adb687f287b2eef5f0a3e",
+      "member_sha": "7728dc851dad6834ac669f843c159270231c36e9b7e8a7f3682a1bd6e4876bf3",
+      "rows": 203639
+    },
+    "sx-mathoverflow-c2a.txt.gz": {
+      "url": "https://snap.stanford.edu/data/sx-mathoverflow-c2a.txt.gz",
+      "sha": "bdfa7b71ba564c8b9307ae9892ab7138c35ac5a0e4a285cb9021d1e6598a27a4",
+      "member_sha": "76c0ee20dcb9dcaa038549b678252df7b2436ab0bdb2d035057258e8723d6f84",
+      "rows": 195330
+    },
+    "higgs-activity_time.txt.gz": {
+      "url": "https://snap.stanford.edu/data/higgs-activity_time.txt.gz",
+      "sha": "901b199716a23b0fc0371705e3ae9941b5c9493277aec65456abc4988674ad79",
+      "member_sha": "6487c03bb5f0f966447a7a7410c5ba124f7ddf1b3d7ff9c3a94d20891214225b",
+      "rows": 563069
+    }
+  }
+}

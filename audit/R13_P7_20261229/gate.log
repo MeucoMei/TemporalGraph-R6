@@ -1,0 +1,3 @@
+REPLAY PASS mathoverflow 2026-12-29T00:58:43.828880+00:00
+REPLAY PASS higgs_reply 2026-12-29T00:58:47.199183+00:00
+NOT_CONFIRMED {'critical': 2.474555128739484, 'passed': 0, 'total': 6} {'critical': 3.7636678496921987, 'passed': 0, 'total': 18}

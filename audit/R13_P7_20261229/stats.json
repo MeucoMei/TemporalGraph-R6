@@ -1,0 +1,79 @@
+{
+  "start": "2026-12-29T00:58:47.200202+00:00",
+  "gate": "db192aa26b1299274a48fde6c1260b4eeff51bd4e6ec94b9338fb2050788974a",
+  "code": "1b3a7cb40cba19a4e646b5484a8b0fc7aad1185eca47f435addea4bc13f5d651",
+  "draws": 5000,
+  "batch": 32,
+  "seeds": [
+    27071,
+    27072
+  ],
+  "sites": {
+    "mathoverflow": {
+      "input": "73cfac43c3f13f262ef5fb020e31e27248b3a6471f1927a0f99471927337b36f",
+      "counts": {
+        "all": [
+          7154,
+          1522,
+          2862,
+          20
+        ],
+        "U": [
+          6943,
+          1505,
+          2840,
+          20
+        ],
+        "V": [
+          211,
+          149,
+          151,
+          20
+        ]
+      }
+    },
+    "higgs_reply": {
+      "input": "04d4102c95a2625c870da38348a7cce5d85dc902a45ec5daa978a78a7ac7326f",
+      "counts": {
+        "all": [
+          372,
+          324,
+          279,
+          20
+        ],
+        "U": [
+          326,
+          287,
+          244,
+          20
+        ],
+        "V": [
+          46,
+          42,
+          45,
+          17
+        ]
+      }
+    }
+  },
+  "primary": {
+    "critical": 2.474555128739484,
+    "passed": 0,
+    "total": 6
+  },
+  "secondary": {
+    "critical": 3.7636678496921987,
+    "passed": 0,
+    "total": 18
+  },
+  "rec_features_U_passed": 0,
+  "decision": "NOT_CONFIRMED",
+  "independent_reciprocity_gain": false,
+  "end": "2026-12-29T00:58:48.439555+00:00",
+  "seconds": 1.2405730999962543,
+  "files": {
+    "metrics.csv": "bdd4e55d926ed05d371ab2e5d6f5626fde339ebf2ac98879cc1929c7e0fe903e",
+    "contrasts.csv": "7457572fe7f3c45def9e88f79c97900636f7f030b7a476dc39a1016e19615b92",
+    "changes.csv": "1735452122af170031166c76b984bb11957181939aae5ad28556aac1b21ddb3c"
+  }
+}

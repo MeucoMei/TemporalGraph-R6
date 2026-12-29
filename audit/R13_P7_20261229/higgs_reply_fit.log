@@ -1,0 +1,5 @@
+PREP higgs_reply {'start': '2026-12-29T00:50:25.902775+00:00', 'env': {'python': '3.12.10', 'numpy': '2.5.3', 'scipy': '1.18.1', 'lightgbm': '4.6.0'}, 'features': ['in', 'unique_in', 'out', 'since_last', 'since_first', 'exp_1d', 'common_out', 'directed_two', 'reverse', 'reverse_count', 'reverse_delay', 'src_mutual', 'dst_mutual'], 'code': {'fit.py': '9a084a2ace14b0c13655e8da63235f50c046c0555d42b92a68f9adb906a60bed', 'history.py': '4bea4ccfedcee34de77d4eb4c78aa8ad8ffebebbf5d22f90bacaeea5953c552d', 'protocol.md': 'c7aafbfc435c68d78bb29475950b0211e9e59c9d52762295711eb11feafb75f9'}}
+FIT higgs_reply 347 3.3849308999997447
+LOCKED_MODEL higgs_reply tree 0.10918410000158474
+LOCKED_MODEL higgs_reply plain 0.12111390000063693
+SEALED higgs_reply 2026-12-29T00:50:29.601773+00:00 3.691624099999899

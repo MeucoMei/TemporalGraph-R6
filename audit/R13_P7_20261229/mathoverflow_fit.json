@@ -1,0 +1,83 @@
+{
+  "start": "2026-12-29T00:50:30.441225+00:00",
+  "env": {
+    "python": "3.12.10",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "lightgbm": "4.6.0"
+  },
+  "features": [
+    "in",
+    "unique_in",
+    "out",
+    "since_last",
+    "since_first",
+    "exp_1d",
+    "common_out",
+    "directed_two",
+    "reverse",
+    "reverse_count",
+    "reverse_delay",
+    "src_mutual",
+    "dst_mutual"
+  ],
+  "code": {
+    "fit.py": "9a084a2ace14b0c13655e8da63235f50c046c0555d42b92a68f9adb906a60bed",
+    "history.py": "4bea4ccfedcee34de77d4eb4c78aa8ad8ffebebbf5d22f90bacaeea5953c552d",
+    "protocol.md": "c7aafbfc435c68d78bb29475950b0211e9e59c9d52762295711eb11feafb75f9"
+  },
+  "site": "mathoverflow",
+  "phase": "dev",
+  "events": 15621,
+  "queries": 7403,
+  "senders": 1424,
+  "candidate_sizes": [
+    8896.0,
+    10592.0,
+    11340.0,
+    12068.0,
+    12982.0
+  ],
+  "query_sha256": "610c24fa93629ed1eb46204be88c71b875628198cfc3a6c81904a2f2eccbfc95",
+  "list_sha256": "769714ef12b7dd21fc85287f7da16b09f89d1c86d073e21a805aa31c7fd74e92",
+  "previous_cut": 1374030119,
+  "warm_first_role_unique": 7403,
+  "warm_senders": 1424,
+  "lists": 7403,
+  "no_reverse_queries": 7213,
+  "no_reverse_senders": 1419,
+  "candidate_min": 8896,
+  "candidate_max": 12982,
+  "slots": 83852189,
+  "list_slots": 83852189,
+  "sample_sha256": "2835f2ef714209e1a798bbcfe030e3477f4d991baf8bf5a4ab60546a121692a8",
+  "development_seconds": 15.874259000003804,
+  "softmax": {
+    "iterations": 60,
+    "objective": 2.4920573342390524,
+    "converged": true,
+    "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+  },
+  "linear_seconds": 2.66062729999976,
+  "tree_seconds": 1.9579892000037944,
+  "plain_seconds": 1.8136833000025945,
+  "tree_parameters": {
+    "objective": "lambdarank",
+    "learning_rate": 0.1,
+    "num_leaves": 15,
+    "min_data_in_leaf": 20,
+    "seed": 1307,
+    "deterministic": true,
+    "force_col_wise": true,
+    "num_threads": 2,
+    "verbosity": -1
+  },
+  "rounds": 32,
+  "models": {
+    "mathoverflow.npy": "95943d576bc8022482f5373214f632acbfbb0b7843a33b4724e15c88fe3f966c",
+    "mathoverflow_tree.txt": "be2fa1cc3385380b66a021d6fd39bc563f4cb30779f159ceb9ba020ad2f5c0cb",
+    "mathoverflow_plain.txt": "b5abd6d09b6ca3a5fa22ccf4908891bb4c458e835b55a70d230d0961bea6c377"
+  },
+  "end": "2026-12-29T00:50:52.756047+00:00",
+  "seconds": 22.314106799996807
+}

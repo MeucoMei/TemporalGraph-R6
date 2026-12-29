@@ -1,0 +1,30 @@
+{
+  "time": "2026-12-29T00:52:26.689931+00:00",
+  "binding": {
+    "registration": "b43e6c334cec5a037db8bd438b65ba9d890264ee",
+    "sha256": {
+      "protocol.md": "c7aafbfc435c68d78bb29475950b0211e9e59c9d52762295711eb11feafb75f9",
+      "sources/multilayer.json": "a262c3279c60c6f692bd865d79a1549a24a180d27678c9b20aedbee08cb0a04c",
+      "history.py": "4bea4ccfedcee34de77d4eb4c78aa8ad8ffebebbf5d22f90bacaeea5953c552d",
+      "fit.py": "9a084a2ace14b0c13655e8da63235f50c046c0555d42b92a68f9adb906a60bed",
+      "merge.py": "9fd4d4874ff5d2f574c926f75d00de2abc07cffcf0fbe028ea2b8c3818b8b35b",
+      "bidir.py": "1499b13e8ff21ad8591a6e6bc051af66cf3d7fc28d2989843752edbcce6d42a3",
+      "check_bidir.py": "8c270054f464007a4b9ef21c3ddfd924f6bbc7e66c9da146ac2e50c48e551460",
+      "check_bidir.json": "3a90bbd2da60726019d81f3e929b485c45e30972d65ba32d98475753f3b8c888",
+      "lock7.py": "b591a7ad563b98a07d4b233a9df44734954d200ec0308d734a7545c7aa036c70",
+      "test7.py": "7cca9d71ef3e0c19cebaf47e18968d0f25ab226d610aaf3442ebc5ec3efaf18b",
+      "stat7.py": "1b3a7cb40cba19a4e646b5484a8b0fc7aad1185eca47f435addea4bc13f5d651",
+      "gate7.py": "84fca2b674b069645fd9044d0928ef394027a007a1d1178eeda4bc1271095416",
+      "mathoverflow_fit.json": "8e656db42b4e5a80747f5fe32cc5fe7d017319a6a2f20b9332207b8299170a38",
+      "higgs_reply_fit.json": "9b028e1c06aa3a56d246dd3f1bae80b8efd15ccb53298d80f6a7844f64bcf0df"
+    },
+    "private": {
+      "mathoverflow.npy": "95943d576bc8022482f5373214f632acbfbb0b7843a33b4724e15c88fe3f966c",
+      "mathoverflow_tree.txt": "be2fa1cc3385380b66a021d6fd39bc563f4cb30779f159ceb9ba020ad2f5c0cb",
+      "mathoverflow_plain.txt": "b5abd6d09b6ca3a5fa22ccf4908891bb4c458e835b55a70d230d0961bea6c377",
+      "higgs_reply.npy": "baa13c60d8b39121c8a70b11e59ecfe17655ca03e237343773722bcb4a106330",
+      "higgs_reply_tree.txt": "0222962022624c9993918c43ea3c98cbeb956fb03aa294106a356aab521b97e1",
+      "higgs_reply_plain.txt": "13232ff6d4b22ed747c5294431638b1747ea18bd51275bc256f06d33fd0c2305"
+    }
+  }
+}

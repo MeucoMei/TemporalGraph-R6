@@ -1,0 +1,14 @@
+{
+  "scope": "Post hoc decomposition. No new endpoints tested or policies run.",
+  "start": "2026-12-29T00:59:57.443474+00:00",
+  "end": "2026-12-29T00:59:57.544745+00:00",
+  "source": "c75d0e01086d5a6ac79e154c7744a5b61f22dccf2a908ebe9515e887bc678219",
+  "results": {
+    "mathoverflow": "73cfac43c3f13f262ef5fb020e31e27248b3a6471f1927a0f99471927337b36f",
+    "higgs_reply": "04d4102c95a2625c870da38348a7cce5d85dc902a45ec5daa978a78a7ac7326f"
+  },
+  "outputs": {
+    "components.csv": "2d7dff035c307e6875fb2b1e2db8557cb7aa9f4b5e3616c4164cffd95910451d",
+    "hit_account.csv": "1bfb3be7d443c7e42da63a3518dba2903bb0ab934640be6d11871773cdce73d0"
+  }
+}

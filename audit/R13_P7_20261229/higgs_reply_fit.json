@@ -1,0 +1,83 @@
+{
+  "start": "2026-12-29T00:50:25.902775+00:00",
+  "env": {
+    "python": "3.12.10",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "lightgbm": "4.6.0"
+  },
+  "features": [
+    "in",
+    "unique_in",
+    "out",
+    "since_last",
+    "since_first",
+    "exp_1d",
+    "common_out",
+    "directed_two",
+    "reverse",
+    "reverse_count",
+    "reverse_delay",
+    "src_mutual",
+    "dst_mutual"
+  ],
+  "code": {
+    "fit.py": "9a084a2ace14b0c13655e8da63235f50c046c0555d42b92a68f9adb906a60bed",
+    "history.py": "4bea4ccfedcee34de77d4eb4c78aa8ad8ffebebbf5d22f90bacaeea5953c552d",
+    "protocol.md": "c7aafbfc435c68d78bb29475950b0211e9e59c9d52762295711eb11feafb75f9"
+  },
+  "site": "higgs_reply",
+  "phase": "dev",
+  "events": 5459,
+  "queries": 347,
+  "senders": 298,
+  "candidate_sizes": [
+    13105.0,
+    13706.5,
+    14269.0,
+    15067.0,
+    15772.0
+  ],
+  "query_sha256": "562282b12c90d2d088f87d0c8da43c299e6b7da00dfd79e9cfb7ab804a29c8fa",
+  "list_sha256": "d1fabb60d6e69c0612d5320b79a61896a7c676e07666e7dfdc9613150e6a39be",
+  "previous_cut": 1341449835,
+  "warm_first_role_unique": 347,
+  "warm_senders": 298,
+  "lists": 347,
+  "no_reverse_queries": 321,
+  "no_reverse_senders": 274,
+  "candidate_min": 13105,
+  "candidate_max": 15772,
+  "slots": 4985637,
+  "list_slots": 4985637,
+  "sample_sha256": "3de1ce317285cc9f51ae6b547cf7d296c2f85a68094f9be5923a890a094611c2",
+  "development_seconds": 3.3849308999997447,
+  "softmax": {
+    "iterations": 90,
+    "objective": 2.897964533737782,
+    "converged": true,
+    "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+  },
+  "linear_seconds": 0.07221610000124201,
+  "tree_seconds": 0.10918410000158474,
+  "plain_seconds": 0.12111390000063693,
+  "tree_parameters": {
+    "objective": "lambdarank",
+    "learning_rate": 0.1,
+    "num_leaves": 15,
+    "min_data_in_leaf": 20,
+    "seed": 1307,
+    "deterministic": true,
+    "force_col_wise": true,
+    "num_threads": 2,
+    "verbosity": -1
+  },
+  "rounds": 32,
+  "models": {
+    "higgs_reply.npy": "baa13c60d8b39121c8a70b11e59ecfe17655ca03e237343773722bcb4a106330",
+    "higgs_reply_tree.txt": "0222962022624c9993918c43ea3c98cbeb956fb03aa294106a356aab521b97e1",
+    "higgs_reply_plain.txt": "13232ff6d4b22ed747c5294431638b1747ea18bd51275bc256f06d33fd0c2305"
+  },
+  "end": "2026-12-29T00:50:29.601773+00:00",
+  "seconds": 3.691624099999899
+}

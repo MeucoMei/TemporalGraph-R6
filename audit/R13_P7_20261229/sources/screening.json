@@ -1,0 +1,35 @@
+{
+  "screened_utc": "2026-12-29T00:45:23.131256+00:00",
+  "local_roots": 15,
+  "local_files": 1566,
+  "read_errors": 0,
+  "pattern": "(?i)(?:higgs|twitter|推特|希格斯|bitcoin|\\botc\\b|math[\\s_-]*overflow|比特币|数学溢出|sx-math|btc[-_ ]?(?:otc|alpha))",
+  "extensions": [
+    ".py",
+    ".md",
+    ".ps1",
+    ".sh",
+    ".rst",
+    ".tex",
+    ".yml",
+    ".yaml",
+    ".bib",
+    ".toml"
+  ],
+  "exclusions": [
+    "(?i)^(\\.git|raw|envs?|venv|\\.venv|\\.tox|__pycache__|checkpoints|data|node_modules|vendor|temp|tmp|transfer|official|site-packages|private|results|public|.cache|logs?|build|dist)$",
+    "(?i)(^|[_-])(rank[s]?|test|metrics|weights|coeff|performance|output|evaluat|result|score[s]?)([._-]|$)|PRIVATE"
+  ],
+  "max_bytes": 2097152,
+  "matched_file_terms": {
+    "twitter": 1,
+    "bitcoin": 131,
+    "otc": 12
+  },
+  "records": {
+    "prior.py": "1fba3af5975ec232ddcf23fae28ebc2ef780f18f18202afd85b5cc4594eab54a",
+    "structure.py": "01e3fbf772e80e5c8ff6b1a4976325286d8685c591f2ba1423016544f8a12951",
+    "structure.json": "09bd2fe7ada288b4c913a44881740dbdc8e2e270c695dbc96a2c8d18ef02fee7",
+    "local_search.json": "421113a42a949f3c01d8d498d795174a76ee2592c31133650c611c4708b23c7a"
+  }
+}
