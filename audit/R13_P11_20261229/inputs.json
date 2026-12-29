@@ -1,0 +1,102 @@
+{
+  "facebook": {
+    "release": 8,
+    "manifest": "b60fcb913585b602b6be1f5ac148485958cb941fd94681c21e83c18722588768",
+    "structure": "93e2d98bedaacb21f7675530651a0a8be25c55cb9a26cd46236ba1554d96ef06",
+    "reader": "a5d0b18b6f79a90397e40128dfef76b893f0ca97bdcd0412014c519d1228250c",
+    "source": "https://nrvis.com/download/data/misc/facebook-wosn-wall.zip",
+    "sha256": "f57a62de3675bdb8a10f64312ba3e329260efdcbb9631edcd18ab56fb4791a70",
+    "inner": "572346c5e9192616cdb9a55ac913de1ebade3e3619aaa94689b4d5142a594467",
+    "n": 100000,
+    "last": 1172359938,
+    "known_U": [
+      12324,
+      2386,
+      2255
+    ]
+  },
+  "greek": {
+    "release": 8,
+    "manifest": "b60fcb913585b602b6be1f5ac148485958cb941fd94681c21e83c18722588768",
+    "structure": "93e2d98bedaacb21f7675530651a0a8be25c55cb9a26cd46236ba1554d96ef06",
+    "reader": "a5d0b18b6f79a90397e40128dfef76b893f0ca97bdcd0412014c519d1228250c",
+    "source": "https://konect.unamur.be/files/download.tsv.wiki_talk_el.tar.bz2",
+    "sha256": "f0d5c15a5f629836016590d1fa91440433fac061f027ae58d45d386b1d075c5d",
+    "inner": "454e5d561e6c39b2c8d0e8669c1e14247ed2e321ec99f9e0ea7b02f631cff021",
+    "n": 100000,
+    "last": 1366646071,
+    "known_U": [
+      8327,
+      1620,
+      1696
+    ]
+  },
+  "lkml": {
+    "release": 9,
+    "manifest": "0f99dde0c18adc74b02307d9d2375d83443e311ce978e7f70a04a9686a0356d5",
+    "structure": "d775468cec4ee1101a56a390163d25afb430b96b4aee76f7408f787dd248f0b0",
+    "reader": "7920371c3ec6c61d0d32e48e65168cea6e79c141f80b81cf0fd75154a46cc3a6",
+    "source": "https://konect.unamur.be/files/download.tsv.lkml-reply.tar.bz2",
+    "sha256": "37962f1b60c9b5ee0336cf2cdbedf969309bf1f0b2c1b068c30f1c077c6da804",
+    "inner": "339f72e12798a7b2667934a74e5e7c3eb7246126b54a066803a00821b70f3bde",
+    "n": 100000,
+    "last": 1163954017,
+    "known_U": [
+      14123,
+      2481,
+      2490
+    ]
+  },
+  "hn": {
+    "release": 9,
+    "manifest": "0f99dde0c18adc74b02307d9d2375d83443e311ce978e7f70a04a9686a0356d5",
+    "structure": "d775468cec4ee1101a56a390163d25afb430b96b4aee76f7408f787dd248f0b0",
+    "reader": "7920371c3ec6c61d0d32e48e65168cea6e79c141f80b81cf0fd75154a46cc3a6",
+    "source": "local/hn.edges",
+    "sha256": "0b22a76ecc82bc7dc321370dc8126622c53be694fde0105a15cdbfa5264bd067",
+    "inner": "0b22a76ecc82bc7dc321370dc8126622c53be694fde0105a15cdbfa5264bd067",
+    "n": 100000,
+    "last": 1206035747,
+    "known_U": [
+      31870,
+      7495,
+      8039
+    ]
+  },
+  "w3c": {
+    "release": 10,
+    "manifest": "7f9766b93f1c0e191bbb086205fd0b397ccf2f77c2f371b69c47f51eec54b256",
+    "structure": "3f774a504bed115b2cec99d243ada56ed5f1548c7c9e17286a175b3b43f2a934",
+    "reader": "4b846c84d84fa7db62d1219edb802383c573c2eb1cce5cb7b050aabe020c26d1",
+    "source": "https://networks.skewed.de/net/w3c_email/files/w3c_email.csv.zip",
+    "sha256": "fcc8a1862ada9b1fffc08aa73334b2272aecee6fc2690e800ab82889b4c7b422",
+    "inner": "5396bac23a9e7127adc76a189785b4179fac1ca792fc3b6d4faf281d1f50aef5",
+    "n": 123949,
+    "last": 1092938881,
+    "known_U": [
+      780,
+      1626,
+      1643,
+      2119,
+      2983
+    ]
+  },
+  "enron": {
+    "release": 10,
+    "manifest": "7f9766b93f1c0e191bbb086205fd0b397ccf2f77c2f371b69c47f51eec54b256",
+    "structure": "3f774a504bed115b2cec99d243ada56ed5f1548c7c9e17286a175b3b43f2a934",
+    "reader": "4b846c84d84fa7db62d1219edb802383c573c2eb1cce5cb7b050aabe020c26d1",
+    "source": "https://konect.unamur.be/files/download.tsv.enron-rm.tar.bz2",
+    "sha256": "d9e9b90c1c7ab95ec3e917fbdff21681f052ef49e9f72e22c61be38f2dffda7b",
+    "inner": "a3cb3e31b3c770cd3f3235de5399d094b0489bd725d0f3b80f5f85b3dc0d0434",
+    "n": 300011,
+    "last": 976549200,
+    "known_U": [
+      3088,
+      10746,
+      8448,
+      5277,
+      9259
+    ]
+  }
+}
