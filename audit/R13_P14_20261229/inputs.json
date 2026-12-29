@@ -1,0 +1,813 @@
+[
+ {
+  "file": "rh01",
+  "url": "https://stat.ethz.ch/pipermail/r-help/2010-January.txt.gz",
+  "attempts": [
+   [
+    "2026-12-29T06:35:08.613055+00:00",
+    "ok"
+   ]
+  ],
+  "hash": "0df83cde4515e1b27d79c5f7a1b74deb477e0c838b32ac7c2fae904ddf6998fb",
+  "raw_hash": "38daf8604f8970de6cae2977bcc1f49de71c0cc10b45f9a11341b034544da1f6",
+  "bytes": 1497443,
+  "entries": 3169
+ },
+ {
+  "file": "fb01",
+  "url": "https://lists.freebsd.org/pipermail/freebsd-questions/2010-January.txt.gz",
+  "attempts": [
+   [
+    "2026-12-29T06:35:08.613055+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:35:09.692989+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:35:10.726723+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:35:11.796668+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:35:12.850033+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:35:13.897256+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:35:14.957949+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:35:16.079451+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:35:17.478194+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:35:18.539454+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:35:19.588405+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:35:20.646606+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:37:46.421863+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:37:47.869559+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:37:48.926367+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:37:51.007750+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:37:52.082529+00:00",
+    "ok"
+   ]
+  ],
+  "hash": "3935699618f97d4d194c6706b51e8285301ffe3c1c2db6de07010b5100bbdbc4",
+  "raw_hash": "038c0eb0bdbec5fdc5156fc4f1dc330573fa9efd0d6a3090fbad71beedc8a50a",
+  "bytes": 820845,
+  "entries": 1555
+ },
+ {
+  "file": "rh02",
+  "url": "https://stat.ethz.ch/pipermail/r-help/2010-February.txt.gz",
+  "attempts": [
+   [
+    "2026-12-29T06:35:12.047411+00:00",
+    "ok"
+   ]
+  ],
+  "hash": "2dbff5da161d90f2601a01a8d920593b9698d78e63d254124cda5df9d08b39b7",
+  "raw_hash": "ae30e0a4724b34c1e25065ae0780f7d88b86651ad64f8ec8d1c02f29168538bc",
+  "bytes": 1866490,
+  "entries": 3701
+ },
+ {
+  "file": "fb02",
+  "url": "https://lists.freebsd.org/pipermail/freebsd-questions/2010-February.txt.gz",
+  "attempts": [
+   [
+    "2026-12-29T06:35:15.113077+00:00",
+    "ok"
+   ]
+  ],
+  "hash": "d5065d48462c7841e6b9fa253b48471e8cee27c7fb69a09d401811a09410dac5",
+  "raw_hash": "d86f65e833b6e284de8ecf9224ca276e0afdb211e00ddaaa29496e9cf5fc5623",
+  "bytes": 631431,
+  "entries": 1186
+ },
+ {
+  "file": "rh03",
+  "url": "https://stat.ethz.ch/pipermail/r-help/2010-March.txt.gz",
+  "attempts": [
+   [
+    "2026-12-29T06:35:21.699372+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:35:22.751505+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:35:23.829776+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:35:24.877844+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:35:25.939322+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:35:28.005509+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:35:29.037871+00:00",
+    "ok"
+   ]
+  ],
+  "hash": "624e0f92911db4258a8d14622fe37e207fb1645ed99497540c1cb09dfd4f3eda",
+  "raw_hash": "a5f2bb91c2fa658b40eb483faf88a131bd3dcad5d9e80c873a3b9b623d5c2342",
+  "bytes": 1912203,
+  "entries": 3942
+ },
+ {
+  "file": "fb03",
+  "url": "https://lists.freebsd.org/pipermail/freebsd-questions/2010-March.txt.gz",
+  "attempts": [
+   [
+    "2026-12-29T06:35:22.018256+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:35:23.059110+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:35:24.114467+00:00",
+    "ok"
+   ]
+  ],
+  "hash": "7eaf0deb222e5fe26884e190066fd5ab278770393626761655631b4332030b79",
+  "raw_hash": "22c1af995d214a0244638a11eb35f839cd8dfe2cb6e5157437c290a1f8f74518",
+  "bytes": 685513,
+  "entries": 1464
+ },
+ {
+  "file": "rh04",
+  "url": "https://stat.ethz.ch/pipermail/r-help/2010-April.txt.gz",
+  "attempts": [
+   [
+    "2026-12-29T06:35:27.137994+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:35:28.401315+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:35:30.452864+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:35:31.500752+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:35:32.580429+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:35:33.624151+00:00",
+    "ok"
+   ]
+  ],
+  "hash": "b6b53d6177d570428b6e15c6e0080c819aee9c65018863cb9adc94cee68e4a46",
+  "raw_hash": "77d4e90847c63726abc488dc47432f13b41027aba0297709add2f65876f82491",
+  "bytes": 1683929,
+  "entries": 3402
+ },
+ {
+  "file": "fb04",
+  "url": "https://lists.freebsd.org/pipermail/freebsd-questions/2010-April.txt.gz",
+  "attempts": [
+   [
+    "2026-12-29T06:35:32.632524+00:00",
+    "ok"
+   ]
+  ],
+  "hash": "429d2e4493eddc72a9a3b35c40cefde91529d53b62377b2dc1d6b994314114cb",
+  "raw_hash": "93d6d5cf1395c603e53fa3a4f5b391a09ab003d361918802432565994b866e77",
+  "bytes": 652433,
+  "entries": 1288
+ },
+ {
+  "file": "rh05",
+  "url": "https://stat.ethz.ch/pipermail/r-help/2010-May.txt.gz",
+  "attempts": [
+   [
+    "2026-12-29T06:35:40.984317+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:35:42.016215+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:35:46.809108+00:00",
+    "ok"
+   ]
+  ],
+  "hash": "d5f0bd2e8d7102b7bef545912b3538ae7e77cf3eee695d9635214a40d2172704",
+  "raw_hash": "e20d142bf7adc0f45656135c172c4110d7b23fee8c63bc748770ccb2d2eff873",
+  "bytes": 1765208,
+  "entries": 3674
+ },
+ {
+  "file": "fb05",
+  "url": "https://lists.freebsd.org/pipermail/freebsd-questions/2010-May.txt.gz",
+  "attempts": [
+   [
+    "2026-12-29T06:35:41.445686+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:35:46.798033+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:35:47.877777+00:00",
+    "ok"
+   ]
+  ],
+  "hash": "6dfd435091d7c78e862ddf46f36b52c74811e820bdba3aea5945421ed8b5364f",
+  "raw_hash": "89044c71c9e9f4232e814fcc52b5e359ba577f27553dffe88049001ee817e715",
+  "bytes": 621973,
+  "entries": 1205
+ },
+ {
+  "file": "rh06",
+  "url": "https://stat.ethz.ch/pipermail/r-help/2010-June.txt.gz",
+  "attempts": [
+   [
+    "2026-12-29T06:35:51.504054+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:35:52.550409+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:35:53.602737+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:35:54.644209+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:35:55.658277+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:35:56.661216+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:35:57.669274+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:35:58.669474+00:00",
+    "ok"
+   ]
+  ],
+  "hash": "b6216f1aa49e0dd90a53e15e4ae1fe36c7e188882620839ebea9307f210982e7",
+  "raw_hash": "c552c9b09eadadd59dbf372af9b4f1f9dc1f7d317e9c9aa1b48f7cbfb66ab8d4",
+  "bytes": 2209593,
+  "entries": 3389
+ },
+ {
+  "file": "fb06",
+  "url": "https://lists.freebsd.org/pipermail/freebsd-questions/2010-June.txt.gz",
+  "attempts": [
+   [
+    "2026-12-29T06:36:00.641215+00:00",
+    "ok"
+   ]
+  ],
+  "hash": "b636eeca7b0636b2c37c594cbc1e605f302515bb7726bc59f78fcde45ee6fcdc",
+  "raw_hash": "af61792e1a2ddf81dc670d0ec5a4062c62df163459aaa8e0044d6f27d076489e",
+  "bytes": 647912,
+  "entries": 1259
+ },
+ {
+  "file": "rh07",
+  "url": "https://stat.ethz.ch/pipermail/r-help/2010-July.txt.gz",
+  "attempts": [
+   [
+    "2026-12-29T06:36:03.415883+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:36:04.462771+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:36:05.523734+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:36:06.580163+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:36:07.634981+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:36:08.672109+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:36:09.682204+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:36:10.707877+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:36:11.713054+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:36:12.708696+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:36:13.728078+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:36:14.729131+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:37:46.480338+00:00",
+    "ok"
+   ]
+  ],
+  "hash": "eb587404382aa1dc45dedc727ca226f1cbf84b710aba4f594bac07382f9c6eb4",
+  "raw_hash": "67637844daf0890659866f6f20077b4678d88e31453dfc4ec5e89d6cbddb8033",
+  "bytes": 1639518,
+  "entries": 3468
+ },
+ {
+  "file": "fb07",
+  "url": "https://lists.freebsd.org/pipermail/freebsd-questions/2010-July.txt.gz",
+  "attempts": [
+   [
+    "2026-12-29T06:36:08.220354+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:36:09.210820+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:36:10.224213+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:36:11.225586+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:36:12.242721+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:36:13.259849+00:00",
+    "ok"
+   ]
+  ],
+  "hash": "19fbb21c9f4b8dd76a976d22bd4f59c7e3ccee80876a81fd3f37f6f615b00d01",
+  "raw_hash": "f4735c5d288a8ceb7b2d99ca4f5d5550ce9b367c9660e005ebab7a1bd160581c",
+  "bytes": 665658,
+  "entries": 1376
+ },
+ {
+  "file": "rh08",
+  "url": "https://stat.ethz.ch/pipermail/r-help/2010-August.txt.gz",
+  "attempts": [
+   [
+    "2026-12-29T06:36:15.742613+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:36:16.799163+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:36:17.847012+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:36:18.886380+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:36:19.937369+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:36:20.992257+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:36:22.051894+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:36:23.123795+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:36:28.374715+00:00",
+    "ok"
+   ]
+  ],
+  "hash": "9f93c915eb826a4f6297c8380b020c997fd8a7af0e4ad568c41feda9e82ac9a6",
+  "raw_hash": "f6ad3ebf13e9088b9843b315adf9b1dc3f0fcff2591b12bb09c702cfb96965d3",
+  "bytes": 1847819,
+  "entries": 3509
+ },
+ {
+  "file": "fb08",
+  "url": "https://lists.freebsd.org/pipermail/freebsd-questions/2010-August.txt.gz",
+  "attempts": [
+   [
+    "2026-12-29T06:36:19.626569+00:00",
+    "ok"
+   ]
+  ],
+  "hash": "6e7c7abbd75ce3d4da3096501b01598462b546b6a794f07fdf1f74915d4d59fa",
+  "raw_hash": "bfefbf25f7c10f2a77171fc58d9283bb6c6a44f40e3337b7dc102f17d61d74bf",
+  "bytes": 684789,
+  "entries": 1508
+ },
+ {
+  "file": "rh09",
+  "url": "https://stat.ethz.ch/pipermail/r-help/2010-September.txt.gz",
+  "attempts": [
+   [
+    "2026-12-29T06:36:28.453472+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:36:29.515542+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:36:30.836646+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:36:31.882528+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:36:33.223977+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:36:34.286895+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:36:36.354969+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:36:37.414322+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:36:38.450894+00:00",
+    "ok"
+   ]
+  ],
+  "hash": "1d2a00796cbe4820f625d9e16e12dda5eeb5f56c0f4c4bce5db39ba2d777c71b",
+  "raw_hash": "8e2ece09269578093796e2ef4f092a4a0678646c142df00aa78b180dc565d649",
+  "bytes": 1598857,
+  "entries": 3514
+ },
+ {
+  "file": "fb09",
+  "url": "https://lists.freebsd.org/pipermail/freebsd-questions/2010-September.txt.gz",
+  "attempts": [
+   [
+    "2026-12-29T06:36:33.169971+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:36:34.225900+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:36:35.293897+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:36:38.404534+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:36:39.757213+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:36:40.818621+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:36:41.885790+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:36:47.664046+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:36:48.712225+00:00",
+    "ok"
+   ]
+  ],
+  "hash": "389fb71599ba8dbb2a31648114a7a36d3c52c505286285dbd6971e5e22ceb0d2",
+  "raw_hash": "73cc333e3714d5853f05c1fa9c79d39a46a6587aec64a3828558c56acd16dc7c",
+  "bytes": 546250,
+  "entries": 1045
+ },
+ {
+  "file": "rh10",
+  "url": "https://stat.ethz.ch/pipermail/r-help/2010-October.txt.gz",
+  "attempts": [
+   [
+    "2026-12-29T06:36:41.998459+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:36:43.042095+00:00",
+    "ok"
+   ]
+  ],
+  "hash": "33c1fed191f1c44ed1ad27c8c7b8f02cf2ac1771a0c70baf7aef5de14905a5f8",
+  "raw_hash": "64d9a6a2bce760f4d07b8ad0bae6d3deabbf5e133662858d8894232836d44f31",
+  "bytes": 1771950,
+  "entries": 3702
+ },
+ {
+  "file": "fb10",
+  "url": "https://lists.freebsd.org/pipermail/freebsd-questions/2010-October.txt.gz",
+  "attempts": [
+   [
+    "2026-12-29T06:36:49.437894+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:36:50.498091+00:00",
+    "ok"
+   ]
+  ],
+  "hash": "03c2d1ff297ef21c54654b31e38929fcac9688d73bac76228c85cf83aca4cbb6",
+  "raw_hash": "f6dde9ef439f52dae76445d9cdd688209c409f8fc3412dd4219e1e655607c339",
+  "bytes": 598551,
+  "entries": 1190
+ },
+ {
+  "file": "rh11",
+  "url": "https://stat.ethz.ch/pipermail/r-help/2010-November.txt.gz",
+  "attempts": [
+   [
+    "2026-12-29T06:36:53.202219+00:00",
+    "ok"
+   ]
+  ],
+  "hash": "ef635a76aa7d285b77bd776821fefa9cd81320976784a169f5e31b015f25191b",
+  "raw_hash": "eb38edf60e112cd16524dc78453c3834d36237b32483796332c611175df6e5ac",
+  "bytes": 1823053,
+  "entries": 3714
+ },
+ {
+  "file": "fb11",
+  "url": "https://lists.freebsd.org/pipermail/freebsd-questions/2010-November.txt.gz",
+  "attempts": [
+   [
+    "2026-12-29T06:36:58.944210+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:36:59.995994+00:00",
+    "ok"
+   ]
+  ],
+  "hash": "0fd08b0391764069f25565322859a644ef5df33f182fe1945242cfedc789bda3",
+  "raw_hash": "f41c5546f9992707d27284410a7b8bccff589a1d9be4e78820eb3b93afb10d2f",
+  "bytes": 669953,
+  "entries": 1280
+ },
+ {
+  "file": "rh12",
+  "url": "https://stat.ethz.ch/pipermail/r-help/2010-December.txt.gz",
+  "attempts": [
+   [
+    "2026-12-29T06:37:01.238345+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:37:03.586335+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:37:06.144808+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:37:07.190929+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:37:08.235504+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:37:09.305957+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:37:15.110616+00:00",
+    "ok"
+   ]
+  ],
+  "hash": "050e2a3b54caf3fa38498e24cbb88cbd1c2f5caf73dcabd4142d893786f47fa1",
+  "raw_hash": "60065aa6307978c68dd484df9c6d1903d9e5c61df60bc8a170692d1c8ad3b4d8",
+  "bytes": 1286599,
+  "entries": 2706
+ },
+ {
+  "file": "fb12",
+  "url": "https://lists.freebsd.org/pipermail/freebsd-questions/2010-December.txt.gz",
+  "attempts": [
+   [
+    "2026-12-29T06:37:05.235828+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:37:07.284450+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:37:08.640219+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:37:09.700389+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:37:10.748761+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:37:15.670294+00:00",
+    "ok"
+   ]
+  ],
+  "hash": "203a42b3fede8aa9f194fbcb133bdfa82416a608e56dd74f7495a872ce494796",
+  "raw_hash": "b70c8bf23114e427e6e529ce67da8dd1bc27ce24a4a0c947cd89097a0e7626dc",
+  "bytes": 529001,
+  "entries": 1120
+ }
+]

@@ -1,0 +1,11 @@
+{
+ "roots": 17,
+ "read": 4226,
+ "failed": 0,
+ "terms": [
+  "r-help",
+  "freebsd-questions"
+ ],
+ "matches": {},
+ "excluded": "raw data, private, temp, envs, third party, compiled, large, compressed and unarchived material"
+}
