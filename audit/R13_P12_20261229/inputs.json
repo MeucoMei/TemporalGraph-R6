@@ -1,0 +1,489 @@
+[
+ {
+  "file": "py01",
+  "url": "https://mail.python.org/pipermail/python-list/2010-January.txt",
+  "attempts": [
+   [
+    "2026-12-29T05:14:13.558117+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T05:14:14.865414+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T05:14:16.055753+00:00",
+    "OK"
+   ]
+  ],
+  "hash": "4a9ae5c21cf06ac1030e2bd37f77e8e82fca10a164b146f346e62f7d4ffcbcf2",
+  "raw_hash": "4a9ae5c21cf06ac1030e2bd37f77e8e82fca10a164b146f346e62f7d4ffcbcf2",
+  "bytes": 11861334
+ },
+ {
+  "file": "ub01",
+  "url": "https://lists.ubuntu.com/archives/ubuntu-users/2010-January.txt.gz",
+  "attempts": [
+   [
+    "2026-12-29T05:14:13.559122+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T05:14:14.890099+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T05:14:16.105933+00:00",
+    "OK"
+   ]
+  ],
+  "hash": "f1d2ebdacbdcdd240c5f749ade6c6d437287c3a4de28131b08e4658a865efc15",
+  "raw_hash": "44ad60d5fc5e03c45d3b72d7233c21fcd82c402f2ac6752567c97aa4091d45a4",
+  "bytes": 1272485
+ },
+ {
+  "file": "py02",
+  "url": "https://mail.python.org/pipermail/python-list/2010-February.txt",
+  "attempts": [
+   [
+    "2026-12-29T05:14:24.470804+00:00",
+    "OK"
+   ]
+  ],
+  "hash": "16c088ed432dd12f596e716ab159f7ecd0209b3177f2c4a1994d69b2645aca5b",
+  "raw_hash": "16c088ed432dd12f596e716ab159f7ecd0209b3177f2c4a1994d69b2645aca5b",
+  "bytes": 12182443
+ },
+ {
+  "file": "ub02",
+  "url": "https://lists.ubuntu.com/archives/ubuntu-users/2010-February.txt.gz",
+  "attempts": [
+   [
+    "2026-12-29T05:14:24.668978+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T05:14:25.955595+00:00",
+    "OK"
+   ]
+  ],
+  "hash": "a90e3930e98d7faed878fad94c821d022044d4457ea9bf6b9f068c2873f3fb61",
+  "raw_hash": "e5216e537880bba3887b3d29fe2399b0d9600ebb6c38b3b69459ad1c557f3724",
+  "bytes": 1140459
+ },
+ {
+  "file": "py03",
+  "url": "https://mail.python.org/pipermail/python-list/2010-March.txt",
+  "attempts": [
+   [
+    "2026-12-29T05:14:30.141183+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T05:14:31.438263+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T05:14:32.708067+00:00",
+    "IncompleteRead",
+    null
+   ],
+   [
+    "2026-12-29T05:14:49.623698+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T05:14:50.901143+00:00",
+    "OK"
+   ]
+  ],
+  "hash": "7714191e04a93ab6bda0311cb20427d5c49b1ad5a49e435510bd3a82759c4b94",
+  "raw_hash": "7714191e04a93ab6bda0311cb20427d5c49b1ad5a49e435510bd3a82759c4b94",
+  "bytes": 9589269
+ },
+ {
+  "file": "ub03",
+  "url": "https://lists.ubuntu.com/archives/ubuntu-users/2010-March.txt.gz",
+  "attempts": [
+   [
+    "2026-12-29T05:14:34.600607+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T05:14:36.858034+00:00",
+    "OK"
+   ]
+  ],
+  "hash": "c63b03ab5d816eac2144a0921506389270a11209fc01833aff075436e22c6da9",
+  "raw_hash": "b46a7d0b4b5e3666342bad8814f1d55a5b68f377cd02796bef0422e8cf417806",
+  "bytes": 939465
+ },
+ {
+  "file": "py04",
+  "url": "https://mail.python.org/pipermail/python-list/2010-April.txt",
+  "attempts": [
+   [
+    "2026-12-29T05:14:41.655900+00:00",
+    "IncompleteRead",
+    null
+   ],
+   [
+    "2026-12-29T05:15:06.582301+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T05:15:07.828873+00:00",
+    "OK"
+   ]
+  ],
+  "hash": "2e0547902e7bf7725ca6e8a47013f7674b93c881e402655dc1bc0a1da8721e29",
+  "raw_hash": "2e0547902e7bf7725ca6e8a47013f7674b93c881e402655dc1bc0a1da8721e29",
+  "bytes": 7925131
+ },
+ {
+  "file": "ub04",
+  "url": "https://lists.ubuntu.com/archives/ubuntu-users/2010-April.txt.gz",
+  "attempts": [
+   [
+    "2026-12-29T05:15:00.859897+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T05:15:06.754200+00:00",
+    "OK"
+   ]
+  ],
+  "hash": "1d3e538cf8426458930d110b93dbcac5277522f27916378f32017ee4c9541f86",
+  "raw_hash": "69064af8e81c80f8f5c35946979867dd6c1521af8cb9a53cd223a2ff1fcc40b5",
+  "bytes": 1124893
+ },
+ {
+  "file": "py05",
+  "url": "https://mail.python.org/pipermail/python-list/2010-May.txt",
+  "attempts": [
+   [
+    "2026-12-29T05:15:10.991268+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T05:15:12.283001+00:00",
+    "OK"
+   ]
+  ],
+  "hash": "5d763db254ec1912504816491d553dd028531b8e88b10e0e9fe2ae49461668e0",
+  "raw_hash": "5d763db254ec1912504816491d553dd028531b8e88b10e0e9fe2ae49461668e0",
+  "bytes": 8750869
+ },
+ {
+  "file": "ub05",
+  "url": "https://lists.ubuntu.com/archives/ubuntu-users/2010-May.txt.gz",
+  "attempts": [
+   [
+    "2026-12-29T05:15:24.449068+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T05:15:25.723642+00:00",
+    "OK"
+   ]
+  ],
+  "hash": "dd90ec7bb4e45710f13e91137e22a55da004cacf34cc07fdbc3a3a6b73fed787",
+  "raw_hash": "d1075b5890349e28187a513c027c45b5deb71c08e992d8aaaf7acce1a7857c72",
+  "bytes": 1235105
+ },
+ {
+  "file": "py06",
+  "url": "https://mail.python.org/pipermail/python-list/2010-June.txt",
+  "attempts": [
+   [
+    "2026-12-29T05:15:29.624025+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T05:15:31.122352+00:00",
+    "OK"
+   ]
+  ],
+  "hash": "8d12fd7f42b5f81116d3f309bd1dd9ccc599ea77299352f6694e271b208216e1",
+  "raw_hash": "8d12fd7f42b5f81116d3f309bd1dd9ccc599ea77299352f6694e271b208216e1",
+  "bytes": 11777010
+ },
+ {
+  "file": "ub06",
+  "url": "https://lists.ubuntu.com/archives/ubuntu-users/2010-June.txt.gz",
+  "attempts": [
+   [
+    "2026-12-29T05:15:34.087065+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T05:15:35.358644+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T05:15:36.714023+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T05:15:38.060580+00:00",
+    "OK"
+   ]
+  ],
+  "hash": "0d07b6b3bd3e4a48bb3a3baade467dc1c850ddadaa81a3a0e98c258c2390d674",
+  "raw_hash": "2b17517eb8ba2de9a1a148cff3f2fc88ad56816272b5a408a9b39a246b7e6016",
+  "bytes": 834931
+ },
+ {
+  "file": "py07",
+  "url": "https://mail.python.org/pipermail/python-list/2010-July.txt",
+  "attempts": [
+   [
+    "2026-12-29T05:15:37.752301+00:00",
+    "IncompleteRead",
+    null
+   ],
+   [
+    "2026-12-29T05:15:57.846337+00:00",
+    "OK"
+   ]
+  ],
+  "hash": "843d6c664ff68e3b9ceac3f2958f6fcf8803802ba6ef95665da86f926c12603f",
+  "raw_hash": "843d6c664ff68e3b9ceac3f2958f6fcf8803802ba6ef95665da86f926c12603f",
+  "bytes": 9579524
+ },
+ {
+  "file": "ub07",
+  "url": "https://lists.ubuntu.com/archives/ubuntu-users/2010-July.txt.gz",
+  "attempts": [
+   [
+    "2026-12-29T05:15:44.682706+00:00",
+    "OK"
+   ]
+  ],
+  "hash": "b06e328d5d96f3c7fa216eba745f64df0c67d38dbccf93ebe892d69d1a11878a",
+  "raw_hash": "56bebf889ecb5acf8d59c39ff9b26a0663409cf42728cd6bd031584c5f0973eb",
+  "bytes": 1020079
+ },
+ {
+  "file": "py08",
+  "url": "https://mail.python.org/pipermail/python-list/2010-August.txt",
+  "attempts": [
+   [
+    "2026-12-29T05:15:51.794661+00:00",
+    "OK"
+   ]
+  ],
+  "hash": "c50d802fe504fdefc1933ddf709e513af950d1d708d0e8bbcf9937614903ee8a",
+  "raw_hash": "c50d802fe504fdefc1933ddf709e513af950d1d708d0e8bbcf9937614903ee8a",
+  "bytes": 10599581
+ },
+ {
+  "file": "ub08",
+  "url": "https://lists.ubuntu.com/archives/ubuntu-users/2010-August.txt.gz",
+  "attempts": [
+   [
+    "2026-12-29T05:16:02.177060+00:00",
+    "OK"
+   ]
+  ],
+  "hash": "513b1d440c4a388c0e01d92724ac3c178a1abc5a0e4ad81920979bed5b2c7d0e",
+  "raw_hash": "a26eb1cb41e0d7745fe1e9bed5ccef4ab249e5a392b0acab9aadf91a1df7e524",
+  "bytes": 849615
+ },
+ {
+  "file": "py09",
+  "url": "https://mail.python.org/pipermail/python-list/2010-September.txt",
+  "attempts": [
+   [
+    "2026-12-29T05:16:03.084646+00:00",
+    "OK"
+   ]
+  ],
+  "hash": "1bf25490121be7b24880c038093f9381293c46c0fed6309d2c672d0005dfe384",
+  "raw_hash": "1bf25490121be7b24880c038093f9381293c46c0fed6309d2c672d0005dfe384",
+  "bytes": 7651149
+ },
+ {
+  "file": "ub09",
+  "url": "https://lists.ubuntu.com/archives/ubuntu-users/2010-September.txt.gz",
+  "attempts": [
+   [
+    "2026-12-29T05:16:04.653242+00:00",
+    "OK"
+   ]
+  ],
+  "hash": "52566741c4f50d9dd76fa6cf39d4871144eb37d21666129d38b3b5dab1674f18",
+  "raw_hash": "e7302c49843cb27da8d8b2fa2915219e49dc96aecc61512b61601b282a08905f",
+  "bytes": 1096028
+ },
+ {
+  "file": "py10",
+  "url": "https://mail.python.org/pipermail/python-list/2010-October.txt",
+  "attempts": [
+   [
+    "2026-12-29T05:16:06.299080+00:00",
+    "OK"
+   ]
+  ],
+  "hash": "4945d0bfb9d97e159a43ac1db8b35c15a2bcf8fda658f420284ec7a3031158f8",
+  "raw_hash": "4945d0bfb9d97e159a43ac1db8b35c15a2bcf8fda658f420284ec7a3031158f8",
+  "bytes": 8088954
+ },
+ {
+  "file": "ub10",
+  "url": "https://lists.ubuntu.com/archives/ubuntu-users/2010-October.txt.gz",
+  "attempts": [
+   [
+    "2026-12-29T05:16:07.502755+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T05:16:08.752694+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T05:16:11.028092+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T05:16:12.625591+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T05:16:13.901927+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T05:16:16.169722+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T05:16:17.451737+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T05:16:18.681486+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T05:16:19.882835+00:00",
+    "OK"
+   ]
+  ],
+  "hash": "9b8600f518e91ab28365c8eb6b709fb92f89c5092f037c69a3e3a19eead6d45f",
+  "raw_hash": "70ee762dc83eb3923ee224485f357f9b7718e2c79caefb054c2ece67b4badc46",
+  "bytes": 1111136
+ },
+ {
+  "file": "py11",
+  "url": "https://mail.python.org/pipermail/python-list/2010-November.txt",
+  "attempts": [
+   [
+    "2026-12-29T05:16:09.313155+00:00",
+    "OK"
+   ]
+  ],
+  "hash": "0900d89ba566afcc5f91d838dabd20a9285f9dc60c9d073edf42d7486d59666c",
+  "raw_hash": "0900d89ba566afcc5f91d838dabd20a9285f9dc60c9d073edf42d7486d59666c",
+  "bytes": 7737945
+ },
+ {
+  "file": "ub11",
+  "url": "https://lists.ubuntu.com/archives/ubuntu-users/2010-November.txt.gz",
+  "attempts": [
+   [
+    "2026-12-29T05:16:18.883726+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T05:16:20.088530+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T05:16:21.288651+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T05:16:25.926207+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T05:16:27.120017+00:00",
+    "OK"
+   ]
+  ],
+  "hash": "72dcb95dd89821733d264c2177d1f3389c1683c3ea875cbc072141d69bae9d50",
+  "raw_hash": "83bf0237322a601600994856dc4cf168bb2b181f7209927a8e7ea6e4f04018e9",
+  "bytes": 1040055
+ },
+ {
+  "file": "py12",
+  "url": "https://mail.python.org/pipermail/python-list/2010-December.txt",
+  "attempts": [
+   [
+    "2026-12-29T05:16:27.061962+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T05:16:28.282603+00:00",
+    "OK"
+   ]
+  ],
+  "hash": "cb03a13ac0c20dfdd11b496562c92497a48dd0320d8b786b9319adaf6626d232",
+  "raw_hash": "cb03a13ac0c20dfdd11b496562c92497a48dd0320d8b786b9319adaf6626d232",
+  "bytes": 5898527
+ },
+ {
+  "file": "ub12",
+  "url": "https://lists.ubuntu.com/archives/ubuntu-users/2010-December.txt.gz",
+  "attempts": [
+   [
+    "2026-12-29T05:16:30.006701+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T05:16:31.386284+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T05:16:32.812557+00:00",
+    "OK"
+   ]
+  ],
+  "hash": "9e86c0b088a465913b22abef1f0fcdf205d2bbebe7a6b53bd25cd76deef826c5",
+  "raw_hash": "a6eca39152e4af07fa291cf4f2b375fb536dda7fa3a68ac354e451d02355d451",
+  "bytes": 695499
+ }
+]
