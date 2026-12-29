@@ -1,0 +1,639 @@
+{
+  "galician": {
+    "url": "https://konect.unamur.be/files/download.tsv.wiki_talk_gl.tar.bz2",
+    "sha": "b47db1e2618020c6f3c1ef8af1bd37d7f254ef330691e355bdf1504a468e9735",
+    "member": "wiki_talk_gl/out.wiki_talk_gl",
+    "member_sha": "465d479eb01e925f772078e71047140df15fef92ddbda2410ffa353741ead00b",
+    "rows": 63809,
+    "raw_nodes": 8097,
+    "invalid_timestamp": 0,
+    "loops": 3955,
+    "clean": 59854,
+    "window_events": 59854,
+    "window_last": 1448265189,
+    "window_nodes": 7935,
+    "times": 53121,
+    "first": "2004-01-02T22:17:18+00:00",
+    "last": "2015-11-23T07:53:09+00:00",
+    "cut_seconds": [
+      1395750028,
+      1426980374
+    ],
+    "warm_senders": [
+      468,
+      85,
+      67
+    ],
+    "no_reverse_senders": [
+      303,
+      52,
+      45
+    ],
+    "reverse_senders": [
+      350,
+      57,
+      34
+    ],
+    "at_least_one_reverse_candidate": [
+      4754,
+      3806,
+      1563
+    ],
+    "candidate_max": [
+      5926,
+      7278,
+      7784
+    ],
+    "candidate_min": [
+      1,
+      3839,
+      2526
+    ],
+    "list_slots": [
+      13027397,
+      22667736,
+      6918128
+    ],
+    "lists": [
+      5470,
+      4045,
+      1712
+    ],
+    "n_events": [
+      41898,
+      8978,
+      8978
+    ],
+    "no_reverse_queries": [
+      3831,
+      4583,
+      3254
+    ],
+    "no_reverse_slots": [
+      13008336,
+      26329558,
+      17341300
+    ],
+    "reverse_queries": [
+      1639,
+      87,
+      53
+    ],
+    "slots": [
+      13027397,
+      26335010,
+      17344741
+    ],
+    "warm_first_role_unique": [
+      5470,
+      4670,
+      3307
+    ]
+  },
+  "esperanto": {
+    "url": "https://konect.unamur.be/files/download.tsv.wiki_talk_eo.tar.bz2",
+    "sha": "d1618b53f66cc2ba5058d11787593d28fd949dfa785a0e85404519a03aa2940e",
+    "member": "wiki_talk_eo/out.wiki_talk_eo",
+    "member_sha": "a7a431b48453854b350ba99da6b648ee45adb60e98046becaaa6e881ddd74e54",
+    "rows": 47070,
+    "raw_nodes": 7586,
+    "invalid_timestamp": 0,
+    "loops": 9827,
+    "clean": 37243,
+    "window_events": 37243,
+    "window_last": 1448130167,
+    "window_nodes": 7288,
+    "times": 32352,
+    "first": "2002-10-03T20:34:23+00:00",
+    "last": "2015-11-21T18:22:47+00:00",
+    "cut_seconds": [
+      1353355685,
+      1426636073
+    ],
+    "warm_senders": [
+      409,
+      133,
+      64
+    ],
+    "no_reverse_senders": [
+      354,
+      114,
+      55
+    ],
+    "reverse_senders": [
+      255,
+      64,
+      20
+    ],
+    "at_least_one_reverse_candidate": [
+      3970,
+      852,
+      236
+    ],
+    "candidate_max": [
+      5138,
+      5688,
+      7031
+    ],
+    "candidate_min": [
+      7,
+      3583,
+      5102
+    ],
+    "list_slots": [
+      10078969,
+      5056669,
+      3246371
+    ],
+    "lists": [
+      4536,
+      997,
+      513
+    ],
+    "n_events": [
+      26071,
+      5591,
+      5581
+    ],
+    "no_reverse_queries": [
+      3407,
+      987,
+      2180
+    ],
+    "no_reverse_slots": [
+      10063000,
+      5974989,
+      13388747
+    ],
+    "reverse_queries": [
+      1131,
+      178,
+      28
+    ],
+    "slots": [
+      10089159,
+      5984110,
+      13390685
+    ],
+    "warm_first_role_unique": [
+      4538,
+      1165,
+      2208
+    ]
+  },
+  "slovak": {
+    "url": "https://konect.unamur.be/files/download.tsv.wiki_talk_sk.tar.bz2",
+    "sha": "35cb4900d7e83e2352aca9daca9df18bc2a56974688836981ff458e535bd0f1b",
+    "member": "wiki_talk_sk/out.wiki_talk_sk",
+    "member_sha": "30d6c6b4fa90ea27f99a9c953f83196edca8f95e045634a8d1c3748bde29dae8",
+    "rows": 131884,
+    "raw_nodes": 41452,
+    "invalid_timestamp": 0,
+    "loops": 23137,
+    "clean": 108747,
+    "window_events": 108747,
+    "window_last": 1448263243,
+    "window_nodes": 41100,
+    "times": 83369,
+    "first": "2004-02-23T09:28:02+00:00",
+    "last": "2015-11-23T07:20:43+00:00",
+    "cut_seconds": [
+      1404242989,
+      1429396855
+    ],
+    "warm_senders": [
+      649,
+      87,
+      82
+    ],
+    "no_reverse_senders": [
+      582,
+      80,
+      74
+    ],
+    "reverse_senders": [
+      333,
+      30,
+      28
+    ],
+    "at_least_one_reverse_candidate": [
+      9791,
+      451,
+      260
+    ],
+    "candidate_max": [
+      37064,
+      40576,
+      40832
+    ],
+    "candidate_min": [
+      1,
+      30362,
+      30977
+    ],
+    "list_slots": [
+      217996863,
+      95169559,
+      26950520
+    ],
+    "lists": [
+      10376,
+      2731,
+      744
+    ],
+    "n_events": [
+      76123,
+      16315,
+      16309
+    ],
+    "no_reverse_queries": [
+      8987,
+      11131,
+      5584
+    ],
+    "no_reverse_slots": [
+      217828174,
+      402232713,
+      191900637
+    ],
+    "reverse_queries": [
+      1390,
+      62,
+      45
+    ],
+    "slots": [
+      218030781,
+      402245495,
+      191907369
+    ],
+    "warm_first_role_unique": [
+      10377,
+      11193,
+      5629
+    ]
+  },
+  "greek": {
+    "url": "https://konect.unamur.be/files/download.tsv.wiki_talk_el.tar.bz2",
+    "sha": "f0d5c15a5f629836016590d1fa91440433fac061f027ae58d45d386b1d075c5d",
+    "member": "wiki_talk_el/out.wiki_talk_el",
+    "member_sha": "454e5d561e6c39b2c8d0e8669c1e14247ed2e321ec99f9e0ea7b02f631cff021",
+    "rows": 190279,
+    "raw_nodes": 40254,
+    "invalid_timestamp": 0,
+    "loops": 26135,
+    "clean": 164144,
+    "window_events": 164144,
+    "window_last": 1448271330,
+    "window_nodes": 39692,
+    "times": 132351,
+    "first": "2003-12-16T22:32:48+00:00",
+    "last": "2015-11-23T09:35:30+00:00",
+    "cut_seconds": [
+      1411376703,
+      1429307797
+    ],
+    "warm_senders": [
+      954,
+      145,
+      155
+    ],
+    "no_reverse_senders": [
+      747,
+      117,
+      127
+    ],
+    "reverse_senders": [
+      622,
+      73,
+      74
+    ],
+    "at_least_one_reverse_candidate": [
+      15446,
+      829,
+      838
+    ],
+    "candidate_max": [
+      25271,
+      35674,
+      39349
+    ],
+    "candidate_min": [
+      3,
+      18901,
+      24524
+    ],
+    "list_slots": [
+      168779986,
+      61357536,
+      39109529
+    ],
+    "lists": [
+      16629,
+      2227,
+      1153
+    ],
+    "n_events": [
+      114901,
+      24625,
+      24618
+    ],
+    "no_reverse_queries": [
+      13167,
+      10659,
+      4738
+    ],
+    "no_reverse_slots": [
+      169314170,
+      323370504,
+      137500269
+    ],
+    "reverse_queries": [
+      3495,
+      152,
+      137
+    ],
+    "slots": [
+      169475434,
+      323382876,
+      137512768
+    ],
+    "warm_first_role_unique": [
+      16662,
+      10811,
+      4875
+    ]
+  },
+  "catalan": {
+    "url": "https://konect.unamur.be/files/download.tsv.wiki_talk_ca.tar.bz2",
+    "sha": "8d851a07ab041fbbc746b92dc6fd3820bdd0dc3d4ebe4689c60306dc55746dfb",
+    "member": "wiki_talk_ca/out.wiki_talk_ca",
+    "member_sha": "db9fda757581701006f1596aaf9aaf04eb2eaaccf4c5748d7b053fb42cf475e8",
+    "rows": 351610,
+    "raw_nodes": 79736,
+    "invalid_timestamp": 0,
+    "loops": 25522,
+    "clean": 326088,
+    "window_events": 326088,
+    "window_last": 1448278718,
+    "window_nodes": 79224,
+    "times": 300672,
+    "first": "2003-11-30T15:30:36+00:00",
+    "last": "2015-11-23T11:38:38+00:00",
+    "cut_seconds": [
+      1363700843,
+      1407225656
+    ],
+    "warm_senders": [
+      1485,
+      454,
+      425
+    ],
+    "no_reverse_senders": [
+      1134,
+      322,
+      330
+    ],
+    "reverse_senders": [
+      1018,
+      294,
+      226
+    ],
+    "at_least_one_reverse_candidate": [
+      27713,
+      5634,
+      10862
+    ],
+    "candidate_max": [
+      56520,
+      67948,
+      79083
+    ],
+    "candidate_min": [
+      3,
+      3390,
+      48019
+    ],
+    "list_slots": [
+      2146655359,
+      519285511,
+      367488007
+    ],
+    "lists": [
+      66863,
+      21530,
+      5138
+    ],
+    "n_events": [
+      228262,
+      48913,
+      48913
+    ],
+    "no_reverse_queries": [
+      60218,
+      20857,
+      19151
+    ],
+    "no_reverse_slots": [
+      2146488277,
+      531715310,
+      1395762816
+    ],
+    "reverse_queries": [
+      6657,
+      872,
+      620
+    ],
+    "slots": [
+      2146805369,
+      531811876,
+      1395851372
+    ],
+    "warm_first_role_unique": [
+      66875,
+      21729,
+      19771
+    ]
+  },
+  "slovak_capped": {
+    "url": "https://konect.unamur.be/files/download.tsv.wiki_talk_sk.tar.bz2",
+    "sha": "35cb4900d7e83e2352aca9daca9df18bc2a56974688836981ff458e535bd0f1b",
+    "member": "wiki_talk_sk/out.wiki_talk_sk",
+    "member_sha": "30d6c6b4fa90ea27f99a9c953f83196edca8f95e045634a8d1c3748bde29dae8",
+    "rows": 131884,
+    "raw_nodes": 41452,
+    "invalid_timestamp": 0,
+    "loops": 23137,
+    "clean": 108747,
+    "window_events": 100007,
+    "window_last": 1429441492,
+    "window_nodes": 40817,
+    "times": 81537,
+    "first": "2004-02-23T09:28:02+00:00",
+    "last": "2015-04-19T11:04:52+00:00",
+    "cut_seconds": [
+      1358542132,
+      1426840263
+    ],
+    "warm_senders": [
+      590,
+      157,
+      27
+    ],
+    "no_reverse_senders": [
+      527,
+      144,
+      26
+    ],
+    "reverse_senders": [
+      309,
+      70,
+      3
+    ],
+    "at_least_one_reverse_candidate": [
+      8788,
+      1410,
+      44
+    ],
+    "candidate_max": [
+      35986,
+      37505,
+      40576
+    ],
+    "candidate_min": [
+      1,
+      29440,
+      30936
+    ],
+    "list_slots": [
+      180689713,
+      91338871,
+      56135858
+    ],
+    "lists": [
+      9343,
+      2551,
+      1658
+    ],
+    "n_events": [
+      70005,
+      15006,
+      14996
+    ],
+    "no_reverse_queries": [
+      8104,
+      5788,
+      11538
+    ],
+    "no_reverse_slots": [
+      180551156,
+      212738184,
+      406167144
+    ],
+    "reverse_queries": [
+      1240,
+      208,
+      4
+    ],
+    "slots": [
+      180723631,
+      212779572,
+      406168670
+    ],
+    "warm_first_role_unique": [
+      9344,
+      5996,
+      11542
+    ]
+  },
+  "catalan_capped": {
+    "url": "https://konect.unamur.be/files/download.tsv.wiki_talk_ca.tar.bz2",
+    "sha": "8d851a07ab041fbbc746b92dc6fd3820bdd0dc3d4ebe4689c60306dc55746dfb",
+    "member": "wiki_talk_ca/out.wiki_talk_ca",
+    "member_sha": "db9fda757581701006f1596aaf9aaf04eb2eaaccf4c5748d7b053fb42cf475e8",
+    "rows": 351610,
+    "raw_nodes": 79736,
+    "invalid_timestamp": 0,
+    "loops": 25522,
+    "clean": 326088,
+    "window_events": 100000,
+    "window_last": 1262366251,
+    "window_nodes": 30960,
+    "times": 99750,
+    "first": "2003-11-30T15:30:36+00:00",
+    "last": "2010-01-01T17:17:31+00:00",
+    "cut_seconds": [
+      1230903570,
+      1242718521
+    ],
+    "warm_senders": [
+      757,
+      244,
+      261
+    ],
+    "no_reverse_senders": [
+      595,
+      176,
+      204
+    ],
+    "reverse_senders": [
+      548,
+      176,
+      170
+    ],
+    "at_least_one_reverse_candidate": [
+      10660,
+      1794,
+      2268
+    ],
+    "candidate_max": [
+      20826,
+      26966,
+      30890
+    ],
+    "candidate_min": [
+      3,
+      13322,
+      18524
+    ],
+    "list_slots": [
+      92379513,
+      49197983,
+      66808480
+    ],
+    "lists": [
+      11717,
+      2043,
+      2432
+    ],
+    "n_events": [
+      70001,
+      15000,
+      14999
+    ],
+    "no_reverse_queries": [
+      8632,
+      1621,
+      1924
+    ],
+    "no_reverse_slots": [
+      92426018,
+      49179473,
+      66809866
+    ],
+    "reverse_queries": [
+      3096,
+      422,
+      509
+    ],
+    "slots": [
+      92501543,
+      49197983,
+      66836460
+    ],
+    "warm_first_role_unique": [
+      11728,
+      2043,
+      2433
+    ]
+  }
+}

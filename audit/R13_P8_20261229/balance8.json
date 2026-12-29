@@ -1,0 +1,175 @@
+{
+  "start": "2026-12-29T02:06:48.783564+00:00",
+  "script": "f22b91fa1648f4c05c3dd80d4759d2e60d7a82dcbc906c41ff82c4570bae8387",
+  "scope": "post-test descriptive accounting, no tests",
+  "sites": {
+    "facebook": {
+      "input": "7c66bf2052a36021b471bab1905d45bd17252d5861d923fb1f4f739fa06eaa36",
+      "groups": {
+        "U": {
+          "u": {
+            "distinct": 1471,
+            "max_share": 0.005764966740576497,
+            "inverse_concentration": 911.7850098619338
+          },
+          "v": {
+            "distinct": 1513,
+            "max_share": 0.007982261640798226,
+            "inverse_concentration": 942.1947378173066
+          }
+        },
+        "V": {
+          "u": {
+            "distinct": 778,
+            "max_share": 0.00906344410876133,
+            "inverse_concentration": 590.8022768124631
+          },
+          "v": {
+            "distinct": 800,
+            "max_share": 0.008056394763343404,
+            "inverse_concentration": 622.8989260897037
+          }
+        },
+        "all": {
+          "u": {
+            "distinct": 1950,
+            "max_share": 0.004618226600985222,
+            "inverse_concentration": 1182.4147052230453
+          },
+          "v": {
+            "distinct": 2062,
+            "max_share": 0.005541871921182266,
+            "inverse_concentration": 1288.0957264957278
+          }
+        }
+      },
+      "balance": {
+        "hits10": {
+          "parts": {
+            "core": -18.85162965816135,
+            "extra": 35.07973074844257,
+            "outside": 0.0
+          },
+          "total": 16.22810109028122,
+          "denominator": 2255
+        },
+        "mrr": {
+          "parts": {
+            "core": -4.200678582089963,
+            "extra": 5.940541413815602,
+            "outside": 0.0
+          },
+          "total": 1.7398628317256373,
+          "denominator": 2255
+        }
+      },
+      "target_seat": {
+        "V_zero": {
+          "n": 344,
+          "expected": {
+            "adapt": 296.81818181818176,
+            "strict": 0.0,
+            "fixed": 341.88749621670564,
+            "bprr": 0.0,
+            "rich": 344.0
+          }
+        },
+        "U_zero": {
+          "n": 548,
+          "expected": {
+            "adapt": 131.10547789310442,
+            "strict": 135.63236002093146,
+            "fixed": 124.98505334374187,
+            "bprr": 130.21213688356028,
+            "rich": 127.0
+          }
+        }
+      }
+    },
+    "greek": {
+      "input": "fa91c3f8cf9c2bf42647c5a8d85c9dc6c807c67340474a966105e238b64f30e6",
+      "groups": {
+        "U": {
+          "u": {
+            "distinct": 130,
+            "max_share": 0.1391509433962264,
+            "inverse_concentration": 15.880746000022082
+          },
+          "v": {
+            "distinct": 1017,
+            "max_share": 0.01179245283018868,
+            "inverse_concentration": 459.78516624040935
+          }
+        },
+        "V": {
+          "u": {
+            "distinct": 117,
+            "max_share": 0.0857843137254902,
+            "inverse_concentration": 44.79655543595264
+          },
+          "v": {
+            "distinct": 139,
+            "max_share": 0.061274509803921566,
+            "inverse_concentration": 45.06334596643208
+          }
+        },
+        "all": {
+          "u": {
+            "distinct": 164,
+            "max_share": 0.11359315589353612,
+            "inverse_concentration": 20.80075180904051
+          },
+          "v": {
+            "distinct": 1058,
+            "max_share": 0.02138783269961977,
+            "inverse_concentration": 281.0319959370238
+          }
+        }
+      },
+      "balance": {
+        "hits10": {
+          "parts": {
+            "core": -31.66317840505686,
+            "extra": 49.0,
+            "outside": 0.0
+          },
+          "total": 17.33682159494314,
+          "denominator": 1696
+        },
+        "mrr": {
+          "parts": {
+            "core": 1.0510311305821216,
+            "extra": 8.891203248006354,
+            "outside": 0.0
+          },
+          "total": 9.942234378588473,
+          "denominator": 1696
+        }
+      },
+      "target_seat": {
+        "V_zero": {
+          "n": 18,
+          "expected": {
+            "adapt": 13.909090909090908,
+            "strict": 0.0,
+            "fixed": 16.454545454545453,
+            "bprr": 0.0,
+            "rich": 18.0
+          }
+        },
+        "U_zero": {
+          "n": 16,
+          "expected": {
+            "adapt": 3.0,
+            "strict": 3.0,
+            "fixed": 3.0,
+            "bprr": 2.0,
+            "rich": 3.0
+          }
+        }
+      }
+    }
+  },
+  "end": "2026-12-29T02:06:48.816591+00:00",
+  "status": "PASS"
+}

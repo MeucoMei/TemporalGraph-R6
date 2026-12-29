@@ -1,0 +1,6 @@
+PREP greek {'start': '2026-12-29T01:56:24.884981+00:00', 'env': {'python': '3.12.10', 'numpy': '2.5.3', 'scipy': '1.18.1', 'lightgbm': '4.6.0'}, 'features': ['in', 'unique_in', 'out', 'since_last', 'since_first', 'exp_1d', 'common_out', 'directed_two', 'reverse', 'reverse_count', 'reverse_delay', 'src_mutual', 'dst_mutual', 'common_in', 'reverse_two', 'since_send', 'exp_1h', 'sent_1d', 'path_time'], 'code': {'fit.py': '8c0841a7cabaf86252b9b0ed3f666adc08f2a4fc0272905c200c35c57618eeb8', 'history.py': 'a5d0b18b6f79a90397e40128dfef76b893f0ca97bdcd0412014c519d1228250c', 'protocol.md': '42698e4895558cb1dbbbf7271cb3ece7098e7e4707848dddd88819aed7f4d9e5'}}
+FIT greek 2094 42.150823500000115
+LOCKED_MODEL greek tree 0.5594094999978552
+LOCKED_MODEL greek plain 0.5329980999958934
+LOCKED_MODEL greek rich 0.6133908999981941
+SEALED greek 2026-12-29T01:57:09.048414+00:00 44.162844999998924

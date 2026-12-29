@@ -1,0 +1,38 @@
+{
+  "time": "2026-12-29T01:57:16.225777+00:00",
+  "binding": {
+    "registration": "a9e1a9187f29c60a428de3cbe40dfdc89232fb24",
+    "sha256": {
+      "protocol.md": "42698e4895558cb1dbbbf7271cb3ece7098e7e4707848dddd88819aed7f4d9e5",
+      "sources/structure8.json": "93e2d98bedaacb21f7675530651a0a8be25c55cb9a26cd46236ba1554d96ef06",
+      "history.py": "a5d0b18b6f79a90397e40128dfef76b893f0ca97bdcd0412014c519d1228250c",
+      "fit.py": "8c0841a7cabaf86252b9b0ed3f666adc08f2a4fc0272905c200c35c57618eeb8",
+      "merge.py": "9fd4d4874ff5d2f574c926f75d00de2abc07cffcf0fbe028ea2b8c3818b8b35b",
+      "bidir.py": "1499b13e8ff21ad8591a6e6bc051af66cf3d7fc28d2989843752edbcce6d42a3",
+      "allocate.py": "da1b4ad60233473a2b97d04cc6b78f8c054a0d9fa37cded9de2f2fe1cf91061b",
+      "math/policy_checks.py": "94ee7339bedf4d2db49b7b71d0b00ff31e0c6fc581a19c7c65a46f4f0f5e3093",
+      "math/policy_checks.json": "0edd666c4e7c6e3f46b40affd46a8ddf7189081384aa6bc9c84824b957687bb8",
+      "math/quota_check.py": "bbb809cca54e01cc3af83b8d567f36adc8d18df70636a79ab620ac75e19a91d4",
+      "math/quota_check.json": "1cbb4fb0a6e78693bdda238f24aaa12c21927e1f28bad1c276e9b7e9ba7d9537",
+      "preflight.py": "6b7638265de99d88317be363703a4b956020a4e41ce814647a919f9aac4505e1",
+      "preflight.json": "09683d4ef2a2cd4a958b8d34676573ac54563f71082a58cd34014d866c235db0",
+      "lock8.py": "824e1aee6205f768eb2c11c53b73887068693e162f03747a5a0756d6667a547f",
+      "test8.py": "960da13f806cae8706deb306efaec92a99056d93c203ff3e977d9c47b8173ba0",
+      "stat8.py": "34306da8a264895cea00f420b2c724ab6b11c9cde733f1c98f30a75875bcec49",
+      "gate8.py": "202c50bebe7b1b10bb836369491284d7d6aae6c3ce81ce871c66d5379e2424f3",
+      "recheck8.py": "d61fe0046f56b402b1905449e9915aa4311b1eb52901e5a53d5fd4fe7b3d3a84",
+      "facebook_fit.json": "00a86fbec2d2135deab5f4ac93692c811abeb2cab365f0447ec52f56fdfa731c",
+      "greek_fit.json": "b046007c76e1ffebf99a0d6a8807a8affba7e3ce867e6357d1b76642d1fb7c1c"
+    },
+    "private": {
+      "facebook.npy": "507c5f2783b74b5fa1fb12534e00d1c464d011cb70c1b305ffc07fb97fe0f535",
+      "facebook_tree.txt": "ac2cc0012e11bf98f79722f15eb52d2463a4d899085dcfb09629a95a06626220",
+      "facebook_plain.txt": "c5ea1f72a5f72096c519791b873319f63eeeace27cbf0c75372e43d9361eb7ed",
+      "facebook_rich.txt": "2c2f6c6c1879238246efd990363c2f1c5c8ddd748c487669fe90b945bc8f8182",
+      "greek.npy": "25e7c8dcd7085289de88df00037e2525963f641facde21f4b5448ffe857742b0",
+      "greek_tree.txt": "71acff54d283d42888c6a1969674f91ac0ee43db3ba98688f94ef2318b1b79e6",
+      "greek_plain.txt": "e33221e5758733ee4a07da5c95bc2819e6abc800058713483daa9ef4277ff84c",
+      "greek_rich.txt": "4a2b28a9f89a94f52caa44f640e05bbb4a9131c218402cffc313c6e50398c5f7"
+    }
+  }
+}

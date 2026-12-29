@@ -1,0 +1,51 @@
+{
+  "start": "2026-12-29T02:06:11.159409+00:00",
+  "scope": "descriptive post-test accounting only",
+  "sha256": "b0603f6766a37c8dd94ae617d7cb479c256d9b89ba02001c4880044f878385fc",
+  "inputs": {
+    "facebook": "7c66bf2052a36021b471bab1905d45bd17252d5861d923fb1f4f739fa06eaa36",
+    "greek": "fa91c3f8cf9c2bf42647c5a8d85c9dc6c807c67340474a966105e238b64f30e6"
+  },
+  "sites": {
+    "facebook": {
+      "n": 3248,
+      "positive": 1516,
+      "zero_cap": 892,
+      "mean": 0.0029242945227779325,
+      "mean_if_positive": 0.006265243146426599,
+      "percentiles_0_25_50_75_95_100": [
+        0.0,
+        0.0,
+        0.0,
+        0.00501649689762028,
+        0.009490613778057417,
+        0.011269489876682248
+      ],
+      "max_positive_tau": 0.011269489876682248,
+      "inactive": 1583
+    },
+    "greek": {
+      "n": 2104,
+      "positive": 208,
+      "zero_cap": 34,
+      "mean": 0.0002658791463379034,
+      "mean_if_positive": 0.0026894698264180203,
+      "percentiles_0_25_50_75_95_100": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0023432085762740244,
+        0.011238329565161909
+      ],
+      "max_positive_tau": 0.011238329565161909,
+      "inactive": 1261
+    }
+  },
+  "status": "PASS",
+  "end": "2026-12-29T02:06:11.208764+00:00",
+  "files": {
+    "strata.csv": "c68204f4d7d13cfc87b13403b6420e9c41f4474b856369600748afcabbf25a7f",
+    "contributions.csv": "6fd5be67dd9ae40484a7bd40b148fd3872313481403930470ee4b726618851b5"
+  }
+}

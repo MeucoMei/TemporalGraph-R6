@@ -1,0 +1,91 @@
+{
+  "start": "2026-12-29T01:56:24.884981+00:00",
+  "env": {
+    "python": "3.12.10",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "lightgbm": "4.6.0"
+  },
+  "features": [
+    "in",
+    "unique_in",
+    "out",
+    "since_last",
+    "since_first",
+    "exp_1d",
+    "common_out",
+    "directed_two",
+    "reverse",
+    "reverse_count",
+    "reverse_delay",
+    "src_mutual",
+    "dst_mutual",
+    "common_in",
+    "reverse_two",
+    "since_send",
+    "exp_1h",
+    "sent_1d",
+    "path_time"
+  ],
+  "code": {
+    "fit.py": "8c0841a7cabaf86252b9b0ed3f666adc08f2a4fc0272905c200c35c57618eeb8",
+    "history.py": "a5d0b18b6f79a90397e40128dfef76b893f0ca97bdcd0412014c519d1228250c",
+    "protocol.md": "42698e4895558cb1dbbbf7271cb3ece7098e7e4707848dddd88819aed7f4d9e5"
+  },
+  "site": "greek",
+  "phase": "dev",
+  "events": 15000,
+  "queries": 2094,
+  "senders": 257,
+  "candidate_sizes": [
+    9672.0,
+    12980.25,
+    14018.0,
+    14995.75,
+    16559.0
+  ],
+  "query_sha256": "2dbaacb77d04960f5aac3e51e082af73c6caf45494646827db13338a306bd56d",
+  "list_sha256": "7bd56bebe3d37087d034a3487ef3e23bf51b7619d9409ec1517e12671db449dd",
+  "previous_cut": 1301914786,
+  "warm_first_role_unique": 2094,
+  "warm_senders": 257,
+  "lists": 2094,
+  "no_reverse_queries": 1620,
+  "no_reverse_senders": 201,
+  "candidate_min": 9672,
+  "candidate_max": 16559,
+  "slots": 29112939,
+  "list_slots": 29112939,
+  "sample_sha256": "beda5de24a67b85d7e19f77691c36343e4d300fec455534027191bf924a36482",
+  "development_seconds": 42.150823500000115,
+  "softmax": {
+    "iterations": 42,
+    "objective": 1.32530633801862,
+    "converged": true,
+    "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+  },
+  "linear_seconds": 0.302734099997906,
+  "tree_seconds": 0.5594094999978552,
+  "plain_seconds": 0.5329980999958934,
+  "rich_seconds": 0.6133908999981941,
+  "tree_parameters": {
+    "objective": "lambdarank",
+    "learning_rate": 0.1,
+    "num_leaves": 15,
+    "min_data_in_leaf": 20,
+    "seed": 1308,
+    "deterministic": true,
+    "force_col_wise": true,
+    "num_threads": 2,
+    "verbosity": -1
+  },
+  "rounds": 32,
+  "models": {
+    "greek.npy": "25e7c8dcd7085289de88df00037e2525963f641facde21f4b5448ffe857742b0",
+    "greek_tree.txt": "71acff54d283d42888c6a1969674f91ac0ee43db3ba98688f94ef2318b1b79e6",
+    "greek_plain.txt": "e33221e5758733ee4a07da5c95bc2819e6abc800058713483daa9ef4277ff84c",
+    "greek_rich.txt": "4a2b28a9f89a94f52caa44f640e05bbb4a9131c218402cffc313c6e50398c5f7"
+  },
+  "end": "2026-12-29T01:57:09.048414+00:00",
+  "seconds": 44.162844999998924
+}

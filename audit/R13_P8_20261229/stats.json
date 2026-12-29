@@ -1,0 +1,84 @@
+{
+  "start": "2026-12-29T02:06:02.494764+00:00",
+  "gate": "ad1d25c277121131a74408596b456cb40cbe3890d43a6bd266cf18f44e7ce59d",
+  "code": "34306da8a264895cea00f420b2c724ab6b11c9cde733f1c98f30a75875bcec49",
+  "draws": 5000,
+  "batch": 32,
+  "seeds": [
+    28081,
+    28082
+  ],
+  "sites": {
+    "facebook": {
+      "input": "7c66bf2052a36021b471bab1905d45bd17252d5861d923fb1f4f739fa06eaa36",
+      "counts": {
+        "all": [
+          3248,
+          1950,
+          2062,
+          20
+        ],
+        "U": [
+          2255,
+          1471,
+          1513,
+          20
+        ],
+        "V": [
+          993,
+          778,
+          800,
+          20
+        ]
+      }
+    },
+    "greek": {
+      "input": "fa91c3f8cf9c2bf42647c5a8d85c9dc6c807c67340474a966105e238b64f30e6",
+      "counts": {
+        "all": [
+          2104,
+          164,
+          1058,
+          20
+        ],
+        "U": [
+          1696,
+          130,
+          1017,
+          20
+        ],
+        "V": [
+          408,
+          117,
+          139,
+          20
+        ]
+      }
+    }
+  },
+  "primary": {
+    "critical": 3.128211061892026,
+    "passed": 2,
+    "total": 12
+  },
+  "secondary": {
+    "critical": 4.528416718738193,
+    "passed": 2,
+    "total": 28
+  },
+  "decision": "NOT_CONFIRMED",
+  "rec_features_U_passed": 0,
+  "equal_coverage_U_passed": 0,
+  "adaptive_U_passed": 0,
+  "independent_reciprocity_gain": false,
+  "expansion_selection_gain": false,
+  "adaptive_prediction_gain": false,
+  "end": "2026-12-29T02:06:03.492611+00:00",
+  "seconds": 0.998434900000575,
+  "files": {
+    "metrics.csv": "b980d72b15e71d843b9f4813f685f939bdbe8b0d95a6a8263407b8169aaececf",
+    "contrasts.csv": "f3438a8f19d36463e55e73b971c927333acb87f5e1a44c209db750323291fec3",
+    "changes.csv": "432f47c152aff8f6a3b0dc10bec92556a3393b18daf6eea3f2eb1204f6e6818a",
+    "coverage.csv": "f03c568ff2625d9ee6f21c0ed079139669af5cd94ed2635037d4bdba482863f7"
+  }
+}

@@ -1,0 +1,184 @@
+{
+  "facebook": {
+    "url": "https://nrvis.com/download/data/misc/facebook-wosn-wall.zip",
+    "sha": "f57a62de3675bdb8a10f64312ba3e329260efdcbb9631edcd18ab56fb4791a70",
+    "member": "facebook-wosn-wall.edges",
+    "member_sha": "572346c5e9192616cdb9a55ac913de1ebade3e3619aaa94689b4d5142a594467",
+    "rows": 876993,
+    "raw_nodes": 46952,
+    "invalid_timestamp": 0,
+    "loops": 21451,
+    "clean": 855542,
+    "window_events": 100000,
+    "window_last": 1172359938,
+    "window_nodes": 10001,
+    "times": 99539,
+    "first": "2004-10-14T03:43:26+00:00",
+    "last": "2007-02-24T23:32:18+00:00",
+    "cut_seconds": [
+      1167584419,
+      1170220582
+    ],
+    "warm_senders": [
+      4678,
+      1963,
+      1950
+    ],
+    "no_reverse_senders": [
+      4244,
+      1457,
+      1471
+    ],
+    "reverse_senders": [
+      2243,
+      843,
+      778
+    ],
+    "at_least_one_reverse_candidate": [
+      9807,
+      2337,
+      2194
+    ],
+    "candidate_max": [
+      7162,
+      7832,
+      8382
+    ],
+    "candidate_min": [
+      46,
+      7141,
+      7813
+    ],
+    "list_slots": [
+      82726805,
+      25937198,
+      26342984
+    ],
+    "lists": [
+      16625,
+      3462,
+      3248
+    ],
+    "n_events": [
+      70001,
+      15000,
+      14999
+    ],
+    "no_reverse_queries": [
+      12324,
+      2386,
+      2255
+    ],
+    "no_reverse_slots": [
+      82699396,
+      25929542,
+      26335546
+    ],
+    "reverse_queries": [
+      4301,
+      1076,
+      993
+    ],
+    "slots": [
+      82726805,
+      25937198,
+      26342984
+    ],
+    "warm_first_role_unique": [
+      16625,
+      3462,
+      3248
+    ]
+  },
+  "greek": {
+    "url": "https://konect.unamur.be/files/download.tsv.wiki_talk_el.tar.bz2",
+    "sha": "f0d5c15a5f629836016590d1fa91440433fac061f027ae58d45d386b1d075c5d",
+    "member": "wiki_talk_el/out.wiki_talk_el",
+    "member_sha": "454e5d561e6c39b2c8d0e8669c1e14247ed2e321ec99f9e0ea7b02f631cff021",
+    "rows": 190279,
+    "raw_nodes": 40254,
+    "invalid_timestamp": 0,
+    "loops": 26135,
+    "clean": 164144,
+    "window_events": 100000,
+    "window_last": 1366646071,
+    "window_nodes": 22444,
+    "times": 99862,
+    "first": "2003-12-16T22:32:48+00:00",
+    "last": "2013-04-22T15:54:31+00:00",
+    "cut_seconds": [
+      1301914786,
+      1338554684
+    ],
+    "warm_senders": [
+      624,
+      257,
+      164
+    ],
+    "no_reverse_senders": [
+      483,
+      201,
+      130
+    ],
+    "reverse_senders": [
+      415,
+      155,
+      117
+    ],
+    "at_least_one_reverse_candidate": [
+      9631,
+      2012,
+      2049
+    ],
+    "candidate_max": [
+      12818,
+      16559,
+      22191
+    ],
+    "candidate_min": [
+      3,
+      9672,
+      12170
+    ],
+    "list_slots": [
+      56830159,
+      29112939,
+      38452365
+    ],
+    "lists": [
+      10508,
+      2094,
+      2104
+    ],
+    "n_events": [
+      70001,
+      15000,
+      14999
+    ],
+    "no_reverse_queries": [
+      8327,
+      1620,
+      1696
+    ],
+    "no_reverse_slots": [
+      56816672,
+      29084579,
+      38425570
+    ],
+    "reverse_queries": [
+      2188,
+      474,
+      408
+    ],
+    "slots": [
+      56880671,
+      29112939,
+      38452365
+    ],
+    "warm_first_role_unique": [
+      10515,
+      2094,
+      2104
+    ]
+  }
+}

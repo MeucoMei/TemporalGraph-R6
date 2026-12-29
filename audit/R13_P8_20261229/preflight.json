@@ -1,0 +1,41 @@
+{
+  "start": "2026-12-29T01:55:56.152729+00:00",
+  "python": "3.12.10",
+  "code": "No outcome scores. Synthetic models and existing source checks.",
+  "features": {
+    "candidates": 493,
+    "max_error": 4.440892098500626e-16
+  },
+  "forecasts": {
+    "adapt_trigger": 8,
+    "adapt_multi": 8,
+    "adapt_blocked": 0,
+    "adapt_allU": 20
+  },
+  "facebook": {
+    "events": 100000,
+    "sha": "f57a62de3675bdb8a10f64312ba3e329260efdcbb9631edcd18ab56fb4791a70",
+    "member": "572346c5e9192616cdb9a55ac913de1ebade3e3619aaa94689b4d5142a594467"
+  },
+  "greek": {
+    "events": 100000,
+    "sha": "f0d5c15a5f629836016590d1fa91440433fac061f027ae58d45d386b1d075c5d",
+    "member": "454e5d561e6c39b2c8d0e8669c1e14247ed2e321ec99f9e0ea7b02f631cff021"
+  },
+  "end": "2026-12-29T01:56:00.885194+00:00",
+  "status": "PASS",
+  "sha256": {
+    "protocol.md": "42698e4895558cb1dbbbf7271cb3ece7098e7e4707848dddd88819aed7f4d9e5",
+    "history.py": "a5d0b18b6f79a90397e40128dfef76b893f0ca97bdcd0412014c519d1228250c",
+    "allocate.py": "da1b4ad60233473a2b97d04cc6b78f8c054a0d9fa37cded9de2f2fe1cf91061b",
+    "test8.py": "960da13f806cae8706deb306efaec92a99056d93c203ff3e977d9c47b8173ba0",
+    "bidir.py": "1499b13e8ff21ad8591a6e6bc051af66cf3d7fc28d2989843752edbcce6d42a3",
+    "merge.py": "9fd4d4874ff5d2f574c926f75d00de2abc07cffcf0fbe028ea2b8c3818b8b35b",
+    "fit.py": "8c0841a7cabaf86252b9b0ed3f666adc08f2a4fc0272905c200c35c57618eeb8",
+    "gate8.py": "202c50bebe7b1b10bb836369491284d7d6aae6c3ce81ce871c66d5379e2424f3",
+    "stat8.py": "34306da8a264895cea00f420b2c724ab6b11c9cde733f1c98f30a75875bcec49",
+    "recheck8.py": "d61fe0046f56b402b1905449e9915aa4311b1eb52901e5a53d5fd4fe7b3d3a84",
+    "sources/structure8.json": "93e2d98bedaacb21f7675530651a0a8be25c55cb9a26cd46236ba1554d96ef06",
+    "preflight.py": "6b7638265de99d88317be363703a4b956020a4e41ce814647a919f9aac4505e1"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "screened_utc": "2026-12-29T01:43:39.312122+00:00",
+  "local_roots": 16,
+  "local_files": 1695,
+  "read_errors": 0,
+  "pattern": "(?i)(?:facebook|fbwall|fb[-_ ]wall|wosn|wiki[-_ ]?talk|wikipedia[-_ ]?talk|greek|galician|catalan|esperanto|slovak|\u5e0c\u814a|\u52a0\u5229\u897f\u4e9a|\u4e16\u754c\u8bed|\u52a0\u6cf0\u7f57\u5c3c\u4e9a|\u65af\u6d1b\u4f10\u514b|\u8138\u4e66|\u7ef4\u57fa\u8ba8\u8bba|\u7ef4\u57fa\u7528\u6237\u8ba8\u8bba|talk[-_ ]page)",
+  "extensions": [
+    ".py",
+    ".md",
+    ".ps1",
+    ".sh",
+    ".rst",
+    ".tex",
+    ".yml",
+    ".yaml",
+    ".bib",
+    ".toml"
+  ],
+  "exclusions": [
+    "(?i)^(\\.git|raw|envs?|venv|\\.venv|\\.tox|__pycache__|checkpoints|data|node_modules|vendor|temp|tmp|transfer|official|site-packages|private|results|public|.cache|logs?|build|dist)$",
+    "(?i)(^|[_-])(rank[s]?|test|metrics|weights|coeff|performance|output|evaluat|result|score[s]?)([._-]|$)|PRIVATE"
+  ],
+  "max_bytes": 2097152,
+  "matched_terms_case_variants_included": {
+    "facebook": 7,
+    "wosn": 4,
+    "facebook (filename)": 1,
+    "greek": 1
+  },
+  "unique_matched_paths": 6,
+  "match_record_sha256": "bd31aca17cf445190d1e4e7ff6b3c6ff30a88485a8a4b5015c3626420ea324bd",
+  "review": "Facebook and WOSN only in the P6 structural backup, data fetch and historical scan. Greek only in a third-party pandas encoding table. No historical method-selection evidence found within this scope."
+}

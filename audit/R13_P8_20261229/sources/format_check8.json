@@ -1,0 +1,10 @@
+{
+  "url": "https://konect.unamur.be/files/download.tsv.facebook-wosn-wall.tar.bz2",
+  "sha": "623c6c1fec0de547b93c5a38e25dee9422a6f003b45fda72ccdcb4f3c3d7967e",
+  "member": "facebook-wosn-wall/out.facebook-wosn-wall",
+  "member_sha": "a72228817dc54cea53162b33d0f95f914cba8b4945e26f8b4f3af7fc8b868cba",
+  "nr_member_sha": "572346c5e9192616cdb9a55ac913de1ebade3e3619aaa94689b4d5142a594467",
+  "normalized": "Skip percent comment lines, replace commas with spaces and split on whitespace. Ordered comparison of all four fields.",
+  "rows": 876993,
+  "mismatches": 0
+}

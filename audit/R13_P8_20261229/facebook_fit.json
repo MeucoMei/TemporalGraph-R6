@@ -1,0 +1,91 @@
+{
+  "start": "2026-12-29T01:56:07.251669+00:00",
+  "env": {
+    "python": "3.12.10",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "lightgbm": "4.6.0"
+  },
+  "features": [
+    "in",
+    "unique_in",
+    "out",
+    "since_last",
+    "since_first",
+    "exp_1d",
+    "common_out",
+    "directed_two",
+    "reverse",
+    "reverse_count",
+    "reverse_delay",
+    "src_mutual",
+    "dst_mutual",
+    "common_in",
+    "reverse_two",
+    "since_send",
+    "exp_1h",
+    "sent_1d",
+    "path_time"
+  ],
+  "code": {
+    "fit.py": "8c0841a7cabaf86252b9b0ed3f666adc08f2a4fc0272905c200c35c57618eeb8",
+    "history.py": "a5d0b18b6f79a90397e40128dfef76b893f0ca97bdcd0412014c519d1228250c",
+    "protocol.md": "42698e4895558cb1dbbbf7271cb3ece7098e7e4707848dddd88819aed7f4d9e5"
+  },
+  "site": "facebook",
+  "phase": "dev",
+  "events": 15000,
+  "queries": 3462,
+  "senders": 1963,
+  "candidate_sizes": [
+    7141.0,
+    7318.0,
+    7500.0,
+    7672.0,
+    7832.0
+  ],
+  "query_sha256": "cdd6355b3c1bfddfca827dc375f3e8fc8f509b47cef2a7d9db26a6820dea865c",
+  "list_sha256": "1f2d2349db20983abf0eb0f80f11c67bafe754fdc15a46a65b00d0f6b9d7f22c",
+  "previous_cut": 1167584419,
+  "warm_first_role_unique": 3462,
+  "warm_senders": 1963,
+  "lists": 3462,
+  "no_reverse_queries": 2386,
+  "no_reverse_senders": 1457,
+  "candidate_min": 7141,
+  "candidate_max": 7832,
+  "slots": 25937198,
+  "list_slots": 25937198,
+  "sample_sha256": "8e17b6dfb48056fc93e12716323c0057638b91d8b3a5aa7cc0e78f4a2e377edf",
+  "development_seconds": 4.737622500004363,
+  "softmax": {
+    "iterations": 51,
+    "objective": 2.284298018665247,
+    "converged": true,
+    "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+  },
+  "linear_seconds": 0.7882878000018536,
+  "tree_seconds": 1.0632370999956038,
+  "plain_seconds": 0.8548927000010735,
+  "rich_seconds": 1.0776249999980791,
+  "tree_parameters": {
+    "objective": "lambdarank",
+    "learning_rate": 0.1,
+    "num_leaves": 15,
+    "min_data_in_leaf": 20,
+    "seed": 1308,
+    "deterministic": true,
+    "force_col_wise": true,
+    "num_threads": 2,
+    "verbosity": -1
+  },
+  "rounds": 32,
+  "models": {
+    "facebook.npy": "507c5f2783b74b5fa1fb12534e00d1c464d011cb70c1b305ffc07fb97fe0f535",
+    "facebook_tree.txt": "ac2cc0012e11bf98f79722f15eb52d2463a4d899085dcfb09629a95a06626220",
+    "facebook_plain.txt": "c5ea1f72a5f72096c519791b873319f63eeeace27cbf0c75372e43d9361eb7ed",
+    "facebook_rich.txt": "2c2f6c6c1879238246efd990363c2f1c5c8ddd748c487669fe90b945bc8f8182"
+  },
+  "end": "2026-12-29T01:56:15.780405+00:00",
+  "seconds": 8.526886200001172
+}

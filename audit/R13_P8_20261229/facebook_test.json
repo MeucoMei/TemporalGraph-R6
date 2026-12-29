@@ -1,0 +1,797 @@
+{
+  "start": "2026-12-29T01:57:23.322881+00:00",
+  "lock": "592d0f125cfcecfaaebdd3f7712087df827aab20776bc3fb0dbe6c09ac02f2fe",
+  "site": "facebook",
+  "phase": "test",
+  "events": 14999,
+  "queries": 3248,
+  "senders": 1950,
+  "candidate_sizes": [
+    7813.0,
+    7966.0,
+    8116.0,
+    8267.0,
+    8382.0
+  ],
+  "query_sha256": "5f7f85332dbb04c9b5d1365df65680cc95351c55cb4e7cfa04d6d19dd69db558",
+  "list_sha256": "d324cd30ecac98af412e5f571a2ff3d02761f43f5ee0eed132fc4ee69f2b196f",
+  "previous_cut": 1170220582,
+  "warm_first_role_unique": 3248,
+  "warm_senders": 1950,
+  "lists": 3248,
+  "no_reverse_queries": 2255,
+  "no_reverse_senders": 1471,
+  "candidate_min": 7813,
+  "candidate_max": 8382,
+  "slots": 26342984,
+  "list_slots": 26342984,
+  "rows_sha256": "7c66bf2052a36021b471bab1905d45bd17252d5861d923fb1f4f739fa06eaa36",
+  "end": "2026-12-29T02:05:49.078481+00:00",
+  "seconds": 505.7496825999988,
+  "cpu_seconds": 664.484375,
+  "audit": {
+    "bprr_active": {
+      "mean": 15.277709359605911,
+      "min": 10.0,
+      "max": 20.0,
+      "sum": 49622.0,
+      "positive": 3248
+    },
+    "bprr_n_strangers": {
+      "mean": 13.138546798029557,
+      "min": 4.0,
+      "max": 19.0,
+      "sum": 42674.0,
+      "positive": 3248
+    },
+    "bprr_max_loss": {
+      "mean": 0.09970025294410362,
+      "min": 0.033333333333333354,
+      "max": 0.10000000000000367,
+      "sum": 323.82642156244856,
+      "positive": 3248
+    },
+    "bprr_prefix_violation": {
+      "mean": 2.294269268356903e-16,
+      "min": 0.0,
+      "max": 1.2850831510036187e-14,
+      "sum": 7.451786583623221e-13,
+      "positive": 0
+    },
+    "bprr_total_change": {
+      "mean": 0.000321650986407206,
+      "min": -1.2850831510036187e-14,
+      "max": 0.15092488928695827,
+      "sum": 1.044722403850605,
+      "positive": 10
+    },
+    "bprr_utility_gain": {
+      "mean": 0.11398424818571914,
+      "min": 0.000881175865423852,
+      "max": 0.7359837991203274,
+      "sum": 370.2208381072158,
+      "positive": 3248
+    },
+    "bprr_gap": {
+      "mean": 1.4209350718493767e-16,
+      "min": -7.882583474838611e-15,
+      "max": 2.0872192862952943e-14,
+      "sum": 4.615197113366776e-13,
+      "positive": 0
+    },
+    "bprr_n_up": {
+      "mean": 4.806034482758621,
+      "min": 0.0,
+      "max": 9.0,
+      "sum": 15610.0,
+      "positive": 3247
+    },
+    "bprr_n_down": {
+      "mean": 7.326046798029557,
+      "min": 0.0,
+      "max": 13.0,
+      "sum": 23795.0,
+      "positive": 3247
+    },
+    "bprr_opposite": {
+      "mean": 0.3435960591133005,
+      "min": 0.0,
+      "max": 1.0,
+      "sum": 1116.0,
+      "positive": 1116
+    },
+    "bprr_residual": {
+      "mean": 1.2998555925351427e-14,
+      "min": 0.0,
+      "max": 2.915667707270586e-12,
+      "sum": 4.2219309645541436e-11,
+      "positive": 0
+    },
+    "bprr_abs_gap": {
+      "mean": 5.037363520289696e-16,
+      "min": 0.0,
+      "max": 2.0872192862952943e-14,
+      "sum": 1.6361356713900932e-12,
+      "positive": 0
+    },
+    "adapt_tau": {
+      "mean": 0.0029242945227779325,
+      "min": 0.0,
+      "max": 0.011269489876682248,
+      "sum": 9.498108609982724,
+      "positive": 1516
+    },
+    "adapt_requests": {
+      "mean": 0.9926108374384236,
+      "min": 0.0,
+      "max": 6.0,
+      "sum": 3224.0,
+      "positive": 2194
+    },
+    "adapt_mass": {
+      "mean": 0.8831728616211373,
+      "min": 0.0,
+      "max": 6.0,
+      "sum": 2868.545454545454,
+      "positive": 2194
+    },
+    "adapt_blocked": {
+      "mean": 0.2746305418719212,
+      "min": 0.0,
+      "max": 1.0,
+      "sum": 892.0,
+      "positive": 892
+    },
+    "adapt_allU": {
+      "mean": 0.7924876847290641,
+      "min": 0.0,
+      "max": 1.0,
+      "sum": 2574.0,
+      "positive": 2574
+    },
+    "adapt_trigger": {
+      "mean": 0.46798029556650245,
+      "min": 0.0,
+      "max": 1.0,
+      "sum": 1520.0,
+      "positive": 1520
+    },
+    "adapt_multi": {
+      "mean": 0.25769704433497537,
+      "min": 0.0,
+      "max": 1.0,
+      "sum": 837.0,
+      "positive": 837
+    },
+    "adapt_max_loss": {
+      "mean": 0.0999839323404032,
+      "min": 0.08138571954361429,
+      "max": 0.10000000000000375,
+      "sum": 324.7478122416296,
+      "positive": 3248
+    },
+    "adapt_residual": {
+      "mean": 5.761251940931304e-13,
+      "min": 0.0,
+      "max": 1.9153612029754186e-10,
+      "sum": 1.8712546304144873e-09,
+      "positive": 0
+    },
+    "adapt_abs_gap": {
+      "mean": 6.84267229632349e-16,
+      "min": 0.0,
+      "max": 1.7430501486614958e-14,
+      "sum": 2.2224999618458696e-12,
+      "positive": 0
+    },
+    "adapt_request_gap": {
+      "mean": 1.6167964613537532e-17,
+      "min": 0.0,
+      "max": 2.4980018054066022e-14,
+      "sum": 5.2513549064769904e-14,
+      "positive": 0
+    },
+    "adapt_active": {
+      "mean": 21.27770935960591,
+      "min": 16.0,
+      "max": 26.0,
+      "sum": 69110.0,
+      "positive": 3248
+    },
+    "narrow_tau": {
+      "mean": 0.004356561750861016,
+      "min": 0.0,
+      "max": 0.01803118380269155,
+      "sum": 14.15011256679658,
+      "positive": 1519
+    },
+    "narrow_requests": {
+      "mean": 0.9926108374384236,
+      "min": 0.0,
+      "max": 6.0,
+      "sum": 3224.0,
+      "positive": 2194
+    },
+    "narrow_mass": {
+      "mean": 0.8831728616211373,
+      "min": 0.0,
+      "max": 6.0,
+      "sum": 2868.545454545454,
+      "positive": 2194
+    },
+    "narrow_blocked": {
+      "mean": 0.4024014778325123,
+      "min": 0.0,
+      "max": 1.0,
+      "sum": 1307.0,
+      "positive": 1307
+    },
+    "narrow_allU": {
+      "mean": 0.7924876847290641,
+      "min": 0.0,
+      "max": 1.0,
+      "sum": 2574.0,
+      "positive": 2574
+    },
+    "narrow_trigger": {
+      "mean": 0.46798029556650245,
+      "min": 0.0,
+      "max": 1.0,
+      "sum": 1520.0,
+      "positive": 1520
+    },
+    "narrow_multi": {
+      "mean": 0.25769704433497537,
+      "min": 0.0,
+      "max": 1.0,
+      "sum": 837.0,
+      "positive": 837
+    },
+    "narrow_max_loss": {
+      "mean": 0.09992282656418928,
+      "min": 0.06666666666666665,
+      "max": 0.10000000000000883,
+      "sum": 324.5493406804868,
+      "positive": 3248
+    },
+    "narrow_residual": {
+      "mean": 2.504204456603726e-13,
+      "min": 0.0,
+      "max": 3.380962176890989e-11,
+      "sum": 8.133656075048901e-10,
+      "positive": 0
+    },
+    "narrow_abs_gap": {
+      "mean": 6.071190348485135e-16,
+      "min": 0.0,
+      "max": 2.142730437526552e-14,
+      "sum": 1.9719226251879718e-12,
+      "positive": 0
+    },
+    "narrow_request_gap": {
+      "mean": 1.1690156232198384e-17,
+      "min": 0.0,
+      "max": 2.8976820942716586e-14,
+      "sum": 3.7969627442180354e-14,
+      "positive": 0
+    },
+    "narrow_active": {
+      "mean": 15.277709359605911,
+      "min": 10.0,
+      "max": 20.0,
+      "sum": 49622.0,
+      "positive": 3248
+    },
+    "sameSize_tau": {
+      "mean": 0.002966900667386208,
+      "min": 0.0,
+      "max": 0.013272333726879153,
+      "sum": 9.636493367670404,
+      "positive": 1516
+    },
+    "sameSize_requests": {
+      "mean": 0.9926108374384236,
+      "min": 0.0,
+      "max": 6.0,
+      "sum": 3224.0,
+      "positive": 2194
+    },
+    "sameSize_mass": {
+      "mean": 0.8831728616211373,
+      "min": 0.0,
+      "max": 6.0,
+      "sum": 2868.545454545454,
+      "positive": 2194
+    },
+    "sameSize_blocked": {
+      "mean": 0.3285098522167488,
+      "min": 0.0,
+      "max": 1.0,
+      "sum": 1067.0,
+      "positive": 1067
+    },
+    "sameSize_allU": {
+      "mean": 0.7924876847290641,
+      "min": 0.0,
+      "max": 1.0,
+      "sum": 2574.0,
+      "positive": 2574
+    },
+    "sameSize_trigger": {
+      "mean": 0.46798029556650245,
+      "min": 0.0,
+      "max": 1.0,
+      "sum": 1520.0,
+      "positive": 1520
+    },
+    "sameSize_multi": {
+      "mean": 0.25769704433497537,
+      "min": 0.0,
+      "max": 1.0,
+      "sum": 837.0,
+      "positive": 837
+    },
+    "sameSize_max_loss": {
+      "mean": 0.09996185190377094,
+      "min": 0.057263814616755795,
+      "max": 0.10000000000000879,
+      "sum": 324.676094983448,
+      "positive": 3248
+    },
+    "sameSize_residual": {
+      "mean": 3.865207166330268e-13,
+      "min": 0.0,
+      "max": 1.9815604712647428e-10,
+      "sum": 1.255419287624071e-09,
+      "positive": 0
+    },
+    "sameSize_abs_gap": {
+      "mean": 6.867966786416551e-16,
+      "min": 0.0,
+      "max": 1.3100631690576847e-14,
+      "sum": 2.2307156122280958e-12,
+      "positive": 0
+    },
+    "sameSize_request_gap": {
+      "mean": 1.0903976134711359e-17,
+      "min": 0.0,
+      "max": 2.4980018054066022e-14,
+      "sum": 3.5416114485542494e-14,
+      "positive": 0
+    },
+    "sameSize_active": {
+      "mean": 21.27770935960591,
+      "min": 16.0,
+      "max": 26.0,
+      "sum": 69110.0,
+      "positive": 3248
+    },
+    "strict_tau": {
+      "mean": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "sum": 0.0,
+      "positive": 0
+    },
+    "strict_requests": {
+      "mean": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "sum": 0.0,
+      "positive": 0
+    },
+    "strict_mass": {
+      "mean": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "sum": 0.0,
+      "positive": 0
+    },
+    "strict_blocked": {
+      "mean": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "sum": 0.0,
+      "positive": 0
+    },
+    "strict_allU": {
+      "mean": 0.7924876847290641,
+      "min": 0.0,
+      "max": 1.0,
+      "sum": 2574.0,
+      "positive": 2574
+    },
+    "strict_trigger": {
+      "mean": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "sum": 0.0,
+      "positive": 0
+    },
+    "strict_multi": {
+      "mean": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "sum": 0.0,
+      "positive": 0
+    },
+    "strict_max_loss": {
+      "mean": 0.09998090255271805,
+      "min": 0.07236842105263158,
+      "max": 0.10000000000000696,
+      "sum": 324.7379714912282,
+      "positive": 3248
+    },
+    "strict_residual": {
+      "mean": 1.0432227058127101e-13,
+      "min": 0.0,
+      "max": 2.9963587167003425e-11,
+      "sum": 3.3883873484796823e-10,
+      "positive": 0
+    },
+    "strict_abs_gap": {
+      "mean": 5.315944728747055e-16,
+      "min": 0.0,
+      "max": 1.8762769116165146e-14,
+      "sum": 1.7266188478970435e-12,
+      "positive": 0
+    },
+    "strict_request_gap": {
+      "mean": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "sum": 0.0,
+      "positive": 0
+    },
+    "strict_active": {
+      "mean": 21.27770935960591,
+      "min": 16.0,
+      "max": 26.0,
+      "sum": 69110.0,
+      "positive": 3248
+    },
+    "fixed_tau": {
+      "mean": 0.09999999999999999,
+      "min": 0.1,
+      "max": 0.1,
+      "sum": 324.79999999999995,
+      "positive": 3248
+    },
+    "fixed_requests": {
+      "mean": 0.9926108374384236,
+      "min": 0.0,
+      "max": 6.0,
+      "sum": 3224.0,
+      "positive": 2194
+    },
+    "fixed_mass": {
+      "mean": 0.8831728616211373,
+      "min": 0.0,
+      "max": 6.0,
+      "sum": 2868.545454545454,
+      "positive": 2194
+    },
+    "fixed_blocked": {
+      "mean": 0.2746305418719212,
+      "min": 0.0,
+      "max": 1.0,
+      "sum": 892.0,
+      "positive": 892
+    },
+    "fixed_allU": {
+      "mean": 0.7924876847290641,
+      "min": 0.0,
+      "max": 1.0,
+      "sum": 2574.0,
+      "positive": 2574
+    },
+    "fixed_trigger": {
+      "mean": 0.46798029556650245,
+      "min": 0.0,
+      "max": 1.0,
+      "sum": 1520.0,
+      "positive": 1520
+    },
+    "fixed_multi": {
+      "mean": 0.25769704433497537,
+      "min": 0.0,
+      "max": 1.0,
+      "sum": 837.0,
+      "positive": 837
+    },
+    "fixed_max_loss": {
+      "mean": 0.10000000000000006,
+      "min": 0.09999999999999998,
+      "max": 0.1000000000000011,
+      "sum": 324.8000000000002,
+      "positive": 3248
+    },
+    "fixed_residual": {
+      "mean": 6.686579228869986e-16,
+      "min": 0.0,
+      "max": 9.992007221626409e-14,
+      "sum": 2.1718009335369715e-12,
+      "positive": 0
+    },
+    "fixed_abs_gap": {
+      "mean": 3.8126316553783854e-16,
+      "min": 0.0,
+      "max": 3.3306690738754696e-15,
+      "sum": 1.2383427616668996e-12,
+      "positive": 0
+    },
+    "fixed_request_gap": {
+      "mean": 1.7432689118190576e-18,
+      "min": 0.0,
+      "max": 5.551115123125783e-16,
+      "sum": 5.662137425588298e-15,
+      "positive": 0
+    },
+    "fixed_active": {
+      "mean": 21.27770935960591,
+      "min": 16.0,
+      "max": 26.0,
+      "sum": 69110.0,
+      "positive": 3248
+    },
+    "one_tau": {
+      "mean": 0.0017857020489415467,
+      "min": 0.0,
+      "max": 0.005671993146055099,
+      "sum": 5.799960254962143,
+      "positive": 1485
+    },
+    "one_requests": {
+      "mean": 0.7349137931034483,
+      "min": 0.0,
+      "max": 6.0,
+      "sum": 2387.0,
+      "positive": 2194
+    },
+    "one_mass": {
+      "mean": 0.6820980743394537,
+      "min": 0.0,
+      "max": 6.0,
+      "sum": 2215.4545454545455,
+      "positive": 2194
+    },
+    "one_blocked": {
+      "mean": 0.2746305418719212,
+      "min": 0.0,
+      "max": 1.0,
+      "sum": 892.0,
+      "positive": 892
+    },
+    "one_allU": {
+      "mean": 0.7924876847290641,
+      "min": 0.0,
+      "max": 1.0,
+      "sum": 2574.0,
+      "positive": 2574
+    },
+    "one_trigger": {
+      "mean": 0.46798029556650245,
+      "min": 0.0,
+      "max": 1.0,
+      "sum": 1520.0,
+      "positive": 1520
+    },
+    "one_multi": {
+      "mean": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "sum": 0.0,
+      "positive": 0
+    },
+    "one_max_loss": {
+      "mean": 0.09998066676864613,
+      "min": 0.0718055164649592,
+      "max": 0.10000000000000375,
+      "sum": 324.7372056645626,
+      "positive": 3248
+    },
+    "one_residual": {
+      "mean": 3.8122777728574657e-13,
+      "min": 0.0,
+      "max": 3.829377925868016e-10,
+      "sum": 1.2382278206241049e-09,
+      "positive": 0
+    },
+    "one_abs_gap": {
+      "mean": 6.639632740711624e-16,
+      "min": 0.0,
+      "max": 1.199040866595169e-14,
+      "sum": 2.1565527141831353e-12,
+      "positive": 0
+    },
+    "one_request_gap": {
+      "mean": 1.6167964613537532e-17,
+      "min": 0.0,
+      "max": 2.4980018054066022e-14,
+      "sum": 5.2513549064769904e-14,
+      "positive": 0
+    },
+    "one_active": {
+      "mean": 21.27770935960591,
+      "min": 16.0,
+      "max": 26.0,
+      "sum": 69110.0,
+      "positive": 3248
+    },
+    "noRec_tau": {
+      "mean": 3.529587353250107e-05,
+      "min": 0.0,
+      "max": 0.007899176188110618,
+      "sum": 0.11464099723356347,
+      "positive": 66
+    },
+    "noRec_requests": {
+      "mean": 0.30049261083743845,
+      "min": 0.0,
+      "max": 6.0,
+      "sum": 976.0,
+      "positive": 778
+    },
+    "noRec_mass": {
+      "mean": 0.2816558441558442,
+      "min": 0.0,
+      "max": 6.0,
+      "sum": 914.818181818182,
+      "positive": 778
+    },
+    "noRec_blocked": {
+      "mean": 0.005233990147783251,
+      "min": 0.0,
+      "max": 1.0,
+      "sum": 17.0,
+      "positive": 17
+    },
+    "noRec_allU": {
+      "mean": 0.7924876847290641,
+      "min": 0.0,
+      "max": 1.0,
+      "sum": 2574.0,
+      "positive": 2574
+    },
+    "noRec_trigger": {
+      "mean": 0.03201970443349754,
+      "min": 0.0,
+      "max": 1.0,
+      "sum": 104.0,
+      "positive": 104
+    },
+    "noRec_multi": {
+      "mean": 0.001539408866995074,
+      "min": 0.0,
+      "max": 1.0,
+      "sum": 5.0,
+      "positive": 5
+    },
+    "noRec_max_loss": {
+      "mean": 0.09976438431314116,
+      "min": 0.033763654419066536,
+      "max": 0.10000000000000613,
+      "sum": 324.0347202490825,
+      "positive": 3248
+    },
+    "noRec_residual": {
+      "mean": 5.901629674144244e-15,
+      "min": 0.0,
+      "max": 2.638778084929072e-12,
+      "sum": 1.9168493181620505e-11,
+      "positive": 0
+    },
+    "noRec_abs_gap": {
+      "mean": 4.449095716909187e-16,
+      "min": 0.0,
+      "max": 1.4654943925052066e-14,
+      "sum": 1.4450662888521038e-12,
+      "positive": 0
+    },
+    "noRec_request_gap": {
+      "mean": 2.8370846996270934e-18,
+      "min": 0.0,
+      "max": 1.6653345369377348e-15,
+      "sum": 9.2148511043888e-15,
+      "positive": 0
+    },
+    "noRec_active": {
+      "mean": 20.014470443349754,
+      "min": 16.0,
+      "max": 26.0,
+      "sum": 65007.0,
+      "positive": 3248
+    },
+    "individual_tau": {
+      "mean": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "sum": 0.0,
+      "positive": 0
+    },
+    "individual_requests": {
+      "mean": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "sum": 0.0,
+      "positive": 0
+    },
+    "individual_mass": {
+      "mean": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "sum": 0.0,
+      "positive": 0
+    },
+    "individual_blocked": {
+      "mean": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "sum": 0.0,
+      "positive": 0
+    },
+    "individual_allU": {
+      "mean": 0.7924876847290641,
+      "min": 0.0,
+      "max": 1.0,
+      "sum": 2574.0,
+      "positive": 2574
+    },
+    "individual_trigger": {
+      "mean": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "sum": 0.0,
+      "positive": 0
+    },
+    "individual_multi": {
+      "mean": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "sum": 0.0,
+      "positive": 0
+    },
+    "individual_max_loss": {
+      "mean": 0.10000000000000006,
+      "min": 0.09999999999999998,
+      "max": 0.10000000000000117,
+      "sum": 324.8000000000002,
+      "positive": 3248
+    },
+    "individual_residual": {
+      "mean": 5.809192626459142e-16,
+      "min": 0.0,
+      "max": 9.992007221626409e-14,
+      "sum": 1.8868257650739295e-12,
+      "positive": 0
+    },
+    "individual_abs_gap": {
+      "mean": 3.7459772558088333e-16,
+      "min": 0.0,
+      "max": 8.659739592076221e-15,
+      "sum": 1.216693412686709e-12,
+      "positive": 0
+    },
+    "individual_request_gap": {
+      "mean": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "sum": 0.0,
+      "positive": 0
+    },
+    "individual_active": {
+      "mean": 21.27770935960591,
+      "min": 16.0,
+      "max": 26.0,
+      "sum": 69110.0,
+      "positive": 3248
+    },
+    "new_solves": {
+      "mean": 7.252155172413793,
+      "min": 6.0,
+      "max": 8.0,
+      "sum": 23555.0,
+      "positive": 3248
+    }
+  }
+}
