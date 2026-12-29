@@ -1,0 +1,440 @@
+[
+ {
+  "file": "ce01",
+  "url": "https://lists.centos.org/pipermail/centos/2010-January.txt.gz",
+  "attempts": [
+   [
+    "2026-12-29T06:47:31.288115+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:47:33.756336+00:00",
+    "ok"
+   ]
+  ],
+  "hash": "21ea96d2ea6a457052a6e6f35b9f004e6c03d9de2fb3b8bebb04ca14beb2a51c",
+  "raw_hash": "b468d69f1a88689635c1832ae826ddd76b398bcae11f203f21e70837cd44a9e3",
+  "bytes": 3784117,
+  "entries": 10908
+ },
+ {
+  "file": "ce02",
+  "url": "https://lists.centos.org/pipermail/centos/2010-February.txt.gz",
+  "attempts": [
+   [
+    "2026-12-29T06:47:31.289130+00:00",
+    "ok"
+   ]
+  ],
+  "hash": "562b86f59580ff777564a19200b9e3ecf02f055b8f66b5c64b79da1d246bdbda",
+  "raw_hash": "c373c779f21c91e42c8ae0717e6ba3cf80269fa966c0ddb8ec972293782a7f59",
+  "bytes": 2889764,
+  "entries": 8316
+ },
+ {
+  "file": "ce03",
+  "url": "https://lists.centos.org/pipermail/centos/2010-March.txt.gz",
+  "attempts": [
+   [
+    "2026-12-29T06:47:36.400229+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:47:43.754088+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:47:44.850557+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:47:45.895418+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:47:47.079015+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:47:48.141476+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:47:49.181040+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:47:51.387238+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:47:53.454603+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:47:54.499931+00:00",
+    "ok"
+   ]
+  ],
+  "hash": "2a2e3dd49f4ea682a96c3d2247c736bcb7d8f200c625b4cd7b9060fb03410a4e",
+  "raw_hash": "259976bfedc325301a48dfe1a3157f82ae78e78894cd8351352a4bb9b9c8aa27",
+  "bytes": 3005367,
+  "entries": 8766
+ },
+ {
+  "file": "ce04",
+  "url": "https://lists.centos.org/pipermail/centos/2010-April.txt.gz",
+  "attempts": [
+   [
+    "2026-12-29T06:47:44.396092+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:47:46.058888+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:47:47.110024+00:00",
+    "ok"
+   ]
+  ],
+  "hash": "6979634176bba0e36f24df574204c5b4478a96b11c4ac59585adbad38da83d8f",
+  "raw_hash": "d6c641bb8577dfb902fd32d556fff98c532954d80f7f3d269e2bc592a3b16d98",
+  "bytes": 2640923,
+  "entries": 7986
+ },
+ {
+  "file": "ce05",
+  "url": "https://lists.centos.org/pipermail/centos/2010-May.txt.gz",
+  "attempts": [
+   [
+    "2026-12-29T06:48:00.191806+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:48:01.223091+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:48:02.253730+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:48:03.271477+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:48:04.325997+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:48:05.353889+00:00",
+    "ok"
+   ]
+  ],
+  "hash": "bed660a6cc0c55dee4ff9f2b9c11e63371c5347203086756586115ca01a748db",
+  "raw_hash": "9a7e9574399acad39bb88e9851de29a22feb8253c85615573c1d308fbc2bb917",
+  "bytes": 3285796,
+  "entries": 8742
+ },
+ {
+  "file": "ce06",
+  "url": "https://lists.centos.org/pipermail/centos/2010-June.txt.gz",
+  "attempts": [
+   [
+    "2026-12-29T06:48:01.241686+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:48:02.249144+00:00",
+    "ok"
+   ]
+  ],
+  "hash": "f7272a6e80583e9c4bbfdd986fd46de9d7ff5cbdad9c92de64291240b367996c",
+  "raw_hash": "a779c7a72b0de2c39b88932d3c9bb733ddff0f19943398ccd196103de4b56936",
+  "bytes": 2435357,
+  "entries": 6228
+ },
+ {
+  "file": "ce07",
+  "url": "https://lists.centos.org/pipermail/centos/2010-July.txt.gz",
+  "attempts": [
+   [
+    "2026-12-29T06:48:05.532116+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:48:07.209002+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:48:08.421418+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:48:09.518438+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:48:10.802919+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:48:11.877641+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:48:14.246998+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:48:17.353418+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:48:18.398299+00:00",
+    "ok"
+   ]
+  ],
+  "hash": "66c7c1426cc49e368c253416f1bf68ee172d26c615703987cb7bf5d836c08baf",
+  "raw_hash": "88ba09d935f1a6572c6dfd4b0bbfac8d7be5d59928b725d56779ca9a7720b571",
+  "bytes": 2531467,
+  "entries": 6852
+ },
+ {
+  "file": "ce08",
+  "url": "https://lists.centos.org/pipermail/centos/2010-August.txt.gz",
+  "attempts": [
+   [
+    "2026-12-29T06:48:12.218996+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:48:14.295491+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:48:15.330582+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:48:16.395150+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:48:17.444851+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:48:18.491228+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:48:19.602320+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:48:20.684613+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:48:21.807046+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:48:22.865990+00:00",
+    "ok"
+   ]
+  ],
+  "hash": "a1c550c4ef6981ca1da287913f910699e1eaf0e5be2c2e586f0934e13ce2fef0",
+  "raw_hash": "bc41cee5f911055efe8cc81c43476b99d2d6b59cd3b26600e2b85e10345dff56",
+  "bytes": 2996269,
+  "entries": 7860
+ },
+ {
+  "file": "ce09",
+  "url": "https://lists.centos.org/pipermail/centos/2010-September.txt.gz",
+  "attempts": [
+   [
+    "2026-12-29T06:48:30.112072+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:48:31.112629+00:00",
+    "ok"
+   ]
+  ],
+  "hash": "60f0bbc8b103ea6ae30bf44199c9c9700eb72fa1bb621712fd8c86c2376ea39f",
+  "raw_hash": "dc5c5fb012172d1d98e1b47ae654fae64f84dbc9ded6a1c76060a26d70da754c",
+  "bytes": 2037798,
+  "entries": 5760
+ },
+ {
+  "file": "ce10",
+  "url": "https://lists.centos.org/pipermail/centos/2010-October.txt.gz",
+  "attempts": [
+   [
+    "2026-12-29T06:48:33.759737+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:48:34.810894+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:48:35.869321+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:48:36.937947+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:48:38.015338+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:48:39.116198+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:48:41.179898+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:48:43.270290+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:48:45.450786+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:48:50.163550+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:48:51.388154+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:48:53.664952+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:48:59.300970+00:00",
+    "ok"
+   ]
+  ],
+  "hash": "04d8e3f3ffeb6d315f36d35ed4b6e4ba1170c1475a632c449375d07ce7eac72c",
+  "raw_hash": "ed0d4aea7f0b4d177a25b01ae2fb4ccbfa0c941abc12ac36afe9c94240e44185",
+  "bytes": 2757628,
+  "entries": 7230
+ },
+ {
+  "file": "ce11",
+  "url": "https://lists.centos.org/pipermail/centos/2010-November.txt.gz",
+  "attempts": [
+   [
+    "2026-12-29T06:48:34.395093+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:48:35.458673+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:48:36.494466+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:48:37.544793+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:48:38.641918+00:00",
+    "ok"
+   ]
+  ],
+  "hash": "80937c6477acc545245837645010c57e93ff007daed9a0a7558a6b86a13190da",
+  "raw_hash": "199c486d1f1fedd8e7ea0f652fa576d5092e47f141d1c5d0d7fc71122a509454",
+  "bytes": 3431568,
+  "entries": 8550
+ },
+ {
+  "file": "ce12",
+  "url": "https://lists.centos.org/pipermail/centos/2010-December.txt.gz",
+  "attempts": [
+   [
+    "2026-12-29T06:48:42.970831+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:48:44.013571+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:48:45.105541+00:00",
+    "ok"
+   ]
+  ],
+  "hash": "e2a926ddf198066bc72f7f1056d2ab6b5f80ce6f41397f49398627f9be4f7c2c",
+  "raw_hash": "911641a56032a75e0f8b8daa5f3fe0ef637474724f4ad5efd15796934abffba3",
+  "bytes": 3916561,
+  "entries": 9468
+ }
+]

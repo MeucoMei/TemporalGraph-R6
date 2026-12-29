@@ -1,0 +1,66 @@
+{
+ "ce01": {
+  "entries": 10398,
+  "zone": 10398,
+  "near": 10398
+ },
+ "ce02": {
+  "entries": 8106,
+  "zone": 7920,
+  "near": 7920,
+  "unqualified": 186
+ },
+ "ce03": {
+  "entries": 8238,
+  "zone": 8208,
+  "near": 8208,
+  "unqualified": 30
+ },
+ "ce04": {
+  "entries": 7884,
+  "zone": 7884,
+  "near": 7884
+ },
+ "ce05": {
+  "entries": 8628,
+  "zone": 8628,
+  "near": 8628
+ },
+ "ce06": {
+  "entries": 6228,
+  "zone": 6228,
+  "near": 6228
+ },
+ "ce07": {
+  "entries": 6852,
+  "zone": 6852,
+  "near": 6852
+ },
+ "ce08": {
+  "entries": 7722,
+  "zone": 7722,
+  "near": 7722
+ },
+ "ce09": {
+  "entries": 5328,
+  "zone": 5328,
+  "near": 5328
+ },
+ "ce10": {
+  "entries": 6570,
+  "zone": 6570,
+  "near": 6570
+ },
+ "ce11": {
+  "entries": 8166,
+  "zone": 8148,
+  "near": 8148,
+  "unqualified": 18
+ },
+ "ce12": {
+  "entries": 9318,
+  "zone": 9312,
+  "near": 9312,
+  "unqualified": 6
+ }
+}

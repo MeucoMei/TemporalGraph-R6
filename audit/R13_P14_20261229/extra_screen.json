@@ -1,0 +1,484 @@
+{
+ "ce": {
+  "url": "https://lists.centos.org/pipermail/centos/2010-January.txt.gz",
+  "attempts": [
+   [
+    "2026-12-29T06:46:26.088280+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:46:27.825480+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:46:30.350460+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:46:32.613604+00:00",
+    "URLError",
+    null
+   ]
+  ],
+  "hash": "21ea96d2ea6a457052a6e6f35b9f004e6c03d9de2fb3b8bebb04ca14beb2a51c",
+  "bytes": 3784117,
+  "entries": 10398,
+  "zone": 10398,
+  "near": 10398
+ },
+ "asx": {
+  "url": "https://lists.digium.com/pipermail/asterisk-users/2010-January.txt.gz",
+  "attempts": [
+   [
+    "2026-12-29T06:46:25.965186+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:46:27.586929+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:46:29.868908+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:46:32.082426+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:46:34.378140+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:46:36.599153+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:46:39.038748+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:46:40.837517+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:46:41.733043+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:46:42.629461+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:46:44.540868+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:46:50.144445+00:00",
+    "URLError",
+    null
+   ]
+  ]
+ },
+ "sa": {
+  "url": "https://lists.samba.org/archive/samba/2010-January.txt.gz",
+  "attempts": [
+   [
+    "2026-12-29T06:46:25.804040+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:46:27.158974+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:46:29.488684+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:46:31.608443+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:46:34.190284+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:46:36.372918+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:46:38.858564+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:46:40.557400+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:46:41.440491+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:46:42.325466+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:46:43.497356+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:46:44.486326+00:00",
+    "URLError",
+    null
+   ]
+  ]
+ },
+ "gp": {
+  "url": "https://lists.osgeo.org/pipermail/grass-user/2010-January.txt.gz",
+  "attempts": [
+   [
+    "2026-12-29T06:46:25.839632+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:46:27.258154+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:46:29.583503+00:00",
+    "URLError",
+    null
+   ]
+  ],
+  "hash": "91ca88891202a28bd4868fb2fab1095f73505a38d1423a60424d3ce60805746b",
+  "bytes": 237681,
+  "entries": 601,
+  "unqualified": 601
+ },
+ "tu": {
+  "url": "https://mail.python.org/pipermail/tutor/2010-January.txt",
+  "attempts": [
+   [
+    "2026-12-29T06:46:41.476731+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:46:42.348769+00:00",
+    "URLError",
+    null
+   ]
+  ],
+  "hash": "c2cc4ddb03ed8004afde850fa46d4ac2dd52a8f781d5ab8604f9e350a512ae93",
+  "bytes": 704347,
+  "entries": 423,
+  "zone": 368,
+  "near": 368,
+  "unqualified": 55
+ },
+ "tx": {
+  "url": "https://lists.openstreetmap.org/pipermail/talk/2010-January.txt.gz",
+  "attempts": [
+   [
+    "2026-12-29T06:46:45.368614+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:46:46.236771+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:46:51.352963+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:46:52.210110+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:46:55.115150+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:46:55.980508+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:46:56.827305+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:46:58.688269+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:46:59.528852+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:47:00.349272+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:47:02.215961+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:47:03.070203+00:00",
+    "URLError",
+    null
+   ]
+  ]
+ },
+ "gm": {
+  "url": "https://lists.gnu.org/archive/mbox/help-gnu-emacs/2010-01",
+  "attempts": [
+   [
+    "2026-12-29T06:46:45.788528+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:46:51.391566+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:46:52.344730+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:46:55.258327+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:46:56.128763+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:46:58.013500+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:46:59.163593+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:47:00.094849+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:47:15.705849+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:47:18.617288+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:47:19.458265+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:47:20.280174+00:00",
+    "URLError",
+    null
+   ]
+  ]
+ },
+ "an": {
+  "url": "https://lists.ubuntu.com/archives/kubuntu-users/2010-January.txt",
+  "attempts": [
+   [
+    "2026-12-29T06:46:51.563936+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:46:52.956834+00:00",
+    "URLError",
+    null
+   ]
+  ],
+  "hash": "1f3ca03442ab4fdfac082a051d0dff10b9f65aa6ef2b9a19180df40d17b8fac6",
+  "bytes": 602286,
+  "entries": 365,
+  "zone": 360,
+  "near": 360,
+  "unqualified": 5
+ },
+ "kd": {
+  "url": "https://mail.kde.org/pipermail/kde/2010-January.txt.gz",
+  "attempts": [
+   [
+    "2026-12-29T06:46:55.180334+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:46:56.051769+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:46:57.906233+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:46:58.769670+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:46:59.614188+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:47:00.477751+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:47:01.346337+00:00",
+    "URLError",
+    null
+   ]
+  ],
+  "hash": "f81cefb063426f82330f5ce36e8cee59d2dd02eede87a2153386722ee84b388c",
+  "bytes": 127059,
+  "entries": 234,
+  "zone": 234,
+  "near": 234
+ },
+ "sp": {
+  "url": "https://lists.spamassassin.apache.org/archives/users/2010-January.txt.gz",
+  "attempts": [
+   [
+    "2026-12-29T06:46:57.312249+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:46:58.151263+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:46:58.971296+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:46:59.869419+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:47:01.748823+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:47:02.594305+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:47:03.480363+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:47:04.398742+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:47:05.238126+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:47:06.041286+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:47:06.973624+00:00",
+    "URLError",
+    null
+   ],
+   [
+    "2026-12-29T06:47:07.939112+00:00",
+    "URLError",
+    null
+   ]
+  ]
+ },
+ "dk": {
+  "url": "https://mailman.videolan.org/pipermail/vlc-devel/2010-January.txt.gz",
+  "attempts": [
+   [
+    "2026-12-29T06:47:04.253269+00:00",
+    "URLError",
+    null
+   ]
+  ],
+  "hash": "792dcf6483dbe286f87191e36057c5a6a78e9d1b5363175255117e2344e767df",
+  "bytes": 838102,
+  "entries": 1701,
+  "zone": 1699,
+  "near": 1698,
+  "unqualified": 2
+ }
+}

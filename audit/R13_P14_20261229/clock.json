@@ -1,0 +1,134 @@
+{
+ "time": "2026-12-29T06:45:28.987638+00:00",
+ "files": {
+  "rh01": {
+   "entries": 3165,
+   "zone": 3111,
+   "near": 3111,
+   "unqualified": 54
+  },
+  "fb01": {
+   "entries": 1553,
+   "unqualified": 1553
+  },
+  "rh02": {
+   "entries": 3694,
+   "zone": 3671,
+   "near": 3671,
+   "unqualified": 23
+  },
+  "fb02": {
+   "entries": 1186,
+   "unqualified": 1186
+  },
+  "rh03": {
+   "entries": 3836,
+   "zone": 3771,
+   "near": 3771,
+   "unqualified": 65
+  },
+  "fb03": {
+   "entries": 1457,
+   "unqualified": 1457
+  },
+  "rh04": {
+   "entries": 3401,
+   "zone": 3400,
+   "near": 3400,
+   "unqualified": 1
+  },
+  "fb04": {
+   "entries": 1287,
+   "unqualified": 1287
+  },
+  "rh05": {
+   "entries": 3525,
+   "zone": 3525,
+   "near": 3525
+  },
+  "fb05": {
+   "entries": 1196,
+   "unqualified": 1196
+  },
+  "rh06": {
+   "entries": 3371,
+   "zone": 3371,
+   "near": 3371
+  },
+  "fb06": {
+   "entries": 1248,
+   "unqualified": 1248
+  },
+  "rh07": {
+   "entries": 3416,
+   "zone": 3416,
+   "near": 3416
+  },
+  "fb07": {
+   "entries": 1375,
+   "unqualified": 1375
+  },
+  "rh08": {
+   "entries": 3508,
+   "zone": 3507,
+   "near": 3507,
+   "unqualified": 1
+  },
+  "fb08": {
+   "entries": 1505,
+   "unqualified": 1505
+  },
+  "rh09": {
+   "entries": 3500,
+   "zone": 3500,
+   "near": 3500
+  },
+  "fb09": {
+   "entries": 1039,
+   "unqualified": 1039
+  },
+  "rh10": {
+   "entries": 3553,
+   "zone": 3553,
+   "near": 3553
+  },
+  "fb10": {
+   "entries": 1190,
+   "unqualified": 1190
+  },
+  "rh11": {
+   "entries": 3548,
+   "zone": 3525,
+   "near": 3525,
+   "unqualified": 23
+  },
+  "fb11": {
+   "entries": 1272,
+   "unqualified": 1272
+  },
+  "rh12": {
+   "entries": 2613,
+   "zone": 2591,
+   "near": 2591,
+   "unqualified": 22
+  },
+  "fb12": {
+   "entries": 1115,
+   "unqualified": 1115
+  }
+ },
+ "fb_counter": {
+  "total": 15423,
+  "clock_drop": 15387,
+  "duplicate": 34,
+  "sender_drop": 2
+ },
+ "source": {
+  "archive.py": "0bf5ad818b10f60f4d1e65ce8ba225186774fba5474b846e08a0b4d7ba0db4d4",
+  "clockcheck.py": "7c95c78b7cddc61f94a9fe9ae38654c3180ef252e7161458cdfd8e7ee9d527a9",
+  "inputs.json": "3cf97085dbcc76d1ea6e4a6944670425e77f569809d0961d12804747b36b504e"
+ },
+ "log": "601435549c5c0fdede4438b207636bb89f6934ff2f379313e85efacadef5b9b7",
+ "error": "IndexError empty meta in convert(fb)",
+ "status": "BLOCKED_UNQUALIFIED_CLOCK"
+}
